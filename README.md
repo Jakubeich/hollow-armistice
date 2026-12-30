@@ -23,7 +23,15 @@ Přesný stav, známé nedostatky a neověřené části jsou v [docs/STATUS.md]
 
 ## Spuštění ze zdrojů
 
-Potřebné nástroje leží ve složce `.tools`. Do systému se nic neinstaluje, prostředí nastaví `env.sh`.
+Návod platí pro macOS. Nástroje v repozitáři nejsou, po stažení projektu je připraví jeden příkaz:
+
+```bash
+tools/setup.sh
+```
+
+Do složky `.tools` stáhne .NET SDK 10.0.405 a Godot 4.7.2 .NET (dohromady asi 410 MB, po rozbalení a sestavení asi 1,5 GB), ověří jejich kontrolní součty a připraví obrázky a zvuky. Potřebuje připojení k internetu. Do systému nic neinstaluje a lze ho pustit znovu, hotové věci přeskočí. Prostředí pak nastaví `env.sh`.
+
+Hru sestavíte a spustíte takto:
 
 ```bash
 source ./env.sh && dotnet build -c Debug src/Client && "$GODOT" --path src/Client
@@ -41,7 +49,7 @@ Kampaň bez grafiky:
 tools/run.sh campaign --scenario 1937 --days 90 --states 1
 ```
 
-Celá automatická kampaň s denní kontrolou stavu, zátěžový svět a sestavení hry:
+Celá automatická kampaň s denní kontrolou stavu a zátěžový svět:
 
 ```bash
 tools/run.sh full --scenario 1937 --seed 1
@@ -51,11 +59,25 @@ tools/run.sh full --scenario 1937 --seed 1
 tools/run.sh stress --days 30 --runs 3
 ```
 
+Sestavení balíčku hry potřebuje navíc exportní šablony Godotu (stahuje se 1,1 GB) a Mac s čipem Apple:
+
+```bash
+tools/setup.sh release
+```
+
 ```bash
 tools/release/build.sh macos
 ```
 
-Místo `macos` lze napsat `windows` nebo `linux`. Potřebné balíčky .NET už leží ve složce `.tools/feed`.
+Pro Windows a Linux se při prvním sestavení stáhne i běhový balíček .NET:
+
+```bash
+tools/release/build.sh windows --download
+```
+
+Místo `windows` lze napsat `linux`. Podklady pro nové vygenerování mapy stáhne `tools/setup.sh map`; ke hraní nejsou potřeba, hotová mapa je v `data/map`.
+
+Na Windows a Linuxu skripty připravené nejsou. Nainstalujte si .NET SDK 10.0.405 a Godot 4.7.2 ve verzi .NET a před prvním sestavením založte prázdnou složku `.tools/feed`. Hra se tam zatím nikdy nespouštěla.
 
 Vývojářská diagnostika je ve hře pod F3. Data cizích států ukáže jen po spuštění s přepínačem `--dev`.
 
