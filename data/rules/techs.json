@@ -1,0 +1,1499 @@
+[
+ {
+  "id": "assembly",
+  "branch": "industry",
+  "year": 1936,
+  "cost": 90,
+  "requires": [],
+  "mods": {
+   "Production": 50
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "machine_tools",
+  "branch": "industry",
+  "year": 1938,
+  "cost": 110,
+  "requires": [
+   "assembly"
+  ],
+  "mods": {
+   "Production": 50,
+   "ArmsOutput": 30
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "standard_parts",
+  "branch": "industry",
+  "year": 1940,
+  "cost": 130,
+  "requires": [
+   "machine_tools"
+  ],
+  "mods": {
+   "Production": 50,
+   "ArmsOutput": 50
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "dispersed",
+  "branch": "industry",
+  "year": 1941,
+  "cost": 130,
+  "requires": [
+   "standard_parts"
+  ],
+  "mods": {
+   "Repair": 200,
+   "Production": 30
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "statistics_control",
+  "branch": "industry",
+  "year": 1943,
+  "cost": 160,
+  "requires": [
+   "standard_parts"
+  ],
+  "mods": {
+   "Production": 70,
+   "ArmsOutput": 60
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "flow_plants",
+  "branch": "industry",
+  "year": 1945,
+  "cost": 190,
+  "requires": [
+   "statistics_control"
+  ],
+  "mods": {
+   "Production": 80
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "steel_frames",
+  "branch": "construction",
+  "year": 1936,
+  "cost": 80,
+  "requires": [],
+  "mods": {
+   "Construction": 60
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "earth_machinery",
+  "branch": "construction",
+  "year": 1938,
+  "cost": 100,
+  "requires": [
+   "steel_frames"
+  ],
+  "mods": {
+   "Construction": 80
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "prefabrication",
+  "branch": "construction",
+  "year": 1941,
+  "cost": 130,
+  "requires": [
+   "earth_machinery"
+  ],
+  "mods": {
+   "Construction": 100
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "field_works",
+  "branch": "construction",
+  "year": 1939,
+  "cost": 100,
+  "requires": [
+   "steel_frames"
+  ],
+  "mods": {
+   "FortBonus": 100,
+   "Entrench": 100
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "reconstruction_plans",
+  "branch": "construction",
+  "year": 1944,
+  "cost": 150,
+  "requires": [
+   "prefabrication"
+  ],
+  "mods": {
+   "Construction": 120,
+   "Repair": 200
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "regional_grid",
+  "branch": "energy",
+  "year": 1936,
+  "cost": 90,
+  "requires": [],
+  "mods": {
+   "Energy": 80
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "efficient_boilers",
+  "branch": "energy",
+  "year": 1938,
+  "cost": 110,
+  "requires": [
+   "regional_grid"
+  ],
+  "mods": {
+   "Energy": 80
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "synthetic_fuel",
+  "branch": "energy",
+  "year": 1937,
+  "cost": 120,
+  "requires": [],
+  "mods": {
+   "SynthFuel": 300
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "synthetic_fuel_2",
+  "branch": "energy",
+  "year": 1941,
+  "cost": 150,
+  "requires": [
+   "synthetic_fuel"
+  ],
+  "mods": {
+   "SynthFuel": 400
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "national_grid",
+  "branch": "energy",
+  "year": 1942,
+  "cost": 150,
+  "requires": [
+   "efficient_boilers"
+  ],
+  "mods": {
+   "Energy": 120
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "fertilisers",
+  "branch": "agriculture",
+  "year": 1936,
+  "cost": 80,
+  "requires": [],
+  "mods": {
+   "Farming": 60
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "tractors",
+  "branch": "agriculture",
+  "year": 1938,
+  "cost": 110,
+  "requires": [
+   "fertilisers"
+  ],
+  "mods": {
+   "Farming": 80,
+   "Recruit": 3
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "seed_selection",
+  "branch": "agriculture",
+  "year": 1940,
+  "cost": 120,
+  "requires": [
+   "fertilisers"
+  ],
+  "mods": {
+   "Farming": 70
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "food_preserving",
+  "branch": "agriculture",
+  "year": 1941,
+  "cost": 110,
+  "requires": [
+   "seed_selection"
+  ],
+  "mods": {
+   "Farming": 30,
+   "SupplyUse": -40
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "heavy_rails",
+  "branch": "transport",
+  "year": 1936,
+  "cost": 90,
+  "requires": [],
+  "mods": {
+   "Transport": 80
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "signalling",
+  "branch": "transport",
+  "year": 1938,
+  "cost": 110,
+  "requires": [
+   "heavy_rails"
+  ],
+  "mods": {
+   "Transport": 80
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "diesel_traction",
+  "branch": "transport",
+  "year": 1941,
+  "cost": 140,
+  "requires": [
+   "signalling"
+  ],
+  "mods": {
+   "Transport": 80,
+   "Fuel": 20
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "container_loading",
+  "branch": "transport",
+  "year": 1943,
+  "cost": 150,
+  "requires": [
+   "signalling"
+  ],
+  "mods": {
+   "Transport": 100,
+   "Convoys": 60
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "motor_columns",
+  "branch": "logistics",
+  "year": 1937,
+  "cost": 90,
+  "requires": [],
+  "mods": {
+   "SupplyUse": -40,
+   "Speed": 20
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "field_depots",
+  "branch": "logistics",
+  "year": 1939,
+  "cost": 110,
+  "requires": [
+   "motor_columns"
+  ],
+  "mods": {
+   "SupplyUse": -50
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "supply_statistics",
+  "branch": "logistics",
+  "year": 1941,
+  "cost": 130,
+  "requires": [
+   "field_depots"
+  ],
+  "mods": {
+   "SupplyUse": -60,
+   "Planning": 40
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "forward_repair",
+  "branch": "logistics",
+  "year": 1942,
+  "cost": 140,
+  "requires": [
+   "field_depots"
+  ],
+  "mods": {
+   "Repair": 200,
+   "Recovery": 50
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "field_hospitals",
+  "branch": "medicine",
+  "year": 1936,
+  "cost": 80,
+  "requires": [],
+  "mods": {
+   "Medical": 100
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "sulfa_drugs",
+  "branch": "medicine",
+  "year": 1938,
+  "cost": 100,
+  "requires": [
+   "field_hospitals"
+  ],
+  "mods": {
+   "Medical": 120
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "blood_service",
+  "branch": "medicine",
+  "year": 1940,
+  "cost": 120,
+  "requires": [
+   "sulfa_drugs"
+  ],
+  "mods": {
+   "Medical": 120,
+   "Recovery": 30
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "antibiotics",
+  "branch": "medicine",
+  "year": 1943,
+  "cost": 170,
+  "requires": [
+   "blood_service"
+  ],
+  "mods": {
+   "Medical": 200
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "field_radio",
+  "branch": "communication",
+  "year": 1936,
+  "cost": 80,
+  "requires": [],
+  "mods": {
+   "Cohesion": 30,
+   "Planning": 20
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "army_networks",
+  "branch": "communication",
+  "year": 1939,
+  "cost": 110,
+  "requires": [
+   "field_radio"
+  ],
+  "mods": {
+   "Cohesion": 40,
+   "Planning": 40
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "air_ground_link",
+  "branch": "communication",
+  "year": 1941,
+  "cost": 130,
+  "requires": [
+   "army_networks"
+  ],
+  "mods": {
+   "AirSupport": 100
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "state_broadcasting",
+  "branch": "communication",
+  "year": 1937,
+  "cost": 80,
+  "requires": [],
+  "mods": {
+   "Stability": 15,
+   "WarSupport": 15
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "radio_ranging",
+  "branch": "electronics",
+  "year": 1937,
+  "cost": 110,
+  "requires": [],
+  "mods": {
+   "Detection": 80,
+   "Intel": 20
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "calculating_machines",
+  "branch": "electronics",
+  "year": 1939,
+  "cost": 120,
+  "requires": [],
+  "mods": {
+   "Research": 50
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "warning_chain",
+  "branch": "electronics",
+  "year": 1940,
+  "cost": 130,
+  "requires": [
+   "radio_ranging"
+  ],
+  "mods": {
+   "Detection": 120,
+   "AirCombat": 30
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "cipher_machines",
+  "branch": "electronics",
+  "year": 1941,
+  "cost": 140,
+  "requires": [
+   "calculating_machines"
+  ],
+  "mods": {
+   "Intel": 120
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "centimetric_radar",
+  "branch": "electronics",
+  "year": 1943,
+  "cost": 170,
+  "requires": [
+   "warning_chain"
+  ],
+  "mods": {
+   "Detection": 150,
+   "AntiSub": 100
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "electronic_computer",
+  "branch": "electronics",
+  "year": 1944,
+  "cost": 200,
+  "requires": [
+   "cipher_machines"
+  ],
+  "mods": {
+   "Research": 100,
+   "Intel": 80
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "rifles_1936",
+  "branch": "land",
+  "year": 1936,
+  "cost": 80,
+  "requires": [],
+  "mods": {},
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "automatic_weapons",
+  "branch": "land",
+  "year": 1938,
+  "cost": 110,
+  "requires": [
+   "rifles_1936"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 80,
+  "quality_of": "SmallArms"
+ },
+ {
+  "id": "squad_weapons",
+  "branch": "land",
+  "year": 1941,
+  "cost": 140,
+  "requires": [
+   "automatic_weapons"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 100,
+  "quality_of": "SmallArms"
+ },
+ {
+  "id": "assault_weapons",
+  "branch": "land",
+  "year": 1943,
+  "cost": 170,
+  "requires": [
+   "squad_weapons"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 120,
+  "quality_of": "SmallArms"
+ },
+ {
+  "id": "modern_guns",
+  "branch": "land",
+  "year": 1938,
+  "cost": 110,
+  "requires": [],
+  "mods": {},
+  "unlocks": [],
+  "quality": 80,
+  "quality_of": "Artillery"
+ },
+ {
+  "id": "long_guns",
+  "branch": "land",
+  "year": 1940,
+  "cost": 140,
+  "requires": [
+   "modern_guns"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 100,
+  "quality_of": "Artillery"
+ },
+ {
+  "id": "rocket_guns",
+  "branch": "land",
+  "year": 1943,
+  "cost": 170,
+  "requires": [
+   "long_guns"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 120,
+  "quality_of": "Artillery"
+ },
+ {
+  "id": "dual_guns",
+  "branch": "land",
+  "year": 1939,
+  "cost": 120,
+  "requires": [
+   "modern_guns"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 100,
+  "quality_of": "AntiAir"
+ },
+ {
+  "id": "heavy_guns",
+  "branch": "land",
+  "year": 1942,
+  "cost": 150,
+  "requires": [
+   "dual_guns"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 140,
+  "quality_of": "AntiAir"
+ },
+ {
+  "id": "marines",
+  "branch": "land",
+  "year": 1938,
+  "cost": 110,
+  "requires": [
+   "rifles_1936"
+  ],
+  "mods": {
+   "Landing": 150
+  },
+  "unlocks": [
+   "Marine"
+  ],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "airborne",
+  "branch": "land",
+  "year": 1939,
+  "cost": 130,
+  "requires": [
+   "rifles_1936"
+  ],
+  "mods": {},
+  "unlocks": [
+   "Airborne"
+  ],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "motorisation",
+  "branch": "land",
+  "year": 1936,
+  "cost": 80,
+  "requires": [],
+  "mods": {},
+  "unlocks": [
+   "Motorized"
+  ],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "support_kit",
+  "branch": "land",
+  "year": 1938,
+  "cost": 100,
+  "requires": [],
+  "mods": {},
+  "unlocks": [],
+  "quality": 100,
+  "quality_of": "Support"
+ },
+ {
+  "id": "light_tank_2",
+  "branch": "armour",
+  "year": 1938,
+  "cost": 110,
+  "requires": [],
+  "mods": {},
+  "unlocks": [],
+  "quality": 120,
+  "quality_of": "LightTanks"
+ },
+ {
+  "id": "medium_armour",
+  "branch": "armour",
+  "year": 1938,
+  "cost": 140,
+  "requires": [
+   "light_tank_2"
+  ],
+  "mods": {},
+  "unlocks": [
+   "MediumTanks"
+  ],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "medium_tank_2",
+  "branch": "armour",
+  "year": 1941,
+  "cost": 160,
+  "requires": [
+   "medium_armour"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 150,
+  "quality_of": "MediumTanks"
+ },
+ {
+  "id": "medium_tank_3",
+  "branch": "armour",
+  "year": 1943,
+  "cost": 190,
+  "requires": [
+   "medium_tank_2"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 180,
+  "quality_of": "MediumTanks"
+ },
+ {
+  "id": "heavy_armour",
+  "branch": "armour",
+  "year": 1941,
+  "cost": 180,
+  "requires": [
+   "medium_armour"
+  ],
+  "mods": {},
+  "unlocks": [
+   "HeavyTanks"
+  ],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "heavy_tank_2",
+  "branch": "armour",
+  "year": 1944,
+  "cost": 210,
+  "requires": [
+   "heavy_armour"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 180,
+  "quality_of": "HeavyTanks"
+ },
+ {
+  "id": "mechanisation",
+  "branch": "armour",
+  "year": 1940,
+  "cost": 150,
+  "requires": [
+   "medium_armour"
+  ],
+  "mods": {},
+  "unlocks": [
+   "Mechanized"
+  ],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "metal_fighters",
+  "branch": "aviation",
+  "year": 1937,
+  "cost": 110,
+  "requires": [],
+  "mods": {},
+  "unlocks": [],
+  "quality": 120,
+  "quality_of": "Fighters"
+ },
+ {
+  "id": "fighter_2",
+  "branch": "aviation",
+  "year": 1940,
+  "cost": 150,
+  "requires": [
+   "metal_fighters"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 150,
+  "quality_of": "Fighters"
+ },
+ {
+  "id": "fighter_3",
+  "branch": "aviation",
+  "year": 1943,
+  "cost": 190,
+  "requires": [
+   "fighter_2"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 180,
+  "quality_of": "Fighters"
+ },
+ {
+  "id": "jet_fighters",
+  "branch": "aviation",
+  "year": 1945,
+  "cost": 260,
+  "requires": [
+   "fighter_3"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 300,
+  "quality_of": "Fighters"
+ },
+ {
+  "id": "fast_bombers",
+  "branch": "aviation",
+  "year": 1937,
+  "cost": 110,
+  "requires": [],
+  "mods": {},
+  "unlocks": [],
+  "quality": 100,
+  "quality_of": "Bombers"
+ },
+ {
+  "id": "heavy_bombers",
+  "branch": "aviation",
+  "year": 1941,
+  "cost": 170,
+  "requires": [
+   "fast_bombers"
+  ],
+  "mods": {
+   "AirRange": 200
+  },
+  "unlocks": [],
+  "quality": 160,
+  "quality_of": "Bombers"
+ },
+ {
+  "id": "bomb_sights",
+  "branch": "aviation",
+  "year": 1943,
+  "cost": 170,
+  "requires": [
+   "heavy_bombers"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 140,
+  "quality_of": "Bombers"
+ },
+ {
+  "id": "air_transport",
+  "branch": "aviation",
+  "year": 1938,
+  "cost": 100,
+  "requires": [],
+  "mods": {},
+  "unlocks": [],
+  "quality": 120,
+  "quality_of": "TransportPlanes"
+ },
+ {
+  "id": "observation_planes",
+  "branch": "aviation",
+  "year": 1939,
+  "cost": 100,
+  "requires": [],
+  "mods": {},
+  "unlocks": [],
+  "quality": 140,
+  "quality_of": "ReconPlanes"
+ },
+ {
+  "id": "airfield_service",
+  "branch": "aviation",
+  "year": 1939,
+  "cost": 110,
+  "requires": [],
+  "mods": {
+   "AirSupport": 50,
+   "Repair": 100
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "naval_aviation",
+  "branch": "naval",
+  "year": 1936,
+  "cost": 110,
+  "requires": [],
+  "mods": {},
+  "unlocks": [
+   "NavalPlanes"
+  ],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "carrier_aviation",
+  "branch": "naval",
+  "year": 1937,
+  "cost": 150,
+  "requires": [
+   "naval_aviation"
+  ],
+  "mods": {},
+  "unlocks": [
+   "Carrier"
+  ],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "torpedo_planes",
+  "branch": "naval",
+  "year": 1940,
+  "cost": 150,
+  "requires": [
+   "naval_aviation"
+  ],
+  "mods": {},
+  "unlocks": [],
+  "quality": 160,
+  "quality_of": "NavalPlanes"
+ },
+ {
+  "id": "sonar",
+  "branch": "naval",
+  "year": 1937,
+  "cost": 110,
+  "requires": [],
+  "mods": {
+   "AntiSub": 120
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "convoy_system",
+  "branch": "naval",
+  "year": 1940,
+  "cost": 130,
+  "requires": [
+   "sonar"
+  ],
+  "mods": {
+   "AntiSub": 120,
+   "Convoys": 120
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "long_subs",
+  "branch": "naval",
+  "year": 1939,
+  "cost": 130,
+  "requires": [],
+  "mods": {
+   "SubCombat": 150
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "fast_subs",
+  "branch": "naval",
+  "year": 1943,
+  "cost": 180,
+  "requires": [
+   "long_subs"
+  ],
+  "mods": {
+   "SubCombat": 250
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "fire_control",
+  "branch": "naval",
+  "year": 1938,
+  "cost": 120,
+  "requires": [],
+  "mods": {
+   "NavalCombat": 80
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "radar_fire",
+  "branch": "naval",
+  "year": 1942,
+  "cost": 160,
+  "requires": [
+   "fire_control"
+  ],
+  "mods": {
+   "NavalCombat": 140
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "landing_craft",
+  "branch": "naval",
+  "year": 1941,
+  "cost": 150,
+  "requires": [
+   "marines"
+  ],
+  "mods": {
+   "Landing": 300
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "welded_hulls",
+  "branch": "naval",
+  "year": 1941,
+  "cost": 140,
+  "requires": [],
+  "mods": {
+   "Convoys": 80,
+   "NavalCombat": 40
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "patrol_methods",
+  "branch": "recon",
+  "year": 1936,
+  "cost": 70,
+  "requires": [],
+  "mods": {
+   "Intel": 40,
+   "Detection": 20
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "photo_reading",
+  "branch": "recon",
+  "year": 1938,
+  "cost": 100,
+  "requires": [
+   "patrol_methods"
+  ],
+  "mods": {
+   "Intel": 70
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "deep_recon",
+  "branch": "recon",
+  "year": 1941,
+  "cost": 130,
+  "requires": [
+   "photo_reading"
+  ],
+  "mods": {
+   "Intel": 90,
+   "Planning": 40
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "signals_intercept",
+  "branch": "recon",
+  "year": 1940,
+  "cost": 130,
+  "requires": [
+   "patrol_methods"
+  ],
+  "mods": {
+   "Intel": 100
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "staff_work",
+  "branch": "organisation",
+  "year": 1936,
+  "cost": 80,
+  "requires": [],
+  "mods": {
+   "Planning": 60
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "training_reform",
+  "branch": "organisation",
+  "year": 1938,
+  "cost": 100,
+  "requires": [
+   "staff_work"
+  ],
+  "mods": {
+   "Training": 120
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "corps_system",
+  "branch": "organisation",
+  "year": 1940,
+  "cost": 130,
+  "requires": [
+   "staff_work"
+  ],
+  "mods": {
+   "Cohesion": 30,
+   "Planning": 60
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "replacement_system",
+  "branch": "organisation",
+  "year": 1942,
+  "cost": 140,
+  "requires": [
+   "training_reform"
+  ],
+  "mods": {
+   "Recovery": 80,
+   "Training": 80
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "civil_administration",
+  "branch": "organisation",
+  "year": 1939,
+  "cost": 100,
+  "requires": [],
+  "mods": {
+   "AdminCost": -80,
+   "Occupation": 50
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "combined_arms",
+  "branch": "doctrine",
+  "year": 1937,
+  "cost": 110,
+  "requires": [],
+  "mods": {
+   "LandPressure": 40
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "deep_operations",
+  "branch": "doctrine",
+  "year": 1940,
+  "cost": 150,
+  "requires": [
+   "combined_arms"
+  ],
+  "mods": {
+   "LandPressure": 50,
+   "Speed": 60
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "elastic_defence",
+  "branch": "doctrine",
+  "year": 1941,
+  "cost": 150,
+  "requires": [
+   "combined_arms"
+  ],
+  "mods": {
+   "LandResistance": 70
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "fire_preparation",
+  "branch": "doctrine",
+  "year": 1941,
+  "cost": 150,
+  "requires": [
+   "combined_arms"
+  ],
+  "mods": {
+   "ArtilleryPower": 120
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "joint_operations",
+  "branch": "doctrine",
+  "year": 1943,
+  "cost": 180,
+  "requires": [
+   "deep_operations"
+  ],
+  "mods": {
+   "AirSupport": 120,
+   "Landing": 200
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "winter_warfare",
+  "branch": "doctrine",
+  "year": 1939,
+  "cost": 110,
+  "requires": [],
+  "mods": {
+   "WinterFight": 300
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "synthetic_rubber",
+  "branch": "special",
+  "year": 1938,
+  "cost": 130,
+  "requires": [],
+  "mods": {
+   "SynthRubber": 400
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "synthetic_rubber_2",
+  "branch": "special",
+  "year": 1942,
+  "cost": 160,
+  "requires": [
+   "synthetic_rubber"
+  ],
+  "mods": {
+   "SynthRubber": 600
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "rocketry",
+  "branch": "special",
+  "year": 1942,
+  "cost": 220,
+  "requires": [],
+  "mods": {
+   "Research": 30
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "nuclear_physics",
+  "branch": "special",
+  "year": 1939,
+  "cost": 200,
+  "requires": [
+   "calculating_machines"
+  ],
+  "mods": {
+   "Research": 30
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "reactor",
+  "branch": "special",
+  "year": 1943,
+  "cost": 320,
+  "requires": [
+   "nuclear_physics"
+  ],
+  "mods": {
+   "Energy": 100,
+   "Research": 50
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "penicillin_mass",
+  "branch": "special",
+  "year": 1945,
+  "cost": 200,
+  "requires": [
+   "antibiotics"
+  ],
+  "mods": {
+   "Medical": 200,
+   "Stability": 20
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ },
+ {
+  "id": "world_economy",
+  "branch": "special",
+  "year": 1946,
+  "cost": 180,
+  "requires": [
+   "reconstruction_plans"
+  ],
+  "mods": {
+   "Production": 60,
+   "Diplomacy": 80
+  },
+  "unlocks": [],
+  "quality": 0,
+  "quality_of": ""
+ }
+]

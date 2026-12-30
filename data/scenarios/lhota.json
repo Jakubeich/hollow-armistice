@@ -1,0 +1,61 @@
+{
+  "scenario_id": "lhota_5d",
+  "title": "Most u Lhoty",
+  "title_en": "The Bridge at Lhota",
+  "start_date": "1937-09-01",
+  "duration_days": 5,
+  "simulation_mode": "training_supply",
+  "initial_trust": 60,
+  "nodes": [
+    { "id": "brod", "name": "Brod", "x": 10, "y": 30, "type": "warehouse", "stock": 60 },
+    { "id": "pila", "name": "Pila", "x": 28, "y": 12, "type": "junction", "terrain": "forest" },
+    { "id": "lhota", "name": "Lhota", "x": 48, "y": 30, "type": "distribution" },
+    { "id": "hradek", "name": "Hrádek", "x": 74, "y": 46, "type": "city", "daily_demand": 4, "local_reserve": 0, "terrain": "urban" },
+    { "id": "sedlo", "name": "Sedlo", "x": 74, "y": 14, "type": "military", "daily_demand": 6, "local_reserve": 6, "terrain": "pass" },
+    { "id": "stran", "name": "Stráň", "x": 93, "y": 14, "type": "opponent", "terrain": "mountains" }
+  ],
+  "connections": [
+    { "id": "bridge", "from": "brod", "to": "lhota", "capacity_by_day": [10, 10, 6, 6, 6] },
+    { "id": "detour_a", "from": "brod", "to": "pila", "capacity": 2, "requires": "detour" },
+    { "id": "detour_b", "from": "pila", "to": "lhota", "capacity": 2, "requires": "detour" },
+    { "id": "town_branch", "from": "lhota", "to": "hradek", "capacity": 4 },
+    { "id": "military_branch", "from": "lhota", "to": "sedlo", "capacity": 6 }
+  ],
+  "construction": { "crews": 1, "daily_work": 2, "detour_cost": 4, "infirmary_cost": 4 },
+  "objectives": {
+    "minimum_town_shipments": 18,
+    "minimum_daily_military_coverage": 0.8,
+    "trust_success": 4,
+    "trust_failure": -12
+  },
+  "phase_two": {
+    "last_day": 10,
+    "stock_arrival": 50,
+    "bridge_capacity": 10,
+    "ready_cohesion": 85,
+    "unready_cohesion": 55,
+    "infirmary_return_percent": 20,
+    "pass_cover": 1.4,
+    "enemy_daily_supply": 8,
+    "enemy_stock": 16,
+    "extra_connections": [
+      { "id": "town_road", "from": "lhota", "to": "hradek", "capacity": 3, "from_day": 6 }
+    ],
+    "footpaths": [
+      { "id": "p_brod_lhota", "from": "brod", "to": "lhota" },
+      { "id": "p_brod_pila", "from": "brod", "to": "pila" },
+      { "id": "p_pila_lhota", "from": "pila", "to": "lhota" },
+      { "id": "p_lhota_hradek", "from": "lhota", "to": "hradek" },
+      { "id": "p_lhota_sedlo", "from": "lhota", "to": "sedlo" },
+      { "id": "p_hradek_sedlo", "from": "hradek", "to": "sedlo", "mountain": true },
+      { "id": "p_sedlo_stran", "from": "sedlo", "to": "stran", "mountain": true }
+    ],
+    "units": [
+      { "id": "sedlo_guard", "name": "Posádka Sedla", "name_en": "Sedlo garrison", "side": "player", "node": "sedlo" },
+      { "id": "hradek_guard", "name": "Pohotovost Hrádek", "name_en": "Hrádek standby group", "side": "player", "node": "hradek" },
+      { "id": "stran_1", "name": "I. skupina Stráň", "name_en": "Stráň 1st group", "side": "enemy", "node": "stran" },
+      { "id": "stran_2", "name": "II. skupina Stráň", "name_en": "Stráň 2nd group", "side": "enemy", "node": "stran" },
+      { "id": "stran_r", "name": "Průzkum Stráň", "name_en": "Stráň recon", "side": "enemy", "type": "recon", "node": "stran", "men": 300, "daily_supply": 2 }
+    ]
+  }
+}

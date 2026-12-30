@@ -1,0 +1,144 @@
+opname.0	Operace Jestřáb	Operation Hawk
+opname.1	Operace Severní vítr	Operation North Wind
+opname.2	Operace Bouřka	Operation Thunderstorm
+opname.3	Operace Kovadlina	Operation Anvil
+opname.4	Operace Kladivo	Operation Hammer
+opname.5	Operace Lucerna	Operation Lantern
+opname.6	Operace Volavka	Operation Heron
+opname.7	Operace Žula	Operation Granite
+opname.8	Operace Kompas	Operation Compass
+opname.9	Operace Ostříž	Operation Hobby
+opname.10	Operace Hráz	Operation Dam
+opname.11	Operace Příliv	Operation Rising Tide
+opname.12	Operace Jeřáb	Operation Crane
+opname.13	Operace Křemen	Operation Flint
+opname.14	Operace Maják	Operation Lighthouse
+opname.15	Operace Vichřice	Operation Gale
+opname.16	Operace Rys	Operation Lynx
+opname.17	Operace Klín	Operation Wedge
+opname.18	Operace Ledovec	Operation Glacier
+opname.19	Operace Svítání	Operation Daybreak
+opname.20	Operace Pluh	Operation Plough
+opname.21	Operace Jezevec	Operation Badger
+opname.22	Operace Olovnice	Operation Plumb Line
+opname.23	Operace Sokolník	Operation Falconer
+opname.24	Operace Vodopád	Operation Waterfall
+opname.25	Operace Topol	Operation Poplar
+opname.26	Operace Kotva	Operation Anchor
+opname.27	Operace Slunovrat	Operation Solstice
+opname.28	Operace Štika	Operation Pike
+opname.29	Operace Mlýn	Operation Mill
+opname.30	Operace Polárka	Operation Pole Star
+opname.31	Operace Závora	Operation Crossbar
+opname.32	Operace Bříza	Operation Birch
+opname.33	Operace Orlovec	Operation Osprey
+opname.34	Operace Prám	Operation Barge
+opname.35	Operace Křižovatka	Operation Crossroads
+opname.36	Operace Vydra	Operation Otter
+opname.37	Operace Jasan	Operation Ash Tree
+opname.38	Operace Zvon	Operation Bell
+opname.39	Operace Dlouhý stín	Operation Long Shadow
+opname.40	Operace Tur	Operation Aurochs
+opname.41	Operace Krystal	Operation Crystal
+opname.42	Operace Čáp	Operation Stork
+opname.43	Operace Hradba	Operation Rampart
+opname.44	Operace Úsvit	Operation First Light
+opname.45	Operace Ozvěna	Operation Echo
+opname.46	Operace Karavana	Operation Caravan
+opname.47	Operace Jilm	Operation Elm
+page.officers	Důstojníci	Officers
+officer.title	Velitel divize	Division commander
+officer.list	Velitelé divizí	Division commanders
+officer.rank0	Plukovník	Colonel
+officer.rank1	Brigádní generál	Brigadier
+officer.rank2	Generálmajor	Major General
+officer.exp	Zkušenost velitele. Přibývá v bojích, za činy divize a za medaile.	Experience of the officer. It grows in battles, with deeds of the division and with medals.
+officer.promote	Povýšit	Promote
+officer.promote_tip	Stane se generálem a může velet armádě. Zkušenost se změní v úroveň a schopnosti. Stojí {0} velitelských bodů.	Becomes a general who can lead an army. Experience turns into a level and skills. Costs {0} command points.
+officer.promote_ask	Povýšit na generála: {0}, {1}? Stojí {2} velitelských bodů. Divize dostane nového velitele, medaile jí zůstanou.	Promote to general: {0}, {1}? It costs {2} command points. The division gets a new commander and keeps its medals.
+officer.promoted	Nový generál: {0}	New general: {0}
+officer.waiting	Činy bez medaile: {0}. Kliknutím vyznamenáte nejnovější.	Deeds without a medal: {0}. Click to honour the latest one.
+officer.deeds	Činy divize	Deeds of the division
+officer.no_deeds	Divize zatím nemá žádný zapsaný čin.	The division has no recorded deed yet.
+officer.battles	Bitvy a hlášení	Battles and reports
+officer.details	Podrobnosti	Details
+officer.none	Žádný velitel divize neodpovídá.	No division commander matches.
+officer.note	Velitel divize sám bonus nedává. Medaile pomáhají jeho divizi a nejzkušenější z nich povýšíte na generály.	A division commander gives no bonus alone. Medals help the division, and the most experienced can become generals.
+officer.sort_kind	Druh	Type
+officer.sort_deeds	Vyznamenání	Citations
+officer.sort_exp	Zkušenost	Experience
+officer.show	Velitelé divizí	Division commanders
+officer.show_tip	Vybrat, kdo z velitelů divizí se stane generálem	Choose which division commander becomes a general
+officer.training	Divize se teprve cvičí	The division is still in training
+officer.no_deed	Tento čin divize nemá zapsaný	The division has no such deed
+officer.awarded	Za tento čin už medaili dostala	This deed already has a medal
+cmdr.hire_land_tip	Povýší nejzkušenějšího velitele divize. Stojí velitelské body a každý další velitel je dražší.	Promotes the most experienced division commander. Costs command points and every further commander is more expensive.
+deed.capital	Podíl na obsazení hlavního města: {0}	Took part in taking the capital: {0}
+deed.city	Podíl na dobytí velkého města: {0}	Took part in taking a big city: {0}
+deed.siege	Prolomení dlouhé obrany: {0}	Broke a long defence: {0}
+deed.stand	Udržení pozic proti přesile: {0}	Held the line against superior numbers: {0}
+deed.landing	Vylodění na nepřátelském pobřeží: {0}	Landed on an enemy coast: {0}
+deed.drop	Výsadek za nepřátelskými liniemi: {0}	Dropped behind enemy lines: {0}
+medal.give	Udělit medaili	Award a medal
+medal.note	Medaile platí jen pro tuto divizi. Druhá stejného druhu pomáhá z poloviny, třetí ze čtvrtiny.	A medal counts for this division only. The second one of a kind helps by half, the third by a quarter.
+medal.price	Cena ve vlivu vlády	Price in government influence
+medal.has	už má {0} %	has {0} %
+medal.exp	Velitel divize získá {0} zkušenosti.	The officer gains {0} experience.
+medal.0	Kříž za statečnost	Cross for Courage
+medal.0.d	Soudržnost se obnovuje o 10 % rychleji.	Cohesion recovers 10 % faster.
+medal.1	Průzkumná medaile	Scouting Medal
+medal.1.d	Průzkum divize je o 15 % lepší.	Reconnaissance of the division is 15 % better.
+medal.2	Medaile za věrnou službu	Medal for Faithful Service
+medal.2.d	Divize spotřebuje o 7,5 % méně zásob.	The division uses 7.5 % fewer supplies.
+medal.3	Útočná hvězda	Assault Star
+medal.3.d	Útok divize je o 5 % silnější.	Attacks of the division are 5 % stronger.
+medal.4	Obranný štít	Shield of Defence
+medal.4.d	Obrana divize je o 5 % silnější.	Defence of the division is 5 % stronger.
+plan.rename	Pojmenovat operaci	Name the operation
+cause.medals	Udělené medaile	Medals awarded
+cmdname.officer	Povýšení velitele divize	Promotion of a division commander
+cmdname.medal	Udělení medaile	Award of a medal
+nature.title	Povaha a původ	Character and origin
+nature.common	Povaha. Nedá se naučit a nezabírá místo.	Character. It cannot be learned and takes no place.
+nature.state	Zvláštní vlastnost tohoto státu. Nedá se naučit a nezabírá místo.	Special trait of this state. It cannot be learned and takes no place.
+nature.person	Vlastnost jednotlivých velitelů. Nedá se naučit a nezabírá místo.	Trait of single commanders. It cannot be learned and takes no place.
+nature.bold	Odvážný	Bold
+nature.bold.d	Divize útočí o 4 % lépe a brání se o 4 % hůř.	Divisions attack 4 % better and defend 4 % worse.
+nature.careful	Opatrný	Careful
+nature.careful.d	Divize se brání o 4 % lépe a útočí o 4 % hůř.	Divisions defend 4 % better and attack 4 % worse.
+nature.attacker	Útočný stratég	Offensive strategist
+nature.attacker.d	S novou úrovní spíš poroste útok nebo plánování.	A new level more often improves attack or planning.
+nature.stubborn	Neústupný stratég	Inflexible strategist
+nature.stubborn.d	S novou úrovní spíš poroste obrana nebo zásobování.	A new level more often improves defence or logistics.
+nature.old_guard	Stará garda	Old guard
+nature.old_guard.d	Získává zkušenosti o 25 % pomaleji.	Gains experience 25 % more slowly.
+nature.eager	Učenlivý	Eager
+nature.eager.d	Získává zkušenosti o 15 % rychleji.	Gains experience 15 % faster.
+nature.connected	Politické styky	Politically connected
+nature.connected.d	Povýšení na maršála stojí polovinu.	Promotion to marshal costs half.
+nature.lineage	Samurajský rod	Samurai lineage
+nature.lineage.d	Plány se připravují o 5 % rychleji a povýšení na maršála je o 20 % levnější.	Plans are prepared 5 % faster and promotion to marshal is 20 % cheaper.
+nature.staff_school	Škola generálního štábu	General staff school
+nature.staff_school.d	Strop bonusu z přípravy je o 3 % vyšší.	The planning bonus can grow 3 % higher.
+nature.civil_war	Veterán občanské války	Civil war veteran
+nature.civil_war.d	Zvláštní rozkazy stojí o 20 % méně velitelských bodů.	Special orders cost 20 % fewer command points.
+nature.jaeger	Finský myslivec	Finnish Jaeger
+nature.jaeger.d	Divize bojují v lese a v bažinách o 5 % lépe.	Divisions fight 5 % better in forests and marshes.
+nature.freedom	Bojovník za samostatnost	Fighter for independence
+nature.freedom.d	Na vlastní půdě divize bojují o 4 % lépe.	Divisions fight 4 % better on their own soil.
+nature.colonial	Služba v koloniích	Colonial service
+nature.colonial.d	Divize bojují v poušti a v džungli o 5 % lépe.	Divisions fight 5 % better in deserts and jungles.
+nature.academy	Absolvent West Pointu	West Point graduate
+nature.academy.d	Divize spotřebují o 5 % méně zásob.	Divisions use 5 % fewer supplies.
+nature.whampoa	Akademie Whampoa	Whampoa academy
+nature.whampoa.d	Divize obnovují soudržnost o 6 % rychleji.	Divisions recover cohesion 6 % faster.
+nature.gallipoli	Veterán od Gallipoli	Gallipoli veteran
+nature.gallipoli.d	Vylodění se připravuje o 10 % rychleji.	Landings are prepared 10 % faster.
+nature.pioneer	Průkopník tanků	Tank pioneer
+nature.pioneer.d	Rychlé a tankové divize bojují o 6 % lépe.	Mobile and tank divisions fight 6 % better.
+nature.desert_fox	Pouštní liška	Desert fox
+nature.desert_fox.d	Divize bojují v poušti o 10 % lépe.	Divisions fight 10 % better in deserts.
+nature.mountaineer	Velitel horských vojsk	Mountain commander
+nature.mountaineer.d	Divize bojují v horách o 8 % lépe.	Divisions fight 8 % better in mountains.
+ai.airdrop	Připravuje se výsadek: {0}	An airborne drop is being prepared: {0}
+tpl.para	Výsadková divize	Airborne division

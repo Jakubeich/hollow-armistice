@@ -1,0 +1,5 @@
+{
+  "name": "Druhá povodeň u Lhoty", "name_en": "A Second Flood at Lhota", "version": "1.0.0", "author": "Hollow Armistice", "game_version": "*", "dependencies": [],
+  "description": "Čtvrtý den přijde další povodňová vlna. Most pak přenese jen tři zásilky denně a na začátku je ve skladu o deset zásilek víc.",
+  "description_en": "On the fourth day another flood wave arrives. The bridge then carries only three shipments a day and the depot starts with ten more."
+}

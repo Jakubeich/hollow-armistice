@@ -1,0 +1,117 @@
+part.mg_t	Kulomety	Machine guns
+part.cannon_s1	Malý kanon	Small cannon
+part.cannon_s2	Malý kanon s delší hlavní	Improved small cannon
+part.howitzer_s	Kanon přímé podpory	Close support gun
+part.cannon_m1	Střední kanon	Medium cannon
+part.cannon_m2	Střední kanon, lepší náboj	Improved medium cannon
+part.hv_m1	Protitankový kanon I	High-velocity cannon I
+part.hv_m2	Protitankový kanon II	High-velocity cannon II
+part.howitzer_m	Střední houfnice	Medium howitzer
+part.rocket_m	Raketomet	Rocket launcher
+part.cannon_l1	Těžký kanon	Heavy cannon
+part.hv_l	Protitankový kanon III	High-velocity cannon III
+part.howitzer_l	Těžká houfnice	Heavy howitzer
+part.howitzer_x	Velmi těžká houfnice	Super-heavy howitzer
+part.flak_s	Lehký protiletadlový kanon	Light anti-air gun
+part.flak_m	Střední protiletadlový kanon	Medium anti-air gun
+part.flak_l	Těžký protiletadlový kanon	Heavy anti-air gun
+part.turret_1	Věž pro jednoho muže	One-man turret
+part.turret_2	Věž pro dva muže	Two-man turret
+part.turret_3	Věž pro tři muže	Three-man turret
+part.casemate	Pevná nástavba	Fixed superstructure
+part.bogie	Podvozek s vozíky	Bogie suspension
+part.christie	Christieho podvozek	Christie suspension
+part.torsion	Torzní tyče	Torsion bars
+part.interleaved	Překládaná kola	Interleaved wheels
+part.half_track	Polopás	Half-track
+part.wheeled	Kola	Wheeled
+part.riveted	Nýtovaný pancíř	Riveted armour
+part.welded	Svařovaný pancíř	Welded armour
+part.cast	Litý pancíř	Cast armour
+part.gasoline	Benzínový motor	Gasoline engine
+part.diesel	Naftový motor	Diesel engine
+part.hybrid	Benzín-elektrický pohon	Petrol-electric drive
+part.turbine	Plynová turbína	Gas turbine
+part.radio_1	Vysílačka	Radio
+part.radio_2	Vysílačka spojovací sítě	Improved radio
+part.second_gun	Druhá věž	Secondary turret
+part.smoke	Dýmovnice	Smoke launchers
+part.more_ammo	Větší zásoba munice	Extra ammunition
+part.wet_ammo	Mokrý muniční sklad	Wet ammunition storage
+part.sloped	Skloněný pancíř	Sloped armour
+part.swim	Plovací pohon	Amphibious drive
+part.easy	Snadná údržba	Easy maintenance
+part.mg_l2	2× lehký kulomet	2× light machine gun
+part.mg_l4	4× lehký kulomet	4× light machine gun
+part.mg_h2	2× těžký kulomet	2× heavy machine gun
+part.mg_h4	4× těžký kulomet	4× heavy machine gun
+part.cannon_a1	Letecký kanon	Aircraft cannon
+part.cannon_a2	2× letecký kanon	2× aircraft cannon
+part.bomb_locks	Závěsy na pumy	Bomb locks
+part.bay_s	Malá pumovnice	Small bomb bay
+part.buster	Protitankový kanon v letadle	Tank buster gun
+part.rails	Kolejnice pro rakety	Rocket rails
+part.bay_m	Střední pumovnice	Medium bomb bay
+part.bay_l	Velká pumovnice	Large bomb bay
+part.torpedo_a	Závěs na torpédo	Torpedo mounting
+part.missile	Řízená střela	Guided missile
+part.cargo_1	Nákladový prostor	Cargo hold
+part.cargo_2	Velký nákladový prostor	Large cargo hold
+part.camera_1	Fotokamera	Camera
+part.camera_2	Soustava fotokamer	Camera set
+part.turret_a1	Obranné střeliště	Defensive turret
+part.turret_a2	Těžké obranné střeliště	Heavy defensive turret
+part.engine_1	Motor I	Engine I
+part.engine_2	Motor II	Engine II
+part.engine_3	Motor III	Engine III
+part.engine_4	Motor IV	Engine IV
+part.jet	Proudový motor	Jet engine
+part.plate_a	Pancéřové pláty	Armour plates
+part.self_seal	Samosvorné nádrže	Self-sealing tanks
+part.drop_tank	Přídavné nádrže	Drop tanks
+part.tanks_a	Větší nádrže	Extra fuel tanks
+part.brakes	Střemhlavé brzdy	Dive brakes
+part.nav_1	Rádiová navigace I	Radio navigation I
+part.nav_2	Rádiová navigace II	Radio navigation II
+part.radar_g	Radar země–moře	Air-ground radar
+part.radar_a	Radar vzduch–vzduch	Air-air radar
+part.sight_1	Pumový zaměřovač I	Bomb sight I
+part.sight_2	Pumový zaměřovač II	Bomb sight II
+part.plain	Náhradní materiály	Non-strategic materials
+frame.light_tank	Lehký podvozek	Light chassis
+frame.medium_tank	Střední podvozek	Medium chassis
+frame.heavy_tank	Těžký podvozek	Heavy chassis
+frame.light_fighter	Stíhací letoun	Fighter
+frame.heavy_fighter	Těžký stíhač	Heavy fighter
+frame.tactical	Taktický bombardér	Tactical bomber
+frame.close_support	Bitevní letoun	Close air support
+frame.strategic	Strategický bombardér	Strategic bomber
+frame.naval_bomber	Námořní bombardér	Naval bomber
+frame.naval_medium	Dvoumotorový námořní bombardér	Medium naval bomber
+frame.transport	Dopravní letoun	Transport plane
+frame.large_transport	Velký dopravní letoun	Large transport plane
+frame.scout	Průzkumný letoun	Scout plane
+frame.long_scout	Dálkový průzkumný letoun	Long-range scout plane
+val.Soft	Účinek na živou sílu	Soft attack
+val.Hard	Průraznost	Piercing
+val.Armour	Pancíř	Armour
+val.Break	Průlom	Breakthrough
+val.Defence	Obrana	Defence
+val.Flak	Protiletadlová palba	Anti-air attack
+val.Swim	Plavba	Amphibious
+val.Speed	Nejvyšší rychlost	Maximum speed
+val.Reliability	Spolehlivost	Reliability
+val.Fuel	Spotřeba paliva	Fuel usage
+val.Cost	Výrobní cena	Production cost
+val.Range	Dolet	Range
+val.AirAttack	Útok ve vzduchu	Air attack
+val.AirDefence	Odolnost	Air defence
+val.Agility	Obratnost	Agility
+val.Ground	Útok na zem	Ground attack
+val.Naval	Útok na lodě	Naval attack
+val.Bombing	Bombardování	Strategic bombing
+val.Scout	Průzkum	Reconnaissance
+val.Cargo	Náklad	Cargo
+val.Night	Létání v noci	Night flying
+val.Weight	Hmotnost	Weight
+val.Thrust	Tah motorů	Thrust

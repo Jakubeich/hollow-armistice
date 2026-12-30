@@ -1,0 +1,79 @@
+tools/run.sh net --days 30, verze 0.9.0, 29. 12. 2026, Apple M2, vnitřní adresa 127.0.0.1
+
+=== opakování 1
+  ok   hostitel vede Spojené státy
+  ok   připojeno a připraveno 8 hráčů z 8, každý host je samostatný proces
+  ok   kampaň 1937 začala
+  ok   násilně ukončený program hostitel pozná
+  ok   čas se zastavil
+  ok   nově spuštěný program se vrátil na stejné místo
+  ok   Anna (CZE) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Bara (GER) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Cyril (GER) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Dana (FRA) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Emil (UKG) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Franta (SOV) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Gita (POL) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   rozkazů přijato 120
+30 dní za 19 s; odesláno: Bara 11105 kB, Cyril 11108 kB, Dana 11657 kB, Franta 12448 kB, Emil 12938 kB, Gita 10751 kB, Anna 5052 kB
+  ok   rozkazy mimo svěřený úřad dostala odmítnuté jen Bara, která vede armádu
+  Dana: proces 35144, pohledů 68, přijato 11657 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Bara: proces 35142, pohledů 68, přijato 11105 kB, rozkazy 1 přijaty / 10 odmítnuty (net.not_your_area), konec: net.host_left
+  Emil: proces 35145, pohledů 68, přijato 12938 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Anna: proces 35562 po návratu, pohledů 31, přijato 5052 kB, rozkazy 10 přijaty / 0 odmítnuty, konec: net.host_left
+  Gita: proces 35147, pohledů 68, přijato 10751 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Cyril: proces 35143, pohledů 68, přijato 11108 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Franta: proces 35146, pohledů 68, přijato 12448 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+síť: v pořádku
+
+=== opakování 2
+  ok   hostitel vede Spojené státy
+  ok   připojeno a připraveno 8 hráčů z 8, každý host je samostatný proces
+  ok   kampaň 1937 začala
+  ok   násilně ukončený program hostitel pozná
+  ok   čas se zastavil
+  ok   nově spuštěný program se vrátil na stejné místo
+  ok   Anna (CZE) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Bara (GER) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Cyril (GER) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Dana (FRA) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Emil (UKG) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Franta (SOV) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Gita (POL) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   rozkazů přijato 120
+30 dní za 19 s; odesláno: Bara 11252 kB, Cyril 11254 kB, Dana 11907 kB, Emil 13127 kB, Franta 12603 kB, Gita 10793 kB, Anna 5069 kB
+  ok   rozkazy mimo svěřený úřad dostala odmítnuté jen Bara, která vede armádu
+  Bara: proces 35982, pohledů 69, přijato 11252 kB, rozkazy 1 přijaty / 10 odmítnuty (net.not_your_area), konec: net.host_left
+  Emil: proces 35985, pohledů 68, přijato 13127 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Dana: proces 35984, pohledů 69, přijato 11907 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Gita: proces 35987, pohledů 68, přijato 10793 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Anna: proces 36394 po návratu, pohledů 31, přijato 5069 kB, rozkazy 10 přijaty / 0 odmítnuty, konec: net.host_left
+  Cyril: proces 35983, pohledů 69, přijato 11254 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Franta: proces 35986, pohledů 68, přijato 12603 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+síť: v pořádku
+
+=== opakování 3
+  ok   hostitel vede Spojené státy
+  ok   připojeno a připraveno 8 hráčů z 8, každý host je samostatný proces
+  ok   kampaň 1937 začala
+  ok   násilně ukončený program hostitel pozná
+  ok   čas se zastavil
+  ok   nově spuštěný program se vrátil na stejné místo
+  ok   Anna (CZE) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Bara (GER) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Cyril (GER) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Dana (FRA) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Emil (UKG) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Franta (SOV) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   Gita (POL) vidí stejnou hodinu a hodnoty svého státu jako hostitel
+  ok   rozkazů přijato 120
+30 dní za 19 s; odesláno: Bara 11048 kB, Emil 13050 kB, Cyril 11045 kB, Dana 11828 kB, Franta 12614 kB, Gita 10806 kB, Anna 5194 kB
+  ok   rozkazy mimo svěřený úřad dostala odmítnuté jen Bara, která vede armádu
+  Anna: proces 37228 po návratu, pohledů 32, přijato 5194 kB, rozkazy 10 přijaty / 0 odmítnuty, konec: net.host_left
+  Cyril: proces 36734, pohledů 68, přijato 11045 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Bara: proces 36733, pohledů 68, přijato 11048 kB, rozkazy 1 přijaty / 10 odmítnuty (net.not_your_area), konec: net.host_left
+  Emil: proces 36736, pohledů 69, přijato 13050 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Gita: proces 36738, pohledů 68, přijato 10806 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Franta: proces 36737, pohledů 68, přijato 12614 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+  Dana: proces 36735, pohledů 68, přijato 11828 kB, rozkazy 21 přijaty / 0 odmítnuty, konec: net.host_left
+síť: v pořádku

@@ -1,0 +1,5986 @@
+{
+ "schema": 1,
+ "id": "1941",
+ "start": "1941-05-01",
+ "owner_field": "41",
+ "countries": [
+  {
+   "tag": "BEL",
+   "capital": "Léopoldville",
+   "gov": "Exile",
+   "bloc": "Conservative",
+   "exile": true,
+   "parties": [
+    120,
+    330,
+    330,
+    60,
+    100,
+    60
+   ],
+   "trust": 480,
+   "stability": 420,
+   "war_support": 600,
+   "corruption": 150,
+   "reputation": 560,
+   "tech_year": 1939,
+   "laws": [
+    "conscription_general"
+   ],
+   "garrisons": 3,
+   "quality": 450,
+   "reserves": 30,
+   "fighters": 20,
+   "merchants": 9,
+   "people": [
+    {
+     "post": "head",
+     "name": "Hubert Pierlot",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Hubert Pierlot",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Paul-Henri Spaak",
+     "trait": "diplomat",
+     "bloc": "Socialist"
+    },
+    {
+     "post": "finance",
+     "name": "Camille Gutt",
+     "trait": "financier",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "host": "UKG"
+  },
+  {
+   "tag": "BUL",
+   "capital": "Sofia",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    120,
+    430,
+    90,
+    70,
+    180,
+    110
+   ],
+   "trust": 520,
+   "stability": 520,
+   "war_support": 330,
+   "corruption": 300,
+   "reputation": 400,
+   "tech_year": 1938,
+   "laws": [
+    "conscription_general",
+    "economy_early"
+   ],
+   "divisions": 15,
+   "cavalry": 2,
+   "garrisons": 2,
+   "quality": 430,
+   "reserves": 250,
+   "fighters": 90,
+   "bombers": 60,
+   "merchants": 2,
+   "people": [
+    {
+     "post": "head",
+     "name": "Boris III.",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Bogdan Filov",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "CZE",
+   "capital": "",
+   "gov": "Exile",
+   "bloc": "Democratic",
+   "exile": true,
+   "parties": [
+    300,
+    170,
+    190,
+    140,
+    20,
+    180
+   ],
+   "trust": 520,
+   "stability": 520,
+   "war_support": 700,
+   "corruption": 100,
+   "reputation": 560,
+   "tech_year": 1939,
+   "laws": [
+    "conscription_general"
+   ],
+   "divisions": 1,
+   "quality": 520,
+   "reserves": 8,
+   "fighters": 40,
+   "people": [
+    {
+     "post": "head",
+     "name": "Edvard Beneš",
+     "trait": "diplomat",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "pm",
+     "name": "Jan Šrámek",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Jan Masaryk",
+     "trait": "diplomat",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "defence",
+     "name": "Sergej Ingr",
+     "trait": "organiser",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "interior",
+     "name": "Juraj Slávik",
+     "trait": "organiser",
+     "bloc": "Agrarian"
+    },
+    {
+     "post": "finance",
+     "name": "Eduard Outrata",
+     "trait": "financier",
+     "bloc": "Democratic"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Karel Klapálek",
+     "natures": [
+      "freedom"
+     ]
+    },
+    {
+     "name": "Ludvík Svoboda",
+     "natures": [
+      "freedom"
+     ]
+    },
+    {
+     "name": "Alois Liška"
+    }
+   ],
+   "host": "UKG",
+   "deploy": [
+    "GREATBRITAIN:1"
+   ]
+  },
+  {
+   "tag": "DEN",
+   "capital": "København",
+   "gov": "ConstitutionalMonarchy",
+   "bloc": "Socialist",
+   "exile": false,
+   "parties": [
+    110,
+    260,
+    420,
+    40,
+    30,
+    140
+   ],
+   "trust": 430,
+   "stability": 480,
+   "war_support": 120,
+   "corruption": 120,
+   "reputation": 480,
+   "tech_year": 1938,
+   "laws": [
+    "conscription_volunteer",
+    "trade_limited"
+   ],
+   "garrisons": 1,
+   "quality": 350,
+   "reserves": 10,
+   "escorts": 2,
+   "merchants": 6,
+   "election": "1943-03-23",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Christian X.",
+     "trait": "",
+     "bloc": "Socialist"
+    },
+    {
+     "post": "pm",
+     "name": "Thorvald Stauning",
+     "trait": "reformer",
+     "bloc": "Socialist"
+    },
+    {
+     "post": "foreign",
+     "name": "Erik Scavenius",
+     "trait": "diplomat",
+     "bloc": "Democratic"
+    }
+   ],
+   "generals": [],
+   "overlord": "GER",
+   "status": "protectorate"
+  },
+  {
+   "tag": "FIN",
+   "capital": "Helsinki",
+   "gov": "Parliamentary",
+   "bloc": "Democratic",
+   "exile": false,
+   "parties": [
+    280,
+    190,
+    290,
+    30,
+    120,
+    90
+   ],
+   "trust": 640,
+   "stability": 650,
+   "war_support": 600,
+   "corruption": 90,
+   "reputation": 600,
+   "tech_year": 1939,
+   "laws": [
+    "conscription_general",
+    "economy_war",
+    "rationing_basic"
+   ],
+   "divisions": 16,
+   "cavalry": 1,
+   "quality": 640,
+   "reserves": 250,
+   "fighters": 170,
+   "bombers": 40,
+   "recon": 40,
+   "ss": 5,
+   "escorts": 2,
+   "merchants": 7,
+   "election": "1945-03-17",
+   "election_years": 3,
+   "people": [
+    {
+     "post": "head",
+     "name": "Risto Ryti",
+     "trait": "financier",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "pm",
+     "name": "Johan Wilhelm Rangell",
+     "trait": "financier",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "foreign",
+     "name": "Rolf Witting",
+     "trait": "diplomat",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "defence",
+     "name": "Rudolf Walden",
+     "trait": "industrialist",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "army",
+     "name": "Carl Gustaf Mannerheim",
+     "trait": "strategist",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Paavo Talvela",
+     "natures": [
+      "jaeger"
+     ]
+    },
+    {
+     "name": "Hjalmar Siilasvuo",
+     "natures": [
+      "jaeger"
+     ]
+    },
+    {
+     "name": "Erik Heinrichs",
+     "natures": [
+      "jaeger"
+     ]
+    }
+   ],
+   "deploy": [
+    "FINLAND:14",
+    "FI_PETSAMO:2"
+   ]
+  },
+  {
+   "tag": "FRA",
+   "capital": "Brazzaville",
+   "gov": "Exile",
+   "bloc": "Conservative",
+   "exile": true,
+   "parties": [
+    270,
+    320,
+    200,
+    120,
+    20,
+    70
+   ],
+   "trust": 470,
+   "stability": 430,
+   "war_support": 700,
+   "corruption": 120,
+   "reputation": 480,
+   "tech_year": 1939,
+   "laws": [
+    "conscription_general"
+   ],
+   "divisions": 2,
+   "motorized": 1,
+   "garrisons": 3,
+   "quality": 500,
+   "reserves": 25,
+   "fighters": 40,
+   "bombers": 25,
+   "cl": 1,
+   "dd": 4,
+   "ss": 4,
+   "escorts": 6,
+   "merchants": 8,
+   "people": [
+    {
+     "post": "head",
+     "name": "Charles de Gaulle",
+     "trait": "strategist",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Maurice Dejean",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "finance",
+     "name": "René Pleven",
+     "trait": "financier",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "army",
+     "name": "Georges Catroux",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "navy",
+     "name": "Émile Muselier",
+     "trait": "sea_lord",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Philippe Leclerc"
+    },
+    {
+     "name": "Marie-Pierre Kœnig"
+    },
+    {
+     "name": "Edgard de Larminat"
+    }
+   ],
+   "host": "UKG",
+   "deploy": [
+    "FR_EQAFRICA:3",
+    "PALESTINE:2"
+   ]
+  },
+  {
+   "tag": "GER",
+   "capital": "Berlin",
+   "gov": "Fascist",
+   "bloc": "Fascist",
+   "exile": false,
+   "parties": [
+    40,
+    140,
+    60,
+    50,
+    700,
+    10
+   ],
+   "trust": 660,
+   "stability": 700,
+   "war_support": 620,
+   "corruption": 420,
+   "reputation": 180,
+   "tech_year": 1941,
+   "laws": [
+    "conscription_general",
+    "economy_war",
+    "industry_directed",
+    "trade_limited",
+    "workhours_long",
+    "researchpolicy_military",
+    "taxes_high",
+    "rationing_basic",
+    "occupation_extractive"
+   ],
+   "divisions": 132,
+   "motorized": 12,
+   "armoured": 21,
+   "cavalry": 1,
+   "mountain": 6,
+   "garrisons": 24,
+   "quality": 760,
+   "reserves": 1500,
+   "fighters": 1700,
+   "bombers": 2100,
+   "naval_planes": 120,
+   "transports": 600,
+   "recon": 700,
+   "bb": 3,
+   "ca": 4,
+   "cl": 4,
+   "dd": 16,
+   "ss": 110,
+   "escorts": 20,
+   "merchants": 50,
+   "people": [
+    {
+     "post": "head",
+     "name": "Adolf Hitler",
+     "trait": "hardliner",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "foreign",
+     "name": "Joachim von Ribbentrop",
+     "trait": "diplomat",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "defence",
+     "name": "Wilhelm Keitel",
+     "trait": "organiser",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "finance",
+     "name": "Lutz Schwerin von Krosigk",
+     "trait": "financier",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "industry",
+     "name": "Walther Funk",
+     "trait": "financier",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "transport",
+     "name": "Julius Dorpmüller",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "interior",
+     "name": "Wilhelm Frick",
+     "trait": "policeman",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "agriculture",
+     "name": "Richard Walther Darré",
+     "trait": "agrarian",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "staff",
+     "name": "Franz Halder",
+     "trait": "strategist",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "army",
+     "name": "Walther von Brauchitsch",
+     "trait": "drillmaster",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "air",
+     "name": "Hermann Göring",
+     "trait": "air_advocate",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "navy",
+     "name": "Erich Raeder",
+     "trait": "sea_lord",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Gerd von Rundstedt",
+     "natures": [
+      "staff_school"
+     ]
+    },
+    {
+     "name": "Fedor von Bock",
+     "natures": [
+      "staff_school"
+     ]
+    },
+    {
+     "name": "Wilhelm von Leeb",
+     "natures": [
+      "staff_school"
+     ]
+    },
+    {
+     "name": "Wilhelm List"
+    },
+    {
+     "name": "Günther von Kluge",
+     "natures": [
+      "staff_school"
+     ]
+    },
+    {
+     "name": "Walther von Reichenau",
+     "natures": [
+      "staff_school"
+     ]
+    },
+    {
+     "name": "Heinz Guderian",
+     "natures": [
+      "staff_school",
+      "pioneer"
+     ]
+    },
+    {
+     "name": "Erich von Manstein"
+    },
+    {
+     "name": "Ewald von Kleist"
+    },
+    {
+     "name": "Erich Hoepner"
+    },
+    {
+     "name": "Hermann Hoth"
+    },
+    {
+     "name": "Erwin Rommel",
+     "natures": [
+      "desert_fox"
+     ]
+    },
+    {
+     "name": "Maximilian von Weichs"
+    },
+    {
+     "name": "Eduard Dietl",
+     "natures": [
+      "mountaineer"
+     ]
+    }
+   ],
+   "deploy": [
+    "P_GENGOV:44",
+    "G_EASTPRUSSIA:24",
+    "P_WARTHE:8",
+    "ROMANIA:14",
+    "G_SILESIA:6",
+    "F_OCC:26",
+    "BELGIUM:5",
+    "NETHERLANDS:4",
+    "NORWAY:9",
+    "DENMARK:1",
+    "G_MAINLAND:5",
+    "Y_SERBIA:4",
+    "LIBYA:4",
+    "GERMANY:12",
+    "G_CRETE:0"
+   ]
+  },
+  {
+   "tag": "GRE",
+   "capital": "Iraklio",
+   "gov": "Transitional",
+   "bloc": "Democratic",
+   "exile": false,
+   "parties": [
+    320,
+    320,
+    100,
+    140,
+    20,
+    100
+   ],
+   "trust": 520,
+   "stability": 360,
+   "war_support": 640,
+   "corruption": 220,
+   "reputation": 620,
+   "tech_year": 1938,
+   "laws": [
+    "conscription_general"
+   ],
+   "divisions": 2,
+   "garrisons": 1,
+   "quality": 420,
+   "reserves": 20,
+   "fighters": 10,
+   "dd": 6,
+   "ss": 5,
+   "merchants": 34,
+   "people": [
+    {
+     "post": "head",
+     "name": "Jiří II.",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Emmanouil Tsouderos",
+     "trait": "financier",
+     "bloc": "Democratic"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Alexandros Papagos"
+    }
+   ],
+   "host": "UKG",
+   "deploy": [
+    "G_CRETE:2"
+   ]
+  },
+  {
+   "tag": "HUN",
+   "capital": "Budapest",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    70,
+    440,
+    110,
+    20,
+    280,
+    80
+   ],
+   "trust": 540,
+   "stability": 560,
+   "war_support": 460,
+   "corruption": 260,
+   "reputation": 360,
+   "tech_year": 1938,
+   "laws": [
+    "conscription_general",
+    "economy_early"
+   ],
+   "divisions": 20,
+   "cavalry": 2,
+   "motorized": 2,
+   "mountain": 1,
+   "garrisons": 2,
+   "quality": 460,
+   "reserves": 350,
+   "fighters": 180,
+   "bombers": 90,
+   "recon": 60,
+   "people": [
+    {
+     "post": "head",
+     "name": "Miklós Horthy",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "László Bárdossy",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "László Bárdossy",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "defence",
+     "name": "Károly Bartha",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "finance",
+     "name": "Lajos Reményi-Schneller",
+     "trait": "financier",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Gusztáv Jány"
+    },
+    {
+     "name": "Henrik Werth"
+    }
+   ]
+  },
+  {
+   "tag": "IRL",
+   "capital": "Dublin",
+   "gov": "Parliamentary",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    330,
+    480,
+    120,
+    0,
+    20,
+    50
+   ],
+   "trust": 630,
+   "stability": 640,
+   "war_support": 80,
+   "corruption": 120,
+   "reputation": 560,
+   "tech_year": 1938,
+   "laws": [
+    "conscription_volunteer",
+    "rationing_basic"
+   ],
+   "divisions": 3,
+   "quality": 370,
+   "reserves": 50,
+   "fighters": 10,
+   "merchants": 2,
+   "election": "1943-06-23",
+   "election_years": 5,
+   "people": [
+    {
+     "post": "head",
+     "name": "Douglas Hyde",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Éamon de Valera",
+     "trait": "populist",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Éamon de Valera",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "ITA",
+   "capital": "Rome",
+   "gov": "Fascist",
+   "bloc": "Fascist",
+   "exile": false,
+   "parties": [
+    80,
+    240,
+    80,
+    70,
+    500,
+    30
+   ],
+   "trust": 450,
+   "stability": 480,
+   "war_support": 360,
+   "corruption": 460,
+   "reputation": 240,
+   "tech_year": 1939,
+   "laws": [
+    "conscription_general",
+    "economy_partial",
+    "industry_directed",
+    "trade_limited",
+    "rationing_basic",
+    "occupation_military"
+   ],
+   "divisions": 56,
+   "motorized": 4,
+   "armoured": 3,
+   "cavalry": 3,
+   "mountain": 6,
+   "marines": 1,
+   "garrisons": 14,
+   "quality": 500,
+   "reserves": 900,
+   "fighters": 900,
+   "bombers": 900,
+   "naval_planes": 250,
+   "transports": 250,
+   "recon": 450,
+   "bb": 5,
+   "ca": 5,
+   "cl": 12,
+   "dd": 70,
+   "ss": 90,
+   "escorts": 50,
+   "merchants": 48,
+   "people": [
+    {
+     "post": "head",
+     "name": "Viktor Emanuel III.",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Benito Mussolini",
+     "trait": "populist",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "foreign",
+     "name": "Galeazzo Ciano",
+     "trait": "diplomat",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "finance",
+     "name": "Paolo Thaon di Revel",
+     "trait": "financier",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "agriculture",
+     "name": "Giuseppe Tassinari",
+     "trait": "agrarian",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "research",
+     "name": "Giuseppe Bottai",
+     "trait": "reformer",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "staff",
+     "name": "Ugo Cavallero",
+     "trait": "organiser",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "air",
+     "name": "Francesco Pricolo",
+     "trait": "air_advocate",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "navy",
+     "name": "Arturo Riccardi",
+     "trait": "sea_lord",
+     "bloc": "Fascist"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Rodolfo Graziani",
+     "natures": [
+      "colonial"
+     ]
+    },
+    {
+     "name": "Ettore Bastico",
+     "natures": [
+      "colonial"
+     ]
+    },
+    {
+     "name": "Italo Gariboldi"
+    },
+    {
+     "name": "Giovanni Messe"
+    },
+    {
+     "name": "Carlo Geloso"
+    },
+    {
+     "name": "Mario Roatta"
+    },
+    {
+     "name": "Amedeo Guillet",
+     "natures": [
+      "colonial"
+     ]
+    }
+   ],
+   "deploy": [
+    "LIBYA:9",
+    "ERITREA:0",
+    "ALBANIA:6",
+    "G_WEST:3",
+    "Y_DALMATIA:6",
+    "Y_MONTENEGRO:4",
+    "Y_SLOVENIA_S:2",
+    "I_DODEC:2",
+    "ETHIOPIA:4",
+    "ITALY:20"
+   ]
+  },
+  {
+   "tag": "LUX",
+   "capital": "",
+   "gov": "Exile",
+   "bloc": "Conservative",
+   "exile": true,
+   "parties": [
+    170,
+    480,
+    280,
+    50,
+    10,
+    10
+   ],
+   "trust": 520,
+   "stability": 520,
+   "war_support": 450,
+   "corruption": 80,
+   "reputation": 560,
+   "tech_year": 1938,
+   "laws": [],
+   "quality": 200,
+   "reserves": 1,
+   "people": [
+    {
+     "post": "head",
+     "name": "Charlotte",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Pierre Dupong",
+     "trait": "financier",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Joseph Bech",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "host": "UKG"
+  },
+  {
+   "tag": "NED",
+   "capital": "Batavia",
+   "gov": "Exile",
+   "bloc": "Conservative",
+   "exile": true,
+   "parties": [
+    170,
+    440,
+    240,
+    40,
+    40,
+    70
+   ],
+   "trust": 520,
+   "stability": 480,
+   "war_support": 560,
+   "corruption": 100,
+   "reputation": 580,
+   "tech_year": 1939,
+   "laws": [
+    "conscription_general"
+   ],
+   "garrisons": 6,
+   "divisions": 1,
+   "quality": 400,
+   "reserves": 40,
+   "fighters": 80,
+   "bombers": 80,
+   "naval_planes": 40,
+   "cl": 3,
+   "dd": 9,
+   "ss": 18,
+   "escorts": 8,
+   "merchants": 46,
+   "people": [
+    {
+     "post": "head",
+     "name": "Vilemína",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Pieter Sjoerds Gerbrandy",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Eelco van Kleffens",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "host": "UKG",
+   "deploy": [
+    "NEI_JAVA:4",
+    "NEI_SUMATRA:1",
+    "NEI_BORNEO:1"
+   ]
+  },
+  {
+   "tag": "NOR",
+   "capital": "",
+   "gov": "Exile",
+   "bloc": "Socialist",
+   "exile": true,
+   "parties": [
+    180,
+    240,
+    400,
+    20,
+    20,
+    140
+   ],
+   "trust": 520,
+   "stability": 520,
+   "war_support": 560,
+   "corruption": 70,
+   "reputation": 580,
+   "tech_year": 1939,
+   "laws": [],
+   "quality": 380,
+   "reserves": 8,
+   "fighters": 10,
+   "dd": 6,
+   "ss": 1,
+   "escorts": 10,
+   "merchants": 80,
+   "people": [
+    {
+     "post": "head",
+     "name": "Haakon VII.",
+     "trait": "",
+     "bloc": "Socialist"
+    },
+    {
+     "post": "pm",
+     "name": "Johan Nygaardsvold",
+     "trait": "reformer",
+     "bloc": "Socialist"
+    },
+    {
+     "post": "foreign",
+     "name": "Trygve Lie",
+     "trait": "diplomat",
+     "bloc": "Socialist"
+    }
+   ],
+   "generals": [],
+   "host": "UKG"
+  },
+  {
+   "tag": "POL",
+   "capital": "",
+   "gov": "Exile",
+   "bloc": "Democratic",
+   "exile": true,
+   "parties": [
+    250,
+    280,
+    190,
+    20,
+    60,
+    200
+   ],
+   "trust": 500,
+   "stability": 460,
+   "war_support": 760,
+   "corruption": 120,
+   "reputation": 580,
+   "tech_year": 1939,
+   "laws": [
+    "conscription_general"
+   ],
+   "divisions": 2,
+   "mountain": 1,
+   "quality": 540,
+   "reserves": 25,
+   "fighters": 90,
+   "bombers": 20,
+   "dd": 7,
+   "ss": 2,
+   "merchants": 5,
+   "people": [
+    {
+     "post": "head",
+     "name": "Władysław Raczkiewicz",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Władysław Sikorski",
+     "trait": "strategist",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "foreign",
+     "name": "August Zaleski",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "navy",
+     "name": "Jerzy Świrski",
+     "trait": "sea_lord",
+     "bloc": "Democratic"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Władysław Anders"
+    },
+    {
+     "name": "Stanisław Maczek"
+    },
+    {
+     "name": "Stanisław Kopański"
+    }
+   ],
+   "host": "UKG",
+   "deploy": [
+    "GREATBRITAIN:2",
+    "EGYPT:1"
+   ]
+  },
+  {
+   "tag": "POR",
+   "capital": "Lisbon",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    140,
+    580,
+    70,
+    60,
+    110,
+    40
+   ],
+   "trust": 540,
+   "stability": 600,
+   "war_support": 150,
+   "corruption": 220,
+   "reputation": 520,
+   "tech_year": 1937,
+   "laws": [],
+   "divisions": 7,
+   "garrisons": 8,
+   "quality": 350,
+   "reserves": 120,
+   "fighters": 40,
+   "bombers": 30,
+   "dd": 6,
+   "ss": 3,
+   "merchants": 6,
+   "people": [
+    {
+     "post": "head",
+     "name": "Óscar Carmona",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "António de Oliveira Salazar",
+     "trait": "financier",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "ROM",
+   "capital": "Bucharest",
+   "gov": "Military",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    130,
+    380,
+    40,
+    30,
+    290,
+    130
+   ],
+   "trust": 460,
+   "stability": 480,
+   "war_support": 460,
+   "corruption": 420,
+   "reputation": 330,
+   "tech_year": 1938,
+   "laws": [
+    "conscription_general",
+    "economy_partial"
+   ],
+   "divisions": 26,
+   "armoured": 1,
+   "cavalry": 6,
+   "mountain": 4,
+   "garrisons": 4,
+   "quality": 460,
+   "reserves": 500,
+   "fighters": 250,
+   "bombers": 200,
+   "recon": 120,
+   "dd": 4,
+   "ss": 1,
+   "merchants": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Michal I.",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Ion Antonescu",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Ion Antonescu",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Petre Dumitrescu"
+    },
+    {
+     "name": "Nicolae Ciupercă"
+    }
+   ],
+   "deploy": [
+    "ROMANIA:26"
+   ]
+  },
+  {
+   "tag": "SOV",
+   "capital": "Moscow",
+   "gov": "Communist",
+   "bloc": "Communist",
+   "exile": false,
+   "parties": [
+    10,
+    20,
+    20,
+    910,
+    10,
+    30
+   ],
+   "trust": 540,
+   "stability": 600,
+   "war_support": 500,
+   "corruption": 320,
+   "reputation": 330,
+   "tech_year": 1940,
+   "laws": [
+    "conscription_general",
+    "economy_war",
+    "trade_closed",
+    "industry_nationalised",
+    "health_public",
+    "workhours_long"
+   ],
+   "divisions": 160,
+   "motorized": 24,
+   "armoured": 48,
+   "cavalry": 13,
+   "mountain": 12,
+   "garrisons": 10,
+   "quality": 520,
+   "reserves": 4500,
+   "fighters": 5200,
+   "bombers": 4200,
+   "naval_planes": 900,
+   "transports": 500,
+   "recon": 1500,
+   "bb": 3,
+   "ca": 1,
+   "cl": 6,
+   "dd": 50,
+   "ss": 200,
+   "escorts": 50,
+   "merchants": 26,
+   "people": [
+    {
+     "post": "head",
+     "name": "Josif Stalin",
+     "trait": "hardliner",
+     "bloc": "Communist"
+    },
+    {
+     "post": "pm",
+     "name": "Vjačeslav Molotov",
+     "trait": "organiser",
+     "bloc": "Communist"
+    },
+    {
+     "post": "foreign",
+     "name": "Vjačeslav Molotov",
+     "trait": "diplomat",
+     "bloc": "Communist"
+    },
+    {
+     "post": "defence",
+     "name": "Semjon Timošenko",
+     "trait": "drillmaster",
+     "bloc": "Communist"
+    },
+    {
+     "post": "finance",
+     "name": "Arsenij Zverev",
+     "trait": "financier",
+     "bloc": "Communist"
+    },
+    {
+     "post": "industry",
+     "name": "Nikolaj Vozněsenskij",
+     "trait": "industrialist",
+     "bloc": "Communist"
+    },
+    {
+     "post": "transport",
+     "name": "Lazar Kaganovič",
+     "trait": "organiser",
+     "bloc": "Communist"
+    },
+    {
+     "post": "interior",
+     "name": "Lavrentij Berija",
+     "trait": "policeman",
+     "bloc": "Communist"
+    },
+    {
+     "post": "staff",
+     "name": "Georgij Žukov",
+     "trait": "strategist",
+     "bloc": "Communist"
+    },
+    {
+     "post": "air",
+     "name": "Pavel Žigarev",
+     "trait": "air_advocate",
+     "bloc": "Communist"
+    },
+    {
+     "post": "navy",
+     "name": "Nikolaj Kuzněcov",
+     "trait": "sea_lord",
+     "bloc": "Communist"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Semjon Buďonnyj",
+     "natures": [
+      "civil_war"
+     ]
+    },
+    {
+     "name": "Ivan Koněv",
+     "natures": [
+      "civil_war"
+     ]
+    },
+    {
+     "name": "Kirill Mereckov",
+     "natures": [
+      "civil_war"
+     ]
+    },
+    {
+     "name": "Nikolaj Vatutin"
+    },
+    {
+     "name": "Konstantin Rokossovskij",
+     "natures": [
+      "civil_war"
+     ]
+    },
+    {
+     "name": "Andrej Jerjomenko",
+     "natures": [
+      "civil_war"
+     ]
+    },
+    {
+     "name": "Dmitrij Pavlov"
+    },
+    {
+     "name": "Michail Kirponos"
+    },
+    {
+     "name": "Fjodor Kuzněcov"
+    },
+    {
+     "name": "Rodion Malinovskij"
+    },
+    {
+     "name": "Vasilij Čujkov",
+     "natures": [
+      "civil_war"
+     ]
+    },
+    {
+     "name": "Ivan Bagramjan"
+    }
+   ],
+   "deploy": [
+    "S_UKRAINE:46",
+    "P_WUKRAINE:30",
+    "P_WBELARUS:24",
+    "P_BIALYSTOK:14",
+    "S_BELARUS:16",
+    "LITHUANIA:12",
+    "LATVIA:6",
+    "ESTONIA:3",
+    "FI_KARELIA:7",
+    "R_BESSARABIA:10",
+    "S_CAUCASUS:12",
+    "S_FAREAST:20",
+    "S_SIBERIA:7",
+    "S_CENTRALASIA:5"
+   ]
+  },
+  {
+   "tag": "SPN",
+   "capital": "Madrid",
+   "gov": "Military",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    40,
+    520,
+    60,
+    30,
+    310,
+    40
+   ],
+   "trust": 430,
+   "stability": 460,
+   "war_support": 150,
+   "corruption": 420,
+   "reputation": 380,
+   "tech_year": 1937,
+   "laws": [
+    "conscription_general",
+    "rationing_strict",
+    "trade_limited"
+   ],
+   "divisions": 22,
+   "cavalry": 1,
+   "garrisons": 6,
+   "quality": 420,
+   "reserves": 400,
+   "fighters": 150,
+   "bombers": 120,
+   "recon": 60,
+   "ca": 1,
+   "cl": 5,
+   "dd": 18,
+   "ss": 5,
+   "merchants": 18,
+   "people": [
+    {
+     "post": "head",
+     "name": "Francisco Franco",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Ramón Serrano Suñer",
+     "trait": "diplomat",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "army",
+     "name": "José Enrique Varela",
+     "trait": "drillmaster",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "SWE",
+   "capital": "Stockholm",
+   "gov": "ConstitutionalMonarchy",
+   "bloc": "Socialist",
+   "exile": false,
+   "parties": [
+    120,
+    190,
+    540,
+    30,
+    10,
+    110
+   ],
+   "trust": 720,
+   "stability": 720,
+   "war_support": 200,
+   "corruption": 60,
+   "reputation": 620,
+   "tech_year": 1940,
+   "laws": [
+    "conscription_general",
+    "trade_limited",
+    "rationing_basic",
+    "health_insurance"
+   ],
+   "divisions": 16,
+   "motorized": 2,
+   "garrisons": 3,
+   "quality": 540,
+   "reserves": 300,
+   "fighters": 180,
+   "bombers": 120,
+   "recon": 80,
+   "ca": 1,
+   "cl": 2,
+   "dd": 22,
+   "ss": 22,
+   "escorts": 8,
+   "merchants": 27,
+   "election": "1944-09-17",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Gustav V.",
+     "trait": "",
+     "bloc": "Socialist"
+    },
+    {
+     "post": "pm",
+     "name": "Per Albin Hansson",
+     "trait": "reformer",
+     "bloc": "Socialist"
+    },
+    {
+     "post": "foreign",
+     "name": "Christian Günther",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "defence",
+     "name": "Per Edvin Sköld",
+     "trait": "organiser",
+     "bloc": "Socialist"
+    },
+    {
+     "post": "finance",
+     "name": "Ernst Wigforss",
+     "trait": "financier",
+     "bloc": "Socialist"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "SUI",
+   "capital": "Bern",
+   "gov": "Parliamentary",
+   "bloc": "Democratic",
+   "exile": false,
+   "parties": [
+    310,
+    280,
+    260,
+    20,
+    20,
+    110
+   ],
+   "trust": 720,
+   "stability": 730,
+   "war_support": 260,
+   "corruption": 50,
+   "reputation": 680,
+   "tech_year": 1940,
+   "laws": [
+    "conscription_general",
+    "economy_early",
+    "rationing_basic"
+   ],
+   "divisions": 9,
+   "mountain": 3,
+   "garrisons": 4,
+   "quality": 540,
+   "reserves": 350,
+   "fighters": 150,
+   "bombers": 20,
+   "recon": 60,
+   "election": "1943-10-31",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Ernst Wetter",
+     "trait": "financier",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "foreign",
+     "name": "Marcel Pilet-Golaz",
+     "trait": "diplomat",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "army",
+     "name": "Henri Guisan",
+     "trait": "fortifier",
+     "bloc": "Democratic"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "TUR",
+   "capital": "Ankara",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    130,
+    640,
+    80,
+    20,
+    40,
+    90
+   ],
+   "trust": 600,
+   "stability": 620,
+   "war_support": 250,
+   "corruption": 260,
+   "reputation": 580,
+   "tech_year": 1938,
+   "laws": [
+    "conscription_general",
+    "economy_early",
+    "industry_directed"
+   ],
+   "divisions": 38,
+   "cavalry": 4,
+   "mountain": 2,
+   "garrisons": 6,
+   "quality": 440,
+   "reserves": 500,
+   "fighters": 200,
+   "bombers": 120,
+   "recon": 80,
+   "bb": 1,
+   "cl": 2,
+   "dd": 8,
+   "ss": 8,
+   "merchants": 8,
+   "election": "1943-02-28",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "İsmet İnönü",
+     "trait": "strategist",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Refik Saydam",
+     "trait": "reformer",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Şükrü Saracoğlu",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "defence",
+     "name": "Saffet Arıkan",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "finance",
+     "name": "Fuat Ağralı",
+     "trait": "financier",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "staff",
+     "name": "Fevzi Çakmak",
+     "trait": "fortifier",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Fahrettin Altay",
+     "natures": [
+      "freedom"
+     ]
+    },
+    {
+     "name": "Asım Gündüz",
+     "natures": [
+      "freedom"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "UKG",
+   "capital": "London",
+   "gov": "ConstitutionalMonarchy",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    120,
+    450,
+    380,
+    20,
+    10,
+    20
+   ],
+   "trust": 720,
+   "stability": 720,
+   "war_support": 720,
+   "corruption": 110,
+   "reputation": 640,
+   "tech_year": 1941,
+   "laws": [
+    "conscription_general",
+    "economy_war",
+    "trade_limited",
+    "taxes_war",
+    "rationing_basic",
+    "workhours_long",
+    "researchpolicy_military",
+    "industry_directed"
+   ],
+   "divisions": 28,
+   "motorized": 4,
+   "armoured": 8,
+   "garrisons": 22,
+   "marines": 1,
+   "quality": 640,
+   "reserves": 900,
+   "fighters": 2200,
+   "bombers": 1300,
+   "naval_planes": 450,
+   "transports": 150,
+   "recon": 600,
+   "bb": 13,
+   "cv": 7,
+   "ca": 14,
+   "cl": 45,
+   "dd": 240,
+   "ss": 60,
+   "escorts": 180,
+   "merchants": 330,
+   "election": "1945-07-05",
+   "election_years": 5,
+   "people": [
+    {
+     "post": "head",
+     "name": "Jiří VI.",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Winston Churchill",
+     "trait": "strategist",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Anthony Eden",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "defence",
+     "name": "David Margesson",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "finance",
+     "name": "Kingsley Wood",
+     "trait": "financier",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "industry",
+     "name": "Oliver Lyttelton",
+     "trait": "industrialist",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "interior",
+     "name": "Herbert Morrison",
+     "trait": "policeman",
+     "bloc": "Socialist"
+    },
+    {
+     "post": "agriculture",
+     "name": "Robert Hudson",
+     "trait": "agrarian",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "transport",
+     "name": "Frederick Leathers",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "staff",
+     "name": "John Dill",
+     "trait": "strategist",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "air",
+     "name": "Archibald Sinclair",
+     "trait": "air_advocate",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "navy",
+     "name": "Albert Victor Alexander",
+     "trait": "sea_lord",
+     "bloc": "Socialist"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Archibald Wavell",
+     "natures": [
+      "colonial"
+     ]
+    },
+    {
+     "name": "Alan Brooke"
+    },
+    {
+     "name": "Harold Alexander"
+    },
+    {
+     "name": "Claude Auchinleck",
+     "natures": [
+      "colonial"
+     ]
+    },
+    {
+     "name": "Bernard Montgomery"
+    },
+    {
+     "name": "Henry Maitland Wilson"
+    },
+    {
+     "name": "Bernard Paget"
+    },
+    {
+     "name": "William Slim",
+     "natures": [
+      "colonial"
+     ]
+    }
+   ],
+   "deploy": [
+    "GREATBRITAIN:26",
+    "EGYPT:10",
+    "PALESTINE:4",
+    "IRAQ:2",
+    "MALAYA:3",
+    "BURMA:2",
+    "HONGKONG:2",
+    "MALTA:2",
+    "GIBRALTAR:1",
+    "SUDAN:2",
+    "BR_EAFRICA:2",
+    "CYPRUS:1",
+    "ICELAND:1",
+    "G_CRETE:3",
+    "N_IRELAND:2"
+   ]
+  },
+  {
+   "tag": "YUG",
+   "capital": "",
+   "gov": "Exile",
+   "bloc": "Conservative",
+   "exile": true,
+   "parties": [
+    250,
+    300,
+    90,
+    140,
+    20,
+    200
+   ],
+   "trust": 420,
+   "stability": 330,
+   "war_support": 650,
+   "corruption": 250,
+   "reputation": 560,
+   "tech_year": 1938,
+   "laws": [],
+   "quality": 380,
+   "reserves": 6,
+   "fighters": 10,
+   "cl": 0,
+   "dd": 1,
+   "ss": 1,
+   "merchants": 10,
+   "people": [
+    {
+     "post": "head",
+     "name": "Petr II.",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Dušan Simović",
+     "trait": "strategist",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "host": "UKG"
+  },
+  {
+   "tag": "AFG",
+   "capital": "Kabul",
+   "gov": "AbsoluteMonarchy",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    100,
+    700,
+    20,
+    20,
+    60,
+    100
+   ],
+   "trust": 500,
+   "stability": 520,
+   "war_support": 250,
+   "corruption": 350,
+   "reputation": 480,
+   "tech_year": 1932,
+   "laws": [],
+   "divisions": 5,
+   "cavalry": 2,
+   "quality": 260,
+   "reserves": 50,
+   "people": [
+    {
+     "post": "head",
+     "name": "Muhammad Záhir Šáh",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Muhammad Hášim Chán",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "BHU",
+   "capital": "Punakha",
+   "gov": "AbsoluteMonarchy",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    0,
+    900,
+    0,
+    0,
+    0,
+    100
+   ],
+   "trust": 600,
+   "stability": 650,
+   "war_support": 100,
+   "corruption": 200,
+   "reputation": 480,
+   "tech_year": 1925,
+   "laws": [],
+   "quality": 200,
+   "reserves": 1,
+   "people": [
+    {
+     "post": "head",
+     "name": "Džigme Wangčhug",
+     "trait": "",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "overlord": "UKG",
+   "status": "protectorate"
+  },
+  {
+   "tag": "CHI",
+   "capital": "Chungking",
+   "gov": "Military",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    110,
+    500,
+    60,
+    130,
+    90,
+    110
+   ],
+   "trust": 480,
+   "stability": 420,
+   "war_support": 700,
+   "corruption": 560,
+   "reputation": 580,
+   "tech_year": 1936,
+   "laws": [
+    "conscription_general",
+    "economy_war",
+    "rationing_basic",
+    "taxes_high"
+   ],
+   "divisions": 170,
+   "motorized": 2,
+   "cavalry": 10,
+   "mountain": 4,
+   "garrisons": 20,
+   "quality": 340,
+   "reserves": 2500,
+   "fighters": 90,
+   "bombers": 60,
+   "recon": 20,
+   "merchants": 2,
+   "people": [
+    {
+     "post": "head",
+     "name": "Lin Sen",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Čankajšek",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Kuo Tchaj-čchi",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "defence",
+     "name": "Che Jing-čchin",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "finance",
+     "name": "Kchung Siang-si",
+     "trait": "corrupt",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "staff",
+     "name": "Paj Čchung-si",
+     "trait": "strategist",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Li Cung-žen"
+    },
+    {
+     "name": "Süe Jüe"
+    },
+    {
+     "name": "Čchen Čcheng",
+     "natures": [
+      "whampoa"
+     ]
+    },
+    {
+     "name": "Tchang En-po"
+    },
+    {
+     "name": "Wej Li-chuang"
+    },
+    {
+     "name": "Čang C'-čung",
+     "natures": [
+      "whampoa"
+     ]
+    },
+    {
+     "name": "Tu Jü-ming",
+     "natures": [
+      "whampoa"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "PRC",
+   "capital": "Yulin",
+   "gov": "Communist",
+   "bloc": "Communist",
+   "exile": false,
+   "parties": [
+    10,
+    10,
+    80,
+    850,
+    0,
+    50
+   ],
+   "trust": 660,
+   "stability": 650,
+   "war_support": 720,
+   "corruption": 80,
+   "reputation": 440,
+   "tech_year": 1934,
+   "laws": [
+    "conscription_general",
+    "economy_war"
+   ],
+   "divisions": 22,
+   "cavalry": 2,
+   "garrisons": 6,
+   "quality": 360,
+   "reserves": 250,
+   "people": [
+    {
+     "post": "head",
+     "name": "Mao Ce-tung",
+     "trait": "strategist",
+     "bloc": "Communist"
+    },
+    {
+     "post": "foreign",
+     "name": "Čou En-laj",
+     "trait": "diplomat",
+     "bloc": "Communist"
+    },
+    {
+     "post": "army",
+     "name": "Ču Te",
+     "trait": "organiser",
+     "bloc": "Communist"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Pcheng Te-chuaj"
+    },
+    {
+     "name": "Lin Piao",
+     "natures": [
+      "whampoa"
+     ]
+    },
+    {
+     "name": "Liou Po-čcheng"
+    },
+    {
+     "name": "Che Lung"
+    },
+    {
+     "name": "Nie Žung-čen"
+    }
+   ]
+  },
+  {
+   "tag": "XIN",
+   "capital": "Tihwa",
+   "gov": "Authoritarian",
+   "bloc": "Communist",
+   "exile": false,
+   "parties": [
+    50,
+    250,
+    100,
+    350,
+    50,
+    200
+   ],
+   "trust": 420,
+   "stability": 430,
+   "war_support": 300,
+   "corruption": 400,
+   "reputation": 400,
+   "tech_year": 1932,
+   "laws": [],
+   "divisions": 3,
+   "cavalry": 2,
+   "quality": 300,
+   "reserves": 30,
+   "fighters": 10,
+   "people": [
+    {
+     "post": "head",
+     "name": "Šeng Š'-cchaj",
+     "trait": "hardliner",
+     "bloc": "Communist"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "IRN",
+   "capital": "Tehran",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    120,
+    560,
+    60,
+    80,
+    80,
+    100
+   ],
+   "trust": 400,
+   "stability": 460,
+   "war_support": 250,
+   "corruption": 400,
+   "reputation": 450,
+   "tech_year": 1936,
+   "laws": [
+    "conscription_general"
+   ],
+   "divisions": 14,
+   "cavalry": 4,
+   "quality": 330,
+   "reserves": 120,
+   "fighters": 70,
+   "bombers": 60,
+   "recon": 60,
+   "escorts": 3,
+   "people": [
+    {
+     "post": "head",
+     "name": "Rezá Šáh Pahlaví",
+     "trait": "reformer",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Alí Mansúr",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "IRQ",
+   "capital": "Baghdad",
+   "gov": "Military",
+   "bloc": "Fascist",
+   "exile": false,
+   "parties": [
+    100,
+    350,
+    60,
+    30,
+    390,
+    70
+   ],
+   "trust": 460,
+   "stability": 360,
+   "war_support": 520,
+   "corruption": 400,
+   "reputation": 380,
+   "tech_year": 1936,
+   "laws": [
+    "conscription_general"
+   ],
+   "divisions": 4,
+   "cavalry": 1,
+   "quality": 350,
+   "reserves": 40,
+   "fighters": 40,
+   "bombers": 20,
+   "people": [
+    {
+     "post": "pm",
+     "name": "Rašíd Alí al-Gajlání",
+     "trait": "hardliner",
+     "bloc": "Fascist"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "JAP",
+   "capital": "Tokyo",
+   "gov": "ConstitutionalMonarchy",
+   "bloc": "Fascist",
+   "exile": false,
+   "parties": [
+    90,
+    290,
+    30,
+    10,
+    530,
+    50
+   ],
+   "trust": 600,
+   "stability": 600,
+   "war_support": 620,
+   "corruption": 270,
+   "reputation": 220,
+   "tech_year": 1940,
+   "laws": [
+    "conscription_general",
+    "economy_war",
+    "trade_limited",
+    "industry_directed",
+    "workhours_long",
+    "rationing_basic",
+    "occupation_military"
+   ],
+   "divisions": 46,
+   "motorized": 2,
+   "armoured": 2,
+   "cavalry": 1,
+   "marines": 3,
+   "garrisons": 20,
+   "quality": 640,
+   "reserves": 900,
+   "fighters": 1100,
+   "bombers": 1000,
+   "naval_planes": 1300,
+   "transports": 150,
+   "recon": 500,
+   "bb": 10,
+   "cv": 8,
+   "ca": 18,
+   "cl": 20,
+   "dd": 110,
+   "ss": 65,
+   "escorts": 20,
+   "merchants": 150,
+   "election": "1942-04-30",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Hirohito",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Fumimaro Konoe",
+     "trait": "populist",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Jósuke Macuoka",
+     "trait": "diplomat",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "defence",
+     "name": "Hideki Tódžó",
+     "trait": "hardliner",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "finance",
+     "name": "Isao Kawada",
+     "trait": "financier",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "interior",
+     "name": "Kiičiró Hiranuma",
+     "trait": "policeman",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "staff",
+     "name": "Hadžime Sugijama",
+     "trait": "drillmaster",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "navy",
+     "name": "Koširó Oikawa",
+     "trait": "sea_lord",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Šunroku Hata",
+     "natures": [
+      "lineage"
+     ]
+    },
+    {
+     "name": "Hisaiči Terauči",
+     "natures": [
+      "lineage"
+     ]
+    },
+    {
+     "name": "Tomojuki Jamašita"
+    },
+    {
+     "name": "Masaharu Homma"
+    },
+    {
+     "name": "Seiširó Itagaki"
+    },
+    {
+     "name": "Jasudži Okamura"
+    },
+    {
+     "name": "Šódžiró Iida"
+    }
+   ],
+   "deploy": [
+    "MANCHURIA:14",
+    "C_HEBEI:5",
+    "C_SHANDONG:4",
+    "C_SHANXI:4",
+    "C_HENAN_N:3",
+    "C_JIANGNAN:6",
+    "C_WUHAN:7",
+    "C_JIANGXI_N:3",
+    "C_CANTON:3",
+    "C_HAINAN:1",
+    "KOREA:2",
+    "KWANTUNG:1",
+    "TAIWAN:2",
+    "INDOCHINA_N:2",
+    "PACIFIC_MANDATE:1"
+   ]
+  },
+  {
+   "tag": "MAN",
+   "capital": "Hsinking",
+   "gov": "Authoritarian",
+   "bloc": "Fascist",
+   "exile": false,
+   "parties": [
+    30,
+    320,
+    20,
+    40,
+    480,
+    110
+   ],
+   "trust": 350,
+   "stability": 460,
+   "war_support": 320,
+   "corruption": 470,
+   "reputation": 220,
+   "tech_year": 1937,
+   "laws": [
+    "conscription_limited",
+    "industry_directed"
+   ],
+   "divisions": 8,
+   "cavalry": 5,
+   "garrisons": 6,
+   "quality": 340,
+   "reserves": 150,
+   "fighters": 30,
+   "merchants": 1,
+   "people": [
+    {
+     "post": "head",
+     "name": "Pchu-i",
+     "trait": "",
+     "bloc": "Fascist"
+    },
+    {
+     "post": "pm",
+     "name": "Čang Ťing-chuej",
+     "trait": "organiser",
+     "bloc": "Fascist"
+    }
+   ],
+   "generals": [],
+   "overlord": "JAP",
+   "status": "puppet"
+  },
+  {
+   "tag": "MEN",
+   "capital": "Paotow",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    50,
+    550,
+    20,
+    40,
+    240,
+    100
+   ],
+   "trust": 360,
+   "stability": 420,
+   "war_support": 300,
+   "corruption": 420,
+   "reputation": 260,
+   "tech_year": 1934,
+   "laws": [],
+   "cavalry": 3,
+   "garrisons": 2,
+   "quality": 290,
+   "reserves": 15,
+   "people": [
+    {
+     "post": "head",
+     "name": "Demčugdongrub",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "overlord": "JAP",
+   "status": "puppet"
+  },
+  {
+   "tag": "MON",
+   "capital": "Ulan Bator",
+   "gov": "Communist",
+   "bloc": "Communist",
+   "exile": false,
+   "parties": [
+    0,
+    60,
+    20,
+    860,
+    0,
+    60
+   ],
+   "trust": 480,
+   "stability": 520,
+   "war_support": 420,
+   "corruption": 300,
+   "reputation": 380,
+   "tech_year": 1935,
+   "laws": [
+    "conscription_general",
+    "industry_nationalised"
+   ],
+   "cavalry": 8,
+   "motorized": 1,
+   "quality": 380,
+   "reserves": 40,
+   "fighters": 20,
+   "bombers": 20,
+   "people": [
+    {
+     "post": "head",
+     "name": "Chorlogín Čojbalsan",
+     "trait": "hardliner",
+     "bloc": "Communist"
+    }
+   ],
+   "generals": [],
+   "overlord": "SOV",
+   "status": "puppet"
+  },
+  {
+   "tag": "NEP",
+   "capital": "Kathmandu",
+   "gov": "AbsoluteMonarchy",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    50,
+    850,
+    0,
+    0,
+    0,
+    100
+   ],
+   "trust": 520,
+   "stability": 600,
+   "war_support": 200,
+   "corruption": 300,
+   "reputation": 520,
+   "tech_year": 1928,
+   "laws": [],
+   "divisions": 3,
+   "quality": 380,
+   "reserves": 40,
+   "people": [
+    {
+     "post": "head",
+     "name": "Tribhuvan",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Džuddha Šamšér",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "overlord": "UKG",
+   "status": "protectorate"
+  },
+  {
+   "tag": "OMA",
+   "capital": "Muscat",
+   "gov": "AbsoluteMonarchy",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    0,
+    900,
+    0,
+    0,
+    0,
+    100
+   ],
+   "trust": 450,
+   "stability": 480,
+   "war_support": 200,
+   "corruption": 350,
+   "reputation": 480,
+   "tech_year": 1926,
+   "laws": [],
+   "garrisons": 1,
+   "quality": 200,
+   "reserves": 2,
+   "people": [
+    {
+     "post": "head",
+     "name": "Sa'íd bin Tajmúr",
+     "trait": "",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "SAU",
+   "capital": "Riyadh",
+   "gov": "AbsoluteMonarchy",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    0,
+    900,
+    0,
+    0,
+    0,
+    100
+   ],
+   "trust": 520,
+   "stability": 560,
+   "war_support": 250,
+   "corruption": 350,
+   "reputation": 500,
+   "tech_year": 1928,
+   "laws": [],
+   "divisions": 2,
+   "cavalry": 2,
+   "quality": 260,
+   "reserves": 20,
+   "people": [
+    {
+     "post": "head",
+     "name": "Abd al-Azíz ibn Saúd",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Fajsal",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "SIA",
+   "capital": "Bangkok",
+   "gov": "ConstitutionalMonarchy",
+   "bloc": "Fascist",
+   "exile": false,
+   "parties": [
+    240,
+    280,
+    30,
+    20,
+    360,
+    70
+   ],
+   "trust": 540,
+   "stability": 540,
+   "war_support": 480,
+   "corruption": 320,
+   "reputation": 440,
+   "tech_year": 1937,
+   "laws": [
+    "conscription_general",
+    "economy_early"
+   ],
+   "divisions": 12,
+   "cavalry": 1,
+   "quality": 400,
+   "reserves": 120,
+   "fighters": 80,
+   "bombers": 70,
+   "escorts": 2,
+   "ss": 4,
+   "dd": 7,
+   "merchants": 1,
+   "election": "1944-11-01",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Ananda Mahidol",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Plaek Phibunsongkhram",
+     "trait": "hardliner",
+     "bloc": "Fascist"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "TIB",
+   "capital": "Lhasa",
+   "gov": "AbsoluteMonarchy",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    0,
+    900,
+    0,
+    0,
+    0,
+    100
+   ],
+   "trust": 560,
+   "stability": 520,
+   "war_support": 150,
+   "corruption": 250,
+   "reputation": 480,
+   "tech_year": 1924,
+   "laws": [],
+   "divisions": 1,
+   "quality": 220,
+   "reserves": 5,
+   "people": [
+    {
+     "post": "head",
+     "name": "Tagdag rinpočhe",
+     "trait": "",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "TAN",
+   "capital": "Kyzyl",
+   "gov": "Communist",
+   "bloc": "Communist",
+   "exile": false,
+   "parties": [
+    0,
+    60,
+    20,
+    860,
+    0,
+    60
+   ],
+   "trust": 480,
+   "stability": 480,
+   "war_support": 200,
+   "corruption": 300,
+   "reputation": 350,
+   "tech_year": 1930,
+   "laws": [],
+   "cavalry": 1,
+   "quality": 250,
+   "reserves": 2,
+   "people": [
+    {
+     "post": "head",
+     "name": "Salčak Toka",
+     "trait": "hardliner",
+     "bloc": "Communist"
+    }
+   ],
+   "generals": [],
+   "overlord": "SOV",
+   "status": "puppet"
+  },
+  {
+   "tag": "YEM",
+   "capital": "Sana'a",
+   "gov": "AbsoluteMonarchy",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    0,
+    900,
+    0,
+    0,
+    0,
+    100
+   ],
+   "trust": 460,
+   "stability": 480,
+   "war_support": 250,
+   "corruption": 380,
+   "reputation": 470,
+   "tech_year": 1925,
+   "laws": [],
+   "divisions": 3,
+   "quality": 230,
+   "reserves": 20,
+   "people": [
+    {
+     "post": "head",
+     "name": "imám Jahjá",
+     "trait": "",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "PHI",
+   "capital": "Manila",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    160,
+    620,
+    60,
+    20,
+    20,
+    120
+   ],
+   "trust": 580,
+   "stability": 560,
+   "war_support": 200,
+   "corruption": 300,
+   "reputation": 560,
+   "tech_year": 1935,
+   "laws": [
+    "conscription_limited"
+   ],
+   "divisions": 2,
+   "garrisons": 1,
+   "quality": 340,
+   "reserves": 40,
+   "fighters": 10,
+   "merchants": 4,
+   "election": "1941-11-11",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Manuel Quezon",
+     "trait": "populist",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "overlord": "USA",
+   "status": "dominion"
+  },
+  {
+   "tag": "RAJ",
+   "capital": "New Delhi",
+   "gov": "Transitional",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    400,
+    290,
+    100,
+    40,
+    20,
+    150
+   ],
+   "trust": 410,
+   "stability": 480,
+   "war_support": 330,
+   "corruption": 300,
+   "reputation": 520,
+   "tech_year": 1938,
+   "laws": [
+    "economy_partial"
+   ],
+   "divisions": 14,
+   "motorized": 1,
+   "armoured": 1,
+   "cavalry": 2,
+   "garrisons": 10,
+   "quality": 500,
+   "reserves": 500,
+   "fighters": 40,
+   "bombers": 60,
+   "escorts": 10,
+   "merchants": 14,
+   "people": [
+    {
+     "post": "head",
+     "name": "lord Linlithgow",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "overlord": "UKG",
+   "status": "colony",
+   "deploy": [
+    "EGYPT:2",
+    "IRAQ:2",
+    "MALAYA:2"
+   ]
+  },
+  {
+   "tag": "EGY",
+   "capital": "Cairo",
+   "gov": "ConstitutionalMonarchy",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    420,
+    380,
+    50,
+    30,
+    60,
+    60
+   ],
+   "trust": 440,
+   "stability": 420,
+   "war_support": 150,
+   "corruption": 420,
+   "reputation": 500,
+   "tech_year": 1936,
+   "laws": [
+    "conscription_limited"
+   ],
+   "divisions": 3,
+   "quality": 340,
+   "reserves": 40,
+   "fighters": 40,
+   "merchants": 4,
+   "election": "1942-03-24",
+   "election_years": 5,
+   "people": [
+    {
+     "post": "head",
+     "name": "Fárúk",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Husajn Sirrí",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "ETH",
+   "capital": "",
+   "gov": "Transitional",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    50,
+    850,
+    0,
+    0,
+    0,
+    100
+   ],
+   "trust": 560,
+   "stability": 400,
+   "war_support": 650,
+   "corruption": 300,
+   "reputation": 600,
+   "tech_year": 1930,
+   "laws": [],
+   "quality": 320,
+   "reserves": 15,
+   "people": [
+    {
+     "post": "head",
+     "name": "Haile Selassie",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "host": "UKG"
+  },
+  {
+   "tag": "LIB",
+   "capital": "Monrovia",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    150,
+    750,
+    0,
+    0,
+    0,
+    100
+   ],
+   "trust": 480,
+   "stability": 520,
+   "war_support": 100,
+   "corruption": 450,
+   "reputation": 480,
+   "tech_year": 1928,
+   "laws": [
+    "conscription_volunteer"
+   ],
+   "garrisons": 1,
+   "quality": 220,
+   "reserves": 2,
+   "merchants": 1,
+   "election": "1939-05-01",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Edwin Barclay",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "SAF",
+   "capital": "Pretoria",
+   "gov": "Parliamentary",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    260,
+    440,
+    70,
+    10,
+    120,
+    100
+   ],
+   "trust": 540,
+   "stability": 560,
+   "war_support": 450,
+   "corruption": 170,
+   "reputation": 600,
+   "tech_year": 1939,
+   "laws": [
+    "economy_partial"
+   ],
+   "divisions": 3,
+   "motorized": 1,
+   "garrisons": 2,
+   "quality": 500,
+   "reserves": 80,
+   "fighters": 70,
+   "bombers": 60,
+   "escorts": 4,
+   "merchants": 5,
+   "election": "1943-07-07",
+   "election_years": 5,
+   "people": [
+    {
+     "post": "pm",
+     "name": "Jan Smuts",
+     "trait": "strategist",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "overlord": "UKG",
+   "status": "dominion",
+   "deploy": [
+    "EGYPT:2"
+   ]
+  },
+  {
+   "tag": "USA",
+   "capital": "Washington",
+   "gov": "Presidential",
+   "bloc": "Democratic",
+   "exile": false,
+   "parties": [
+    560,
+    370,
+    20,
+    10,
+    20,
+    20
+   ],
+   "trust": 650,
+   "stability": 670,
+   "war_support": 300,
+   "corruption": 170,
+   "reputation": 660,
+   "tech_year": 1941,
+   "laws": [
+    "conscription_limited",
+    "economy_early",
+    "trade_export",
+    "education_public",
+    "researchpolicy_mixed"
+   ],
+   "divisions": 27,
+   "motorized": 2,
+   "armoured": 4,
+   "cavalry": 2,
+   "marines": 2,
+   "garrisons": 4,
+   "quality": 540,
+   "reserves": 1200,
+   "fighters": 1100,
+   "bombers": 900,
+   "naval_planes": 1100,
+   "transports": 250,
+   "recon": 800,
+   "bb": 16,
+   "cv": 7,
+   "ca": 18,
+   "cl": 19,
+   "dd": 170,
+   "ss": 100,
+   "escorts": 20,
+   "merchants": 200,
+   "election": "1944-11-07",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Franklin D. Roosevelt",
+     "trait": "reformer",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "foreign",
+     "name": "Cordell Hull",
+     "trait": "diplomat",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "defence",
+     "name": "Henry Stimson",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "finance",
+     "name": "Henry Morgenthau",
+     "trait": "financier",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "industry",
+     "name": "Jesse Jones",
+     "trait": "industrialist",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "interior",
+     "name": "Harold Ickes",
+     "trait": "reformer",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "agriculture",
+     "name": "Claude Wickard",
+     "trait": "agrarian",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "staff",
+     "name": "George Marshall",
+     "trait": "organiser",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "air",
+     "name": "Henry Arnold",
+     "trait": "air_advocate",
+     "bloc": "Democratic"
+    },
+    {
+     "post": "navy",
+     "name": "Frank Knox",
+     "trait": "sea_lord",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Douglas MacArthur",
+     "natures": [
+      "academy"
+     ]
+    },
+    {
+     "name": "Walter Krueger"
+    },
+    {
+     "name": "Joseph Stilwell",
+     "natures": [
+      "academy"
+     ]
+    },
+    {
+     "name": "Dwight Eisenhower",
+     "natures": [
+      "academy"
+     ]
+    },
+    {
+     "name": "George Patton",
+     "natures": [
+      "academy",
+      "pioneer"
+     ]
+    },
+    {
+     "name": "Omar Bradley",
+     "natures": [
+      "academy"
+     ]
+    },
+    {
+     "name": "Mark Clark",
+     "natures": [
+      "academy"
+     ]
+    },
+    {
+     "name": "Lesley McNair",
+     "natures": [
+      "academy"
+     ]
+    }
+   ],
+   "deploy": [
+    "HAWAII:2",
+    "PHILIPPINES:1",
+    "PANAMA_CANAL:1",
+    "ALASKA:1"
+   ]
+  },
+  {
+   "tag": "CAN",
+   "capital": "Ottawa",
+   "gov": "Parliamentary",
+   "bloc": "Democratic",
+   "exile": false,
+   "parties": [
+    520,
+    300,
+    90,
+    10,
+    10,
+    70
+   ],
+   "trust": 660,
+   "stability": 670,
+   "war_support": 560,
+   "corruption": 120,
+   "reputation": 640,
+   "tech_year": 1940,
+   "laws": [
+    "economy_partial",
+    "trade_limited"
+   ],
+   "divisions": 5,
+   "armoured": 1,
+   "garrisons": 1,
+   "quality": 560,
+   "reserves": 250,
+   "fighters": 120,
+   "bombers": 100,
+   "recon": 60,
+   "dd": 13,
+   "escorts": 60,
+   "merchants": 28,
+   "election": "1945-06-11",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "pm",
+     "name": "William Lyon Mackenzie King",
+     "trait": "cautious",
+     "bloc": "Democratic"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Andrew McNaughton"
+    },
+    {
+     "name": "Harry Crerar"
+    }
+   ],
+   "overlord": "UKG",
+   "status": "dominion",
+   "deploy": [
+    "GREATBRITAIN:4"
+   ]
+  },
+  {
+   "tag": "MEX",
+   "capital": "Mexico City",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    200,
+    330,
+    300,
+    50,
+    30,
+    90
+   ],
+   "trust": 600,
+   "stability": 580,
+   "war_support": 150,
+   "corruption": 380,
+   "reputation": 560,
+   "tech_year": 1936,
+   "laws": [
+    "conscription_volunteer",
+    "industry_licensed"
+   ],
+   "divisions": 10,
+   "cavalry": 5,
+   "quality": 340,
+   "reserves": 140,
+   "fighters": 40,
+   "bombers": 30,
+   "escorts": 4,
+   "merchants": 3,
+   "election": "1946-07-07",
+   "election_years": 6,
+   "people": [
+    {
+     "post": "head",
+     "name": "Manuel Ávila Camacho",
+     "trait": "cautious",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "GUA",
+   "capital": "Guatemala City",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    120,
+    650,
+    30,
+    20,
+    80,
+    100
+   ],
+   "trust": 450,
+   "stability": 520,
+   "war_support": 120,
+   "corruption": 400,
+   "reputation": 470,
+   "tech_year": 1930,
+   "laws": [],
+   "divisions": 1,
+   "quality": 260,
+   "reserves": 10,
+   "election": "1943-02-01",
+   "election_years": 6,
+   "people": [
+    {
+     "post": "head",
+     "name": "Jorge Ubico",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "HON",
+   "capital": "Tegucigalpa",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    180,
+    600,
+    20,
+    10,
+    50,
+    140
+   ],
+   "trust": 440,
+   "stability": 500,
+   "war_support": 100,
+   "corruption": 450,
+   "reputation": 470,
+   "tech_year": 1930,
+   "laws": [],
+   "divisions": 1,
+   "quality": 240,
+   "reserves": 8,
+   "merchants": 10,
+   "election": "1943-02-01",
+   "election_years": 6,
+   "people": [
+    {
+     "post": "head",
+     "name": "Tiburcio Carías Andino",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "SAL",
+   "capital": "San Salvador",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    120,
+    620,
+    30,
+    40,
+    80,
+    110
+   ],
+   "trust": 430,
+   "stability": 500,
+   "war_support": 120,
+   "corruption": 420,
+   "reputation": 460,
+   "tech_year": 1930,
+   "laws": [],
+   "divisions": 1,
+   "quality": 250,
+   "reserves": 8,
+   "election": "1939-03-01",
+   "election_years": 6,
+   "people": [
+    {
+     "post": "head",
+     "name": "Maximiliano Hernández Martínez",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "NIC",
+   "capital": "Managua",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    150,
+    650,
+    20,
+    10,
+    60,
+    110
+   ],
+   "trust": 420,
+   "stability": 500,
+   "war_support": 120,
+   "corruption": 500,
+   "reputation": 450,
+   "tech_year": 1930,
+   "laws": [],
+   "divisions": 1,
+   "quality": 260,
+   "reserves": 6,
+   "election": "1943-01-01",
+   "election_years": 6,
+   "people": [
+    {
+     "post": "head",
+     "name": "Anastasio Somoza García",
+     "trait": "corrupt",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "COS",
+   "capital": "San José",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    230,
+    500,
+    60,
+    70,
+    10,
+    130
+   ],
+   "trust": 620,
+   "stability": 620,
+   "war_support": 60,
+   "corruption": 180,
+   "reputation": 580,
+   "tech_year": 1934,
+   "laws": [
+    "conscription_volunteer"
+   ],
+   "garrisons": 1,
+   "quality": 220,
+   "reserves": 3,
+   "election": "1944-02-13",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Rafael Ángel Calderón Guardia",
+     "trait": "reformer",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "PAN",
+   "capital": "David",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    230,
+    470,
+    60,
+    20,
+    140,
+    80
+   ],
+   "trust": 480,
+   "stability": 440,
+   "war_support": 80,
+   "corruption": 380,
+   "reputation": 460,
+   "tech_year": 1934,
+   "laws": [
+    "conscription_volunteer"
+   ],
+   "garrisons": 1,
+   "quality": 220,
+   "reserves": 2,
+   "merchants": 35,
+   "election": "1945-05-06",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Arnulfo Arias",
+     "trait": "populist",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "CUB",
+   "capital": "Havana",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    300,
+    380,
+    110,
+    100,
+    20,
+    90
+   ],
+   "trust": 500,
+   "stability": 500,
+   "war_support": 150,
+   "corruption": 430,
+   "reputation": 530,
+   "tech_year": 1935,
+   "laws": [
+    "conscription_volunteer"
+   ],
+   "divisions": 2,
+   "quality": 310,
+   "reserves": 25,
+   "fighters": 10,
+   "escorts": 3,
+   "merchants": 2,
+   "election": "1944-06-01",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Fulgencio Batista",
+     "trait": "populist",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "HAI",
+   "capital": "Port-au-Prince",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    180,
+    600,
+    50,
+    20,
+    30,
+    120
+   ],
+   "trust": 400,
+   "stability": 430,
+   "war_support": 100,
+   "corruption": 500,
+   "reputation": 470,
+   "tech_year": 1928,
+   "laws": [
+    "conscription_volunteer"
+   ],
+   "garrisons": 1,
+   "quality": 220,
+   "reserves": 3,
+   "election": "1941-05-15",
+   "election_years": 5,
+   "people": [
+    {
+     "post": "head",
+     "name": "Sténio Vincent",
+     "trait": "populist",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "DOM",
+   "capital": "Ciudad Trujillo",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    60,
+    810,
+    10,
+    10,
+    50,
+    60
+   ],
+   "trust": 460,
+   "stability": 570,
+   "war_support": 180,
+   "corruption": 520,
+   "reputation": 430,
+   "tech_year": 1933,
+   "laws": [],
+   "divisions": 1,
+   "quality": 270,
+   "reserves": 8,
+   "election": "1942-05-16",
+   "election_years": 5,
+   "people": [
+    {
+     "post": "head",
+     "name": "Manuel de Jesús Troncoso de la Concha",
+     "trait": "cautious",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "COL",
+   "capital": "Bogotá",
+   "gov": "Presidential",
+   "bloc": "Democratic",
+   "exile": false,
+   "parties": [
+    540,
+    330,
+    60,
+    20,
+    10,
+    40
+   ],
+   "trust": 600,
+   "stability": 600,
+   "war_support": 110,
+   "corruption": 260,
+   "reputation": 600,
+   "tech_year": 1936,
+   "laws": [
+    "conscription_limited"
+   ],
+   "divisions": 4,
+   "quality": 330,
+   "reserves": 50,
+   "fighters": 20,
+   "escorts": 2,
+   "merchants": 2,
+   "election": "1942-05-03",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Eduardo Santos",
+     "trait": "cautious",
+     "bloc": "Democratic"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "VEN",
+   "capital": "Caracas",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    210,
+    560,
+    70,
+    30,
+    30,
+    100
+   ],
+   "trust": 500,
+   "stability": 500,
+   "war_support": 110,
+   "corruption": 400,
+   "reputation": 520,
+   "tech_year": 1933,
+   "laws": [
+    "trade_export"
+   ],
+   "divisions": 3,
+   "quality": 290,
+   "reserves": 30,
+   "fighters": 10,
+   "escorts": 2,
+   "merchants": 6,
+   "election": "1941-04-28",
+   "election_years": 5,
+   "people": [
+    {
+     "post": "head",
+     "name": "Eleazar López Contreras",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "ECU",
+   "capital": "Quito",
+   "gov": "Presidential",
+   "bloc": "Democratic",
+   "exile": false,
+   "parties": [
+    430,
+    330,
+    90,
+    40,
+    20,
+    90
+   ],
+   "trust": 440,
+   "stability": 400,
+   "war_support": 200,
+   "corruption": 430,
+   "reputation": 480,
+   "tech_year": 1933,
+   "laws": [],
+   "divisions": 2,
+   "quality": 280,
+   "reserves": 25,
+   "election": "1944-06-02",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Carlos Arroyo del Río",
+     "trait": "cautious",
+     "bloc": "Democratic"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "PER",
+   "capital": "Lima",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    220,
+    500,
+    100,
+    40,
+    60,
+    80
+   ],
+   "trust": 520,
+   "stability": 530,
+   "war_support": 300,
+   "corruption": 350,
+   "reputation": 510,
+   "tech_year": 1936,
+   "laws": [
+    "conscription_general"
+   ],
+   "divisions": 7,
+   "quality": 360,
+   "reserves": 60,
+   "fighters": 40,
+   "bombers": 30,
+   "cl": 2,
+   "ss": 4,
+   "merchants": 3,
+   "election": "1945-06-10",
+   "election_years": 6,
+   "people": [
+    {
+     "post": "head",
+     "name": "Manuel Prado",
+     "trait": "financier",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "BOL",
+   "capital": "La Paz",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    200,
+    420,
+    190,
+    50,
+    60,
+    80
+   ],
+   "trust": 430,
+   "stability": 400,
+   "war_support": 170,
+   "corruption": 430,
+   "reputation": 470,
+   "tech_year": 1934,
+   "laws": [
+    "conscription_general",
+    "industry_licensed"
+   ],
+   "divisions": 4,
+   "quality": 340,
+   "reserves": 60,
+   "fighters": 10,
+   "election": "1944-05-05",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Enrique Peñaranda",
+     "trait": "cautious",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "PAR",
+   "capital": "Asunción",
+   "gov": "Military",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    180,
+    420,
+    110,
+    30,
+    150,
+    110
+   ],
+   "trust": 430,
+   "stability": 440,
+   "war_support": 220,
+   "corruption": 380,
+   "reputation": 440,
+   "tech_year": 1933,
+   "laws": [
+    "conscription_general"
+   ],
+   "divisions": 3,
+   "cavalry": 1,
+   "quality": 370,
+   "reserves": 60,
+   "escorts": 2,
+   "people": [
+    {
+     "post": "head",
+     "name": "Higinio Morínigo",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "URU",
+   "capital": "Montevideo",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    400,
+    400,
+    80,
+    30,
+    10,
+    80
+   ],
+   "trust": 620,
+   "stability": 600,
+   "war_support": 100,
+   "corruption": 180,
+   "reputation": 620,
+   "tech_year": 1936,
+   "laws": [
+    "conscription_volunteer",
+    "health_insurance"
+   ],
+   "divisions": 2,
+   "quality": 310,
+   "reserves": 20,
+   "escorts": 1,
+   "merchants": 3,
+   "election": "1942-11-29",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "head",
+     "name": "Alfredo Baldomir",
+     "trait": "reformer",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "ARG",
+   "capital": "Buenos Aires",
+   "gov": "Presidential",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    350,
+    390,
+    90,
+    30,
+    80,
+    60
+   ],
+   "trust": 480,
+   "stability": 450,
+   "war_support": 130,
+   "corruption": 350,
+   "reputation": 530,
+   "tech_year": 1937,
+   "laws": [
+    "conscription_general",
+    "trade_export"
+   ],
+   "divisions": 9,
+   "cavalry": 3,
+   "quality": 410,
+   "reserves": 220,
+   "fighters": 80,
+   "bombers": 50,
+   "recon": 30,
+   "bb": 2,
+   "ca": 2,
+   "cl": 2,
+   "dd": 16,
+   "ss": 3,
+   "merchants": 13,
+   "election": "1944-02-20",
+   "election_years": 6,
+   "people": [
+    {
+     "post": "head",
+     "name": "Roberto Marcelino Ortiz",
+     "trait": "reformer",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Ramón Castillo",
+     "trait": "cautious",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "BRA",
+   "capital": "Rio de Janeiro",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    180,
+    540,
+    80,
+    50,
+    60,
+    90
+   ],
+   "trust": 560,
+   "stability": 570,
+   "war_support": 220,
+   "corruption": 340,
+   "reputation": 560,
+   "tech_year": 1936,
+   "laws": [
+    "conscription_limited",
+    "trade_export",
+    "industry_licensed"
+   ],
+   "divisions": 13,
+   "cavalry": 4,
+   "quality": 370,
+   "reserves": 250,
+   "fighters": 60,
+   "bombers": 60,
+   "recon": 30,
+   "bb": 2,
+   "cl": 2,
+   "dd": 9,
+   "ss": 4,
+   "escorts": 6,
+   "merchants": 25,
+   "people": [
+    {
+     "post": "head",
+     "name": "Getúlio Vargas",
+     "trait": "populist",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Oswaldo Aranha",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "defence",
+     "name": "Eurico Gaspar Dutra",
+     "trait": "drillmaster",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "finance",
+     "name": "Artur de Sousa Costa",
+     "trait": "financier",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "staff",
+     "name": "Pedro Aurélio de Góis Monteiro",
+     "trait": "strategist",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "navy",
+     "name": "Henrique Aristides Guilhem",
+     "trait": "sea_lord",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "air",
+     "name": "Joaquim Pedro Salgado Filho",
+     "trait": "air_advocate",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "João Batista Mascarenhas de Morais"
+    },
+    {
+     "name": "Cordeiro de Farias"
+    }
+   ]
+  },
+  {
+   "tag": "CHL",
+   "capital": "Santiago",
+   "gov": "Presidential",
+   "bloc": "Democratic",
+   "exile": false,
+   "parties": [
+    360,
+    330,
+    160,
+    70,
+    40,
+    40
+   ],
+   "trust": 530,
+   "stability": 490,
+   "war_support": 100,
+   "corruption": 270,
+   "reputation": 570,
+   "tech_year": 1936,
+   "laws": [
+    "conscription_limited",
+    "trade_export"
+   ],
+   "divisions": 5,
+   "cavalry": 2,
+   "quality": 370,
+   "reserves": 90,
+   "fighters": 40,
+   "bombers": 25,
+   "bb": 1,
+   "cl": 2,
+   "dd": 8,
+   "ss": 9,
+   "merchants": 8,
+   "election": "1942-02-01",
+   "election_years": 6,
+   "people": [
+    {
+     "post": "head",
+     "name": "Pedro Aguirre Cerda",
+     "trait": "reformer",
+     "bloc": "Democratic"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "AUS",
+   "capital": "Canberra",
+   "gov": "Parliamentary",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    100,
+    440,
+    390,
+    10,
+    0,
+    60
+   ],
+   "trust": 640,
+   "stability": 640,
+   "war_support": 600,
+   "corruption": 110,
+   "reputation": 640,
+   "tech_year": 1940,
+   "laws": [
+    "economy_partial",
+    "trade_limited"
+   ],
+   "divisions": 7,
+   "armoured": 1,
+   "garrisons": 2,
+   "quality": 560,
+   "reserves": 250,
+   "fighters": 120,
+   "bombers": 90,
+   "recon": 50,
+   "ca": 2,
+   "cl": 5,
+   "dd": 10,
+   "escorts": 10,
+   "merchants": 13,
+   "election": "1943-08-21",
+   "election_years": 3,
+   "people": [
+    {
+     "post": "pm",
+     "name": "Robert Menzies",
+     "trait": "financier",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Thomas Blamey",
+     "natures": [
+      "gallipoli"
+     ]
+    },
+    {
+     "name": "Leslie Morshead",
+     "natures": [
+      "gallipoli"
+     ]
+    },
+    {
+     "name": "John Lavarack"
+    }
+   ],
+   "overlord": "UKG",
+   "status": "dominion",
+   "deploy": [
+    "EGYPT:3",
+    "MALAYA:1"
+   ]
+  },
+  {
+   "tag": "NZL",
+   "capital": "Wellington",
+   "gov": "Parliamentary",
+   "bloc": "Socialist",
+   "exile": false,
+   "parties": [
+    60,
+    390,
+    480,
+    10,
+    0,
+    60
+   ],
+   "trust": 680,
+   "stability": 680,
+   "war_support": 600,
+   "corruption": 80,
+   "reputation": 660,
+   "tech_year": 1939,
+   "laws": [
+    "economy_partial",
+    "health_public"
+   ],
+   "divisions": 2,
+   "garrisons": 1,
+   "quality": 560,
+   "reserves": 60,
+   "fighters": 20,
+   "bombers": 30,
+   "cl": 2,
+   "escorts": 4,
+   "merchants": 6,
+   "election": "1943-09-25",
+   "election_years": 3,
+   "people": [
+    {
+     "post": "pm",
+     "name": "Peter Fraser",
+     "trait": "reformer",
+     "bloc": "Socialist"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Bernard Freyberg",
+     "natures": [
+      "gallipoli"
+     ]
+    }
+   ],
+   "overlord": "UKG",
+   "status": "dominion",
+   "deploy": [
+    "G_CRETE:1"
+   ]
+  },
+  {
+   "tag": "SLO",
+   "capital": "Bratislava",
+   "gov": "Authoritarian",
+   "bloc": "Fascist",
+   "exile": false,
+   "parties": [
+    50,
+    430,
+    40,
+    60,
+    360,
+    60
+   ],
+   "trust": 470,
+   "stability": 480,
+   "war_support": 280,
+   "corruption": 350,
+   "reputation": 280,
+   "tech_year": 1938,
+   "laws": [
+    "conscription_general"
+   ],
+   "divisions": 3,
+   "quality": 400,
+   "reserves": 80,
+   "fighters": 40,
+   "bombers": 15,
+   "people": [
+    {
+     "post": "head",
+     "name": "Jozef Tiso",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Vojtech Tuka",
+     "trait": "hardliner",
+     "bloc": "Fascist"
+    }
+   ],
+   "generals": [],
+   "overlord": "GER",
+   "status": "puppet"
+  },
+  {
+   "tag": "CRO",
+   "capital": "Zagreb",
+   "gov": "Fascist",
+   "bloc": "Fascist",
+   "exile": false,
+   "parties": [
+    60,
+    120,
+    40,
+    130,
+    480,
+    170
+   ],
+   "trust": 330,
+   "stability": 260,
+   "war_support": 350,
+   "corruption": 430,
+   "reputation": 170,
+   "tech_year": 1937,
+   "laws": [
+    "conscription_general"
+   ],
+   "divisions": 3,
+   "garrisons": 3,
+   "quality": 330,
+   "reserves": 60,
+   "fighters": 20,
+   "people": [
+    {
+     "post": "head",
+     "name": "Ante Pavelić",
+     "trait": "hardliner",
+     "bloc": "Fascist"
+    }
+   ],
+   "generals": [],
+   "overlord": "GER",
+   "status": "puppet"
+  },
+  {
+   "tag": "VIC",
+   "capital": "Lyon",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    100,
+    470,
+    110,
+    90,
+    190,
+    40
+   ],
+   "trust": 450,
+   "stability": 470,
+   "war_support": 120,
+   "corruption": 280,
+   "reputation": 300,
+   "tech_year": 1939,
+   "laws": [
+    "conscription_limited",
+    "economy_early",
+    "rationing_strict",
+    "trade_limited"
+   ],
+   "divisions": 14,
+   "cavalry": 4,
+   "mountain": 2,
+   "garrisons": 12,
+   "quality": 470,
+   "reserves": 300,
+   "fighters": 400,
+   "bombers": 250,
+   "naval_planes": 60,
+   "recon": 120,
+   "bb": 5,
+   "ca": 7,
+   "cl": 10,
+   "dd": 45,
+   "ss": 50,
+   "escorts": 20,
+   "merchants": 38,
+   "people": [
+    {
+     "post": "head",
+     "name": "Philippe Pétain",
+     "trait": "hardliner",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "François Darlan",
+     "trait": "sea_lord",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "François Darlan",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [
+    {
+     "name": "Maxime Weygand"
+    },
+    {
+     "name": "Alphonse Juin",
+     "natures": [
+      "colonial"
+     ]
+    },
+    {
+     "name": "Henri Dentz"
+    }
+   ],
+   "deploy": [
+    "F_FREE:8",
+    "ALGERIA:6",
+    "MOROCCO:5",
+    "TUNISIA:3",
+    "SYRIA:4",
+    "INDOCHINA_N:2",
+    "INDOCHINA_S:1",
+    "FR_WAFRICA:2",
+    "MADAGASCAR:1"
+   ]
+  },
+  {
+   "tag": "RNG",
+   "capital": "Nanking",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    80,
+    480,
+    40,
+    60,
+    280,
+    60
+   ],
+   "trust": 280,
+   "stability": 330,
+   "war_support": 250,
+   "corruption": 600,
+   "reputation": 180,
+   "tech_year": 1934,
+   "laws": [
+    "conscription_limited"
+   ],
+   "divisions": 10,
+   "garrisons": 6,
+   "quality": 280,
+   "reserves": 150,
+   "people": [
+    {
+     "post": "head",
+     "name": "Wang Ťing-wej",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "overlord": "JAP",
+   "status": "puppet"
+  },
+  {
+   "tag": "ICE",
+   "capital": "Reykjavík",
+   "gov": "Parliamentary",
+   "bloc": "Agrarian",
+   "exile": false,
+   "parties": [
+    60,
+    380,
+    200,
+    120,
+    0,
+    240
+   ],
+   "trust": 650,
+   "stability": 640,
+   "war_support": 50,
+   "corruption": 80,
+   "reputation": 580,
+   "tech_year": 1937,
+   "laws": [
+    "conscription_volunteer"
+   ],
+   "quality": 200,
+   "reserves": 1,
+   "merchants": 1,
+   "election": "1942-07-05",
+   "election_years": 4,
+   "people": [
+    {
+     "post": "pm",
+     "name": "Hermann Jónasson",
+     "trait": "cautious",
+     "bloc": "Agrarian"
+    }
+   ],
+   "generals": []
+  },
+  {
+   "tag": "KOR",
+   "capital": "Keijo",
+   "gov": "Transitional",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    150,
+    300,
+    200,
+    250,
+    0,
+    100
+   ],
+   "trust": 480,
+   "stability": 420,
+   "war_support": 400,
+   "corruption": 200,
+   "reputation": 350,
+   "tech_year": 1937,
+   "laws": [],
+   "quality": 300,
+   "reserves": 10,
+   "people": [
+    {
+     "post": "head",
+     "name": "Kim Ku",
+     "trait": "organiser",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "dormant": true
+  },
+  {
+   "tag": "AUT",
+   "capital": "Vienna",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    120,
+    380,
+    250,
+    40,
+    190,
+    20
+   ],
+   "trust": 430,
+   "stability": 380,
+   "war_support": 250,
+   "corruption": 200,
+   "reputation": 500,
+   "tech_year": 1936,
+   "laws": [],
+   "quality": 450,
+   "reserves": 60,
+   "people": [
+    {
+     "post": "head",
+     "name": "Wilhelm Miklas",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Kurt Schuschnigg",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Guido Schmidt",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "staff",
+     "name": "Alfred Jansa",
+     "trait": "",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "dormant": true
+  },
+  {
+   "tag": "ALB",
+   "capital": "Tirana",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    100,
+    600,
+    50,
+    50,
+    100,
+    100
+   ],
+   "trust": 480,
+   "stability": 450,
+   "war_support": 250,
+   "corruption": 450,
+   "reputation": 430,
+   "tech_year": 1933,
+   "laws": [],
+   "quality": 300,
+   "reserves": 10,
+   "people": [
+    {
+     "post": "head",
+     "name": "Zog I.",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Koço Kota",
+     "trait": "",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "dormant": true
+  },
+  {
+   "tag": "EST",
+   "capital": "Tallinn",
+   "gov": "Authoritarian",
+   "bloc": "Agrarian",
+   "exile": false,
+   "parties": [
+    150,
+    250,
+    150,
+    20,
+    80,
+    350
+   ],
+   "trust": 540,
+   "stability": 520,
+   "war_support": 330,
+   "corruption": 180,
+   "reputation": 540,
+   "tech_year": 1935,
+   "laws": [],
+   "quality": 400,
+   "reserves": 60,
+   "people": [
+    {
+     "post": "head",
+     "name": "Konstantin Päts",
+     "trait": "organiser",
+     "bloc": "Agrarian"
+    },
+    {
+     "post": "army",
+     "name": "Johan Laidoner",
+     "trait": "strategist",
+     "bloc": "Agrarian"
+    }
+   ],
+   "generals": [],
+   "dormant": true
+  },
+  {
+   "tag": "LAT",
+   "capital": "Riga",
+   "gov": "Authoritarian",
+   "bloc": "Agrarian",
+   "exile": false,
+   "parties": [
+    130,
+    250,
+    150,
+    30,
+    80,
+    360
+   ],
+   "trust": 530,
+   "stability": 520,
+   "war_support": 320,
+   "corruption": 190,
+   "reputation": 530,
+   "tech_year": 1935,
+   "laws": [],
+   "quality": 400,
+   "reserves": 80,
+   "people": [
+    {
+     "post": "head",
+     "name": "Kārlis Ulmanis",
+     "trait": "agrarian",
+     "bloc": "Agrarian"
+    },
+    {
+     "post": "foreign",
+     "name": "Vilhelms Munters",
+     "trait": "diplomat",
+     "bloc": "Agrarian"
+    },
+    {
+     "post": "defence",
+     "name": "Jānis Balodis",
+     "trait": "organiser",
+     "bloc": "Agrarian"
+    }
+   ],
+   "generals": [],
+   "dormant": true
+  },
+  {
+   "tag": "LIT",
+   "capital": "Kaunas",
+   "gov": "Authoritarian",
+   "bloc": "Conservative",
+   "exile": false,
+   "parties": [
+    180,
+    400,
+    100,
+    40,
+    80,
+    200
+   ],
+   "trust": 480,
+   "stability": 470,
+   "war_support": 360,
+   "corruption": 230,
+   "reputation": 520,
+   "tech_year": 1935,
+   "laws": [],
+   "quality": 380,
+   "reserves": 80,
+   "people": [
+    {
+     "post": "head",
+     "name": "Antanas Smetona",
+     "trait": "",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "pm",
+     "name": "Juozas Tūbelis",
+     "trait": "agrarian",
+     "bloc": "Conservative"
+    },
+    {
+     "post": "foreign",
+     "name": "Stasys Lozoraitis",
+     "trait": "diplomat",
+     "bloc": "Conservative"
+    }
+   ],
+   "generals": [],
+   "dormant": true
+  },
+  {
+   "tag": "GDR",
+   "capital": "Berlin",
+   "gov": "Transitional",
+   "bloc": "Communist",
+   "exile": false,
+   "parties": [
+    30,
+    40,
+    230,
+    640,
+    0,
+    60
+   ],
+   "trust": 400,
+   "stability": 440,
+   "war_support": 150,
+   "corruption": 250,
+   "reputation": 300,
+   "tech_year": 1941,
+   "laws": [],
+   "quality": 420,
+   "reserves": 10,
+   "people": [
+    {
+     "post": "head",
+     "name": "Wilhelm Pieck",
+     "trait": "organiser",
+     "bloc": "Communist"
+    },
+    {
+     "post": "pm",
+     "name": "Otto Grotewohl",
+     "trait": "reformer",
+     "bloc": "Communist"
+    },
+    {
+     "post": "interior",
+     "name": "Walter Ulbricht",
+     "trait": "hardliner",
+     "bloc": "Communist"
+    }
+   ],
+   "generals": [],
+   "dormant": true
+  }
+ ],
+ "treaties": [
+  {
+   "kind": "NonAggression",
+   "a": "GER",
+   "b": "SOV",
+   "days": 3000,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "NonAggression",
+   "a": "SOV",
+   "b": "JAP",
+   "days": 1800,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "NonAggression",
+   "a": "TUR",
+   "b": "GER",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "NonAggression",
+   "a": "SOV",
+   "b": "TUR",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Guarantee",
+   "a": "UKG",
+   "b": "TUR",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Guarantee",
+   "a": "UKG",
+   "b": "EGY",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "UKG",
+   "b": "EGY",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "PortAccess",
+   "a": "UKG",
+   "b": "EGY",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Guarantee",
+   "a": "UKG",
+   "b": "POR",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "GER",
+   "b": "ROM",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "GER",
+   "b": "HUN",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "GER",
+   "b": "BUL",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "GER",
+   "b": "FIN",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "GER",
+   "b": "SLO",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "ITA",
+   "b": "CRO",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "GER",
+   "b": "CRO",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "GER",
+   "b": "VIC",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "JAP",
+   "b": "VIC",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "UKG",
+   "b": "ICE",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "PortAccess",
+   "a": "UKG",
+   "b": "ICE",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "UKG",
+   "b": "ETH",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "JAP",
+   "b": "RNG",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "JAP",
+   "b": "MAN",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAccess",
+   "a": "JAP",
+   "b": "MEN",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "BUL",
+   "b": "ROM",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "GER",
+   "b": "SWE",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "PortAccess",
+   "a": "GER",
+   "b": "SWE",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "SUI",
+   "b": "GER",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "SUI",
+   "b": "ITA",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "SUI",
+   "b": "VIC",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "GER",
+   "b": "SOV",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "SOV",
+   "b": "GER",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "HUN",
+   "b": "ROM",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "BOL",
+   "b": "CHL",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "BOL",
+   "b": "ARG",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "PAR",
+   "b": "ARG",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "AFG",
+   "b": "RAJ",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "NEP",
+   "b": "RAJ",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "TIB",
+   "b": "RAJ",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "ITA",
+   "b": "HUN",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "ITA",
+   "b": "CRO",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "GER",
+   "b": "ITA",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "ITA",
+   "b": "GER",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "SPN",
+   "b": "VIC",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "GER",
+   "b": "DEN",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "FIN",
+   "b": "SWE",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "VIC",
+   "b": "GER",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "Transit",
+   "a": "CRO",
+   "b": "GER",
+   "days": 3650,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAid",
+   "a": "USA",
+   "b": "UKG",
+   "days": 1500,
+   "good": "Trucks",
+   "daily": 40
+  },
+  {
+   "kind": "MilitaryAid",
+   "a": "USA",
+   "b": "CHI",
+   "days": 1500,
+   "good": "Munitions",
+   "daily": 3
+  },
+  {
+   "kind": "EconomicAid",
+   "a": "USA",
+   "b": "UKG",
+   "days": 1500,
+   "good": "",
+   "daily": 0
+  },
+  {
+   "kind": "MilitaryAid",
+   "a": "USA",
+   "b": "GRE",
+   "days": 700,
+   "good": "SmallArms",
+   "daily": 5
+  }
+ ],
+ "alliances": [
+  {
+   "cs": "Osa",
+   "en": "Axis",
+   "leader": "GER",
+   "purpose": "defence",
+   "id": "axis",
+   "members": [
+    "GER",
+    "ITA",
+    "HUN",
+    "ROM",
+    "BUL",
+    "SLO",
+    "CRO"
+   ]
+  }
+ ],
+ "wars": [
+  {
+   "id": "ww2",
+   "cause": "ww2",
+   "attackers": [
+    "GER",
+    "ITA"
+   ],
+   "defenders": [
+    "UKG",
+    "FRA",
+    "CAN",
+    "AUS",
+    "NZL",
+    "SAF",
+    "RAJ",
+    "POL",
+    "NOR",
+    "NED",
+    "BEL",
+    "LUX",
+    "GRE",
+    "YUG",
+    "CZE",
+    "ETH"
+   ],
+   "goals": [
+    "regions"
+   ]
+  },
+  {
+   "id": "sino",
+   "cause": "sino_war",
+   "attackers": [
+    "JAP",
+    "MAN",
+    "MEN",
+    "RNG"
+   ],
+   "defenders": [
+    "CHI",
+    "PRC"
+   ],
+   "goals": [
+    "regions"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "a": "GER",
+   "b": "UKG",
+   "value": -800
+  },
+  {
+   "a": "GER",
+   "b": "POL",
+   "value": -900
+  },
+  {
+   "a": "GER",
+   "b": "SOV",
+   "value": -150
+  },
+  {
+   "a": "GER",
+   "b": "USA",
+   "value": -350
+  },
+  {
+   "a": "GER",
+   "b": "ITA",
+   "value": 450
+  },
+  {
+   "a": "GER",
+   "b": "JAP",
+   "value": 300
+  },
+  {
+   "a": "GER",
+   "b": "HUN",
+   "value": 350
+  },
+  {
+   "a": "GER",
+   "b": "ROM",
+   "value": 330
+  },
+  {
+   "a": "GER",
+   "b": "BUL",
+   "value": 330
+  },
+  {
+   "a": "GER",
+   "b": "FIN",
+   "value": 220
+  },
+  {
+   "a": "GER",
+   "b": "SPN",
+   "value": 280
+  },
+  {
+   "a": "GER",
+   "b": "VIC",
+   "value": 40
+  },
+  {
+   "a": "GER",
+   "b": "TUR",
+   "value": 40
+  },
+  {
+   "a": "GER",
+   "b": "SWE",
+   "value": 40
+  },
+  {
+   "a": "GER",
+   "b": "SUI",
+   "value": 0
+  },
+  {
+   "a": "GER",
+   "b": "FRA",
+   "value": -700
+  },
+  {
+   "a": "GER",
+   "b": "SLO",
+   "value": 450
+  },
+  {
+   "a": "GER",
+   "b": "CRO",
+   "value": 450
+  },
+  {
+   "a": "ITA",
+   "b": "GRE",
+   "value": -700
+  },
+  {
+   "a": "ITA",
+   "b": "UKG",
+   "value": -700
+  },
+  {
+   "a": "ITA",
+   "b": "YUG",
+   "value": -600
+  },
+  {
+   "a": "ITA",
+   "b": "VIC",
+   "value": -80
+  },
+  {
+   "a": "ITA",
+   "b": "USA",
+   "value": -250
+  },
+  {
+   "a": "SOV",
+   "b": "FIN",
+   "value": -450
+  },
+  {
+   "a": "SOV",
+   "b": "ROM",
+   "value": -350
+  },
+  {
+   "a": "SOV",
+   "b": "JAP",
+   "value": -150
+  },
+  {
+   "a": "SOV",
+   "b": "UKG",
+   "value": -60
+  },
+  {
+   "a": "SOV",
+   "b": "USA",
+   "value": -60
+  },
+  {
+   "a": "SOV",
+   "b": "CHI",
+   "value": 200
+  },
+  {
+   "a": "SOV",
+   "b": "MON",
+   "value": 500
+  },
+  {
+   "a": "SOV",
+   "b": "PRC",
+   "value": 400
+  },
+  {
+   "a": "SOV",
+   "b": "POL",
+   "value": -400
+  },
+  {
+   "a": "SOV",
+   "b": "XIN",
+   "value": 300
+  },
+  {
+   "a": "SOV",
+   "b": "TUR",
+   "value": -60
+  },
+  {
+   "a": "UKG",
+   "b": "USA",
+   "value": 550
+  },
+  {
+   "a": "UKG",
+   "b": "CAN",
+   "value": 650
+  },
+  {
+   "a": "UKG",
+   "b": "AUS",
+   "value": 620
+  },
+  {
+   "a": "UKG",
+   "b": "NZL",
+   "value": 670
+  },
+  {
+   "a": "UKG",
+   "b": "SAF",
+   "value": 480
+  },
+  {
+   "a": "UKG",
+   "b": "RAJ",
+   "value": 200
+  },
+  {
+   "a": "UKG",
+   "b": "FRA",
+   "value": 300
+  },
+  {
+   "a": "UKG",
+   "b": "VIC",
+   "value": -350
+  },
+  {
+   "a": "UKG",
+   "b": "JAP",
+   "value": -280
+  },
+  {
+   "a": "UKG",
+   "b": "IRQ",
+   "value": -300
+  },
+  {
+   "a": "UKG",
+   "b": "IRN",
+   "value": -120
+  },
+  {
+   "a": "UKG",
+   "b": "TUR",
+   "value": 250
+  },
+  {
+   "a": "UKG",
+   "b": "IRL",
+   "value": -100
+  },
+  {
+   "a": "UKG",
+   "b": "POR",
+   "value": 280
+  },
+  {
+   "a": "UKG",
+   "b": "CHI",
+   "value": 250
+  },
+  {
+   "a": "UKG",
+   "b": "EGY",
+   "value": 60
+  },
+  {
+   "a": "UKG",
+   "b": "CZE",
+   "value": 350
+  },
+  {
+   "a": "UKG",
+   "b": "POL",
+   "value": 450
+  },
+  {
+   "a": "UKG",
+   "b": "NOR",
+   "value": 450
+  },
+  {
+   "a": "UKG",
+   "b": "NED",
+   "value": 420
+  },
+  {
+   "a": "UKG",
+   "b": "BEL",
+   "value": 400
+  },
+  {
+   "a": "UKG",
+   "b": "GRE",
+   "value": 500
+  },
+  {
+   "a": "UKG",
+   "b": "YUG",
+   "value": 400
+  },
+  {
+   "a": "UKG",
+   "b": "ETH",
+   "value": 350
+  },
+  {
+   "a": "UKG",
+   "b": "SWE",
+   "value": 80
+  },
+  {
+   "a": "UKG",
+   "b": "FIN",
+   "value": 0
+  },
+  {
+   "a": "JAP",
+   "b": "CHI",
+   "value": -900
+  },
+  {
+   "a": "JAP",
+   "b": "USA",
+   "value": -420
+  },
+  {
+   "a": "JAP",
+   "b": "NED",
+   "value": -300
+  },
+  {
+   "a": "JAP",
+   "b": "PRC",
+   "value": -850
+  },
+  {
+   "a": "JAP",
+   "b": "SIA",
+   "value": 280
+  },
+  {
+   "a": "JAP",
+   "b": "VIC",
+   "value": 0
+  },
+  {
+   "a": "JAP",
+   "b": "AUS",
+   "value": -250
+  },
+  {
+   "a": "JAP",
+   "b": "MAN",
+   "value": 600
+  },
+  {
+   "a": "JAP",
+   "b": "RNG",
+   "value": 450
+  },
+  {
+   "a": "USA",
+   "b": "CHI",
+   "value": 420
+  },
+  {
+   "a": "USA",
+   "b": "PHI",
+   "value": 480
+  },
+  {
+   "a": "USA",
+   "b": "CAN",
+   "value": 500
+  },
+  {
+   "a": "USA",
+   "b": "BRA",
+   "value": 380
+  },
+  {
+   "a": "USA",
+   "b": "MEX",
+   "value": 250
+  },
+  {
+   "a": "USA",
+   "b": "VIC",
+   "value": -20
+  },
+  {
+   "a": "USA",
+   "b": "ARG",
+   "value": 0
+  },
+  {
+   "a": "USA",
+   "b": "AUS",
+   "value": 350
+  },
+  {
+   "a": "CHI",
+   "b": "PRC",
+   "value": -300
+  },
+  {
+   "a": "CHI",
+   "b": "RNG",
+   "value": -800
+  },
+  {
+   "a": "FRA",
+   "b": "VIC",
+   "value": -800
+  },
+  {
+   "a": "IRQ",
+   "b": "GER",
+   "value": 280
+  },
+  {
+   "a": "FIN",
+   "b": "SWE",
+   "value": 350
+  },
+  {
+   "a": "SWE",
+   "b": "NOR",
+   "value": 300
+  },
+  {
+   "a": "HUN",
+   "b": "ROM",
+   "value": -350
+  },
+  {
+   "a": "HUN",
+   "b": "SLO",
+   "value": -200
+  },
+  {
+   "a": "BUL",
+   "b": "ROM",
+   "value": -120
+  },
+  {
+   "a": "BUL",
+   "b": "TUR",
+   "value": -60
+  },
+  {
+   "a": "SPN",
+   "b": "POR",
+   "value": 300
+  },
+  {
+   "a": "SPN",
+   "b": "VIC",
+   "value": 100
+  },
+  {
+   "a": "BOL",
+   "b": "PAR",
+   "value": -300
+  },
+  {
+   "a": "PER",
+   "b": "ECU",
+   "value": -450
+  },
+  {
+   "a": "SIA",
+   "b": "VIC",
+   "value": -300
+  },
+  {
+   "a": "ARG",
+   "b": "BRA",
+   "value": 60
+  },
+  {
+   "a": "ARG",
+   "b": "CHL",
+   "value": 80
+  },
+  {
+   "a": "AUS",
+   "b": "NZL",
+   "value": 500
+  },
+  {
+   "a": "TUR",
+   "b": "GRE",
+   "value": 200
+  },
+  {
+   "a": "POL",
+   "b": "CZE",
+   "value": 100
+  },
+  {
+   "a": "IRN",
+   "b": "GER",
+   "value": 120
+  },
+  {
+   "a": "EGY",
+   "b": "SAU",
+   "value": 60
+  }
+ ],
+ "claims": [
+  "GER>SOV",
+  "FIN>SOV",
+  "ROM>SOV",
+  "HUN>ROM",
+  "JAP>CHI",
+  "JAP>NED",
+  "PER>ECU",
+  "SOV>FIN",
+  "BUL>YUG",
+  "BUL>GRE"
+ ],
+ "control": [
+  "ETHIOPIA>ETH"
+ ],
+ "recommended": [
+  "UKG",
+  "SOV",
+  "USA",
+  "GER",
+  "JAP",
+  "CHI",
+  "TUR",
+  "BRA"
+ ]
+}

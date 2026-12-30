@@ -1,0 +1,565 @@
+# army headquarters, battle plans, recruiting, air bases and fleets
+ability.staff	Štábní plán	Staff plan
+ability.staff.d	Příprava plánu běží dvakrát rychleji.	Planning is twice as fast.
+ability.force	Útok za každou cenu	Force attack
+ability.force.d	Útočníci tlačí o 20 % silněji, neztrácejí soudržnost a neustoupí. Ztráty jsou dvojnásobné a klesá podpora války.	Attackers push 20 % harder, lose no cohesion and never break off. Casualties double and war support falls.
+ability.stand	Do posledního muže	Last stand
+ability.stand.d	Obránci odolávají o 20 % lépe a neztrácejí soudržnost. Ztráty jsou dvojnásobné a klesá podpora války.	Defenders hold 20 % better and lose no cohesion. Casualties double and war support falls.
+ability.cost	Cena: {0} velitelských bodů, trvá 7 dní	Cost: {0} command points, lasts 7 days
+ability.left	Běží, zbývá {0}	Running, {0} left
+air.arrives	přelet do {0}, {1} h	moving to {0}, {1} h
+air.bar_aim	Pravým tlačítkem klikněte na oblast nebo moře, kde mají křídla létat	Right-click the air zone or sea where the wings should fly
+air.bar_pick	Zvolte misi, nebo pravým tlačítkem jiné letiště pro přesun	Choose a mission, or right-click another airfield to move
+air.base_empty	Na letišti nejsou žádná vaše křídla.	There are no wings of yours at this base.
+air.base_level	Letiště úrovně {0}	Airfield, level {0}
+air.capacity	Letadla na letišti: {0}, kapacita: {1}	Planes at the base: {0}, capacity: {1}
+air.how	Vyberte křídla (Shift přidává), stiskněte misi a pravým tlačítkem klikněte na cíl na mapě.	Choose wings (Shift adds), press a mission and right-click the target on the map.
+air.merge	Sloučit vybraná křídla stejného typu	Merge the chosen wings of the same type
+air.move_to	Přesunout na letiště	Move to another airfield
+air.moving	Křídla se přesouvají: {0}	Wings are moving to {0}
+air.new_stock	Na letišti ve skladu: {0}, v celém státě: {1}	In stock at the base: {0}, in the whole country: {1}
+air.no_limits	Křídla létají bez omezení.	The wings fly without restrictions.
+air.not_together	Sloučit lze jen křídla stejného typu na jednom letišti	Only wings of the same type at one airfield can be merged
+air.over	Letadla nad touto oblastí	Planes over this area
+air.pick_wing	Nejprve vyberte křídlo v seznamu.	Choose a wing in the list first.
+air.refill	Doplňování letadel	Reinforcement
+air.refill0	nedoplňovat	none
+air.refill1	běžné	normal
+air.refill2	přednostní	first
+air.refill_tip	Kliknutím změníte pořadí, v jakém křídlo dostává letadla ze skladu.	Click to change how soon the wing gets planes from the stock.
+air.row_how	Klik vybere, Shift přidá, dvojklik ukáže cíl, pravé tlačítko otevře podrobnosti	Click chooses, Shift adds, double click shows the target, right button opens the details
+air.small	Křídlo je na rozdělení příliš malé	The wing is too small to be split
+air.split	Rozdělit vybraná křídla napůl	Split the chosen wings in half
+air.superiority	Poměr letadel obou stran	Planes of both sides
+air.too_big	Křídlo by mělo přes 500 letadel	The wing would have more than 500 planes
+air.wings_planes	Křídla: {0}, letadla: {1}	Wings: {0}, planes: {1}
+air.wrong_place	Tuto misi nelze létat v takové oblasti	This mission cannot be flown in such an area
+airm.StrategicBombing	Strategické bombardování	Strategic bombing
+airm.PortStrike	Útok na přístav	Port strike
+airm.LogisticsStrike	Útok na zásobování	Logistics strike
+airm.Superiority.d	Stíhačky bojují o nebe nad celou oblastí nebo mořem.	Fighters contest the sky over a whole zone or a sea.
+airm.Defence.d	Stíhačky útočí na bombardéry nad vaší oblastí.	Fighters attack bombers over your zone.
+airm.Escort.d	Stíhačky chrání vlastní bombardéry v cílové oblasti.	Fighters protect your bombers in the target zone.
+airm.GroundSupport.d	Bombardéry pomáhají divizím ve všech bitvách v oblasti.	Bombers help divisions in all battles of the zone.
+airm.Interdiction.d	Bombardéry ničí tratě a silnice.	Bombers destroy railways and roads.
+airm.StrategicBombing.d	Bombardéry ničí továrny a další stavby.	Bombers destroy factories and other buildings.
+airm.LogisticsStrike.d	Bombardéry ničí sklady a vlaky zásobující nepřítele.	Bombers destroy the depots and trains that supply the enemy.
+airm.PortStrike.d	Letadla útočí na lodě v přístavu.	Planes attack ships in port.
+airm.NavalPatrol.d	Letadla hledají a napadají nepřátelské lodě.	Planes look for enemy ships and attack them.
+airm.EscortSea.d	Letadla kryjí vaše konvoje.	Planes cover your convoys.
+airm.Recon.d	Průzkum odhalí nepřátelské jednotky.	Reconnaissance finds enemy troops.
+airm.Airlift.d	Letadla přepravují zásoby do kraje uprostřed oblasti.	Planes carry supplies to the middle region of the zone.
+airm.SupplyDrop.d	Letadla shazují zásoby odříznutým divizím.	Planes drop supplies to cut-off divisions.
+ar.badge	Znak	Badge
+ar.card_how	Klik vybere armádu, další klik otevře výběr velitele, Shift přidá další armádu, pravé tlačítko jí předá vybrané divize	Click chooses the army, another click opens the choice of a commander, Shift adds an army, the right button gives it the chosen divisions
+ar.colour	Barva	Colour
+ar.consolidate	Sloučit oslabené divize	Consolidate weakened divisions
+ar.consolidate_tip	Divize stejného vzoru na stejném místě se doplní navzájem, prázdné zaniknou.	Divisions of the same template at the same place fill each other up, empty ones disappear.
+ar.empty	Armáda nemá žádné divize. Vyberte je na mapě a pravým tlačítkem klikněte na kartu armády.	The army has no divisions. Choose them on the map and right-click the card of the army.
+ar.group_load	Armády: {0} z {1}	Armies: {0} of {1}
+ar.leave	Vyřadit z armády	Remove from the army
+ar.load	Divize: {0}, velitel zvládne {1}	Divisions: {0}, the commander can lead {1}
+ar.look	Barva a znak	Colour and badge
+ar.more	Další armády v okně Armáda	More armies in the Army window
+ar.new_group	Nová skupina armád	New army group
+ar.new_how	Z vybraných divizí vznikne nová armáda	The chosen divisions form a new army
+ar.no_leader	Bez velitele nemá armáda žádný bonus	Without a commander the army has no bonus
+ar.no_orders	Divize nemá místo v plánu	The division has no place in the plan
+ar.over	Příliš mnoho divizí: {0} z {1}. Velitel jim dává menší bonus.	Too many divisions: {0} of {1}. The commander gives them a smaller bonus.
+ar.pick_leader	Vybrat velitele	Choose a commander
+ar.plan_cap	Nejvyšší bonus z přípravy	Highest planning bonus
+ar.plan_note	Bonus roste, když divize stojí na svých místech a plán neběží. Po spuštění plánu postupně klesá.	The bonus grows while divisions stand at their places and the plan is not running. Once the plan runs it slowly falls.
+ar.plan_now	Bonus nyní	Bonus now
+ar.planning	Příprava plánu	Planning
+ar.plans	Rozkazy plánu	Orders of the plan
+ar.row_how	Klik vybere, Shift přidá, dvojklik ukáže na mapě, pravé tlačítko otevře podrobnosti	Click chooses, Shift adds, double click shows on the map, right button opens the details
+ar.select_all	Vybrat vše	Select all
+ar.select_half	Vybrat polovinu	Select half
+ar.selected	Vybráno: {0}	Selected: {0}
+ar.under	Skupina armád {0}, velí {1}	Army group {0}, led by {1}
+army.ability_runs	Zvláštní rozkaz už běží	A special order is already running
+army.group	{0}. skupina armád	Army Group {0}
+army.group_full	Skupina může mít nejvýš 5 armád	A group can have at most 5 armies
+army.hired	Nový velitel je připraven	A new commander is ready
+army.is_group	Divize patří do armády, ne přímo do skupiny armád	Divisions belong to an army, not directly to an army group
+army.joined	Sloučené divize: {0}	Divisions merged: {0}
+army.needs_marshal	Skupině armád může velet jen polní maršál	Only a field marshal can lead an army group
+army.no_leader	Armáda nemá velitele	The army has no commander
+army.nothing_to_join	Na jednom místě nejsou žádné oslabené divize stejného vzoru	There are no weakened divisions of the same template at one place
+cmdname.consolidate	Sloučení divizí	Consolidate divisions
+cmdname.fleet	Flotila	Fleet
+cmdname.force_rules	Pravidla svazu	Task force rules
+cmdname.hire	Nový velitel	New commander
+cmdname.plan	Rozkaz plánu	Order of a plan
+cmdname.promote	Povýšení na maršála	Promotion to marshal
+cmdname.recruit_line	Nábor	Recruiting
+cmdname.support	Podpora útoku	Support attack
+cmdname.wing_merge	Sloučení křídel	Merge wings
+cmdname.wing_missions	Mise křídel	Missions of wings
+cmdname.wing_refill	Doplňování křídel	Reinforcement of wings
+cmdname.wing_split	Rozdělení křídla	Split a wing
+cmdr.expert	Zkušenost z terénu: {0}	Terrain experience: {0}
+cmdr.hire	Nový generál ({0})	New general ({0})
+cmdr.hire_sea	Nový admirál ({0})	New admiral ({0})
+cmdr.hire_tip	Stojí velitelské body. Každý další velitel je dražší.	Costs command points. Every further commander is more expensive.
+cmdr.level	Úroveň {0}	Level {0}
+cmdr.marshal	polní maršál	field marshal
+cmdr.nobody	Bez velitele	No commander
+cmdr.none	Žádný velitel není k dispozici.	No commander is available.
+cmdr.promote	Povýšit ({0})	Promote ({0})
+cmdr.promote_tip	Z generála se stane polní maršál, který může velet skupině armád. Ztratí jednu úroveň.	The general becomes a field marshal, who can lead an army group. One level is lost.
+err.command	Nemáte dost velitelských bodů	You do not have enough command points
+fleet.n	{0}. flotila	Fleet {0}
+key.ord_front	Vojska: frontová linie, letadla: převaha, lodě: hlídka	Troops: front line, planes: superiority, ships: patrol
+key.ord_attack	Vojska: útok (se Shiftem průlom), letadla: obrana, lodě: úderný svaz	Troops: offensive (spearhead with Shift), planes: defence, ships: strike force
+key.ord_fallback	Vojska: ústupová linie, letadla: podpora vojsk, lodě: útoky na konvoje	Troops: fallback line, planes: ground support, ships: convoy raiding
+key.ord_area	Vojska: obrana území, letadla: bombardování, lodě: doprovod	Troops: area defence, planes: bombing, ships: escort
+key.ord_exercise	Cvičení (se Shiftem do vycvičení)	Exercise (until trained with Shift)
+key.ord_hold	Zastavit, odpočinek, do přístavu	Halt, rest, return to port
+key.ord_rail	Vojska: přesun po železnici, lodě: miny (se Shiftem odminování)	Troops: move by rail, ships: mines (sweeping with Shift)
+key.ord_merge	Sloučit vybrané	Merge the selected
+key.ord_delete	Smazat rozkaz plánu	Delete an order of the plan
+log.dropped	{0}: výsadek dopadl u {1}, divize: {2}	{0}: paratroopers landed at {1}, divisions: {2}
+log.exercise_done	{0}: cvičení skončilo, divize jsou vycvičené	{0}: the exercise is over, the divisions are trained
+log.mine_hit	{0}: loď {1} najela na minu	{0}: {1} hit a mine
+log.mine_sunk	{0}: loď {1} se potopila na mině	{0}: {1} was sunk by a mine
+log.order_done	{0}: splněn rozkaz {1}	{0}: order carried out: {1}
+log.plan_done	{0}: útok dosáhl cíle	{0}: the offensive has reached its goal
+log.port_strike	{0}: letadla potopila v přístavu lodě: {1}	{0}: planes sank ships in port: {1}
+navm.Strike	Úderný svaz	Strike force
+navm.Mines	Kladení min	Mine laying
+navm.Sweep	Odminování	Mine sweeping
+navm.Patrol.d	Svaz pluje v oblastech flotily, hledá nepřítele a drží kontrolu nad mořem.	The force sails through the zones of the fleet, looks for the enemy and holds control of the sea.
+navm.Strike.d	Svaz čeká v přístavu a vyrazí, když hlídky najdou nepřítele.	The force waits in port and sails out when patrols find the enemy.
+navm.Raid.d	Svaz potápí nepřátelské obchodní a dopravní lodě.	The force sinks enemy merchant ships and transports.
+navm.Escort.d	Svaz chrání vaše konvoje.	The force protects your convoys.
+navm.Blockade.d	Svaz zadržuje námořní obchod nepřítele.	The force stops the sea trade of the enemy.
+navm.Mines.d	Svaz klade miny, které poškozují nepřátelské lodě.	The force lays mines that damage enemy ships.
+navm.Sweep.d	Svaz odstraňuje nepřátelské miny.	The force clears enemy mines.
+navm.SupportLanding.d	Svaz kryje vylodění a ostřeluje pobřeží.	The force covers a landing and shells the coast.
+navm.Training.d	Posádky cvičí a získávají zkušenosti.	Crews train and gain experience.
+navm.Repair.d	Svaz odpluje do přístavu na opravu.	The force goes to port for repairs.
+navm.Port.d	Svaz se vrátí do přístavu a zůstane tam.	The force returns to port and stays there.
+navy.aim_sea	Pravým tlačítkem klikněte na moře nebo na přístav	Right-click a sea or a port
+navy.bar_fleet	Pravým tlačítkem přidáte nebo odeberete oblast flotily, na přístavu ji přesunete	Right-click adds or removes a zone of the fleet, on a port it moves the ships
+navy.bar_force	Pravým tlačítkem vyšlete svaz na moře nebo do přístavu	Right-click sends the force to a sea or a port
+navy.dissolve	Rozpustit flotilu	Dissolve the fleet
+navy.dissolve_ask	Rozpustit flotilu? Její svazy zůstanou bez admirála.	Dissolve the fleet? Its task forces will have no admiral.
+navy.engage3	Za každou cenu	At any cost
+navy.engage_tip	Jak silného nepřítele smí svaz napadnout.	How strong an enemy the force may attack.
+navy.fleet_empty	Flotila nemá žádné svazy.	The fleet has no task forces.
+navy.fleet_full	Flotila může mít nejvýš 10 svazů	A fleet can have at most 10 task forces
+navy.fleet_load	Svazy: {0} z {1}	Task forces: {0} of {1}
+navy.forces_ships	Svazy: {0}, lodě: {1}	Task forces: {0}, ships: {1}
+navy.join	Sloučit vybrané svazy na stejném místě	Merge the chosen forces at the same place
+navy.loose	Svazy bez flotily	Forces without a fleet
+navy.move_to	Převést vybrané svazy	Move the chosen forces
+navy.new_fleet	Nová flotila z vybraných svazů	New fleet from the chosen forces
+navy.no_admiral	Bez admirála nemá flotila žádný bonus	Without an admiral the fleet has no bonus
+navy.no_zones	Nejprve dejte flotile oblasti: pravým tlačítkem klikněte na moře	Give the fleet zones first: right-click a sea
+navy.pick_admiral	Vybrat admirála	Choose an admiral
+navy.reinforce	Doplňovat novými loděmi	Reinforce with new ships
+navy.reinforce_tip	Nové lodě ze stejného pobřeží se samy přidají ke svazu.	New ships from the same coast join the force on their own.
+navy.repair_at	Na opravu při stavu trupu pod {0} %	Repair when the hull is below {0} %
+navy.repair_tip	Poškozené lodě se od svazu oddělí a vrátí se, až budou opravené. Nula znamená nikdy.	Damaged ships leave the force and return when repaired. Zero means never.
+navy.row_how	Klik vybere, Shift přidá, dvojklik ukáže na mapě, pravé tlačítko otevře podrobnosti	Click chooses, Shift adds, double click shows on the map, right button opens the details
+navy.show_ships	Ukázat lodě	Show the ships
+navy.split_half	Rozdělit napůl	Split in half
+navy.zones	Oblasti flotily ({0})	Zones of the fleet ({0})
+navy.zones_clear	Zrušit všechny oblasti	Remove all zones
+navy.zones_how	Vyberte svazy a pravým tlačítkem klikněte na moře, kde má flotila působit.	Choose forces and right-click the seas where the fleet should operate.
+ops.exercise	Cvičení	Exercise
+ops.exercise.d	Divize získávají zkušenosti, spotřebují však palivo a techniku a ztratí soudržnost. Se Shiftem cvičí jen do základního vycvičení.	Divisions gain experience, but use fuel and equipment and lose cohesion. With Shift they exercise only until trained.
+ops.guard0	Bránit města	Defend towns
+ops.guard1	Bránit přístavy	Defend ports
+ops.guard2	Bránit pobřeží	Defend the coast
+ops.guard3	Bránit letiště	Defend airfields
+ops.guard4	Bránit opevnění	Defend forts
+ops.guard5	Bránit železnice	Defend railways
+ops.no_plan	{0}: bez plánu	{0}: no plan
+ops.plan_of	{0}: plán připraven	{0}: plan ready
+ops.running	{0}: plán běží	{0}: plan running
+ops.run	Spustit plán	Execute the plan
+ops.run_short	Spustit	Execute
+ops.stop	Zastavit plán	Stop the plan
+ops.stop_short	Zastavit	Stop
+ops.stance	Způsob útoku	Execution
+ops.stance0	Opatrně	Careful
+ops.stance0.d	Útočí jen odpočaté divize s jasnou převahou.	Only rested divisions with a clear advantage attack.
+ops.stance1	Vyváženě	Balanced
+ops.stance1.d	Divize útočí, když mají převahu.	Divisions attack when they have the advantage.
+ops.stance2	Útočně	Aggressive
+ops.stance2.d	Divize útočí i při vyrovnaných silách a s menšími zásobami.	Divisions attack even at equal strength and with fewer supplies.
+ops.tight	Soudržnost linie	Cohesion of the line
+ops.tight0	Volně	Flexible
+ops.tight0.d	Divize využijí každou mezeru, i mimo směr útoku.	Divisions use every gap, even off the direction of the attack.
+ops.tight1	Vyváženě	Balanced
+ops.tight1.d	Divize postupují k cíli a drží se přibližně vedle sebe.	Divisions advance on the goal and stay roughly side by side.
+ops.tight2	Pevně	Rigid
+ops.tight2.d	Divize neopustí linii, pokud by v ní zůstala mezera.	Divisions do not leave the line if a gap would open.
+order.no_battle	Na tomto místě se nebojuje	There is no battle at this place
+order.no_enemy	Na tomto místě není nepřítel	There is no enemy at this place
+order.not_next	Divize nesousedí s bojištěm	The division is not next to the battle
+order.to_sea	Divize nemohou na moře. Klikněte na přístav nebo nakreslete vylodění.	Divisions cannot go to sea. Click a port or draw a naval invasion.
+plan.added	Rozkaz přidán	Order added
+plan.against	Proti	Against
+plan.air	Nad cílem nemáte leteckou převahu	You do not have air superiority over the target
+plan.area_only	Obranu území nelze spojit s jinými rozkazy	Area defence cannot be combined with other orders
+plan.at_sea	Vojska jsou na cestě	The troops are on their way
+plan.choose_army	Nejprve vyberte armádu nebo její divize	Choose an army or its divisions first
+plan.cut	Cesta k cíli je přerušená	The way to the goal is cut
+plan.days	Příprava celkem	Total preparation
+plan.delete	Smazat rozkaz	Delete the order
+plan.enemy_land	Cíl musí ležet na cizím území	The goal must lie in foreign land
+plan.fall_back	Stáhnout se na linii	Fall back to the line
+plan.gap	Linie není souvislá	The line has gaps
+plan.gathering	Divize se shromažďují	The divisions are gathering
+plan.guarded	Cíl je silně bráněný	The target is strongly defended
+plan.has_goal	Tato fronta už útok má	This front already has an offensive
+plan.lost	Fronta už neexistuje	The front no longer exists
+plan.make_army	Z vybraných divizí nejprve vytvořte armádu (tlačítko + dole)	Form an army from the chosen divisions first (the + button below)
+plan.many	Armáda má příliš mnoho rozkazů	The army has too many orders
+plan.needs_front	Nejprve nakreslete frontovou linii	Draw a front line first
+plan.no_attack	Plán nemá žádný útok	The plan has no offensive
+plan.no_border	Tady nemáte hranici s cizím státem	You have no border with a foreign state here
+plan.no_places	Není kam divize postavit	There is no place for the divisions
+plan.no_units	Rozkaz nemá žádné divize	The order has no divisions
+plan.no_war	S tímto státem neválčíte	You are not at war with this state
+plan.none	Armáda nemá žádný plán	The army has no plan
+plan.not_airborne	Vyskočit mohou jen výsadkové divize	Only airborne divisions can jump
+plan.on_line	Divize: {0} – {1}	Divisions: {0} – {1}
+plan.other_army	Divize patří do jiné armády	The divisions belong to another army
+plan.own_land	Linie musí ležet na vlastním území	The line must lie in your own land
+plan.pick_units	Vybrat divize	Select divisions
+plan.planes	Na letišti chybí dopravní letadla	There are not enough transport planes at the airfield
+plan.prepared	Připravenost	Preparation
+plan.preparing	Plán se připravuje	The plan is being prepared
+plan.ready	Připraveno	Ready
+plan.ready_pct	Připravenost {0} %	Prepared to {0} %
+plan.run_one	Spustit jen tento rozkaz	Execute only this order
+plan.stop_one	Zastavit tento rozkaz	Stop this order
+plan.supremacy	Na trase nemáte převahu na moři	You do not have naval supremacy on the way
+plan.too_many	Na tolik divizí nestačí doprava	There is not enough transport for so many divisions
+plan.unknown	Rozkaz už neexistuje	The order no longer exists
+planm.Front	Frontová linie	Front line
+planm.Front.d	Divize se rozestaví podél hranice. Klik na hranici vezme celou, tažením pravým tlačítkem jen část.	Divisions line up along the border. A click takes the whole border, a right drag only a part.
+planm.Offensive	Útočná linie	Offensive line
+planm.Offensive.d	Kam má fronta postoupit. Kreslí se pravým tlačítkem na cizím území.	Where the front should advance. Draw it with the right button in foreign land.
+planm.Spearhead	Průlom	Spearhead
+planm.Spearhead.d	Rychlé divize postupují přesně po nakreslené cestě.	Fast divisions follow exactly the drawn path.
+planm.Fallback	Ústupová linie	Fallback line
+planm.Fallback.d	Záložní obranná linie na vlastním území.	A defensive line behind the front in your own land.
+planm.Area	Obrana území	Area defence
+planm.Area.d	Divize hlídají města, přístavy a pobřeží vybraných krajů. Velitel jich zvládne až 72.	Divisions guard towns, ports and the coast of the chosen regions. The commander can lead up to 72 of them.
+planm.Invasion	Vylodění	Naval invasion
+planm.Invasion.d	Nejprve vlastní přístav, potom cizí pobřeží. Je potřeba převaha na moři.	First your own port, then the foreign coast. Naval supremacy is needed.
+planm.Paradrop	Výsadek	Paradrop
+planm.Paradrop.d	Nejprve letiště s dopravními letadly, potom cíl. Jen pro výsadkové divize.	First an airfield with transport planes, then the target. Airborne divisions only.
+re.add_line	Přidat	Add
+re.add_line_tip	Přidat divizi do fronty náboru	Add a division to the recruiting queue
+re.added	Přidáno do fronty	Added to the queue
+re.army_tip	Armáda, ke které se hotové divize připojí	Army the finished divisions will join
+re.cancel	Zrušit	Cancel
+re.cancel_ask	Zrušit i rozcvičené divize ({0})?	Cancel the divisions already in training ({0}) as well?
+re.click_map	Klikněte na kraj na mapě…	Click a region on the map…
+re.count_tip	Kolik divizí ještě vznikne	How many more divisions will be raised
+re.edit_template	Upravit vzor v návrháři	Edit the template in the designer
+re.endless	Bez konce	Without end
+re.fewer	Méně divizí	Fewer divisions
+re.lost_place	Místo výcviku už nepatří vám, zvolte jiné	The training place is no longer yours, choose another
+re.more	Více divizí	More divisions
+re.others	Ostatní divize ve výcviku	Other divisions in training
+re.parallel_less	Méně divizí najednou	Fewer divisions at once
+re.parallel_more	Více divizí najednou	More divisions at once
+re.parallel_tip	Kolik divizí se cvičí najednou	How many divisions train at once
+re.place_tip	Kde se divize cvičí a objeví. Po stisknutí klikněte na mapu.	Where the divisions train and appear. Press and click the map.
+re.priority	Pořadí při vyzbrojování	Order of equipment
+re.priority0	nízké	low
+re.priority1	běžné	normal
+re.priority2	vysoké	high
+re.queue	Fronta náboru	Recruiting queue
+re.queue_empty	Fronta je prázdná. Přidejte divizi tlačítkem u vzoru.	The queue is empty. Add a division with the button at a template.
+re.queue_note	Hotové divize se samy nasadí na zvoleném místě a připojí ke zvolené armádě.	Finished divisions are deployed at the chosen place and join the chosen army on their own.
+sk.mobile	Útok	Attack
+sk.defence	Obrana	Defence
+sk.planning	Plánování	Planning
+sk.logistics	Zásobování	Logistics
+sk.organisation	Organizace	Organisation
+sk.coordination	Součinnost	Coordination
+template.regiments	V jednom pluku mohou být jen prapory stejného druhu	A regiment can only hold battalions of one kind
+tool.Assign	Přidat divize k rozkazu	Assign divisions to an order
+tool.Assign_how	Klikněte na linii, kterou mají vybrané divize držet	Click the line the chosen divisions should hold
+tool.Unassign	Odebrat divize z rozkazu	Take divisions off their order
+tool.Unassign_how	Vybrané divize zůstanou v armádě, ale bez místa v plánu	The chosen divisions stay in the army, but without a place in the plan
+tool.Edit	Upravit linii	Edit a line
+tool.Edit_how	Klikněte na linii a pravým tlačítkem ji nakreslete znovu	Click a line and draw it again with the right button
+tool.edit_draw	Tažením pravým tlačítkem nakreslete nový průběh	Draw the new course with the right button
+tool.no_edit	Tento rozkaz nelze překreslit, smažte ho a vytvořte nový	This order cannot be redrawn, delete it and make a new one
+tool.Delete	Smazat rozkaz	Delete an order
+tool.Delete_how	Klikněte na linii nebo šipku. Se Shiftem na tlačítku smažete celý plán.	Click a line or an arrow. Shift on the button deletes the whole plan.
+tool.Front_how	Klik na hranici: celá hranice. Tažení pravým tlačítkem: jen část.	Click a border: the whole border. Right drag: only a part.
+tool.Offensive_how	Pravým tlačítkem nakreslete cílovou linii	Draw the goal line with the right button
+tool.Spearhead_how	Pravým tlačítkem nakreslete cestu průlomu	Draw the path of the spearhead with the right button
+tool.Fallback_how	Pravým tlačítkem nakreslete linii na vlastním území	Draw the line in your own land with the right button
+tool.Area_how	Klikejte na kraje, které má armáda bránit	Click the regions the army should defend
+tool.Invasion_how	Klikněte na vlastní přístav, odkud vojska vyplují	Click your own port the troops will sail from
+tool.Invasion_how2	Pravým tlačítkem klikněte na cizí pobřeží	Right-click the foreign coast
+tool.Paradrop_how	Klikněte na vlastní letiště	Click your own airfield
+tool.Paradrop_how2	Pravým tlačítkem klikněte na místo výsadku	Right-click the drop zone
+tool.assist	Podpořit útok	Support attack
+tool.assist_how	Pravým tlačítkem klikněte na bitvu: divize pomohou, ale nepostoupí	Right-click a battle: the divisions will help but not advance
+tool.rail	Strategický přesun	Strategic redeployment
+tool.rail_how	Pravým tlačítkem klikněte na cíl: divize pojedou po železnici a nemohou přitom bojovat	Right-click the destination: the divisions go by rail and cannot fight meanwhile
+tool.selected	Vybrané divize: {0}	Chosen divisions: {0}
+tool.use_invasion	Na cizí pobřeží nakreslete vylodění	Draw a naval invasion to reach a foreign coast
+top.command	Velitelské body: povýšení, noví velitelé a zvláštní rozkazy	Command points: promotions, new commanders and special orders
+tp2.add_battalion	Přidat prapor	Add a battalion
+tp2.add_support	Přidat podpůrnou jednotku	Add a support unit
+tp2.kind0	Pluk pěchoty: jen pěší prapory a dělostřelectvo	Infantry regiment: only foot battalions and artillery
+tp2.kind1	Rychlý pluk: motorizované, mechanizované a jízdní prapory	Mobile regiment: motorised, mechanised and cavalry battalions
+tp2.kind2	Tankový pluk: jen tankové prapory	Armoured regiment: only tank battalions
+tp2.locked	Nejprve je potřeba výzkum: {0}	Research is needed first: {0}
+tp2.pick_line	Výběr praporu	Choose a battalion
+tp2.pick_support	Výběr podpůrné jednotky	Choose a support unit
+tp2.regiment	{0}. pluk	Regiment {0}
+tp2.remove_one	Odebrat prapor	Remove the battalion
+tp2.reset	Vrátit změny	Reset
+tp2.slot	Klik vybere jiný prapor, pravé tlačítko ho odebere	Click chooses another battalion, the right button removes it
+tp2.slot_support	Kliknutím odebrat	Click to remove
+talent.title	Vlastnosti velitele	Traits of the commander
+talent.pick	Vybrat vlastnost	Choose a trait
+talent.free	Volná místa: {0}	Free places: {0}
+talent.basic	Základní	Basic
+talent.advanced	Pokročilé	Advanced
+talent.needs	Podmínka: {0}	Requires: {0}
+talent.need	Nejprve musí mít základní vlastnost	The basic trait is needed first
+talent.need_terrain	Podmínka: zkušenost z terénu (60 bitev v jednom terénu)	Requires terrain experience (60 battles in one terrain)
+talent.full	Další místo získá na vyšší úrovni	A higher level gives another place
+talent.known	Tuto vlastnost už má	The commander already has this trait
+talent.branch	Tato vlastnost je pro jinou složku	This trait belongs to another service
+talent.infantry	Velitel pěchoty	Infantry leader
+talent.infantry.d	Pěší divize bojují o 8 % lépe. Odemyká průzkumný útok.	Foot divisions fight 8 % better. Opens the probing attack.
+talent.armour	Tankový velitel	Armour leader
+talent.armour.d	Rychlé a tankové divize bojují o 8 % lépe.	Mobile and tank divisions fight 8 % better.
+talent.engineer	Ženista	Engineer
+talent.engineer.d	Útok na opevnění a přes řeku je o 15 % silnější. Odemyká provizorní mosty.	Attacks on forts and across rivers are 15 % stronger. Opens makeshift bridges.
+talent.planner	Plánovač	Planner
+talent.planner.d	Strop bonusu z přípravy je o 5 % vyšší.	The planning bonus can grow 5 % higher.
+talent.quarter	Zásobovač	Logistician
+talent.quarter.d	Divize spotřebují asi o 10 % méně zásob. Odemyká zásoby navíc.	Divisions use about 10 % fewer supplies. Opens extra supplies.
+talent.assault	Dobyvatel	Assault leader
+talent.assault.d	Pěší divize útočí o dalších 10 % lépe.	Foot divisions attack another 10 % better.
+talent.defender	Obránce	Defender
+talent.defender.d	Pěší divize se brání o dalších 10 % lépe.	Foot divisions defend another 10 % better.
+talent.breakthrough	Mistr průlomu	Breakthrough expert
+talent.breakthrough.d	Rychlé a tankové divize útočí o dalších 12 % lépe.	Mobile and tank divisions attack another 12 % better.
+talent.ranger	Znalec terénu	Terrain expert
+talent.ranger.d	Bonus ve známém terénu je dvojnásobný.	The bonus in a known terrain is doubled.
+talent.staff	Štábní důstojník	Staff officer
+talent.staff.d	Zvláštní rozkazy stojí o 30 % méně bodů.	Special orders cost 30 % fewer points.
+talent.scout	Průzkumník	Scout
+talent.scout.d	Svazy najdou nepřítele o 15 % snáz.	Forces find the enemy 15 % more easily.
+talent.gunner	Dělostřelec	Gunner
+talent.gunner.d	Děla a torpéda hladinových lodí jsou o 10 % účinnější.	Guns and torpedoes of surface ships are 10 % more effective.
+talent.wolf	Velitel ponorek	Submarine leader
+talent.wolf.d	Ponorky útočí o 15 % silněji.	Submarines attack 15 % harder.
+talent.guardian	Ochránce konvojů	Convoy guardian
+talent.guardian.d	Boj proti ponorkám je o 15 % účinnější.	Fighting submarines is 15 % more effective.
+talent.carrier	Velitel letadlových lodí	Carrier leader
+talent.carrier.d	Letadla z lodí útočí o 15 % silněji.	Planes from ships attack 15 % harder.
+talent.iron	Železný admirál	Iron admiral
+talent.iron.d	Lodě utrpí asi o 10 % menší škody.	Ships take about 10 % less damage.
+talent.silent	Tichý lovec	Silent hunter
+talent.silent.d	Svazy složené jen z ponorek se hůř hledají.	Forces of submarines only are harder to find.
+cmdname.talent	Vlastnost velitele	Trait of a commander
+cmdname.tactic	Preferovaná taktika	Preferred tactic
+cmdname.ship_design	Návrh lodi	Ship design
+cmdname.ship_use	Vybraný návrh lodi	Ship design in use
+cmdname.ship_retire	Vyřazení návrhu lodi	Retire a ship design
+cmdname.ship_refit	Přestavba lodi	Ship refit
+page.shipdesign	Návrhář lodí	Ship designer
+train.special	Překročil by se limit speciálních praporů	The limit of special battalions would be exceeded
+re.special	Speciální prapory	Special battalions
+re.special_tip	Horské, námořní a výsadkové prapory. Limit je 5 % ostatních praporů, nejméně 24.	Mountain, marine and airborne battalions. The limit is 5 % of the other battalions, at least 24.
+navy.refitting	Loď se přestavuje	The ship is being refitted
+yard.tech	Chybí výzkum modulu	The module is not researched
+yard.year	Modul ještě není k dispozici	The module is not available yet
+yard.fixed	Pevné místo nesmí zůstat prázdné	A fixed slot cannot stay empty
+yard.same	Návrh se nijak nezměnil	The design has not changed
+yard.exp	Chybí námořní zkušenosti	Not enough naval experience
+yard.class	Návrh patří jiné třídě lodí	The design belongs to another class
+yard.port	Loď musí být v přístavu	The ship must be in port
+yard.no_yard	V tomto přístavu není funkční loděnice	This port has no working shipyard
+log.refitted	Přestavba dokončena: {0} ({1})	Refit finished: {0} ({1})
+tac.how	Taktika se volí na začátku bitvy a pak každých 24 hodin. Kdo má lepší průzkum a velitele, může zvolit protitah a soupeřovu taktiku zrušit.	A tactic is chosen when the battle starts and then every 24 hours. The side with better scouting and leadership may answer with a counter and cancel the other tactic.
+tac.country	Preferovaná taktika státu	Preferred tactic of the country
+tac.of	Preferovaná taktika: {0}	Preferred tactic: {0}
+tac.preferred	Taktika	Tactic
+tac.none	Bez preference	No preference
+tac.country_tip	Zvolená taktika přijde na řadu dvakrát častěji, pokud ji vojsko může použít.	The chosen tactic comes up twice as often when the troops can use it.
+tac.general_tip	Zvolená taktika přijde u tohoto generála na řadu třikrát častěji.	The chosen tactic comes up three times as often with this general.
+tac.history	Taktiky den po dni	Tactics day by day
+tac.unknown	Taktika není známá	The tactic is not known
+tac.cancelled	Zrušeno protitahem	Cancelled by a counter
+tac.left	změna za {0} h	changes in {0} h
+tac.att	Škody od útočníka: {0} %	Damage by the attacker: {0} %
+tac.def	Škody od obránce: {0} %	Damage by the defender: {0} %
+tac.width	Místo pro vojska: {0} %	Room for troops: {0} %
+tac.beats	Ruší: {0}	Cancels: {0}
+tac.beaten_by	Protitah: {0}	Countered by: {0}
+tac.next	Další den: {0}	Next day: {0}
+tac.needs	Podmínka: {0}	Requires: {0}
+tac.always	Bez podmínky	Always available
+tac.attack_side	Útok	Attack
+tac.defence_side	Obrana	Defence
+tac.phase_open	Otevřený boj	Open battle
+tac.phase_close	Boj zblízka	Close combat
+tac.phase_withdraw	Taktický ústup	Tactical withdrawal
+tac.phase_bridge	Boj o most	Fight for the bridge
+tac.need_level3	velitel aspoň 3. úrovně	a commander of level 3 or higher
+tac.need_level5	velitel aspoň 5. úrovně	a commander of level 5 or higher
+tac.need_recon	divize s dobrým průzkumem	a division with good scouting
+tac.need_fast	aspoň čtvrtina rychlých divizí	a quarter of the divisions mobile
+tac.need_armour	aspoň sedmina tankových divizí	one division in seven armoured
+tac.need_guns	silné dělostřelectvo	strong artillery
+tac.need_special	speciální jednotky v těžkém terénu	special forces in rough terrain
+tac.need_river	útok přes řeku	an attack across a river
+tac.need_ground	město, les nebo kopce	town, forest or hills
+tac.need_cover	krytý terén	covered terrain
+tac.attack	Útok	Attack
+tac.assault	Zteč	Assault
+tac.shock	Úder	Shock
+tac.encircle	Obchvat	Encirclement
+tac.pierce	Průlom	Breakthrough
+tac.blitz	Bleskový útok	Blitz
+tac.fire	Drtivá palba	Suppressive fire
+tac.sneak	Infiltrace	Infiltration
+tac.crossing	Přechod řeky	River crossing
+tac.defend	Obrana	Defend
+tac.delay	Zdržovací boj	Delay
+tac.withdrawal	Taktický ústup	Tactical withdrawal
+tac.counter	Protiútok	Counterattack
+tac.ambush	Léčka	Ambush
+tac.elastic	Pružná obrana	Elastic defence
+tac.backhand	Úder ze zálohy	Backhand blow
+tac.barrage	Palebná přehrada	Barrage
+tac.storm	Útok na domy	Storming houses
+tac.grind	Postup dům od domu	House to house
+tac.hold_houses	Opevněné domy	Fortified houses
+tac.clear_houses	Boj o každý dům	Fighting for every house
+tac.chase	Pronásledování	Pursuit
+tac.follow	Opatrný postup	Careful advance
+tac.rear_guard	Zadní voj	Rear guard
+tac.slip	Odpoutání	Disengagement
+tac.rush_bridge	Útok na most	Rush the bridge
+tac.widen_bridge	Rozšíření předmostí	Widen the bridgehead
+tac.hold_bridge	Obrana mostu	Hold the bridge
+tac.blow_bridge	Zničení mostu	Blow up the bridge
+sd.standard	Standardní loď	Standard ship
+sd.new_name	Návrh {0}	Design {0}
+sd.fixed	Pevná místa	Fixed slots
+sd.free	Volitelná místa	Custom slots
+sd.how	Klikněte na místo a vyberte modul. Pravým tlačítkem volitelné místo vyprázdníte.	Click a slot and choose a module. Right-click empties a custom slot.
+sd.slot_fixed	Pevné místo: modul lze jen vyměnit	Fixed slot: the module can only be replaced
+sd.slot_free	Volitelné místo: pravým tlačítkem ho vyprázdníte	Custom slot: right-click to empty it
+sd.empty	Prázdné místo	Empty slot
+sd.empty_slot	Nechat prázdné	Leave empty
+sd.plain	Základní výbava bez dalších změn	Basic equipment without other changes
+sd.need	Chybí výzkum: {0}	Research missing: {0}
+sd.year	K dispozici od roku {0}	Available from {0}
+sd.auto	Navrhnout samo	Design automatically
+sd.auto_tip	Osadí nejlepší moduly, které znáte, podle obvyklého úkolu třídy.	Fits the best modules you know for the usual task of the class.
+sd.save	Uložit návrh ({0})	Save design ({0})
+sd.save_tip	Uloží nový návrh a loděnice ho začnou stavět. Cena je v námořních zkušenostech, 3 za každý změněný modul.	Saves a new design and the yards start building it. The price is in naval experience, 3 for every changed module.
+sd.use_tip	Loděnice budou stavět lodě této třídy podle vybraného návrhu.	The yards will build ships of this class to the chosen design.
+sd.retire	Vyřadit	Retire
+sd.retire_tip	Návrh zmizí ze seznamu, hotové lodě zůstanou.	The design leaves the list, finished ships stay.
+sd.exp	Námořní zkušenosti: {0}	Naval experience: {0}
+sd.refits	Přestavba hotových lodí	Refit of finished ships
+sd.refit	Přestavět ({0})	Refit ({0})
+sd.refit_tip	Loď opustí svůj svaz a v loděnici se přestaví na vybraný návrh. Číslo udává práci, loděnice spotřebuje i ocel.	The ship leaves its force and is rebuilt to the chosen design. The number is the work, the yard also uses steel.
+sd.no_refit	Všechny lodě této třídy odpovídají vybranému návrhu, nebo si prohlížíte jiný návrh než používaný.	All ships of this class match the design in use, or you are looking at another design.
+sd.at_sea	na moři	at sea
+sd.hull	Pevnost trupu	Hull strength
+sd.speed	Rychlost	Speed
+sd.range	Dosah	Range
+sd.attack	Děla	Guns
+sd.torpedo	Torpéda	Torpedoes
+sd.anti_sub	Proti ponorkám	Anti-submarine
+sd.anti_air	Protiletadlová obrana	Anti-air
+sd.planes	Letadla	Planes
+sd.detection	Průzkum	Detection
+sd.stealth	Nenápadnost	Stealth
+sd.mines	Kladení min	Mine laying
+sd.sweep	Odstraňování min	Minesweeping
+sd.fuel	Spotřeba paliva	Fuel use
+sd.work	Práce loděnice	Shipyard work
+sd.steel	Ocel	Steel
+slot.guns	Hlavní děla	Main guns
+slot.second	Vedlejší děla	Secondary guns
+slot.aa	Protiletadlová	Anti-air
+slot.torpedo	Torpédomety	Torpedoes
+slot.tubes	Torpédomety	Torpedo tubes
+slot.engine	Stroje	Engine
+slot.armour	Pancíř	Armour
+slot.sensor	Přístroje	Sensors
+slot.hangar	Hangár	Hangar
+slot.free	Volitelné	Custom
+mod.gun_light_1	Lehká děla	Light guns
+mod.gun_light_2	Dvouúčelová lehká děla	Dual-purpose light guns
+mod.gun_light_3	Lehká děla s řízením palby	Light guns with fire control
+mod.gun_medium_1	Střední děla	Medium guns
+mod.gun_medium_2	Střední děla ve trojvěžích	Medium guns in triple turrets
+mod.gun_medium_3	Střední děla řízená radarem	Radar-directed medium guns
+mod.gun_heavy_1	Těžká křižníková děla	Heavy cruiser guns
+mod.gun_heavy_2	Těžká děla ve trojvěžích	Heavy guns in triple turrets
+mod.gun_heavy_3	Těžká děla řízená radarem	Radar-directed heavy guns
+mod.gun_main_1	Bitevní děla	Battleship guns
+mod.gun_main_2	Zvětšená bitevní děla	Enlarged battleship guns
+mod.gun_main_3	Bitevní děla řízená radarem	Radar-directed battleship guns
+mod.second_1	Vedlejší baterie	Secondary battery
+mod.second_2	Dvouúčelová vedlejší baterie	Dual-purpose secondary battery
+mod.aa_1	Protiletadlové kulomety	Anti-air machine guns
+mod.aa_2	Protiletadlové kanony	Anti-air cannons
+mod.aa_3	Protiletadlové kanony s radarem	Radar-directed anti-air cannons
+mod.torpedo_1	Torpédomety	Torpedo launchers
+mod.torpedo_2	Zdokonalené torpédomety	Improved torpedo launchers
+mod.torpedo_3	Dálková torpéda	Long-range torpedoes
+mod.depth_1	Hlubinné pumy	Depth charges
+mod.depth_2	Vrhače hlubinných pum	Depth charge throwers
+mod.depth_3	Vrhače salv proti ponorkám	Anti-submarine mortars
+mod.engine_1	Běžné stroje	Standard engine
+mod.engine_2	Výkonné kotle	High-pressure boilers
+mod.engine_3	Úsporný pohon	Economical drive
+mod.armour_0	Odlehčený pancíř	Light armour
+mod.armour_1	Běžný pancíř	Standard armour
+mod.armour_2	Zesílený pancíř	Heavy armour
+mod.armour_3	Svařovaný pancíř	Welded armour
+mod.watch	Pozorovatelna	Lookouts
+mod.sonar_1	Sonar	Sonar
+mod.radar_1	Radar	Radar
+mod.radar_2	Centimetrový radar	Centimetric radar
+mod.catapult	Katapult s průzkumným letadlem	Catapult with a scout plane
+mod.hangar_1	Hangár	Hangar
+mod.hangar_2	Zvětšený hangár	Enlarged hangar
+mod.mine_rails	Zařízení na kladení min	Mine rails
+mod.sweep_gear	Vlečné zařízení proti minám	Minesweeping gear
+mod.tubes_1	Torpédomety	Torpedo tubes
+mod.tubes_2	Zdokonalené torpédomety	Improved torpedo tubes
+mod.tubes_3	Naváděná torpéda	Homing torpedoes
+mod.deck_gun	Palubní dělo	Deck gun
+mod.snorkel	Šnorchl	Snorkel
+mod.sub_tanks	Přídavné nádrže	Extra fuel tanks
+sd.locked	Místo přibude s výzkumem: {0}	The slot opens with research: {0}
+sd.values	Vlastnosti lodi	Ship values
+sd.base	Základ	Base
+sd.combat	Boj	Combat
+sd.other	Ostatní	Other
+sd.price	Cena	Price
+sd.crew	Posádka	Crew
+bt.fighting	V boji: {0}	Fighting: {0}
+bt.reserve	V záloze: {0}	In reserve: {0}
+bt.width_tip	Šířka boje: útočník {0}, obránce {1}. Do místa se vejde {2} útočníka a {3} obránce. Co se nevejde, čeká v záloze. Útok z více stran a některé taktiky místo rozšíří.	Combat width: attacker {0}, defender {1}. The place holds {2} of the attacker and {3} of the defender. What does not fit waits in reserve. Attacking from more sides and some tactics make more room.
+template.exp	Chybí zkušenosti armády	Not enough army experience
+tp2.exp	Zkušenosti armády: {0}	Army experience: {0}
+tp2.price	Změna praporu stojí 5 zkušeností armády, změna podpůrné roty 10. Počítá se rozdíl od nejbližšího vašeho vzoru, kopie a nový název jsou zdarma. Zkušenosti přibývají bojem a cvičením.	Changing a battalion costs 5 army experience, a support company 10. The difference is counted from your nearest template, a copy and a new name are free. Experience comes from fighting and exercises.

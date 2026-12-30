@@ -1,0 +1,48 @@
+[
+ {
+  "id": 1,
+  "build_day": 0,
+  "military_first_days": []
+ },
+ {
+  "id": 2,
+  "build_day": 0,
+  "military_first_days": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": 3,
+  "build_day": 1,
+  "military_first_days": []
+ },
+ {
+  "id": 4,
+  "build_day": 1,
+  "military_first_days": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": 5,
+  "build_day": 1,
+  "military_first_days": [
+   3
+  ]
+ },
+ {
+  "id": 6,
+  "build_day": 2,
+  "military_first_days": [
+   4
+  ]
+ }
+]

@@ -1,0 +1,1390 @@
+act.improve	Zlepšit vztahy	Improve relations
+act.improve.d	Stojí politický vliv. Názor druhé vlády na vás postupně stoupne.	Costs political influence. The other government's opinion of you slowly rises.
+act.protest	Protestovat	Protest
+act.protest.d	Oficiální nesouhlas. Mírně zhorší vztahy, doma zvedne důvěru.	A formal objection. Slightly worsens relations and raises trust at home.
+act.condemn	Veřejně odsoudit	Condemn publicly
+act.condemn.d	Zhorší vztahy s cílem a zlepší je s jeho odpůrci.	Worsens relations with the target and improves them with its opponents.
+act.embargo	Vyhlásit embargo	Declare an embargo
+act.embargo.d	Zruší všechny obchodní smlouvy a zakáže nové.	Ends all trade treaties and forbids new ones.
+act.lift_embargo	Zrušit embargo	Lift the embargo
+act.lift_embargo.d	Znovu povolí obchod.	Allows trade again.
+ai.goal	Cíl vlády: {0} ({1} proti {2})	Goal of the government: {0} ({1} against {2})
+ai.g_develop	rozvoj země	development
+ai.g_arm	zbrojení	armament
+ai.g_defend	obrana	defence
+ai.g_attack	útok	attack
+ai.g_rebuild	obnova	reconstruction
+ai.template	Upraven vzor divize podle zásob výzbroje	Division template adjusted to equipment stocks
+ai.product	{0}: linka přešla na {1}	{0}: the line switched to {1}
+ai.repair	Zahájena oprava: {0}, {1}	Repair started: {0}, {1}
+ai.build	Zahájena stavba: {0}, {1}	Construction started: {0}, {1}
+ai.research	Zahájen výzkum: {0}	Research started: {0}
+ai.raise	Zahájen výcvik divize {0}, {1}	Training of a division {0} started, {1}
+ai.appoint	Obsazen úřad: {0}	Post filled: {0}
+ai.law	Předložen zákon: {0}	Law submitted: {0}
+ai.offer	Odeslána nabídka {0}: {1}	Offer sent, {0}: {1}
+ai.improve	Zlepšování vztahů: {0}	Improving relations: {0}
+ai.landing	Připravuje se vylodění: {0}	A landing is being prepared: {0}
+ai.breakout	Obklíčené jednotky se probíjejí přes {0}, divizí: {1}	Encircled troops are breaking out through {0}, divisions: {1}
+ai.attack	Nařízen útok na {0}, divizí: {1}	Attack on {0} ordered, divisions: {1}
+ai.import	Sjednán dovoz: {0}, {1} denně, {2}	Import agreed: {0}, {1} a day, {2}
+air.assign	Přidělit úkol	Assign a mission
+air.base	Základna	Base
+air.disband_ask	Rozpustit křídlo? Letadla se vrátí do skladů, posádky mezi zálohy.	Disband the wing? Aircraft return to stocks and crews to the reserves.
+air.distance	Vzdálenost	Distance
+air.formula	Vzlety = nejmenší z: provozuschopné stroje, posádky, kapacita dráhy a palivo. Přepočítává se každých 6 hodin.	Sorties = the smallest of: serviceable aircraft, crews, runway capacity and fuel. Recalculated every 6 hours.
+air.limit	Omezuje: {0}	Limited by: {0}
+air.lost	Ztráty letadel	Aircraft lost
+air.mission	Úkol	Mission
+air.new	Nové křídlo	New wing
+air.no_recon	Žádné průzkumné křídlo tam nedoletí.	No reconnaissance wing can reach that place.
+air.planes	Letadla	Aircraft
+air.quick	Nejbližší cíle	Nearest targets
+air.raise	Založit křídlo	Raise a wing
+air.right_click	Pravým tlačítkem na mapě určíte cílovou oblast nebo moře.	Right-click the map to choose the target air zone or sea.
+air.size	Plánovaný počet strojů	Planned number of aircraft
+air.sorties	Vzlety za 6 h	Sorties per 6 h
+air.type	Typ	Type
+airm.Rest	Odpočinek	Rest
+airm.Superiority	Vzdušná převaha	Air superiority
+airm.Defence	Obrana území	Territorial defence
+airm.Escort	Doprovod bombardérů	Bomber escort
+airm.GroundSupport	Podpora pozemních vojsk	Ground support
+airm.Interdiction	Ničení dopravy	Interdiction
+airm.Recon	Průzkum	Reconnaissance
+airm.NavalPatrol	Námořní hlídka	Naval patrol
+airm.EscortSea	Doprovod konvojů	Convoy escort
+airm.Airlift	Letecká přeprava	Airlift
+airm.SupplyDrop	Shoz zásob	Supply drop
+airm.Transfer	Přelet	Transfer
+airm.Training	Výcvik	Training
+al.admit	přijetí nového člena	admission of a new member
+al.found	Založit alianci	Found an alliance
+al.found_tip	Vedoucí stát navrhuje členy a společné projekty. Členové se brání navzájem.	The leading state proposes members and joint projects. Members defend each other.
+al.info	Vede {0}, založeno {1}, členů {2}	Led by {0}, founded {1}, members {2}
+al.leave	Vystoupit	Leave
+al.leave_ask	Vystoupit z aliance? Klesne vaše spolehlivost a vztahy se všemi členy.	Leave the alliance? Your reliability and relations with all members will drop.
+al.none	Nejste v žádné alianci.	You are not in any alliance.
+al.power	Odhad společné síly: {0}	Estimated joint strength: {0}
+al.project	Společný projekt	Joint project
+al.project_tip	Členové hlasují o společném plánování. Každý přispěje desetinou měsíčních daní.	Members vote on joint planning. Each contributes a tenth of monthly taxes.
+al.propose	Navrhnout přijetí	Propose admission
+al.vote	Hlasování: {0} {1}	Vote: {0} {1}
+ar.delete	Zrušit velitelství	Delete the command
+ar.delete_ask	Zrušit velitelství? Divize zůstanou bez nadřízené armády.	Delete the command? Its divisions will have no superior army.
+ar.divisions	Divize	Divisions
+ar.note	Velitel ovlivňuje boj, přípravu i spotřebu všech podřízených divizí.	The commander affects combat, preparation and consumption of all subordinate divisions.
+ar.order	Celkový rozkaz	General order
+ar.order0	Bez rozkazu	No order
+ar.order0.d	Divize drží místo, dokud jim nedáte rozkaz.	Divisions hold their place until you give them an order.
+ar.order1	Bránit	Defend
+ar.order1.d	Štáb rozmístí divize podél hranice a neútočí.	The staff deploys divisions along the border and does not attack.
+ar.order2	Postupovat	Advance
+ar.order2.d	Štáb útočí tam, kde odhaduje převahu.	The staff attacks where it estimates superiority.
+ar.order3	Odpočívat	Rest
+ar.order3.d	Divize doplňují stavy a neútočí.	Divisions refill and do not attack.
+ar.parent	Nadřízené velitelství	Superior command
+ar.pick	Vyberte armádu vlevo.	Select an army on the left.
+ar.show	Ukázat na mapě	Show on the map
+army.no_units	Nejsou vybrány žádné divize	No divisions are selected
+book.air	Letectvo	Air force
+book.army	Armáda	Army
+book.diplo	Diplomacie	Diplomacy
+book.eco	Hospodářství	Economy
+book.gov	Vláda	Government
+book.intel	Zpravodajství	Intelligence
+book.log	Doprava a zásoby	Transport and supply
+book.navy	Námořnictvo	Navy
+book.people	Obyvatelstvo	Population
+book.records	Záznamy	Records
+bt.causes	Rozhodující příčiny	Deciding causes
+bt.eq	Ztráty výzbroje	Equipment lost
+bt.factors	Co teď rozhoduje	What decides now
+bt.length	Trvání	Duration
+bt.losses	Ztráty lidí	Losses of men
+bt.men	Vojáci	Men
+bt.note	Seřazeno podle vlivu na výsledek, nejsilnější první.	Sorted by influence on the result, the strongest first.
+bt.over	Bitva skončila.	The battle is over.
+bt.reinforce	Poslat vybrané divize do bitvy	Send the selected divisions into battle
+bt.select	Vybrat naše divize	Select our divisions
+bt.sides	Útočník a obránce	Attacker and defender
+bt.since	Začátek	Start
+bt.stop	Stáhnout se z bitvy	Withdraw from the battle
+bt.title	Bitva: {0}	Battle: {0}
+bt.won	Vítěz: {0}	Winner: {0}
+bu.admin	Správa	Administration
+bu.aid	Pomoc a splátky	Aid and transfers
+bu.army	Armáda	Army
+bu.building	Stavby a opravy	Construction and repairs
+bu.debt	Dluh	Debt
+bu.income	Příjmy	Income
+bu.interest	Úroky	Interest
+bu.last	Minulý měsíc	Last month
+bu.month	Tento měsíc	This month
+bu.month_tip	Od začátku kalendářního měsíce	Since the start of the calendar month
+bu.note	Změna sazby se v důvěře projeví postupně, v pokladně hned následující den.	A change of rate affects trust slowly and the treasury from the next day.
+bu.other	Ostatní	Other
+bu.prev	Minulý měsíc	Last month
+bu.production	Výroba a nákupy	Production and purchases
+bu.r_research	Výzkum	Research
+bu.r_research.d	Víc peněz zrychlí výzkum ve všech ústavech.	More money speeds up research in all institutes.
+bu.r_social	Veřejné služby	Public services
+bu.r_social.d	Zdravotnictví, školy a podpora. Zvyšují důvěru a stabilitu.	Health care, schools and relief. They raise trust and stability.
+bu.r_tax	Daně	Taxes
+bu.r_tax.d	Vyšší daně plní pokladnu a snižují důvěru.	Higher taxes fill the treasury and lower trust.
+bu.r_upkeep	Údržba	Upkeep
+bu.r_upkeep.d	Nízká údržba šetří peníze, ale tratě, továrny a výzbroj chátrají.	Low upkeep saves money, but railways, factories and equipment decay.
+bu.rates	Sazby a výdaje	Rates and spending
+bu.research	Výzkum	Research
+bu.social	Veřejné služby	Public services
+bu.spending	Výdaje	Spending
+bu.taxes	Daně	Taxes
+bu.this	Tento měsíc	This month
+bu.trade	Obchod	Trade
+bu.treasury	Pokladna	Treasury
+cmd.attack	Zaútočit na {0} ({1})	Attack {0} ({1})
+cmd.build_here	Stavět zde	Build here
+cmd.deploy	Nasadit	Deploy
+cmd.disband	Rozpustit	Disband
+cmd.disband_ask	Rozpustit vybrané jednotky ({0})? Lidé a výzbroj se vrátí do záloh a skladů.	Disband the selected units ({0})? People and equipment return to reserves and stocks.
+cmd.land	Naplánovat vylodění: {0}	Plan a landing: {0}
+cmd.map_history	Mapa změn hranic	Map of border changes
+cmd.map_relations	Vztahy na mapě	Relations on the map
+cmd.move	Přesunout do {0} ({1})	Move to {0} ({1})
+cmd.new_army	Nové velitelství	New command
+cmd.no_army	Bez velitelství	Without a command
+cmd.peace_talks	Mírová jednání	Peace talks
+cmd.plan_op	Naplánovat operaci	Plan an operation
+cmd.rail	Po železnici do {0}	By rail to {0}
+cmd.raise_here	Cvičit zde divizi	Train a division here
+cmd.rebase	Přeletět do {0}	Transfer to {0}
+cmd.recon	Vyslat průzkum	Send reconnaissance
+cmd.region	Kraj {0}	Region {0}
+cmd.release	Vrátit štábu	Return to the staff
+cmd.release_tip	Divize se znovu řídí rozkazem své armády.	The division follows the order of its army again.
+cmd.rename	Přejmenovat	Rename
+cmd.repair	Opravit: {0} (poškozeno {1})	Repair: {0} (damaged {1})
+cmd.sail	Přeplout do {0}	Sail to {0}
+cmd.send_patrol	Vyslat na hlídku: {0}	Send on patrol: {0}
+cmd.show_supply	Ukázat vytížení tratí	Show the load of lines
+cmd.stop	Zastavit	Stop
+cmd.talk	Jednat s vládou: {0}	Talk to the government: {0}
+cmdname.act	Diplomatický krok	Diplomatic step
+cmdname.alliance	Aliance	Alliance
+cmdname.appoint	Jmenování	Appointment
+cmdname.army	Velitelství	Command
+cmdname.budget	Rozpočet	Budget
+cmdname.build	Stavba	Construction
+cmdname.civil_share	Podíl pro civilní potřebu	Share for civilian needs
+cmdname.conference	Mírová konference	Peace conference
+cmdname.declare_war	Vyhlášení války	Declaration of war
+cmdname.delegate	Předání správy	Delegation
+cmdname.deploy	Nasazení	Deployment
+cmdname.design_create	Nová verze výzbroje	New equipment version
+cmdname.design_use	Zavedení verze	Adoption of a version
+cmdname.disband	Rozpuštění	Disbandment
+cmdname.embark	Nalodění	Embarkation
+cmdname.event	Rozhodnutí	Decision
+cmdname.force_merge	Spojení svazů	Merging of forces
+cmdname.force_mission	Úkol svazu	Mission of a force
+cmdname.force_rename	Přejmenování svazu	Renaming of a force
+cmdname.force_split	Rozdělení svazu	Splitting of a force
+cmdname.law	Zákon	Law
+cmdname.line_priority	Pořadí linky	Order of a line
+cmdname.line_product	Výrobek linky	Product of a line
+cmdname.mobilise	Mobilizace	Mobilisation
+cmdname.move	Přesun	Movement
+cmdname.offer	Nabídka	Offer
+cmdname.offer_answer	Odpověď na nabídku	Answer to an offer
+cmdname.operation	Operace	Operation
+cmdname.priority	Pořadí v dopravě	Transport order
+cmdname.project	Řízení stavby	Project control
+cmdname.promise	Závazek	Commitment
+cmdname.raise	Výcvik divize	Training of a division
+cmdname.release	Vrácení štábu	Return to the staff
+cmdname.rename	Přejmenování	Renaming
+cmdname.repair	Oprava	Repair
+cmdname.research_cancel	Zrušení výzkumu	Research cancelled
+cmdname.research_start	Zahájení výzkumu	Research started
+cmdname.reserve_days	Velikost rezervy	Size of the reserve
+cmdname.set_template	Změna vzoru	Change of template
+cmdname.stop	Zastavení	Halt
+cmdname.template_delete	Vyřazení vzoru	Template retired
+cmdname.template_save	Uložení vzoru	Template saved
+cmdname.treaty_cancel	Vypovězení smlouvy	Treaty cancelled
+cmdname.wing_disband	Rozpuštění křídla	Wing disbanded
+cmdname.wing_mission	Úkol křídla	Mission of a wing
+cmdname.wing_raise	Založení křídla	Wing raised
+cmdname.wing_size	Velikost křídla	Size of a wing
+cmdname.wing_transfer	Přelet křídla	Transfer of a wing
+cmdr.skills	organizace {0} · součinnost {1} · obrana {2} · pohyb {3} · zásobování {4} · plánování {5}	organisation {0} · coordination {1} · defence {2} · mobility {3} · logistics {4} · planning {5}
+cmp.a	Plán A	Plan A
+cmp.b	Plán B	Plan B
+cmp.blocked	Stojící výrobní linky	Stopped production lines
+cmp.delivered	Doručené zásilky	Delivered shipments
+cmp.diff	Rozdíl	Difference
+cmp.hungry	Divize se zásobami pod 50 %	Divisions with supply below 50 %
+cmp.measure	Ukazatel po 7 dnech	Measure after 7 days
+cmp.missing	Nepokrytá poptávka	Unmet demand
+cmp.no_change	Plán se neliší od současného stavu.	The plan does not differ from the current state.
+cmp.note	Oba plány se spočítají na kopii hry na sedm dní dopředu. Skutečná hra se nezmění.	Both plans are calculated seven days ahead on a copy of the game. The real game does not change.
+cmp.promises	Plnění závazků	Fulfilment of commitments
+cmp.run	Porovnat za 7 dní	Compare after 7 days
+cmp.running	Počítám oba plány…	Calculating both plans…
+cmp.stock	Zásoby: {0}	Stocks: {0}
+cmp.tip	Spočítá dva plány na sedm dní dopředu, aniž změní hru.	Calculates two plans seven days ahead without changing the game.
+cmp.uncertain	Je to odhad. Počasí, rozhodnutí cizích vlád a výsledky bojů se mohou vyvinout jinak.	This is an estimate. Weather, decisions of other governments and battles may turn out differently.
+cmp.use_a	Zavést plán A	Adopt plan A
+cmp.use_b	Zavést plán B	Adopt plan B
+cmp.used	Zavedeno změn: {0}	Changes adopted: {0}
+cmp.waiting	Čekající zásilky	Waiting shipments
+co.cancel	Zrušit stavbu	Cancel the project
+co.cancel_ask	Zrušit stavbu? Použitý materiál se nevrátí.	Cancel the project? Used materials are not returned.
+co.cost	Práce {0} · materiál {1} · ocel {2} · díly {3}	Work {0} · materials {1} · steel {2} · components {3}
+co.crews	Čety: {0}	Crews: {0}
+co.crews_less	Ubrat četu	Remove a crew
+co.crews_more	Přidat četu	Add a crew
+co.empty	Nic se nestaví.	Nothing is being built.
+co.needs	Provoz: {0} pracovníků, elektřina {1}	Operation: {0} workers, electricity {1}
+co.new	Nová stavba	New project
+co.pause	Pozastavit	Pause
+co.paused	Pozastaveno	Paused
+co.queue	Stavby: {0}, stavební čety: {1}	Projects: {0}, construction crews: {1}
+co.repair	Oprava	Repair
+col.alliance	Aliance	Alliance
+col.amount	Množství	Amount
+col.capacity	Kapacita	Capacity
+col.country	Stát	State
+col.cover	Pokrytí	Cover
+col.daily	Denně	Per day
+col.daily_use	Denní potřeba	Daily need
+col.date	Datum	Date
+col.days_left	Zbývá dní	Days left
+col.delivered	Doručeno	Delivered
+col.direction	Směr	Direction
+col.due	Mělo dojít	Due
+col.event	Událost	Event
+col.experience	Zkušenost	Experience
+col.exported	Vývoz	Exports
+col.from	Odkud	From
+col.good	Zboží	Goods
+col.gov	Vláda	Government
+col.imported	Dovoz	Imports
+col.incoming	Na cestě	On the way
+col.kind	Druh	Kind
+col.level	Úroveň	Level
+col.load	Vytížení	Load
+col.lost	Ztráty	Losses
+col.made	Vyrobeno	Made
+col.men	Vojáci	Men
+col.need	Potřeba	Need
+col.now_at	Kde je teď	Where it is now
+col.opinion	Vztah	Opinion
+col.output	Výkon	Output
+col.partner	Partner	Partner
+col.people	Obyvatel	Population
+col.plant	Závod	Plant
+col.power	Elektřina	Electricity
+col.price	Cena	Price
+col.product	Výrobek	Product
+col.purpose	Účel	Purpose
+col.region	Kraj	Region
+col.route	Trasa	Route
+col.staff	Pracovníci	Workers
+col.state	Stav	State
+col.stock	Zásoba	Stock
+col.to	Kam	To
+col.treaties	Smlouvy	Treaties
+col.trouble	Potíž	Trouble
+col.unit	Jednotka	Unit
+col.until	Do	Until
+col.usage	Využití	Use
+col.used	Spotřeba	Used
+cond.after	nejdřív {0}	not before {0}
+cond.air_cover	vzdušná převaha alespoň {1} %	air superiority at least {1} %
+cond.always	bez podmínky	no condition
+cond.cohesion	soudržnost alespoň {1} %	cohesion at least {1} %
+cond.control	ovládáme místo {0}	we control {0}
+cond.daylight	za denního světla	in daylight
+cond.days	uplynulo dní: {1}	days passed: {1}
+cond.enemy_max	v cíli nejvýš {1} známých nepřátelských divizí	at most {1} known enemy divisions at the target
+cond.hold_days	držet {1} dní	hold for {1} days
+cond.losses	ztráty alespoň {1} %	losses at least {1} %
+cond.previous	po dokončení předchozí fáze	after the previous phase is done
+cond.sea_control	ovládáme moře alespoň z {1} %	we control at least {1} % of the sea
+cond.state	celková připravenost alespoň {1} %	overall state at least {1} %
+cond.stock_fuel	palivo alespoň na {1} dní	fuel for at least {1} days
+cond.stock_munitions	munice alespoň na {1} dní	munitions for at least {1} days
+cond.supply	zásobení alespoň {1} %	supply at least {1} %
+cond.weather	počasí a terén: {0}, sjízdnost alespoň {1} %	weather and ground: {0}, passability at least {1} %
+cond.weather_ok	vhodné	suitable
+condn.after	Nejdřív od data	Not before a date
+condn.air_cover	Vzdušná převaha (%)	Air superiority (%)
+condn.always	Bez podmínky	No condition
+condn.cohesion	Soudržnost (%)	Cohesion (%)
+condn.control	Ovládnutí cíle	Control of the target
+condn.daylight	Denní světlo	Daylight
+condn.days	Uplynulé dny	Days passed
+condn.enemy_max	Nejvyšší počet nepřátel	Maximum of enemies
+condn.hold_days	Držet dní	Hold for days
+condn.losses	Ztráty (%)	Losses (%)
+condn.previous	Předchozí fáze dokončena	Previous phase done
+condn.sea_control	Ovládnutí moře (%)	Control of the sea (%)
+condn.state	Celková připravenost (%)	Overall state (%)
+condn.stock_fuel	Palivo (dny)	Fuel (days)
+condn.stock_munitions	Munice (dny)	Munitions (days)
+condn.supply	Zásobení (%)	Supply (%)
+condn.weather	Sjízdnost terénu (%)	Passability of ground (%)
+del.all	Předat vše	Delegate all
+del.none	Řídit vše osobně	Manage everything myself
+del.note	Předané úřady rozhodují podle stejných pravidel jako cizí vlády. Kdykoli je můžete vzít zpět.	Delegated offices decide by the same rules as foreign governments. You can take them back at any time.
+del.log	Co úřady udělaly	What the offices did
+del.limits	Limity	Limits
+del.limit0	Stavební čety, které smí úřad obsadit: {0}	Construction crews the office may use: {0}
+del.limit1	Měsíční daně, které smí utratit za dovoz: {0}	Monthly taxes it may spend on imports: {0}
+del.limit2	Odvodní limit, který smí naplnit: {0}	Share of the draft limit it may fill: {0}
+del.limit3	Vliv, který musí zůstat v rezervě: {0}	Influence that must stay in reserve: {0}
+del.limit4	Divize, které smí útočit najednou: {0}	Divisions that may attack at once: {0}
+del.limit5	Linky, které smí být v přestavbě: {0}	Lines that may be retooled at once: {0}
+del.production	Výroba	Production
+del.production.d	Týdně mění výrobky linek podle potřeb armády a obyvatel.	Changes products of lines weekly by the needs of the army and people.
+del.trade	Dovoz	Imports
+del.trade.d	Sjednává dovoz zboží, kterého ubývá.	Arranges imports of goods that run short.
+del.construction	Stavby a opravy	Construction and repairs
+del.construction.d	Opravuje poškozené stavby a zahajuje nové.	Repairs damaged buildings and starts new ones.
+del.research	Výzkum	Research
+del.research.d	Obsazuje volná místa ve výzkumu.	Fills free research slots.
+del.armies	Armády	Armies
+del.armies.d	Rozmisťuje divize a útočí. Divize s vaším osobním rozkazem nechá být.	Deploys divisions and attacks. Leaves divisions with your personal order alone.
+del.air	Letectvo	Air force
+del.air.d	Přiděluje křídlům úkoly a základny.	Assigns missions and bases to wings.
+del.navy	Námořnictvo	Navy
+del.navy.d	Řídí svazy, hlídky a doprovody.	Runs task forces, patrols and escorts.
+del.politics	Vláda a zákony	Government and laws
+del.politics.d	Obsazuje úřady a předkládá zákony.	Fills posts and submits laws.
+del.recruitment	Nábor	Recruitment
+del.recruitment.d	Vyhlašuje mobilizaci a cvičí nové divize.	Declares mobilisation and trains new divisions.
+del.diplomacy	Zahraniční úřad	Foreign office
+del.diplomacy.d	Zlepšuje vztahy a navrhuje pakty. Válku nikdy nevyhlásí.	Improves relations and proposes pacts. It never declares war.
+diag.balance_ok	Kontrola zásob a lidí: v pořádku	Check of goods and people: correct
+diag.counts	Divize {0} · zásilky {1} · smlouvy {2} · bitvy {3} · příkazy {4}	Divisions {0} · shipments {1} · treaties {2} · battles {3} · orders {4}
+diff.very_easy	Velmi lehká	Very easy
+diff.easy	Lehká	Easy
+diff.normal	Normální	Normal
+diff.hard	Těžká	Hard
+diff.very_hard	Velmi těžká	Very hard
+dip.acts	Diplomatické kroky	Diplomatic steps
+dip.buy	Koupit	Buy
+dip.cancel	Vypovědět	Cancel
+dip.cancel_ask	Vypovědět smlouvu? Klesne vaše spolehlivost.	Cancel the treaty? Your reliability will drop.
+dip.daily	Denně: {0}	Per day: {0}
+dip.days	Na {0} dní	For {0} days
+dip.declare	Vyhlásit válku	Declare war
+dip.declare_tip	Napadený stát mohou bránit spojenci a garanti.	Allies and guarantors may defend the attacked state.
+dip.likely	Pravděpodobně přijmou	They will probably accept
+dip.maybe	Možná navrhnou jiné podmínky	They may propose other terms
+dip.unlikely	Pravděpodobně odmítnou	They will probably refuse
+dip.money	Peníze: {0}	Money: {0}
+dip.new_offer	Nová nabídka	New offer
+dip.no_licence	Druhá strana nemá technologii, kterou byste mohli převzít.	The other side has no technology you could take over.
+dip.past	Dřívější jednání	Earlier talks
+dip.pick	Vyberte stát v seznamu nebo na mapě.	Select a state in the list or on the map.
+dip.price_pct	Cena proti obvyklé: {0}	Price compared with usual: {0}
+dip.reasons	Důvody	Reasons
+dip.sell	Prodat	Sell
+dip.send	Odeslat	Send
+dip.show	Ukázat na mapě	Show on the map
+dip.war_warn	Na jeho straně se zřejmě zapojí: {0}	These will probably join its side: {0}
+dip.we_get	Dostaneme	We get
+dip.we_give	Dáme	We give
+divm.Hold	Drží místo	Holding
+divm.March	Přesun	Marching
+divm.Rail	Přeprava po železnici	Moving by rail
+divm.Attack	Útok	Attacking
+divm.Retreat	Ústup	Retreating
+divm.Training	Výcvik	Training
+divm.Embark	Naloďuje se	Embarking
+divm.Sail	Na moři	At sea
+divm.Land	Vyloďuje se	Landing
+ds.base	Základ	Base
+ds.base_note	Body rozdělíte mezi vlastnosti. Každá lepší vlastnost zvyšuje cenu nebo zhoršuje jinou.	Divide points between properties. Every improvement raises the cost or worsens another property.
+ds.create	Vytvořit verzi	Create a version
+ds.new	Nová verze	New version
+ds.note	Verze výzbroje platí pro nově vyráběné kusy.	Equipment versions apply to newly made pieces.
+ds.p0	Účinnost	Effect
+ds.p1	Ochrana	Protection
+ds.p2	Pohyblivost	Mobility
+ds.p3	Dosah	Range
+ds.p4	Spolehlivost	Reliability
+ds.p5	Snadná výroba	Ease of production
+ds.points	Body: {0} z {1}	Points: {0} of {1}
+ds.quality	Kvalita	Quality
+ds.quality_units	Kvalita u jednotek	Quality in units
+ds.text	účinnost {0} · ochrana {1} · pohyblivost {2} · dosah {3} · spolehlivost {4} · cena {5} · palivo {6}	effect {0} · protection {1} · mobility {2} · range {3} · reliability {4} · cost {5} · fuel {6}
+ds.use	Zavést do výroby	Put into production
+ds.use_tip	Linky krátce ztratí část zkušenosti.	Lines briefly lose part of their experience.
+ds.used	Vyrábí se	In production
+ec.civil	Podíl nedostatkového zboží pro civilní potřebu: {0}	Share of scarce goods for civilian needs: {0}
+ec.civil_tip	Kolik nedostatkového zboží dostanou obyvatelé dřív než armáda a stavby.	How much scarce goods people get before the army and construction.
+ec.industry	Průmysl	Industry
+ec.lines	Pracující linky	Working lines
+ec.lines_tip	Linky, kterým nechybí suroviny, lidé ani elektřina	Lines that lack no materials, people or electricity
+ec.note	Výroba, spotřeba, dovoz, vývoz a ztráty za poslední celý měsíc.	Production, use, imports, exports and losses in the last full month.
+err.observer	Pozorovatel nemůže vydávat rozkazy.	An observer cannot give orders.
+fx.alliance	Vstup do aliance {0}	Joining the alliance {0}
+fx.annex	{0}: připojení celého státu	{0}: annexation of the whole state
+fx.build	Postaví se: {0}	Built: {0}
+fx.cede	{1} získá: {0}	{1} gains: {0}
+fx.damage	Poškození: {0}	Damage: {0}
+fx.dead	Mrtvých: {0}	Dead: {0}
+fx.divisions	Nové divize: {0}	New divisions: {0}
+fx.endtreaty	Končí smlouva: {0} ({1})	A treaty ends: {0} ({1})
+fx.exile	Vláda odejde do exilu	The government goes into exile
+fx.free	{0}: plná nezávislost	{0}: full independence
+fx.goal	Nový válečný cíl: {0}	New war goal: {0}
+fx.gov	Forma vlády: {0}	Form of government: {0}
+fx.join	Vstup do války po boku: {0}	Joining the war on the side of: {0}
+fx.law	Začne platit: {0}	Comes into force: {0}
+fx.minister	{0} – {1}	{0} – {1}
+fx.mobilise	Mobilizace	Mobilisation
+fx.mod	{0}: {1} % na {2} dní	{0}: {1} % for {2} days
+fx.money	Pokladna {0} mil.	Treasury {0} million
+fx.peace	Konec bojů: {0}	End of fighting: {0}
+fx.people	Obyvatelé: {0}	Population: {0}
+fx.puppet	{0} se stane závislým státem	{0} becomes a dependent state
+fx.rel	Vztahy, {0}: {1}	Relations, {0}: {1}
+fx.relall	Vztahy, {0}: {1}	Relations, {0}: {1}
+fx.release	Obnoví se stát: {0}	A state is restored: {0}
+fx.subject	Podřízení státu: {0}	Subordination to: {0}
+fx.tech	Technologie: {0}	Technology: {0}
+fx.treaty	Smlouva: {0} ({1})	Treaty: {0} ({1})
+fx.trigger	Bude mít pokračování	There will be a sequel
+fx.war	Válka: {0}	War: {0}
+fx.will	Válečná vůle {0}	War will {0}
+goal.now	Nyní {0}, cíl {1}	Now {0}, target {1}
+gov.next_election	Volby {0}	Election {0}
+guide.zoom.t	mapa	the map
+guide.zoom	Kolečkem mapu přibližujte a oddalujte, klávesami WASD nebo tažením prostředním tlačítkem ji posouvejte. Změňte teď přiblížení.	Zoom with the wheel and move the map with WASD or by dragging the middle button. Change the zoom now.
+guide.region.t	kraj	a region
+guide.region	Klikněte do svého území. Vlevo uvidíte stav kraje, příčiny a možnosti.	Click inside your territory. On the left you see the state of the region, causes and options.
+guide.mode.t	mapový režim	map mode
+guide.mode	Přepněte mapu na zásobování nebo dopravní kapacitu. Každý režim má vlastní legendu.	Switch the map to supply or transport capacity. Each mode has its own legend.
+guide.stocks.t	zásoby	stocks
+guide.stocks	V okně Doprava a zásoby otevřete stránku Zásoby. Čísla v horní liště vedou na stejné místo.	Open the page Stocks in the window Transport and supply. Numbers in the top bar lead to the same place.
+guide.build.t	stavba	construction
+guide.build	Otevřete okno Stavby, vyberte budovu a klikněte na svůj kraj. Materiál musí na místo skutečně dojet.	Open the window Construction, choose a building and click a region of yours. Materials really have to reach the place.
+guide.research.t	výzkum	research
+guide.research	Otevřete Výzkum a obsaďte volné místo.	Open Research and fill a free slot.
+guide.transport.t	pořadí v dopravě	transport order
+guide.transport	Na stránce Doprava určete, co pojede první, když na všechno není místo.	On the page Transport decide what goes first when there is not room for everything.
+guide.promises.t	závazky	commitments
+guide.promises	Otevřete Závazky vlády. Počítá se jen to, co skutečně dorazilo.	Open Commitments of the government. Only what really arrived counts.
+guide.compare.t	porovnání plánů	comparing plans
+guide.compare	Na stránce Doprava stiskněte Porovnat plány. Dva plány se spočítají na kopii hry.	On the page Transport press Compare plans. Two plans are calculated on a copy of the game.
+guide.army.t	armáda	the army
+guide.army	Vyberte na mapě divizi, nebo klikněte dole na kartu velitele. Pravým tlačítkem vydáte rozkaz.	Select a division on the map or click a commander at the bottom. Right-click to give an order.
+guide.time.t	čas	time
+guide.time	Mezerníkem spusťte čas a nechte uplynout jeden den.	Start time with the space bar and let one day pass.
+guide.delegate.t	předání správy	delegation
+guide.delegate	V okně Vláda otevřete Předání správy. Co nechcete řídit sami, svěřte úřadům a nastavte limity.	Open Delegation in the window Government. Hand over what you do not want to manage and set limits.
+guide.done	Výuka je hotová. Znovu ji spustíte v nápovědě.	The guide is finished. You can start it again from the help.
+hi.mine	Jen můj stát	Only my state
+in.admin	Správa	Administration
+in.age	Stáří zprávy	Age of the report
+in.area	Oblast	Area
+in.at_war	Válčí s	At war with
+in.buildings	Stavby	Buildings
+in.capital	Hlavní město	Capital
+in.confidence	Jistota	Confidence
+in.contact	Cizí divize: {0}	Foreign division: {0}
+in.contact_note	Poloha a síla jsou odhad podle poslední zprávy.	Position and strength are estimates from the last report.
+in.control	Kontrola	Control
+in.convoys	Konvoje	Convoys
+in.cover	Krytí obránce	Cover for the defender
+in.daylight	Den a noc	Day and night
+in.divisions	Divize	Divisions
+in.energy	Elektřina	Electricity
+in.energy_tip	Pokrytá část potřeby elektřiny	Covered share of electricity needs
+in.fleets	Svazy	Task forces
+in.food	Potraviny	Food
+in.food_tip	Část potřeby jídla, kterou lidé skutečně dostali	Share of food needs people really received
+in.fort	Opevnění	Fortification
+in.from	Odkud	From
+in.garrison	Posádka	Garrison
+in.goods	Spotřební zboží	Consumer goods
+in.goods_tip	Část potřeby zboží, kterou lidé skutečně dostali	Share of goods people really received
+in.gov	Vláda	Government
+in.head	V čele státu	Head of state
+in.health	Zdraví	Health
+in.height	Nadmořská výška	Elevation
+in.industry	Průmysl	Industry
+in.labour	Zaměstnanost	Employment
+in.labour_tip	Část lidí v produktivním věku, kteří mají práci	Share of people of working age who have work
+in.little_known	O tomto státě víme málo.	Little is known about this state.
+in.loyalty	Loajalita	Loyalty
+in.merchants	Obchodní lodě	Merchant ships
+in.missing	chybí {0}	missing {0}
+in.neighbours	Sousedé	Neighbours
+in.next	Další úsek za	Next leg in
+in.no_shortages	Nic nechybí.	Nothing is missing.
+in.no_supply	Zásoby sem nedojedou.	Supplies cannot reach this place.
+in.no_troops	Žádná známá vojska	No known troops
+in.opinion	Vztah	Opinion
+in.overlord	Nadřízený stát	Overlord
+in.owner	Vlastník	Owner
+in.party	Vládní strana	Ruling party
+in.people	Obyvatelé	Population
+in.people_tip	Závislí {0}\nZákladní práce {1}, z toho bez práce {3}\nOdborníci {2}, z toho bez práce {4}\nUprchlíci {5}	Dependents {0}\nBasic workers {1}, of them idle {3}\nSkilled workers {2}, of them idle {4}\nRefugees {5}
+in.planes	Letadla	Aircraft
+in.presence	Přítomnost loďstev	Presence of fleets
+in.refugees	Uprchlíci	Refugees
+in.regions	Kraje	Regions
+in.resistance	Odpor	Resistance
+in.river	Řeka	River
+in.routes	Tratě a cesty	Lines and roads
+in.sea_note	Zóna patří tomu, kdo v ní má trvale silnější hlídky.	A zone belongs to whoever keeps stronger patrols in it.
+in.sectors_held	Držené sektory	Sectors held
+in.select_units	Vyberte divize a pravým tlačítkem určete cíl.	Select divisions and right-click the target.
+in.ships	Lodě	Ships
+in.shortages	Co chybí	Shortages
+in.source	Zdroj	Source
+in.speed	Rychlost pohybu	Movement speed
+in.status	Postavení	Status
+in.stocks	Zásoby	Stocks
+in.storm	Bouře	Storm
+in.strait	Průliv	Strait
+in.strengths	Silné stránky	Strengths
+in.subjects	Závislé státy	Dependent states
+in.sunk	Potopené lodě	Ships sunk
+in.supply_from	Zásoby z	Supplied from
+in.terrain	Terén	Terrain
+in.terrain_effect	Vliv terénu	Effect of terrain
+in.to	Kam	To
+in.treaties	Smlouvy	Treaties
+in.troops	Vojska	Troops
+in.troopship	Přeprava vojsk	Troop convoy
+in.unrest	Neklid	Unrest
+in.warships	Válečné lodě	Warships
+in.weather	Počasí	Weather
+in.why_opinion	Proč mají takový vztah	Why their opinion is such
+in.width	Prostor pro nasazení	Combat width
+it.contacts	Zprávy	Reports
+it.contacts_title	Známé cizí jednotky	Known foreign units
+it.divisions	Divize	Divisions
+it.industry	Průmysl	Industry
+it.knowledge	Znalost	Knowledge
+it.note	Rozsahy obsahují skutečnou hodnotu. Zužuje je průzkum, spojenectví a dohody o sdílení zpráv.	Ranges contain the real value. Reconnaissance, alliances and intelligence agreements narrow them.
+it.power	Vojenská síla	Military power
+law.cost	Přijetí: vliv {0}, {1} dní	Adoption: influence {0}, {1} days
+law.note	Politický vliv: {0}. Zákon se připravuje několik dní.	Political influence: {0}. A law takes several days to prepare.
+lg.admin	Správa: {0}	Administration: {0}
+lg.air_empty	Nikdo nemá převahu	Nobody has superiority
+lg.air_ours	Naše převaha	Our superiority
+lg.air_side	Převaha: {0} ({1})	Superiority: {0} ({1})
+lg.air_theirs	Cizí převaha	Foreign superiority
+lg.airfield	Letiště {0}, kapacita dráhy {1}	Airfield {0}, runway capacity {1}
+lg.ally	Spojenci	Allies
+lg.at_date	Ve zvolený den: {0}	On the chosen day: {0}
+lg.at_start	Na začátku: {0}	At the start: {0}
+lg.bad	Špatné	Bad
+lg.build_blocked	Stavba stojí	Project stopped
+lg.building	Staví se	Under construction
+lg.busiest	Nejvytíženější trať kraje: {0}	Busiest line of the region: {0}
+lg.changed_hands	Změnilo majitele	Changed hands
+lg.contacts	Čerstvost zpráv: {0}	Freshness of reports: {0}
+lg.contacts_here	Známá cizí vojska	Known foreign troops
+lg.control	Kontrola: {0}	Control: {0}
+lg.damage	Poškození železnice: {0}	Railway damage: {0}
+lg.damaged	Poškozené	Damaged
+lg.density	Hustota: {0} na km²	Density: {0} per km²
+lg.depot	Dosah našich skladů	Range of our depots
+lg.enemy	Nepřítel	Enemy
+lg.forecast	Zítra: {0} (jistota {1})	Tomorrow: {0} (confidence {1})
+lg.friendly	Přátelské	Friendly
+lg.front	Fronta	Front line
+lg.garrison	Posádka: {0}	Garrison: {0}
+lg.good	Dobré	Good
+lg.hostile	Nepřátelské	Hostile
+lg.hydro	Vodní síla {0}	Water power {0}
+lg.know_high	Dobře známé	Well known
+lg.know_low	Málo známé	Little known
+lg.know_mid	Částečně známé	Partly known
+lg.knowledge	{0}: znalost {1}	{0}: knowledge {1}
+lg.load_full	Přetížené	Overloaded
+lg.load_high	Vytížené	Busy
+lg.load_none	Bez provozu	No traffic
+lg.load_ok	Volná kapacita	Free capacity
+lg.loyalty	Loajalita: {0}	Loyalty: {0}
+lg.middle	Střední	Middle
+lg.mine	Naše území	Our territory
+lg.neutral	Neutrální	Neutral
+lg.no_access	Bez dosahu skladu	Out of depot range
+lg.no_alliance	Bez aliance	No alliance
+lg.no_build	Nic se tu nestaví	Nothing is being built here
+lg.no_industry	Bez průmyslu	No industry
+lg.no_resources	Bez surovin	No resources
+lg.no_units	Bez divizí	No divisions
+lg.occupied	Obsazené území	Occupied territory
+lg.opinion	{0} – {1}: {2}	{0} – {1}: {2}
+lg.overlord	Nadřízený stát: {0}	Overlord: {0}
+lg.owner	Vlastník: {0}	Owner: {0}
+lg.passage	Volný průchod	Free passage
+lg.people	Obyvatel: {0}	Population: {0}
+lg.rail_line	Železniční spojení	Railway link
+lg.refugees	Uprchlíků: {0}	Refugees: {0}
+lg.refugees_many	Mnoho uprchlíků	Many refugees
+lg.resistance	Odpor: {0}	Resistance: {0}
+lg.sea_control	Ovládá: {0} ({1})	Controlled by: {0} ({1})
+lg.sea_neutral	Cizí, neutrální	Foreign, neutral
+lg.sea_none	Nikdo	Nobody
+lg.sea_ours	My a spojenci	We and allies
+lg.sea_theirs	Nepřítel	Enemy
+lg.selected_unit	Vybraná jednotka	Selected unit
+lg.short_supply	Zásob ubývá	Running short
+lg.snow	Sníh {0} cm	Snow {0} cm
+lg.starving	Bez zásob	Without supplies
+lg.stocks	Sklad: potraviny {0}, munice {1}, palivo {2}	Depot: food {0}, munitions {1}, fuel {2}
+lg.storm	Bouře: {0}	Storm: {0}
+lg.stripes	Pruhy: území pod cizí kontrolou	Stripes: territory under foreign control
+lg.supplied	Dobře zásobené	Well supplied
+lg.today	Dnes: {0}	Today: {0}
+lg.today_date	Dnes, {0}	Today, {0}
+lg.trade_ends	Místa obchodu	Trading places
+lg.trade_mine	Náš obchod	Our trade
+lg.trade_other	Cizí obchod	Foreign trade
+lg.units_supply	Divizí {0}, zásobení {1}	Divisions {0}, supply {1}
+lg.unrest	Neklid: {0}	Unrest: {0}
+lg.war	Válka	War
+logk.ai	Úřady	Offices
+logk.alliance	Aliance	Alliances
+logk.army	Armáda	Army
+logk.battle	Bitvy	Battles
+logk.budget	Rozpočet	Budget
+logk.build	Stavby	Construction
+logk.choice	Rozhodnutí	Decisions
+logk.command	Rozkazy	Orders
+logk.diplomacy	Diplomacie	Diplomacy
+logk.event	Události	Events
+logk.goal	Cíle	Goals
+logk.map	Území	Territory
+logk.navy	Námořnictvo	Navy
+logk.occupation	Okupace	Occupation
+logk.operation	Operace	Operations
+logk.politics	Politika	Politics
+logk.promise	Závazky	Commitments
+logk.research	Výzkum	Research
+logk.score	Hodnocení	Score
+logk.trade	Obchod	Trade
+logk.transport	Doprava	Transport
+logk.war	Válka	War
+logk.weather	Počasí	Weather
+menu.new	Nová hra	New game
+min.appoint	Jmenovat (vliv {0})	Appoint (influence {0})
+min.candidates_note	Kandidáti jsou smyšlení, pokud u jména není uvedeno jinak.	Candidates are fictional unless stated otherwise next to the name.
+min.change	Vyměnit	Replace
+min.loyalty	Loajalita	Loyalty
+min.note	Hodnocení ministrů jsou herní odhady, ne historický soud.	Ratings of ministers are game estimates, not a historical verdict.
+min.numbers	schopnost {0}, loajalita {1}	ability {0}, loyalty {1}
+min.skill	Schopnost	Ability
+mo.laws	Zákony o službě	Laws on service
+mo.limit	Odvodní limit	Draft limit
+mo.limit_tip	Kolik lidí dovolují zákony povolat	How many people laws allow to be called up
+mo.now	Platí	In force
+mo.set	Vyhlásit	Declare
+mo.state	Stupeň mobilizace	Level of mobilisation
+mo.s0	Mírový stav	Peacetime state
+mo.s0.d	Divize mají mírové počty a hospodářství běží naplno.	Divisions have peacetime strength and the economy runs fully.
+mo.s500	Částečná mobilizace	Partial mobilisation
+mo.s500.d	Zálohy doplňují divize, část pracovníků odchází z továren.	Reservists fill divisions, some workers leave the factories.
+mo.s1000	Všeobecná mobilizace	General mobilisation
+mo.s1000.d	Divize mají plné počty. Sousedé to pokládají za hrozbu a práce ve městech vázne.	Divisions are at full strength. Neighbours see it as a threat and work in the cities slows down.
+mode.history	Historie území	History of territory
+navm.Port	V přístavu	In port
+navm.Patrol	Hlídka	Patrol
+navm.Escort	Doprovod konvojů	Convoy escort
+navm.Raid	Útoky na konvoje	Convoy raiding
+navm.Blockade	Blokáda	Blockade
+navm.SupportLanding	Podpora vylodění	Landing support
+navm.Transport	Přeprava	Transport
+navm.Evacuate	Evakuace	Evacuation
+navm.GuardStrait	Střežení průlivu	Guarding a strait
+navm.GuardPort	Střežení přístavu	Guarding a port
+navm.Recon	Průzkum	Reconnaissance
+navm.Repair	Oprava	Repair
+navm.Training	Výcvik	Training
+navy.engage	Kdy přijmout boj	When to accept battle
+navy.engage0	Vyhýbat se	Avoid
+navy.engage1	Při rovnováze	When equal
+navy.engage2	Vždy	Always
+navy.lost_ships	Ztráty: {0} × {1}	Losses: {0} × {1}
+navy.merge	Připojit: {0}	Merge with: {0}
+navy.need	Denní potřeba paliva	Daily fuel need
+navy.none	V dosahu není žádný svaz.	No task force is within range.
+navy.note	Svaz hlídá zónu, dokud mu stačí palivo a stav lodí. Ovládnutí moře se mění po dnech.	A force patrols a zone while its fuel and condition last. Control of the sea changes over days.
+navy.port	V přístavu {0}	In port {0}
+navy.port_fuel	Palivo v přístavu	Fuel in port
+navy.r_a	převaha prvního	the first had the upper hand
+navy.r_d	převaha druhého	the second had the upper hand
+navy.reports	Námořní střetnutí	Naval engagements
+navy.right_click	Pravým tlačítkem na moři určíte cílovou zónu.	Right-click the sea to choose the target zone.
+navy.shipcount	Lodě	Ships
+navy.ships	Lodě: {0}	Ships: {0}
+navy.split	Rozdělit	Split
+navy.where	Kde	Where
+ng.ai	Chování států	Behaviour of states
+ng.ai_tip	Historické: vlády dávají přednost skutečnému vývoji, pokud to podmínky dovolí. Otevřené: rozhodují se volně.	Historical: governments prefer the real course if conditions allow. Open: they decide freely.
+ng.all	Všechny státy ({0})	All states ({0})
+ng.allies	Smlouvy a spojenci	Treaties and allies
+ng.briefing	Zpráva pro novou vládu	Report for the new government
+ng.difficulty	Obtížnost	Difficulty
+ng.difficulty_tip	Doporučeno: {0}. Obtížnost mění jen úsudek cizích vlád, nikdy zboží ani bojové hodnoty.	Recommended: {0}. Difficulty changes only the judgement of other governments, never goods or combat values.
+ng.divisions	Divize	Divisions
+ng.economy	Hospodářství	Economy
+ng.factories	Továrny a loděnice	Factories and shipyards
+ng.first	Čím začít	Where to start
+ng.first.d	Zkontrolujte zásoby, obsaďte výzkum a stavební čety. Pak nastavte pořadí v dopravě a rozhodněte, které závazky můžete splnit.	Check stocks, fill research and construction crews. Then set the transport order and decide which commitments you can keep.
+ng.fog	Mlha války	Fog of war
+ng.forces	Ozbrojené síly	Armed forces
+ng.government	Vláda	Government
+ng.guide	Provést hrou	Guide me
+ng.historical	Historické	Historical
+ng.history	Historická situace	Historical situation
+ng.loading	Připravuji svět…	Preparing the world…
+ng.open	Otevřené	Open
+ng.planes	Letadla	Aircraft
+ng.problems	Problémy	Problems
+ng.recommended	Doporučené státy	Recommended states
+ng.regions	Kraje	Regions
+ng.search	Hledat stát…	Search for a state…
+ng.seed	Semínko	Seed
+ng.sources	Počty, zásoby a hranice krajů jsou zjednodušené odhady. Prameny popisuje dokument SOURCES.	Counts, stocks and region borders are simplified estimates. The document SOURCES describes the sources.
+ng.start	Vést stát: {0}	Lead: {0}
+ng.steel	Ocelárny	Steelworks
+ng.strengths	Silné stránky	Strengths
+nt.answer_until	Rozhodnout do {0}	Decide by {0}
+nt.battle	Bitva: {0}	Battle: {0}
+nt.crisis	Vládní krize	Government crisis
+nt.dismiss	pravým tlačítkem skrýt	right-click to hide
+nt.event	Rozhodnutí: {0}	Decision: {0}
+nt.lines	Stojící výrobní linky: {0}	Stopped production lines: {0}
+nt.more	a dalších {0}	and {0} more
+nt.none	Nic nevyžaduje pozornost.	Nothing needs attention.
+nt.offer	Nabídka, {0}: {1}	Offer, {0}: {1}
+nt.promise_due	Blíží se termín: {0} ({1})	Deadline is near: {0} ({1})
+nt.promises	Žádosti o závazek: {0}	Requests for a commitment: {0}
+nt.research	Volné místo ve výzkumu	Free research slot
+nt.shortage	{0} chybí v krajích: {1}, nejvíc {2}. {3}	{0} is short in regions: {1}, most in {2}. {3}
+nt.unsupplied	Divize bez zásob: {0}	Divisions without supplies: {0}
+oc.lost	Naše území pod cizí správou: {0}	Our territory under foreign administration: {0}
+oc.note	Posádky snižují odpor, ale chybí na frontě. Mírnější správa odpor zmenšuje pomaleji a trvaleji.	Garrisons reduce resistance but are missing at the front. Milder administration reduces it more slowly and lastingly.
+oc.policy	Okupační správa	Occupation policy
+of.accept	Přijmout	Accept
+of.counter	Protinávrh k vaší nabídce	A counter-offer to your proposal
+of.counter_make	Navrhnout jinak	Propose otherwise
+of.fair	Obvyklá cena je {0} za jednotku. Celkem {1} denně.	The usual price is {0} per unit. In total {1} a day.
+of.reject	Odmítnout	Reject
+of.trade	{0} dodá státu {1} každý den {2} ({3}) za cenu {4} za jednotku.	{0} will deliver {2} ({3}) to {1} every day at a price of {4} per unit.
+offer.trade.d	Pravidelné denní dodávky za dohodnutou cenu. Počítá se jen doručené zboží.	Regular daily deliveries at an agreed price. Only delivered goods count.
+offer.transit.d	Zboží smí projíždět cizím územím.	Goods may pass through foreign territory.
+offer.nonaggression.d	Strany se zaváží, že se po dobu platnosti nenapadnou.	The parties undertake not to attack each other while it is in force.
+offer.guarantee.d	Garant vstoupí do války, pokud bude chráněný stát napaden.	The guarantor enters the war if the protected state is attacked.
+offer.access.d	Vojska smějí procházet cizím územím.	Troops may cross foreign territory.
+offer.ports.d	Lodě a konvoje smějí používat cizí přístavy.	Ships and convoys may use foreign ports.
+offer.airfields.d	Letadla smějí používat cizí letiště.	Aircraft may use foreign airfields.
+offer.intel.d	Strany si předávají zprávy o cizích vojskách.	The parties share reports on foreign troops.
+offer.milaid.d	Bezplatné denní dodávky výzbroje nebo munice.	Free daily deliveries of equipment or munitions.
+offer.ecoaid.d	Peněžní pomoc rozložená do dohodnuté doby.	Financial aid spread over an agreed period.
+offer.licence.d	Právo používat cizí technologii.	The right to use foreign technology.
+offer.invite.d	Pozvání do vaší aliance. O přijetí hlasují členové.	An invitation to your alliance. Members vote on admission.
+offer.join.d	Žádost o přijetí do aliance druhé strany.	A request to join the other side's alliance.
+offer.territory.d	Kraje přejdou pod jinou správu za peníze nebo ústupek.	Regions change administration for money or a concession.
+offer.mediate.d	Nabídka zprostředkovat konec cizí války.	An offer to mediate the end of a foreign war.
+offer.ultimatum.d	Požadavek území pod hrozbou války.	A demand for territory under threat of war.
+offer.ceasefire.d	Zastavení bojů. Vojska zůstanou, kde jsou.	An end to fighting. Troops stay where they are.
+offer.peace.d	Mírová smlouva s konkrétními podmínkami.	A peace treaty with specific terms.
+offer.reconstruction.d	Dlouhodobá pomoc na obnovu poškozených staveb.	Long-term aid for rebuilding damaged buildings.
+offer.demand.d	Požadavek bez hrozby války.	A demand without threat of war.
+ofst.Open	čeká na odpověď	awaiting an answer
+ofst.Accepted	přijata	accepted
+ofst.Rejected	odmítnuta	rejected
+ofst.Countered	přišel protinávrh	answered by a counter-offer
+ofst.Expired	propadla	expired
+op.abort	Ukončit, když	Abort when
+op.abort_after	Ukončeno: nastal stanovený den	Aborted: the set day came
+op.abort_air_cover	Ukončeno: vzdušná převaha {0} %	Aborted: air superiority {0} %
+op.abort_always	Ukončeno podle plánu	Aborted as planned
+op.abort_cohesion	Ukončeno: soudržnost {0} %	Aborted: cohesion {0} %
+op.abort_control	Ukončeno: cíl je ovládnut	Aborted: the target is controlled
+op.abort_daylight	Ukončeno s denním světlem	Aborted at daylight
+op.abort_days	Ukončeno po {0} dnech	Aborted after {0} days
+op.abort_enemy_max	Ukončeno: počet nepřátel nejvýš {0}	Aborted: at most {0} enemies
+op.abort_hold_days	Ukončeno po {0} dnech držení	Aborted after holding {0} days
+op.abort_losses	Ukončeno: ztráty dosáhly {0} %	Aborted: losses reached {0} %
+op.abort_previous	Ukončeno po předchozí fázi	Aborted after the previous phase
+op.abort_sea_control	Ukončeno: ovládnutí moře {0} %	Aborted: control of the sea {0} %
+op.abort_state	Ukončeno: připravenost {0} %	Aborted: overall state {0} %
+op.abort_stock_fuel	Ukončeno: palivo na {0} dní	Aborted: fuel for {0} days
+op.abort_stock_munitions	Ukončeno: munice na {0} dní	Aborted: munitions for {0} days
+op.abort_supply	Ukončeno: zásobení {0} %	Aborted: supply {0} %
+op.abort_weather	Ukončeno kvůli počasí ({0} %)	Aborted because of weather ({0} %)
+op.retreat_after	Ústup: nastal stanovený den	Retreat: the set day came
+op.retreat_air_cover	Ústup: vzdušná převaha {0} %	Retreat: air superiority {0} %
+op.retreat_always	Ústup podle plánu	Retreat as planned
+op.retreat_cohesion	Ústup: soudržnost {0} %	Retreat: cohesion {0} %
+op.retreat_control	Ústup: změna kontroly cíle	Retreat: control of the target changed
+op.retreat_daylight	Ústup s denním světlem	Retreat at daylight
+op.retreat_days	Ústup po {0} dnech	Retreat after {0} days
+op.retreat_enemy_max	Ústup: počet nepřátel nejvýš {0}	Retreat: at most {0} enemies
+op.retreat_hold_days	Ústup po {0} dnech držení	Retreat after holding {0} days
+op.retreat_losses	Ústup: ztráty dosáhly {0} %	Retreat: losses reached {0} %
+op.retreat_previous	Ústup po předchozí fázi	Retreat after the previous phase
+op.retreat_sea_control	Ústup: ovládnutí moře {0} %	Retreat: control of the sea {0} %
+op.retreat_state	Ústup: připravenost {0} %	Retreat: overall state {0} %
+op.retreat_stock_fuel	Ústup: palivo na {0} dní	Retreat: fuel for {0} days
+op.retreat_stock_munitions	Ústup: munice na {0} dní	Retreat: munitions for {0} days
+op.retreat_supply	Ústup: zásobení {0} %	Retreat: supply {0} %
+op.retreat_weather	Ústup kvůli počasí ({0} %)	Retreat because of weather ({0} %)
+op.add_condition	Přidat podmínku	Add a condition
+op.add_phase	Přidat fázi	Add a phase
+op.add_target	Vybrat cíl na mapě	Choose a target on the map
+op.approve	Schválit	Approve
+op.army	Kdo ji provede	Who carries it out
+op.army_units	Použít celou armádu	Use the whole army
+op.battles	Bitvy operace	Battles of the operation
+op.by_phase	Divize určené ve fázích	Divisions set in phases
+op.cancel	Zrušit operaci	Cancel the operation
+op.default_name	Operace {0}	Operation {0}
+op.delete	Smazat	Delete
+op.edit	Upravit	Edit
+op.if_abort	Ukončit: {0}	Abort: {0}
+op.if_retreat	Ustoupit: {0}	Retreat: {0}
+op.new	Nová operace	New operation
+op.note	Operace má fáze s podmínkami. Dokud nejsou splněny, útvary čekají a hra ukáže proč.	An operation has phases with conditions. Until they are met units wait and the game shows why.
+op.now	teď {0}	now {0}
+op.pause	Pozastavit	Pause
+op.phase_line	{0}, divizí {1}. {2}	{0}, divisions {1}. {2}
+op.phase_of	Fáze {0} z {1}	Phase {0} of {1}
+op.picking	Klikněte na cíl v mapě	Click the target on the map
+op.planner	Plán operace	Operation plan
+op.planner_note	Plán se kreslí na mapě. Divize se pohnou až po schválení.	The plan is drawn on the map. Divisions move only after approval.
+op.resume	Pokračovat	Resume
+op.retreat	Ustoupit, když	Retreat when
+op.sail_time	Lodě stačí, plavba potrvá {0} h.	Ships suffice, the voyage takes {0} h.
+op.save	Uložit návrh	Save the draft
+op.save_approve	Uložit a schválit	Save and approve
+op.start	Začít, když	Start when
+op.take_units	Přiřadit vybrané ({0})	Assign the selected ({0})
+op.take_units_tip	Divize vyberte na mapě, s klávesou Shift víc najednou.	Select divisions on the map, with Shift more at once.
+op.units	Divize: {0}	Divisions: {0}
+op.valid	Plán je proveditelný.	The plan can be carried out.
+op.waits	Čeká: {0}	Waiting: {0}
+op.wait_after	Čeká na den {2}	Waiting for {2}
+op.wait_air_cover	Vzdušná převaha je {0} %, potřeba {1} %	Air superiority is {0} %, needed {1} %
+op.wait_always	Bez podmínky	No condition
+op.wait_cohesion	Soudržnost je {0} %, potřeba {1} %	Cohesion is {0} %, needed {1} %
+op.wait_control	Cílové místo zatím neovládáme	We do not control the place yet
+op.wait_daylight	Čeká na denní světlo	Waiting for daylight
+op.wait_days	Uplynulo dní {0} z {1}	Days passed {0} of {1}
+op.wait_enemy_max	V cíli je známých divizí {0}, dovoleno {1}	Known divisions at the target {0}, allowed {1}
+op.wait_hold_days	Drží se {1} dní	Holding for {1} days
+op.wait_losses	Ztráty jsou {0} %, hranice {1} %	Losses are {0} %, threshold {1} %
+op.wait_previous	Předchozí fáze neskončila	The previous phase has not finished
+op.wait_sea_control	Moře ovládáme z {0} %, potřeba {1} %	We control {0} % of the sea, needed {1} %
+op.wait_state	Připravenost je {0} %, potřeba {1} %	Overall state is {0} %, needed {1} %
+op.wait_stock_fuel	Palivo je na {0} dní, potřeba {1}	Fuel lasts {0} days, needed {1}
+op.wait_stock_munitions	Munice je na {0} dní, potřeba {1}	Munitions last {0} days, needed {1}
+op.wait_supply	Zásobení je {0} %, potřeba {1} %	Supply is {0} %, needed {1} %
+op.wait_weather	Sjízdnost je {0} %, potřeba {1} %	Passability is {0} %, needed {1} %
+opk.gather	Soustředění	Gathering
+opk.gather.d	Divize se přesunou do výchozích míst.	Divisions move to starting places.
+opk.attack	Útok	Attack
+opk.attack.d	Divize útočí na vybrané sektory.	Divisions attack the chosen sectors.
+opk.exploit	Využití průlomu	Exploitation
+opk.exploit.d	Rychlé divize postupují do hloubky.	Fast divisions advance in depth.
+opk.hold	Udržení	Hold
+opk.hold.d	Divize se zakopou a drží dosažená místa.	Divisions dig in and hold the places reached.
+opk.air	Letecká podpora	Air support
+opk.air.d	Křídla v dosahu dostanou úkol nad cílovým krajem.	Wings within range get a mission over the target region.
+opk.landing	Vylodění	Landing
+opk.landing.d	Divize se nalodí a vylodí na vybraném pobřeží. Potřebuje dopravní lodě a volné moře.	Divisions embark and land on the chosen coast. Needs transport ships and a free sea.
+opk.withdraw	Stažení	Withdrawal
+opk.withdraw.d	Divize ustoupí na vybraná místa nebo k nejbližšímu skladu.	Divisions withdraw to chosen places or the nearest depot.
+opst.Draft	Návrh	Draft
+opst.Approved	Schválená	Approved
+opst.Preparing	Příprava	Preparing
+opst.Waiting	Čeká na podmínky	Waiting for conditions
+opst.Running	Probíhá	Running
+opst.Paused	Pozastavená	Paused
+opst.Done	Dokončená	Done
+opst.Failed	Neúspěšná	Failed
+opst.Cancelled	Zrušená	Cancelled
+page.airops	Křídla a úkoly	Wings and missions
+page.alliances	Aliance	Alliances
+page.budget	Rozpočet	Budget
+page.command	Velení	Command
+page.construction	Stavby	Construction
+page.delegation	Předání správy	Delegation
+page.designer	Vzory divizí	Division templates
+page.designs	Verze výzbroje	Equipment versions
+page.economy	Přehled	Overview
+page.goals	Cíle a hodnocení	Goals and score
+page.gov	Kabinet	Cabinet
+page.history	Historie	History
+page.intel	Cizí státy	Foreign states
+page.landops	Operace	Operations
+page.laws	Zákony	Laws
+page.mobilisation	Mobilizace	Mobilisation
+page.navalops	Svazy a úkoly	Forces and missions
+page.occupation	Okupovaná území	Occupied territory
+page.peace	Mír	Peace
+page.politics	Politika	Politics
+page.population	Obyvatelé	Population
+page.production	Výroba	Production
+page.promises	Závazky	Commitments
+page.recruitment	Nábor	Recruitment
+page.relations	Vztahy	Relations
+page.research	Výzkum	Research
+page.stats	Statistiky	Statistics
+page.stocks	Zásoby	Stocks
+page.supply	Zásobování	Supply
+page.trade	Obchod	Trade
+page.training	Výcvik	Training
+page.transport	Doprava	Transport
+page.wars	Války	Wars
+pc.add	Přidat podmínku	Add a term
+pc.answers	Co by odpověděli	How they would answer
+pc.conference	Vaše strana zvítězila. Určete podmínky míru.	Your side has won. Set the terms of peace.
+pc.from	Kdo ztrácí	Who loses
+pc.goals	Podle válečných cílů	By war goals
+pc.none	Nejste v žádné válce, kterou lze ukončit.	You are in no war that could be ended.
+pc.note	Sestavte návrh. Protivník posuzuje frontu, vůli, zásoby a váhu podmínek.	Draw up a proposal. The enemy weighs the front, will, supplies and the terms.
+pc.sign	Podepsat mír	Sign the peace
+pc.signed	Podepsané mírové smlouvy	Signed peace treaties
+pc.supervisor	Kdo bude dohlížet	Who will supervise
+pc.terms	Podmínky	Terms
+pc.to	Kdo získává	Who gains
+pc.white	Mír beze změn	Peace without changes
+pd.change	Změnit výrobek	Change the product
+pd.change_note	Příbuzný výrobek zachová část zkušenosti linky, cizí skoro žádnou.	A related product keeps part of the line's experience, an unrelated one almost none.
+pd.cost	Práce na kus	Work per piece
+pd.done	Rozpracováno	In progress
+pd.exp_tip	Dlouhá výroba stejného výrobku zvyšuje výkon.	Making the same product for a long time raises output.
+pd.factories	Závody	Plants
+pd.input	spotřeba {0}, ve skladu {1}	use {0}, in stock {1}
+pd.inputs	Suroviny	Inputs
+pd.note	Výkon = závody × pracovníci × elektřina × suroviny × zkušenost × technologie.	Output = plants × workers × electricity × materials × experience × technology.
+pd.per_day	Za den	Per day
+pd.pick	Vyberte linku vlevo.	Select a line on the left.
+pd.prio_tip	Linka výš v pořadí dostane suroviny a lidi dřív.	A line higher in the order gets materials and people first.
+pd.work	Práce za den	Work per day
+peace.k_autonomy	Samospráva	Autonomy
+peace.k_guarantee	Záruka hranic	Guarantee of borders
+peace.k_port	Přístup k přístavu	Access to a port
+peace.k_transit	Průjezd zboží	Transit of goods
+po.accounts	Kde lidé jsou	Where people are
+po.active	V armádě	In the army
+po.away	V zahraničí	Abroad
+po.basic	Základní pracovníci	Basic workers
+po.civil_dead	Mrtví civilisté	Dead civilians
+po.dead	Padlí vojáci	Fallen soldiers
+po.dependents	Děti, senioři a závislí	Children, elderly and dependents
+po.idle_basic	Bez základní práce	Idle basic workers
+po.idle_skilled	Bez odborné práce	Idle skilled workers
+po.note	Každý člověk je právě v jednom řádku.	Every person is in exactly one row.
+po.prisoners	Zajatci	Prisoners
+po.recruits	Odvedenci	Recruits
+po.refugees	Uprchlíci	Refugees
+po.reserves	Zálohy	Reserves
+po.skilled	Odborní pracovníci	Skilled workers
+po.total	Celkem	Total
+po.wounded	Ranění	Wounded
+pol.causes	Změny a příčiny	Changes and causes
+pol.crisis	Vládní krize trvá {0} dní.	The government crisis has lasted {0} days.
+pol.no_election	Volby se nekonají	No elections are held
+pol.parties	Politické proudy	Political blocs
+pol.ruling	vládne	in government
+pol.temporary	Dočasné vlivy	Temporary effects
+pr.agree	Přijmout	Accept
+pr.amount	Množství: {0}	Amount: {0}
+pr.build	Postavit {0}, {1}	Build {0}, {1}
+pr.closed	Uzavřené	Closed
+pr.decline	Odmítnout	Decline
+pr.deliver	Dodat {0}: {1}, {2}	Deliver {0}: {1}, {2}
+pr.delivered	Doručeno	Delivered
+pr.deposit	Požadují zálohu {0}, protože dřívější závazky nebyly splněny.	They demand a deposit of {0} because earlier commitments were broken.
+pr.effect	Splnění: důvěra +{0}. Porušení: důvěra −{1}.	Kept: trust +{0}. Broken: trust −{1}.
+pr.extra	Prodloužit o {0} dní	Extend by {0} days
+pr.negotiate	Jednat	Negotiate
+pr.negotiate_note	Menší množství nebo delší lhůta snižují odměnu. Protistrana může odmítnout.	A smaller amount or a longer deadline lowers the reward. The other side may refuse.
+pr.note	Závazek vzniká až souhlasem. Počítá se jen skutečně doručené množství.	A commitment arises only by agreement. Only the amount really delivered counts.
+pr.offers	Návrhy	Proposals
+pr.reserve	Držet rezervu {0}: {1}	Keep a reserve of {0}: {1}
+pr.running	Platné	In force
+pr.send	Navrhnout	Propose
+pr.share	Podíl pro civilní potřebu alespoň {0}	Share for civilian needs at least {0}
+pr.versions	Vývoj podmínek: {0}	History of terms: {0}
+promise.k_civil_share	podíl zboží pro obyvatele	share of goods for the people
+re.camps	Výcviková kapacita: {0}	Training capacity: {0}
+re.count	Počet divizí	Number of divisions
+re.days	Dny výcviku	Days of training
+re.needs	Potřeba na divizi	Need per division
+re.new	Nová divize	New division
+re.note	Divize odebere lidi a výzbroj ze skladů hned, bojeschopná je až po výcviku.	A division takes people and equipment from stocks at once and is fit to fight only after training.
+re.raise	Zahájit výcvik ({0})	Start training ({0})
+re.where	Kde se vycvičí	Where to train
+rs.cancel	Zrušit výzkum	Cancel the research
+rs.free	Volné místo. Vyberte technologii níže.	Free slot. Choose a technology below.
+rs.note	Denní výkon ústavů {0}, souběžných výzkumů {1}. Výzkum před svou dobou trvá déle.	Daily output of institutes {0}, parallel projects {1}. Research ahead of its time takes longer.
+rs.quality	{0}: kvalita {1}	{0}: quality {1}
+rs.requires	Vyžaduje: {0}	Requires: {0}
+rs.start	Zahájit ({0} dní práce)	Start ({0} days of work)
+rs.unlocks	Umožní: {0}	Allows: {0}
+sa.compare	Porovnat státy	Compare states
+sa.max	Najednou lze porovnat pět států.	Five states can be compared at once.
+sa.note	Cizí údaje jsou vidět jen u států, které dobře známe.	Foreign figures are shown only for states we know well.
+sa.wait	První graf bude po dvou měsících hry.	The first chart appears after two months of play.
+save.failed	Uložení se nezdařilo: {0}	Saving failed: {0}
+save.other_data	Hra byla uložena s jinými daty nebo modifikacemi. Výsledky se mohou lišit.	The game was saved with other data or mods. Results may differ.
+sc.admin	Správa země	Administration
+sc.final	Hodnocení se uzavře 31. prosince 1949.	The evaluation closes on 31 December 1949.
+sc.formula	35 % cíle, 25 % služby, 20 % spolehlivost, 20 % správa. Úspěch je od 70.	35 % goals, 25 % services, 20 % reliability, 20 % administration. Success starts at 70.
+sc.goals	Strategické cíle	Strategic goals
+sc.note	Hodnocení se počítá ze skutečného stavu země každý den.	The score is calculated from the real state of the country every day.
+sc.reliability	Spolehlivost	Reliability
+sc.services	Veřejné služby	Public services
+sc.total	Celkem	Total
+scen.w1937	1937 – Křehká rovnováha	1937 – Fragile Balance
+scen.w1937.s	1. července 1937. Evropa je v míru, ve Španělsku a na Dálném východě se bojuje.	1 July 1937. Europe is at peace, there is fighting in Spain and the Far East.
+scen.w1937.d	V létě 1937 zbrojí většina velmocí. Ve Španělsku trvá občanská válka a mezi Japonskem a Čínou hrozí otevřený střet. Smlouvy z Versailles přestávají platit a malé státy hledají ochranu.	In the summer of 1937 most great powers are rearming. The civil war in Spain continues and open conflict threatens between Japan and China. The treaties of Versailles are losing force and small states look for protection.
+scen.w1941	1941 – Přetížené přístavy	1941 – Overloaded Ports
+scen.w1941.s	1. května 1941. Válka trvá, velká část Evropy je obsazená a o Atlantik se bojuje.	1 May 1941. The war goes on, much of Europe is occupied and the Atlantic is contested.
+scen.w1941.d	Na jaře 1941 stojí Británie s dominii proti Německu a Itálii. Francie je rozdělená, vlády obsazených států působí v Londýně. Sovětský svaz a Spojené státy zatím neválčí. O výsledku rozhodují přístavy, lodě a palivo.	In the spring of 1941 Britain and the dominions face Germany and Italy. France is divided and governments of occupied states work from London. The Soviet Union and the United States are not yet at war. Ports, ships and fuel decide the outcome.
+ship_state.Waiting	čeká na odjezd	waiting to leave
+ship_state.Moving	na cestě	on the way
+ship_state.Returning	vrací se	returning
+src.0	dotyk na frontě	contact at the front
+src.1	místní hlášení	local reports
+src.2	letecký průzkum	air reconnaissance
+src.3	spojenci	allies
+st.good	Zboží	Goods
+st.reserve	Rezerva na {0} dní	Reserve for {0} days
+st.reserve_note	Úřady se snaží držet v krajích tuto zásobu. Vyšší rezerva víc vytíží tratě.	Offices try to keep this stock in the regions. A higher reserve loads the lines more.
+stat.Dead	Padlí	Fallen
+stat.Debt	Dluh	Debt
+stat.Divisions	Divize	Divisions
+stat.Food	Vyrobené potraviny	Food made
+stat.Industry	Průmysl	Industry
+stat.Men	Vojáci	Soldiers
+stat.Population	Obyvatelé	Population
+stat.Regions	Kraje	Regions
+stat.Stability	Stabilita	Stability
+stat.Steel	Vyrobená ocel	Steel made
+stat.Treasury	Pokladna	Treasury
+stat.Trust	Důvěra	Trust
+status.exile	exil	exile
+su.none	Nic nechybí.	Nothing is missing.
+su.note	Chybí to, co se nevyrobilo, nebo co neprojelo.	What is missing was either not made or could not get through.
+su.shortages	Nedostatek	Shortages
+tip.cover	Vydrží dní: {0}	Lasts days: {0}
+tip.flow	Minulý měsíc: vyrobeno {0}, dovoz {1}, vývoz {2}	Last month: made {0}, imports {1}, exports {2}
+tip.need	Denní potřeba: {0}	Daily need: {0}
+tip.none	Bez denní potřeby	No daily need
+tip.recent	Poslední změny	Recent changes
+tip.stock	Zásoba: {0}	Stock: {0}
+tip.target	Směřuje k {0}	Heading to {0}
+tl.build	Dokončení stavby: {0}, {1} (odhad)	Completion: {0}, {1} (estimate)
+tl.evaluation	Závěrečné hodnocení	Final evaluation
+tl.help	Kolečkem se posouváte v čase, s klávesou Shift měníte měřítko.	The wheel moves in time, with Shift it changes the scale.
+tl.promise	Termín závazku: {0}	Deadline of a commitment: {0}
+tl.research	Dokončení výzkumu: {0} (odhad)	Research completed: {0} (estimate)
+tl.treaty	Končí smlouva: {0} ({1})	A treaty ends: {0} ({1})
+tn.count	Divize ve výcviku	Divisions in training
+tn.deploy_ready	Nasadit připravené	Deploy the ready ones
+tn.deploy_ready_tip	Nasadí divize s dokončeným výcvikem a alespoň 80 % výzbroje.	Deploys divisions with finished training and at least 80 % of equipment.
+tn.early	Předčasně nasazená divize má nízkou zkušenost.	A division deployed early has low experience.
+tn.none_ready	Žádná divize ještě není připravená.	No division is ready yet.
+tn.note	Výcvik zpomaluje chybějící výzbroj a přetížená výcviková střediska.	Training is slowed by missing equipment and overloaded training centres.
+top.divisions	Divize: {0}	Divisions: {0}
+top.money	Pokladna {0}\nDluh {1}\nMinulý měsíc {2}	Treasury {0}\nDebt {1}\nLast month {2}
+top.recruits	Odvedenci {0}\nV armádě {1}\nZálohy {2}	Recruits {0}\nIn the army {1}\nReserves {2}
+top.score	Cíle {0} %\nSlužby {1} %\nSpolehlivost {2} %\nSpráva {3} %\nCelkem {4}	Goals {0} %\nServices {1} %\nReliability {2} %\nAdministration {3} %\nTotal {4}
+tp.land	trať	line
+tp.port	přístav	port
+tp.missing_ships	Chybí obchodních lodí: {0}	Merchant ships missing: {0}
+tp.moving	Právě se přepravuje	Being transported now
+tp.note	Pořadí platí na společných tratích i v přístavech. Co se nevejde, čeká.	The order applies on shared lines and in ports. What does not fit waits.
+tp.priorities	Pořadí v dopravě	Transport order
+tp.priorities_note	Co je výš, jede dřív.	What is higher goes first.
+tp.trains	Vlaky v provozu	Trains in use
+tp.vehicles	Vlaky a lodě	Trains and ships
+tp2.bat	Vojáci {0}\nTlak {1}\nOdpor {2}\nPancíř {3}\nPrůbojnost {4}\nRychlost {5} km/h	Men {0}\nPressure {1}\nResistance {2}\nArmour {3}\nPiercing {4}\nSpeed {5} km/h
+tp2.change	Změna se týká {0} divizí. Doplní je podle zásob.	The change affects {0} divisions. They will be refilled from stocks.
+tp2.daily	Denní spotřeba	Daily consumption
+tp2.delete	Vyřadit vzor	Retire the template
+tp2.delete_ask	Vyřadit vzor? Stávající divize zůstanou, nové už nepůjdou cvičit.	Retire the template? Existing divisions stay, new ones cannot be trained.
+tp2.needs	Potřeba výzbroje	Equipment needed
+tp2.new	Nový vzor	New template
+tp2.new_name	Nová divize	New division
+tp2.recon	Průzkum	Reconnaissance
+tp2.save	Uložit změny	Save changes
+tp2.save_new	Uložit jako nový	Save as new
+tp2.size	Prapory {0} z {1}, podpora {2} z {3}	Battalions {0} of {1}, support {2} of {3}
+tp2.stats	Vlastnosti	Properties
+tp2.support	Podpůrné jednotky	Support units
+tp2.weight	Váha pro přepravu	Transport weight
+tr.balance	Obchodní bilance	Trade balance
+tr.export	Vývoz	Export
+tr.find	Kdo by mohl dodat	Who could supply
+tr.import	Dovoz	Import
+tr.lost	Ztracené obchodní lodě	Merchant ships lost
+tr.merchants	Obchodní lodě v provozu	Merchant ships in use
+tr.missed	Nedodané dny	Days not delivered
+tr.note	Smlouva sama nic nepřiveze. Zboží musí projet tratěmi, přístavy a po moři.	A treaty brings nothing by itself. Goods must pass lines, ports and the sea.
+tr.partner	Jednat s partnerem	Talk to the partner
+ui.all	Vše	All
+ui.and_more	a dalších {0}	and {0} more
+ui.confirm	Potvrzení	Confirmation
+ui.day_short	den	day
+ui.days	{0} dní	{0} days
+ui.detail	Podrobnosti	Details
+ui.down	Níž	Lower
+ui.fictional	smyšlená osoba	fictional person
+ui.hours	{0} h	{0} h
+ui.in_stock	ve skladu {0}	in stock {0}
+ui.metres	{0} m	{0} m
+ui.mil	mil.	M
+ui.none	Žádné	None
+ui.ok	Potvrdit	Confirm
+ui.per_day	denně	per day
+ui.remove	Odebrat	Remove
+ui.thousand	tis.	k
+ui.until	do {0}	until {0}
+ui.up	Výš	Higher
+ui.vacant	Neobsazeno	Vacant
+unit.armour	Pancíř	Armour
+unit.army	Armáda	Army
+unit.commander	Velitel	Commander
+unit.depot	Sklad {0}, vzdálenost krajů: {1}	Depot {0}, regions away: {1}
+unit.entrench	Zakopání	Entrenchment
+unit.equipment	Výzbroj	Equipment
+unit.exp	Zkušenost	Experience
+unit.foreign	Cizí jednotce nelze velet.	You cannot command a foreign unit.
+unit.gone	Jednotka už neexistuje.	The unit no longer exists.
+unit.in_depot	ve skladu {0}	in the depot {0}
+unit.isolated	Odříznutá {0} dní	Cut off for {0} days
+unit.lost_contact	Zpráva o jednotce je příliš stará.	The report on the unit is too old.
+unit.many	Vybrané divize: {0}	Selected divisions: {0}
+unit.morale	Morálka	Morale
+unit.no_depot	Žádný sklad v dosahu	No depot within reach
+unit.pierce	Průbojnost	Piercing
+unit.power	Síla	Strength
+unit.ready	Připravenost	Readiness
+unit.ready_tip	Nejmenší z hodnot: výzbroj, zásobení, soudržnost, výcvik	The smallest of: equipment, supply, cohesion, training
+unit.right_click	Pravým tlačítkem na mapě vydáte rozkaz.	Right-click the map to give an order.
+unit.speed	Rychlost	Speed
+unit.store	zásoba {0}, na {1} dní	store {0}, for {1} days
+unit.strength	Stav	Strength
+unit.template	Vzor	Template
+unit.terrain	Terén	Terrain
+unit.training	Výcvik	Training
+unit.weakest	Nejslabší divize	Weakest divisions
+war.cause	Příčina	Cause
+war.ceasefire_until	Příměří do	Ceasefire until
+war.ended	Konec	End
+war.goals	Válečné cíle	War goals
+war.losses	Ztráty {0}	Losses {0}
+war.losses_tip	Padlí, ranění a zajatí v této válce	Killed, wounded and captured in this war
+war.not_ours	V této válce nebojujeme.	We are not fighting in this war.
+war.out	Vyřazen	Out of the war
+war.running	Boje trvají	Fighting continues
+war.side_a	Útočníci	Attackers
+war.side_d	Obránci	Defenders
+war.since	Začátek	Start
+world.compare	Porovnat plány	Compare plans
+world.delegate	Předat správu	Delegate
+world.group_saved	Skupina {0}: {1} divizí	Group {0}: {1} divisions
+world.search_hint	Stát, kraj, město, jednotka nebo stránka	State, region, city, unit or page
+world.search_none	Nic takového jsme nenašli.	Nothing was found.
+world.today	Zpět na dnešek	Back to today
+mode.political	Politická	Political
+mode.physical	Fyzická	Physical
+mode.military	Vojenská	Military
+mode.relations	Diplomatické vztahy	Diplomatic relations
+mode.alliances	Aliance	Alliances
+mode.supply	Zásobování	Supply
+mode.capacity	Dopravní kapacita	Transport capacity
+mode.rail	Železnice a silnice	Railways and roads
+mode.industry	Průmysl	Industry
+mode.resources	Suroviny	Resources
+mode.construction	Stavby	Construction
+mode.population	Obyvatelstvo	Population
+mode.stability	Stabilita	Stability
+mode.resistance	Okupace a odpor	Occupation and resistance
+mode.weather	Počasí	Weather
+mode.air	Letecká převaha	Air superiority
+mode.naval	Ovládnutí moří	Control of the seas
+mode.trade	Obchod	Trade
+mode.intel	Zpravodajství	Intelligence
+monthn.1	leden	January
+monthn.2	únor	February
+monthn.3	březen	March
+monthn.4	duben	April
+monthn.5	květen	May
+monthn.6	červen	June
+monthn.7	červenec	July
+monthn.8	srpen	August
+monthn.9	září	September
+monthn.10	říjen	October
+monthn.11	listopad	November
+monthn.12	prosinec	December
+short.capacity	Tratě jsou přetížené.	Lines are overloaded.
+short.no_route	Nevede tam žádná trasa.	No route leads there.
+short.no_ships	Chybí obchodní lodě.	Merchant ships are missing.
+short.no_stock	V celé zemi není dost zásob.	The whole country lacks stock.
+short.no_trains	Chybí vlaky.	Trains are missing.
+cmd.country	Neznámý stát	Unknown state
+cmd.not_yours	Tomuto státu nevelíte	You do not command this state
+cmd.old	Příkaz je zastaralý	The order is out of date
+cmd.partly	Provedeno jen zčásti	Carried out only in part
+cmd.queue	Příliš mnoho čekajících příkazů	Too many waiting orders
+cmd.queued	Příkaz čeká na odeslání	The order is waiting to be sent
+cmd.schema	Příkaz má neznámou podobu	The order has an unknown form
+cmd.value	Hodnota je mimo dovolené meze	The value is outside the allowed range
+train.equipment	Chybí výzbroj	Equipment is missing
+train.men	Chybí odvedenci	Recruits are missing
+rel.history	Společná minulost {0}	Common history {0}
+rel.politics	Podobnost vlád {0}	Similarity of governments {0}
+rel.situation	Současná situace {0}	Current situation {0}
+log.op_cancelled	Operace zrušena: {0}	Operation cancelled: {0}
+evac.nothing	Tady není co odvézt	There is nothing to move here
+evac.rail	Odtud nejede funkční železnice	No working railway leads from here
+evac.today	Dnes už odjelo tolik závodů, kolik jde naložit	No more plants can be loaded today
+evac.nowhere	Není kam závod přestěhovat	There is nowhere to move the plant
+evac.button	Odvézt do vnitrozemí	Move inland
+evac.tip	Jedna úroveň závodu se rozebere a odjede po železnici. Na novém místě ji čeká oprava.	One level of the plant is dismantled and leaves by rail. It has to be repaired at the new place.
+log.evacuated	{0} se stěhuje z kraje {1} do kraje {2}	{0} moves from {1} to {2}
+ai.evacuate	Úřad pro výstavbu odvezl {0} z kraje {1}	The building office moved {0} out of {1}
+cmdname.evacuate	Odvoz závodu do vnitrozemí	Moving a plant inland
+logk.economy	Hospodářství	Economy
+diag.rows	Zobrazeno {0} z {1} řádků	{0} of {1} rows shown
+diag.refresh	Obnovit	Refresh
+diag.check	Zkontrolovat bilanci	Check the books
+diag.csv	Uložit CSV	Save CSV
+diag.saved	Uloženo do {0}	Saved to {0}
+diag.stop	Zastavit hru při chybě v bilanci	Pause the game when the books do not balance
+diag.stopped	Hra zastavena, kontrola našla chybu: {0}	Game paused, a check found an error: {0}
+diag.dev	Vývojářský režim: přehled ukazuje údaje všech států.	Developer mode: the overview shows data of all states.
+diag.own	Přehled ukazuje jen údaje vašeho státu.	The overview shows only the data of your own state.
+diag.trade	Pravidelný obchod	Regular trade
+diag.no_text	Chybějící text: {0}	Missing text: {0}
+diag.memory	Obsazená paměť dat	Memory used by data
+diag.balance	Bilance	Books
+diag.state	Stav světa	World state
+diag.content	Otisk obsahu	Content fingerprint
+diag.p_overview	Výkon a kontrola	Performance and checks
+diag.p_shipments	Zásilky	Shipments
+diag.p_reservations	Rezervace a obchod	Reservations and trade
+diag.p_stock	Změny zásob	Stock changes
+diag.p_ai	Rozhodnutí štábu a AI	Decisions of the staff and AI
+diag.p_orders	Rozkazy	Orders
+diag.p_routes	Nedoručené požadavky	Undelivered requests
+diag.p_history	Historie hodnot	History of values
+diag.p_errors	Chyby	Errors
+diag.c_id	Číslo	Number
+diag.c_state	Stát	State
+diag.c_good	Zboží	Goods
+diag.c_amount	Množství	Amount
+diag.c_purpose	Účel	Purpose
+diag.c_from	Odkud	From
+diag.c_to	Kam	To
+diag.c_now	Kde je	Position
+diag.c_status	Stav	Status
+diag.c_stock	Zásoba	Stock
+diag.c_produced	Vyrobeno	Produced
+diag.c_consumed	Spotřebováno	Consumed
+diag.c_lost	Ztraceno	Lost
+diag.c_need	Denní potřeba	Daily need
+diag.c_time	Čas	Time
+diag.c_goal	Cíl	Goal
+diag.c_reason	Důvod	Reason
+diag.c_player	Hráč	Player
+diag.c_order	Rozkaz	Order
+diag.c_data	Údaje	Data
+diag.c_value	Hodnota	Value
+diag.c_change	Změna	Change
+diag.s_Moving	na cestě	on the way
+diag.s_Waiting	čeká	waiting
+diag.s_Returning	vrací se	returning
+bf.att_air	Letecká podpora útočníka	The attacker's air support
+bf.att_armour	Obránce neměl čím prorazit pancíř útočníka	The defender could not pierce the attacker's armour
+bf.att_exp	Zkušenosti útočníka	The attacker's experience
+bf.att_supply	Špatné zásobování útočníka	Poor supply of the attacker
+bf.def_air	Letecká podpora obránce	The defender's air support
+bf.def_armour	Útočník neměl čím prorazit pancíř obránce	The attacker could not pierce the defender's armour
+bf.def_exp	Zkušenosti obránce	The defender's experience
+bf.def_supply	Špatné zásobování obránce	Poor supply of the defender
+bf.fort	Opevnění	Fortifications
+bf.isolated	Odříznuté jednotky	Units that were cut off
+bf.landing	Vylodění nebo útok přes průliv	A landing or an attack across a strait
+bf.night	Noční boje	Night fighting
+bf.river	Útok přes řeku	An attack across a river
+bf.stretch	Útočník byl daleko od svých základen	The attacker was far from its bases
+bf.terrain	Terén výhodný pro obranu	Terrain that favours the defence
+bf.weather	Počasí ztěžovalo útok	Weather hampered the attack
+party.region	Kraj {0}	Region {0}
+party.people	Obyvatelé	The population
+party.staff	Generální štáb	The general staff
+party.ally	Spojenec: {0}	Ally: {0}
+bf.numbers_att	Početní převaha útočníka	The attacker's superior numbers
+bf.numbers_def	Početní převaha obránce	The defender's superior numbers
+war.c_ai	Rozhodnutí vlády, která válku zahájila	A decision of the government that began the war
+war.c_player	Rozhodnutí vlády, která válku zahájila	A decision of the government that began the war
+air.ready_h	Připravená	Ready
+navy.fuel_h	Palivo	Fuel
+fin.title	Závěrečné vyhodnocení: {0}	Final evaluation: {0}
+fin.result	Výsledek	Result
+fin.curves	Vývoj země	Development
+fin.wars	Války a bitvy	Wars and battles
+fin.promises	Závazky	Commitments
+fin.choices	Rozhodnutí	Decisions
+fin.timeline	Časová osa	Timeline
+fin.map	Historie hranic na mapě	History of borders on the map
+fin.continue	Pokračovat ve hře	Continue the game
+fin.open	Závěrečné vyhodnocení	Final evaluation
+fin.states	Hodnocení všech států	Scores of all states
+fin.success	Úspěšná vláda	A successful government
+fin.partial	Částečný úspěch	A partial success
+fin.failure	Cíle zůstaly nesplněné	The goals were not met
+fin.rank	Celkem {0} bodů ze 100, {1}. místo z {2} států. Úspěch je od 70 bodů se samostatnou vládou.	{0} points of 100 in total, place {1} of {2} states. Success needs 70 points and an independent government.
+fin.not_free	Země nemá samostatnou vládu na vlastním území, proto výsledek nelze označit za úspěch.	The country has no independent government on its own soil, so the result cannot count as a success.
+fin.then_now	Na začátku a dnes	At the start and today
+fin.dead_soldiers	Padlí vojáci	Soldiers killed
+fin.dead_civilians	Mrtví civilisté	Civilians killed
+fin.economy	Hospodářství	Economy
+fin.budget	Rozpočet	Budget
+fin.politics	Politika	Politics
+fin.people	Obyvatelstvo	Population
+fin.army	Divize a kraje	Divisions and regions
+fin.conflicts	Všechny konflikty	All conflicts
+fin.battles	Nejdůležitější bitvy	The most important battles
+fin.no_battles	Vaše divize nebojovaly. Největší bitvy světa:	Your divisions did not fight. The greatest battles of the world:
+fin.war_losses	Ztráty celkem {0}, z toho naše {1}	Losses in total {0}, ours {1}
+fin.battle_losses	ztráty {0} / {1}	losses {0} / {1}
+fin.choices_note	Vláda rozhodla {0}krát. Zvýrazněná jsou rozhodnutí s velkými důsledky.	The government decided {0} times. Decisions with great consequences are highlighted.
+fin.timeline_note	Zvýrazněné jsou události, které se týkaly naší země.	Events that concerned our country are highlighted.
+war.going	trvá	ongoing
+prst.Fulfilled	Splněno	Kept
+prst.Broken	Porušeno	Broken
+prst.Declined	Odmítnuto	Declined
+prst.Agreed	Dosud platí	Still valid
+gl.choose	Vyberte tři strategické cíle	Choose three strategic goals
+gl.note	Do závěrečného hodnocení se počítají tři zvolené cíle. Volbu lze měnit prvních sedm dní.	Three chosen goals count in the final evaluation. The choice can be changed during the first seven days.
+gl.change	Změnit výběr cílů	Change the goals
+gl.aside	Vedlejší cíle	Secondary goals
+gl.aside_note	Do hodnocení se nepočítají, za splnění ale vláda získá vliv a důvěru.	They do not count in the evaluation, but reaching them brings influence and trust.
+gl.secondary	vedlejší	secondary
+err.goals_late	Cíle lze vybrat jen během prvních sedmi dní	Goals can be chosen only during the first seven days
+err.goals_count	Vyberte právě tři cíle	Choose exactly three goals
+cmdname.goals	Výběr strategických cílů	Choice of strategic goals
+fx.bloc	vlády směru {0}	governments: {0}
+in.development	Rozvoj kraje	Development of the region

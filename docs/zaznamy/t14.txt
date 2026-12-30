@@ -1,0 +1,42 @@
+sandbox_extension_issue_file_to_process failed for /var/folders/z4/63w2s9f52014985k__lk7l5m0000gn/T/tmp.oxpmUkONDV/game/Hollow Armistice.app: 1 (Operation not permitted)
+WARNING: 4 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+ERROR: 2 resources still in use at exit (run with --verbose for details).
+  ok   first start with default settings
+  ok   button „Nastavení“
+  ok   button „bez plynulých přejezdů a pohybu pozadí“
+  ok   setting changed by mouse
+  ok   button „Rozumím“
+  ok   button „Možnosti“
+  ok   button „objížďka přes Pilu“
+  ok   unit selected
+  ok   button „Možnosti“
+  ok   button „Přesun: Sedlo“
+  ok   march order given
+  ok   Sedlo held by decisions made in the GUI
+  ok   button „Nová hra“
+  ok   button „Vést stát: Československo“
+  ok   campaign opened
+  ok   playing CZE
+  ok   button „Rozumím“
+  ok   three days played
+  ok   button „Uložit hru“
+  ok   button „Uložit hru“
+  ok   named save written
+  ok   button „Hlavní nabídka“
+  ok   back in the menu
+AUTOTEST first OK
+  ok   button „Ukončit“
+konec procesu first: 0
+sandbox_extension_issue_file_to_process failed for /var/folders/z4/63w2s9f52014985k__lk7l5m0000gn/T/tmp.oxpmUkONDV/game/Hollow Armistice.app: 1 (Operation not permitted)
+WARNING: 12 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+ERROR: 6 resources still in use at exit (run with --verbose for details).
+  ok   settings survived the restart
+  ok   button „Načíst hru“
+  ok   button „Načíst hru“
+  ok   campaign loaded
+  ok   same state as before the restart
+  ok   the campaign continues
+AUTOTEST second OK
+konec procesu second: 0
+<dočasná složka>/home/Library/Application Support/HollowArmistice/autotest/settings.json
+<dočasná složka>/home/Library/Application Support/HollowArmistice/autotest/saves/Uložená hra 1937-07-04.khsave

@@ -1,0 +1,344 @@
+scen.islands	Ostrovy v mlze, 14 dní	Islands in the Fog, 14 days
+scen.islands.d	Námořní zásobování, doprovod, letectvo a počasí. Doručte 36 balíků a vraťte aspoň čtyři z pěti lodí.	Sea supply, escorts, aircraft and weather. Deliver 36 packages and bring back at least four of five ships.
+scen.congress	Zimní kongres, 21 dní	The Winter Congress, 21 days
+scen.congress.d	Jednání se třemi delegacemi o přístavu, dodávkách, sporném území a odchodu vojsk. Po podpisu se 90 dní počítá skutečné plnění.	Talks with three delegations on a port, supplies, a disputed area and troop withdrawal. After signing, real fulfilment is counted for 90 days.
+isl.title	Ostrovy v mlze	Islands in the Fog
+isl.brief1	Základna na Mlžném ostrově má zásoby na dny: {0}.	The base on Fog Island has supplies for this many days: {0}.
+isl.brief2	Počet lodí: {0}, každá odveze balíků: {1}. Celý obrat jedné lodi i s vykládkou a přípravou trvá asi čtyři dny. Do {2} dnů musí na ostrov dorazit {3} balíků.	Ships: {0}, packages per ship: {1}. A full turnaround with unloading and refit takes about four days. Within {2} days {3} packages must reach the island.
+isl.brief3	Ostrovní molo vyloží nejvýš {0} balíků denně. Když připlují všechny lodě najednou, poslední čekají na vyložení.	The island quay unloads at most {0} packages a day. If all ships arrive together, the last ones have to wait.
+isl.brief4	Na moři hlídkuje nepřátelský křižník. Pamatuje si jen to, co sám zahlédl. Třetí den přijde předpověď bouře. Trasu, doprovod i čas vyplutí můžete kdykoli změnit.	An enemy cruiser patrols at sea. It remembers only what it has seen itself. On the third day a storm forecast arrives. You can change the lane, the escort and the departure time at any moment.
+isl.lesson	Plavba je pomalá, ale lodí může plout několik najednou. Molo je rychlé jen pro jednu loď. Rozestupy mezi skupinami proto pomáhají víc než jedna velká flotila.	The crossing is slow, but several ships can sail at once. The quay is quick only for one ship. Spacing the groups therefore helps more than one large fleet.
+isl.tool_goals	Úkoly	Goals
+isl.tool_depart	Vyslat lodě	Send ships
+isl.tool_ships	Lodě a plán	Ships and schedule
+isl.tool_island	Ostrov a molo	Island and quay
+isl.tool_air	Letecká hlídka	Air patrol
+isl.tool_compare	Porovnat dva plány	Compare two plans
+isl.route	Trasa	Lane
+isl.route.north	Severní trasa	Northern lane
+isl.route.north.d	Nejdelší, ale většinu cesty kryje mlha. Bouře ji zasáhne jen okrajem.	The longest, but fog hides most of it. The storm only touches its edge.
+isl.route.direct	Přímá trasa	Direct lane
+isl.route.direct.d	Nejkratší. Vede středem oblasti, kde se čeká bouře.	The shortest. It crosses the middle of the area where the storm is expected.
+isl.route.south	Jižní trasa	Southern lane
+isl.route.south.d	Středně dlouhá, s dobrou viditelností. Tady byl křižník hlášen naposledy.	Of medium length with good visibility. The cruiser was last reported here.
+isl.goal_packages	Doručené balíky	Packages delivered
+isl.goal_ships	Lodě v domovském přístavu (cíl {0})	Ships in the home port (goal {0})
+isl.goal_base	Základna	Base
+isl.alive	{0} na hladině	{0} afloat
+isl.base_ok	v provozu	operating
+isl.base_off	mimo provoz	out of action
+isl.time_left	Zbývá	Time left
+isl.hours	{0} h	{0} h
+isl.per_day	{0} denně	{0} a day
+isl.home	Přístav Kotva	Port Kotva
+isl.island	Mlžný ostrov	Fog Island
+isl.ships	Lodě	Ships
+isl.free_escorts	Volné doprovodné lodě	Free escorts
+isl.home_why	Po návratu potřebuje loď {0} h na doplnění paliva, opravy a nakládku {1} balíků. Poškozený trup dobu prodlužuje.	After returning a ship needs {0} h for fuel, repairs and loading {1} packages. A damaged hull takes longer.
+isl.ship_refit	připravena za {0} h	ready in {0} h
+isl.ship_ready	připravena k vyplutí	ready to sail
+isl.ship_empty	vyložena	unloaded
+isl.ship_unloading	vykládá, zbývá {0}	unloading, {0} left
+isl.ship_queue	čeká, {0}. v pořadí	waiting, number {0}
+isl.ship_sea	na moři	at sea
+isl.ship_sunk	potopena	sunk
+isl.ship_away	mimo přístav	away
+isl.hull	Trup	Hull
+isl.plan_row	{0}: {1}, {2}, doprovod {3}	{0}: {1}, {2}, escort {3}
+isl.plan_cancel	Zrušit plán	Cancel the plan
+isl.auto_return	Po vyložení odplouvat domů samy	Sail home automatically after unloading
+isl.convoy_n	Konvoj {0}	Convoy {0}
+isl.convoy_gone	Konvoj doplul nebo byl rozpuštěn.	The convoy has arrived or was dissolved.
+isl.base_stock	Zásoby základny	Base stock
+isl.base_use	Spotřeba základny	Base consumption
+isl.base_why	Bez zásob přestane základna po {0} dnech pracovat. Letadla pak nestartují.	Without supplies the base stops working after {0} days. Aircraft then stay on the ground.
+isl.quay	Molo	Quay
+isl.quay_limit	Vykládka nejvýš	Unloading limit
+isl.quay_wait	Vyložení čekajících lodí	Time to unload the queue
+isl.quay_why	Molo zvládne {0} balíků denně. Jedna loď se {1} balíky je hotová za {2} h, pět lodí najednou za {3} h. Víc lodí nepomůže, pomůže jen rozestup.	The quay handles {0} packages a day. One ship with {1} packages is done in {2} h, five ships together in {3} h. More ships do not help, only spacing does.
+isl.direction	Směr	Heading
+isl.dir_port	v ostrovním přístavu	at the island quay
+isl.dir_home	domů	home
+isl.dir_out	na ostrov	to the island
+isl.escorts	Doprovod	Escort
+isl.eta	Doplutí	Arrival
+isl.eta_v	za {0} h ({1})	in {0} h ({1})
+isl.route_hours	Plavba za klidného moře	Crossing in calm sea
+isl.route_now	Plavba při vyplutí teď	Crossing if you sail now
+isl.storm	Bouře	Storm
+isl.holding	Vyčkává ještě	Holding for
+isl.weak_hull	Poškozený trup	Damaged hull
+isl.change_route	Změnit trasu	Change lane
+isl.reroute_tip	Přechod na jinou trasu trvá {0} h.	Moving to another lane takes {0} h.
+isl.escort_tip	Posila doprovodu dostihne konvoj za šest hodin.	Extra escorts reach the convoy in six hours.
+isl.hold	Vyčkat {0} h	Hold for {0} h
+isl.hold_tip	Konvoj zastaví mimo dosah a počká, například až přejde bouře.	The convoy stops out of reach and waits, for example until the storm passes.
+isl.hold_end	Pokračovat v plavbě	Resume sailing
+isl.turn_back	Obrátit zpět	Turn back
+isl.send_empty	Poslat vyložené lodě domů	Send unloaded ships home
+isl.send_all	Odvolat všechny lodě	Recall every ship
+isl.send_all_tip	Lodě odplují i s nevyloženým nákladem.	The ships leave with their remaining cargo.
+isl.fog	Mlha	Fog
+isl.fog_tip	Mlha kryje konvoje i křižník. Letecký průzkum v ní méně často uspěje.	Fog hides both convoys and the cruiser. Air reconnaissance succeeds less often in it.
+isl.storm_expected	Vliv bouře na rychlost	Effect of the storm on speed
+isl.raider_here	Křižník tu byl spatřen před {0} h.	The cruiser was seen here {0} h ago.
+isl.no_contact	Na této trase zatím nedošlo ke střetu.	There has been no contact on this lane yet.
+isl.recon_here	Průzkum této trasy	Reconnoitre this lane
+isl.cover_here	Krýt tuto trasu	Cover this lane
+isl.air_mission	Úkol	Mission
+isl.air.recon	Průzkum	Reconnaissance
+isl.air.cover	Krytí konvoje	Convoy cover
+isl.air.rest	Odpočinek osádek	Rest the crews
+isl.air_crews	Síly osádek	Crew strength
+isl.daylight	Denní světlo	Daylight
+isl.air_why	Letadla létají jen ve dne, mimo silnou bouři a když je základna zásobená. Průzkum hledá křižník každých šest hodin. Krytí snižuje ztráty při střetu a křižník se takové trase vyhýbá. Osádky se únavou vyčerpají a potřebují odpočinek.	Aircraft fly only by day, outside a heavy storm and while the base is supplied. Reconnaissance looks for the cruiser every six hours. Cover lowers losses in a contact and the cruiser avoids such a lane. Crews tire and need rest.
+isl.raider	Nepřátelský křižník	Enemy cruiser
+isl.raider_unknown	Poloha není známá. Pomůže letecký průzkum nebo hlášení konvojů.	Its position is unknown. Air reconnaissance or convoy reports will help.
+isl.raider_last	Naposledy spatřen	Last seen
+isl.raider_age	Stáří zprávy	Age of the report
+isl.raider_note	Značka na mapě ukazuje poslední známé místo. Křižník mezitím mohl změnit trasu.	The mark on the map shows the last known place. The cruiser may have changed lanes since.
+isl.raider_why	Křižník se vrací tam, kde nedávno zahlédl lodě. Vyhýbá se bouři a trasám s letadly. Po střetu se stáhne a s větším poškozením odpluje na opravu.	The cruiser returns to where it recently saw ships. It avoids the storm and lanes with aircraft. After a contact it withdraws, and with heavier damage it leaves for repairs.
+isl.raider_tag	křižník, před {0} h	cruiser, {0} h ago
+isl.storm_none	Žádná bouře není hlášena.	No storm is reported.
+isl.storm_from	Začátek	Begins
+isl.storm_to	Konec	Ends
+isl.storm_why	Bouře zpomaluje plavbu, poškozuje trupy a zastavuje letadla. Předpověď přichází tři dny předem.	The storm slows ships, damages hulls and grounds aircraft. The forecast arrives three days ahead.
+isl.storm_from_short	Bouře od {0}	Storm from {0}
+isl.rep_sunk	Potopena loď {0}	{0} was sunk
+isl.rep_damaged	Poškozena loď {0}	{0} was damaged
+isl.rep_none	Útok odražen beze ztrát	Attack beaten off without loss
+isl.when	Vyplutí	Departure
+isl.now	ihned	now
+isl.in_hours	za {0} h	in {0} h
+isl.sum	Lodí: {0}, balíků: {1}. Doplutí {2}, vykládka asi {3} h.	Ships: {0}, packages: {1}. Arrival {2}, unloading about {3} h.
+isl.warn_queue	Poslední loď bude u mola čekat asi {0} h.	The last ship will wait at the quay for about {0} h.
+isl.warn_escort	Bez doprovodu hrozí při střetu s křižníkem potopení.	Without an escort a contact with the cruiser may sink a ship.
+isl.warn_storm	Bouře prodlouží plavbu o {0} h.	The storm will prolong the crossing by {0} h.
+isl.depart	Vyplout	Sail
+isl.together	Všechny připravené lodě najednou	All ready ships together
+isl.in_two	Dvě skupiny s denním rozestupem	Two groups a day apart
+isl.ship_days_waiting	Dny čekání lodí u mola	Ship-days waiting at the quay
+isl.back_home	Lodě doma	Ships at home
+isl.compare_note	Oba plány běží sedm dní na kopii hry. Křižník v nich není, protože jeho polohu neznáte.	Both plans run for seven days on a copy of the game. The cruiser is left out, because you do not know where it is.
+isl.day_row	{0}. den: vyloženo {1}, čeká {2}, na moři {3}, zásoby {4}	Day {0}: unloaded {1}, waiting {2}, at sea {3}, stock {4}
+isl.tl_unloaded	vyloženo {0}	unloaded {0}
+isl.tl_waiting	čeká {0}	waiting {0}
+isl.map_home	doma {0}, doprovod {1}	at home {0}, escorts {1}
+isl.map_island	{0}/{1}, zásoby {2}	{0}/{1}, stock {2}
+isl.map_queue	{0} u mola, {1} h	{0} at the quay, {1} h
+isl.result_ok	Ostrov je zásobený a lodě jsou doma.	The island is supplied and the ships are home.
+isl.result_bad	Úkol se nepodařilo splnit.	The task was not completed.
+isl.log.start	Lodě jsou naložené a připravené k vyplutí.	The ships are loaded and ready to sail.
+isl.log.depart	Vyplulo lodí: {0}. {1}, doprovod {2}.	Ships sailed: {0}. {1}, escort {2}.
+isl.log.reroute	Konvoj mění trasu: {0}. Dopluje asi za {1} h.	The convoy changes lane: {0}. It will arrive in about {1} h.
+isl.log.back	Vyložené lodě vyplouvají domů: {0}. {1}.	Unloaded ships sail home: {0}. {1}.
+isl.log.home	Konvoj se vrátil do Kotvy. {0}.	The convoy has returned to Kotva. {0}.
+isl.log.arrived	Na ostrov připlulo lodí: {0}. Vykládka skončí za {1} h.	Ships reached the island: {0}. Unloading ends in {1} h.
+isl.log.arrived_queue	Na ostrov připlulo lodí: {0}. U mola je fronta, vykládka skončí až za {1} h.	Ships reached the island: {0}. There is a queue at the quay, unloading ends only in {1} h.
+isl.log.plan_waits	Plánované vyplutí se odkládá: {0}	The planned departure is delayed: {0}
+isl.log.plan_dropped	Plánované vyplutí zrušeno: {0}	The planned departure was dropped: {0}
+isl.log.forecast	Předpověď: bouře od {0} do {1}.	Forecast: storm from {0} to {1}.
+isl.log.storm	Bouře udeřila. Přímá a jižní trasa jsou pomalé.	The storm has struck. The direct and southern lanes are slow.
+isl.log.storm_over	Bouře odezněla.	The storm has passed.
+isl.log.foundered	Loď {0} ztroskotala v bouři.	{0} foundered in the storm.
+isl.log.sunk	Křižník potopil loď {0}. {1}.	The cruiser sank {0}. {1}.
+isl.log.damaged	Loď {0} je poškozená, pluje dál.	{0} is damaged but sails on.
+isl.log.repelled	Doprovod odrazil útok křižníku. {0}.	The escort beat off the cruiser. {0}.
+isl.log.contact	Konvoj hlásí křižník. {0}.	A convoy reports the cruiser. {0}.
+isl.log.spotted	Letadla našla křižník. {0}.	Aircraft found the cruiser. {0}.
+isl.log.raider_sunk	Křižník byl potopen.	The cruiser was sunk.
+isl.log.goal	Na ostrov dorazilo {0} balíků. Teď vraťte lodě.	{0} packages have reached the island. Now bring the ships home.
+isl.log.base_dry	Základna nemá zásoby, {0}. den.	The base has no supplies, day {0}.
+isl.log.base_down	Základna přestala pracovat.	The base has stopped working.
+isl.log.base_up	Základna opět pracuje.	The base is working again.
+isl.log.win	Doručeno {0} balíků, vráceno {1} lodí.	{0} packages delivered, {1} ships returned.
+isl.log.lose	Doručeno {0} balíků, vráceno {1} lodí. To nestačí.	{0} packages delivered, {1} ships returned. That is not enough.
+isl.err.late	Vyplutí by bylo až po konci scénáře.	The departure would come after the end of the scenario.
+isl.err.none	Takový konvoj nebo plán už není.	That convoy or plan no longer exists.
+isl.err.route	Neznámá trasa.	Unknown lane.
+isl.err.same	To už platí.	That is already so.
+isl.err.value	Neplatná hodnota.	Invalid value.
+isl.err.escorts	Tolik doprovodných lodí není volných.	Not that many escorts are free.
+isl.err.not_empty	Žádná loď ještě není vyložená.	No ship is unloaded yet.
+isl.err.ships	Vyberte aspoň jednu loď.	Choose at least one ship.
+isl.err.not_ready	Některá loď ještě není připravená.	One of the ships is not ready yet.
+isl.why.no_escort	Konvoj plul bez doprovodu.	The convoy sailed without an escort.
+isl.why.escort	Doprovodné lodě: {0}.	Escorts: {0}.
+isl.why.planes	Nad konvojem byla letadla.	Aircraft covered the convoy.
+isl.why.no_planes	Letadla trasu nekryla.	Aircraft did not cover the lane.
+isl.why.night	Byla noc, letadla nelétala.	It was night and aircraft did not fly.
+isl.why.fog	Mlha ztížila střelbu i pozorování.	Fog hampered gunnery and observation.
+isl.why.clear	Dobrá viditelnost pomohla útočníkovi.	Good visibility helped the attacker.
+isl.why.size	Velký konvoj byl snadno vidět ({0} lodí).	The large convoy was easy to see ({0} ships).
+isl.ai.patrol	Hlídkuje na své trase.	Patrols its lane.
+isl.ai.seen	Vrací se tam, kde zahlédl lodě.	Returns to where it saw ships.
+isl.ai.search	Hledá na jiné trase.	Searches another lane.
+isl.ai.repair	Odplouvá na opravu.	Leaves for repairs.
+isl.ai.breaks_off	Po střetu se stáhl.	Withdrew after the contact.
+con.title	Zimní kongres	The Winter Congress
+con.brief1	Leden 1947. Zastupujete Podhůří, vnitrozemskou republiku odříznutou od moře.	January 1947. You represent Podhůří, an inland republic cut off from the sea.
+con.brief2	Přístav Bělá je od války zavřený, zásoby docházejí a ve sporném Podlesí stojí kordijské brigády, celkem {0}. Platí jen příměří.	The port of Bělá has been closed since the war, supplies are running out and Kordian brigades stand in disputed Podlesí, {0} in all. Only a truce holds.
+con.brief3	Máte {0} dnů, jednání za den: {1}. Můžete zjišťovat zájmy delegací, získávat jejich důvěru, nabídnout peníze nebo předložit návrh. Dohoda platí, až ji podepíší všechny tři delegace.	You have {0} days, sessions per day: {1}. You can sound out the delegations, win their trust, offer money or table a proposal. The agreement is valid once all three delegations sign.
+con.brief4	Podpis nestačí. Dalších {0} dnů se počítá, zda se přístav opravdu otevřel, vlaky dojely a brigády odešly.	A signature is not enough. For another {0} days the game counts whether the port really opened, the trains arrived and the brigades left.
+con.tool_table	Jednací stůl	Negotiating table
+con.tool_area	Podlesí a přístav Bělá	Podlesí and the port of Bělá
+con.party.primori	Přímoří	Přímoří
+con.party.primori.d	Pobřežní stát, kterému patří přístav Bělá. Chce příjmy z dopravy a vlastní správu.	A coastal state that owns the port of Bělá. It wants income from traffic and its own administration.
+con.party.kordie	Kordie	Kordia
+con.party.kordie.d	Vojensky silnější soused. Drží Podlesí a nechce cizí dohled.	A militarily stronger neighbour. It holds Podlesí and does not want outside supervision.
+con.party.unie	Unie národů	Union of Nations
+con.party.unie.d	Mezinárodní organizace s malým rozpočtem. Trvá na kontrole a na hlasu místních obyvatel.	An international body with a small budget. It insists on supervision and on a voice for local people.
+con.issue.port	Přístav Bělá	Port of Bělá
+con.issue.supplies	Dodávky do vnitrozemí	Supplies to the interior
+con.issue.area	Správa Podlesí	Administration of Podlesí
+con.issue.supervision	Dohled nad odchodem vojsk	Supervision of the withdrawal
+con.opt.national	Správa Přímoří	Přímoří administration
+con.opt.national.d	Oprava běží hned, ale malým tempem.	Repairs start at once, but slowly.
+con.opt.joint	Společná správa	Joint administration
+con.opt.joint.d	První dny zabere zřízení úřadu, pak práce zrychlí.	The first days go to setting up the office, then work speeds up.
+con.opt.concession	Koncese na deset let	Ten-year concession
+con.opt.concession.d	Přístav opraví soukromá společnost a po deseti letech ho vrátí.	A private company repairs the port and returns it after ten years.
+con.opt.closed	Zatím nechat zavřený	Keep closed for now
+con.opt.closed.d	Přístav se neopraví. Dodávky zůstanou na malé cestě po souši.	The port is not repaired. Supplies stay on a small overland route.
+con.opt.quota	Pevná denní kvóta	Fixed daily quota
+con.opt.quota.d	Stálé množství každý den, pokud stačí přístav a trať.	A steady amount every day if port and railway can carry it.
+con.opt.market	Volný nákup	Free purchase
+con.opt.market.d	Množství kolísá podle trhu.	The amount varies with the market.
+con.opt.corridor	Železniční koridor	Railway corridor
+con.opt.corridor.d	Nejvíc zboží, ale až po odchodu poloviny brigád.	The most goods, but only after half the brigades have left.
+con.opt.split	Rozdělení území	Partition
+con.opt.split.d	Rychlé řešení, správa však zůstane slabší.	A quick solution, but administration stays weaker.
+con.opt.joint_area	Společná správa území	Joint rule of the area
+con.opt.joint_area.d	Funguje dobře jen tehdy, když si strany věří.	Works well only if the sides trust each other.
+con.opt.plebiscite	Hlasování obyvatel	Plebiscite
+con.opt.plebiscite.d	Pomalejší začátek, pevný výsledek.	A slower start, a firm result.
+con.opt.union_area	Správa Unie národů	Union of Nations rule
+con.opt.union_area.d	Nejúčinnější správa, Kordie ji nese těžce.	The most effective administration, hard for Kordia to accept.
+con.opt.none	Bez dohledu	No supervision
+con.opt.none.d	Porušení se sotva zjistí.	Violations will hardly be noticed.
+con.opt.mutual	Vzájemné hlídky	Mutual patrols
+con.opt.mutual.d	Obě strany posílají pozorovatele. Část porušení odhalí.	Both sides send observers. They find some violations.
+con.opt.union	Pozorovatelé Unie	Union observers
+con.opt.union.d	Brigády odcházejí nejrychleji a porušení vyjde najevo.	Brigades leave fastest and violations come to light.
+con.opt.staged	Odchod po etapách	Staged withdrawal
+con.opt.staged.d	Každou etapu potvrdí obě strany.	Both sides confirm every stage.
+con.draft	Návrh dohody	Draft agreement
+con.points	Jednání dnes: {0} z {1}	Sessions today: {0} of {1}
+con.ask	Zjistit postoj	Ask for a view
+con.ask_tip	Jedno jednání. Delegace řekne ano nebo ne, uvede důvody a navrhne změnu. Odmítnutí jí ubírá trpělivost.	One session. The delegation says yes or no, gives reasons and suggests a change. A refusal costs patience.
+con.calm	Uklidnit příměří	Calm the truce
+con.calm_tip	Jedno jednání. Společná komise prošetří incidenty a napětí klesne.	One session. A joint commission examines incidents and tension falls.
+con.propose	Předložit k podpisu	Table for signature
+con.propose_tip	Jedno jednání. Vyjádří se všechny delegace. Dohoda platí, jen když souhlasí všechny.	One session. Every delegation responds. The agreement is valid only if all accept.
+con.absent	Opustila jednání, vrátí se {0}. den	Left the talks, returns on day {0}
+con.est_yes	Podepsala by	Would sign
+con.est_no	Nepodepsala by	Would not sign
+con.est_unknown	Známé zájmy: {0} z {1}	Known interests: {0} of {1}
+con.est_good	Podle známých zájmů by podepsala	Would sign, judging by known interests
+con.est_near	Chybí málo, pomůže důvěra	Close, more trust would help
+con.est_far	Daleko od souhlasu	Far from agreement
+con.follow	Plnění dohody	Carrying out the agreement
+con.no_deal	Jednání skončila bez dohody	The talks ended without an agreement
+con.follow_day	{0}. den z {1}	Day {0} of {1}
+con.goal.port	Znovuotevření přístavu	Port reopened
+con.goal.supplies	Dodávky do vnitrozemí	Supplies to the interior
+con.goal.withdrawal	Odchod brigád	Brigades withdrawn
+con.goal.area	Fungující správa Podlesí	Working administration of Podlesí
+con.focus	Pomoc směřuje na:	Aid goes to:
+con.focus.port	přístav	the port
+con.focus.rail	železnici	the railway
+con.focus.area	správu území	the administration
+con.focus_tip.port	Čety v přístavu odvedou denně o jednotku práce víc.	Crews in the port do one more unit of work a day.
+con.focus_tip.rail	Každé čtyři dny přibude kapacita tratě o jednu dodávku denně.	Every four days the railway gains capacity for one more delivery a day.
+con.focus_tip.area	Správa Podlesí se zlepšuje rychleji.	The administration of Podlesí improves faster.
+con.protest	Protestovat proti porušení ({0})	Protest against violations ({0})
+con.protest_tip	Stojí 5 milionů a trochu zvýší napětí. Odhalené brigády odejdou.	Costs 5 million and raises tension a little. The discovered brigades leave.
+con.day	Den	Day
+con.tension	Napětí na linii příměří	Tension on the truce line
+con.tension_tip	Při hodnotě 100 příměří skončí. Bez dohody rozhodne po 21 dnech hranice 60.	At 100 the truce ends. Without an agreement, 60 is the limit that decides after 21 days.
+con.treasury	Peníze na jednání	Funds for the talks
+con.money	{0} mil.	{0} million
+con.how1	Každá delegace má u čtyř bodů vlastní zájmy. Dokud je nezjistíte, hra je neukáže.	Every delegation has its own interests on the four issues. The game shows them only after you find them out.
+con.how2	Souhlas závisí na součtu zájmů, důvěře a ústupcích. Většinu návrhů lze zachránit získáním důvěry, některé body jsou ale pro delegaci příliš drahé.	Consent depends on the sum of interests, trust and concessions. Trust can save most drafts, but some points cost a delegation too much.
+con.how3	Po podpisu rozhoduje skutečná práce: přístav, trať, odchod brigád a správa území.	After signing, real work decides: the port, the railway, the withdrawal and the administration.
+con.trust	Důvěra	Trust
+con.patience	Trpělivost	Patience
+con.interests	Zjištěné zájmy	Known interests
+con.unknown	neznámé	unknown
+con.v2	velmi vítá	strongly favours
+con.v1	vítá	favours
+con.v0	je jí to jedno	is indifferent
+con.v-1	nerada	dislikes
+con.v-2	odmítá	rejects
+con.no_reply	Delegace se zatím k žádnému návrhu nevyjádřila.	The delegation has not responded to any draft yet.
+con.counter	Navrhovaná změna	Suggested change
+con.take_counter	Převzít do návrhu	Put into the draft
+con.probe	Zjistit zájmy: {0}	Sound out: {0}
+con.probe_tip	Jedno jednání. Ukáže, co delegace v tomto bodě vítá a co odmítá.	One session. Shows what the delegation favours and rejects on this issue.
+con.talk	Osobní rozhovor	Private conversation
+con.talk_tip	Jedno jednání. Zvýší důvěru a trpělivost.	One session. Raises trust and patience.
+con.concede	Nabídnout pomoc ({0} mil.)	Offer aid ({0} million)
+con.concede_tip	Dvě jednání a peníze. Delegace pak spíš přijme i méně výhodný návrh. Nejvýš dvakrát.	Two sessions and money. The delegation will then accept a less favourable draft more easily. Twice at most.
+con.press	Veřejný nátlak	Public pressure
+con.press_tip	Dvě jednání. Delegace ustoupí, ale výrazně klesne důvěra a vzroste napětí.	Two sessions. The delegation yields, but trust falls sharply and tension rises.
+con.brigades	Brigády v Podlesí	Brigades in Podlesí
+con.port_work	Oprava přístavu	Port repairs
+con.port_day	hotovo {0}. den	done on day {0}
+con.port_capacity	Kapacita přístavu	Port capacity
+con.rail_capacity	Kapacita tratě	Railway capacity
+con.delivered_today	Doručeno dnes	Delivered today
+con.found	Odhalená porušení	Violations found
+con.follow_row	{0}. den: dodávky {1}, přístav {2}, odešlo {3}, správa {4} %	Day {0}: supplies {1}, port {2}, left {3}, administration {4} %
+con.area_why	Napětí každý den mírně roste a zvyšují ho incidenty. Snižuje ho společná komise a hlavně podepsaná dohoda.	Tension rises a little every day and incidents add to it. A joint commission lowers it, and above all a signed agreement.
+con.score	Skutečné plnění	Real fulfilment
+con.signed_terms	Podepsaná dohoda	Signed agreement
+con.kept	Co se opravdu stalo	What really happened
+con.map_port	Bělá	Bělá
+con.map_port_open	otevřen, {0} denně	open, {0} a day
+con.map_port_closed	zavřen, opraveno {0} %	closed, {0} % repaired
+con.map_town	Podhůří	Podhůří
+con.map_town_sub	doručeno {0}	delivered {0}
+con.map_kordie	Kordie	Kordia
+con.map_area	Podlesí	Podlesí
+con.map_area_sub	správa funguje na {0} %	administration works at {0} %
+con.tl_follow	Sloupce: denní dodávky. Červeně: napětí.	Bars: daily supplies. Red: tension.
+con.log.start	Delegace se sešly v horském hotelu.	The delegations have met in a mountain hotel.
+con.log.left	{0} opustila jednání.	{0} has left the talks.
+con.log.back	{0} se vrátila k jednání.	{0} has returned to the talks.
+con.log.probe	{0}: zjištěny zájmy, {1}.	{0}: interests found out, {1}.
+con.log.talk	{0}: důvěra +{1}.	{0}: trust +{1}.
+con.log.concede	{0} přijala pomoc za {1} mil.	{0} accepted aid worth {1} million.
+con.log.pressure	Veřejný nátlak: {0}.	Public pressure: {0}.
+con.log.calm	Komise uklidnila linii příměří, napětí −{0}.	The commission calmed the truce line, tension −{0}.
+con.log.would_sign	{0} by návrh podepsala.	{0} would sign the draft.
+con.log.refuses	{0} návrh odmítá.	{0} rejects the draft.
+con.log.rejected	Návrh neprošel, souhlasí {0} ze {1}.	The draft failed, {0} of {1} accept.
+con.log.signed	Dohoda podepsána {0}. den.	Agreement signed on day {0}.
+con.log.days_left	Do konce kongresu zbývá {0} dní.	{0} days remain until the congress ends.
+con.log.incident0	Přestřelka hlídek v Podlesí, napětí +{0}.	Patrols exchanged fire in Podlesí, tension +{0}.
+con.log.incident1	Zadržený vlak na demarkační čáře, napětí +{0}.	A train was stopped at the demarcation line, tension +{0}.
+con.log.incident2	Výbuch ve skladišti, strany se obviňují, napětí +{0}.	An explosion in a warehouse, the sides blame each other, tension +{0}.
+con.log.war	Příměří skončilo, boje se obnovily.	The truce has ended and fighting has resumed.
+con.log.truce	Kongres skončil bez dohody, příměří trvá.	The congress ended without an agreement, the truce holds.
+con.log.port_open	Přístav Bělá otevřen {0}. den po podpisu.	The port of Bělá opened on day {0} after signing.
+con.log.brigade	Odešla brigáda, celkem {0} z {1}.	A brigade has left, {0} of {1} in total.
+con.log.violation	Pozorovatelé našli brigádu, která měla odejít.	Observers found a brigade that should have left.
+con.log.protest	Po protestu odešly skryté brigády: {0}.	After the protest hidden brigades left: {0}.
+con.end.full	Dohoda byla splněna ve všech čtyřech bodech.	The agreement was fulfilled on all four points.
+con.end.good	Dohoda drží, jeden bod se nepodařilo splnit.	The agreement holds, one point was not fulfilled.
+con.end.paper	Dohoda zůstala z větší části na papíře.	The agreement stayed mostly on paper.
+con.end.truce	Dohoda nevznikla, příměří pokračuje.	No agreement was reached, the truce continues.
+con.end.war	Konflikt se obnovil.	The conflict has resumed.
+con.err.signed	Dohoda už je podepsaná.	The agreement is already signed.
+con.err.nothing_found	Žádné porušení není prokázané.	No violation has been proven.
+con.err.money	Na to nejsou peníze.	There is no money for that.
+con.err.points	Dnes už není čas na další jednání.	There is no time for more talks today.
+con.err.absent	Delegace teď nejedná.	The delegation is not taking part now.
+con.err.known	Tyto zájmy už znáte.	You already know these interests.
+con.err.enough	Víc ústupků už delegace nepřijme.	The delegation will not accept more concessions.
+con.why.likes	Vítá: {0}	Favours: {0}
+con.why.minds	Vadí jí: {0}	Objects to: {0}
+con.why.trust	Důvěřuje vám	Trusts you
+con.why.distrust	Nedůvěřuje vám	Does not trust you
+con.why.concession	Přijatá pomoc: {0}	Aid accepted: {0}
+con.why.tension	Rozhoduje pod tlakem napětí na hranici	Decides under the pressure of tension at the border

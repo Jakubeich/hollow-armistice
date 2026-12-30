@@ -1,0 +1,518 @@
+log.accepted	{0} přijímá: {1} ({2})	{0} accepts: {1} ({2})
+log.rejected	{0} odmítá: {1}	{0} rejects: {1}
+log.counter	{0} posílá protinávrh: {1}	{0} makes a counter-offer: {1}
+log.offer	{0} navrhuje: {1}	{0} proposes: {1}
+log.offer_expired	Nabídka propadla: {0} ({1})	The offer has expired: {0} ({1})
+log.act.improve	{0} zlepšuje vztahy se státem {1}	{0} improves relations with {1}
+log.act.protest	{0} protestuje proti postupu státu {1}	{0} protests against the actions of {1}
+log.act.condemn	{0} veřejně odsuzuje stát {1}	{0} publicly condemns {1}
+log.act.embargo	{0} vyhlašuje embargo proti státu {1}	{0} declares an embargo against {1}
+log.act.lift_embargo	{0} ruší embargo proti státu {1}	{0} lifts its embargo against {1}
+log.air_sunk	Letectvo potopilo lodě v oblasti {0}: {1}	Aircraft sank ships in {0}: {1}
+log.alliance_join	{0} vstupuje do aliance {1}	{0} joins the alliance {1}
+log.alliance_leave	{0} opouští alianci {1}	{0} leaves the alliance {1}
+log.alliance_new	Vznikla aliance {0}, zakladatel: {1}	The alliance {0} was founded by {1}
+log.vote_yes	{0}: návrh prošel – {1}	{0}: motion carried – {1}
+log.vote_no	{0}: návrh neprošel – {1}	{0}: motion defeated – {1}
+log.battle_start	Boj o {0}: útočí {1}, brání se {2}	Battle for {0}: {1} attacks, {2} defends
+log.battle_won	{0}: útočník ({1}) prorazil, obrana ({2}) ustoupila. Ztráty {3} / {4}	{0}: the attacker ({1}) broke through, the defence ({2}) fell back. Losses {3} / {4}
+log.battle_held	{0}: útok ({1}) byl odražen, obrana ({2}) vydržela. Ztráty {3} / {4}	{0}: the attack ({1}) was repelled, the defence ({2}) held. Losses {3} / {4}
+log.built	Dokončeno: {0}, {1}	Completed: {0}, {1}
+log.repaired	Opraveno: {0}, {1}	Repaired: {0}, {1}
+log.called	{0} žádá o vojenskou pomoc stát {1}	{0} asks {1} for military help
+log.cancelled	{0} vypovídá smlouvu: {1}	{0} cancels a treaty: {1}
+log.capital_moved	{0}: vláda sídlí v kraji {1}	{0}: the government now sits in {1}
+log.capitulated	{0} kapituluje	{0} capitulates
+log.cargo_lost	Ztracený náklad: {0}, {1}	Cargo lost: {0}, {1}
+log.ceasefire	Příměří: {0}	Ceasefire: {0}
+log.ceasefire_over	Příměří skončilo: {0}	The ceasefire has ended: {0}
+log.ceded	{0} přechází od státu {1} ke státu {2}	{0} passes from {1} to {2}
+log.choice	{2}: {0} – {1}	{2}: {0} – {1}
+log.command_failed	Příkaz nelze provést ({0}): {1}	The order cannot be carried out ({0}): {1}
+log.convoy	Napadený konvoj v oblasti {0}, ztraceno lodí: {1}	Convoy attacked in {0}, ships lost: {1}
+log.crisis	{0}: vládní krize	{0}: government crisis
+log.default	{0} nesplácí státní dluh	{0} defaults on its debt
+log.doctrine	Armáda přijala doktrínu: {0}	The army adopted a doctrine: {0}
+log.election	Volby vyhrál směr {0} ({1} %)	The election was won by {0} ({1}%)
+log.election_postponed	Volby byly kvůli válce odloženy	The election was postponed because of the war
+log.evaluation	Den hodnocení: 31. prosince 1949. Hra může pokračovat.	The day of evaluation: 31 December 1949. The game may continue.
+log.exile	{0}: vláda odešla do exilu, hostitel {1}	{0}: the government has gone into exile, host: {1}
+log.flood	Povodeň: {0}	Flood: {0}
+log.goal	Splněný úkol: {0}	Objective achieved: {0}
+log.gone	{0} zaniká jako stát	{0} ceases to exist as a state
+log.isolated	{0} je bez spojení u {1}	{0} is cut off near {1}
+log.joined	{0} vstupuje do války na straně státu {1}	{0} enters the war on the side of {1}
+log.refused	{0} odmítá pomoci státu {1}	{0} refuses to help {1}
+log.landed	{0}: vylodění, {1}	{0}: landing at {1}
+log.launched	Na vodu byla spuštěna loď {0} ({1})	Launched: {0} ({1})
+log.law	Platí nový zákon: {0}	A new law is in force: {0}
+log.merchant	Dokončena skupina obchodních lodí	A group of merchant ships was completed
+log.minister	{0} přebírá úřad: {1}	{0} takes office: {1}
+log.mobilise	{0}: mobilizace na {1} %	{0}: mobilisation at {1}%
+log.naval_battle	Námořní bitva, {0}: {1} ztratila lodí {2}, {3} {4}	Naval battle, {0}: {1} lost {2} ships, {3} lost {4}
+log.new_government	Nová vláda, směr {0}, v čele {1}	New government, {0}, led by {1}
+log.new_host	{0}: vláda se přesunula do státu {1}	{0}: the government moved to {1}
+log.op_done	Operace splněna: {0}	Operation accomplished: {0}
+log.op_failed	Operace selhala: {0}	Operation failed: {0}
+log.op_aborted	Operace zastavena: {0}	Operation stopped: {0}
+log.op_retreat	Operace přešla do ústupu: {0}	Operation turned into a withdrawal: {0}
+log.op_phase	{0}: začíná fáze {1}	{0}: phase {1} begins
+log.peace	Mír: {0}	Peace: {0}
+log.promise_agreed	Dohodnutý závazek: {0}	Commitment agreed: {0}
+log.promise_broken	Porušený závazek: {0} (splněno {1} %)	Broken commitment: {0} ({1}% fulfilled)
+log.promise_kept	Dodržený závazek: {0}	Commitment kept: {0}
+log.promises_offered	Koaliční partneři předložili nové požadavky	Coalition partners have presented new demands
+log.regime	{0}: změna zřízení – {1}	{0}: change of regime – {1}
+log.region	{0} přechází ze správy státu {1} pod správu státu {2}	{0} passes from the administration of {1} to {2}
+log.research	Dokončený výzkum: {0}	Research completed: {0}
+log.restored	Obnovený stát: {0}	State restored: {0}
+log.returned	{0}: vláda se vrátila do vlasti ({1})	{0}: the government has returned home ({1})
+log.sabotage	Sabotáž: {0} – {1}	Sabotage: {0} – {1}
+log.sunk	Potopena loď {0} ({1})	Ship lost: {0} ({1})
+log.surrendered	{0} složila zbraně u {1}, zajatých: {2}	{0} laid down its arms near {1}, prisoners: {2}
+log.trade_no_route	Obchod nemá cestu: {0} ze státu {1}	Trade has no route: {0} from {1}
+log.trained	{0} dokončila výcvik, {1}	{0} has completed training, {1}
+log.troops_hit	Přepravované jednotky byly napadeny: {0}, ztráty {1} %	Troops at sea were attacked: {0}, losses {1}%
+log.unrest	Nepokoje: {0}	Unrest: {0}
+log.war	{0} vyhlašuje válku státu {1}	{0} declares war on {1}
+log.war_over	Válka skončila: {0} – {1}	The war is over: {0} – {1}
+cause.alliance_project	Společný projekt aliance	Joint alliance project
+cause.appointment	Nové jmenování	A new appointment
+cause.attacked	Byli jsme napadeni	We were attacked
+cause.bombing	Nálety na města	Air raids on cities
+cause.broken_treaty	Porušená smlouva: {0}	Broken treaty: {0}
+cause.capital_lost	Ztráta hlavního města	Loss of the capital
+cause.capitulation	Kapitulace	Capitulation
+cause.ceded	Ztráta území	Loss of territory
+cause.confidence	Vyslovená důvěra	Vote of confidence
+cause.default	Státní bankrot	State default
+cause.diplomacy	Diplomatický krok	Diplomatic act
+cause.dismissal	Odvolání: {0}	Dismissal: {0}
+cause.election	Volby	Election
+cause.event	{0}	{0}
+cause.goal	Splněný úkol: {0}	Objective achieved: {0}
+cause.governing	Běžné vládnutí	Day-to-day government
+cause.kept_word	Dodržené slovo: {0}	Kept our word: {0}
+cause.forgotten	Partneři pozvolna zapomínají	Partners slowly forget
+cause.law	{0}	{0}
+cause.left_alliance	Odchod z aliance	Leaving the alliance
+cause.mediation	Zprostředkování	Mediation
+cause.mobilise	Mobilizace	Mobilisation
+cause.new_government	Nová vláda	New government
+cause.peace	Mír	Peace
+cause.peace_lasts	Trvající mír	Lasting peace
+cause.promise_broken	Porušený závazek: {0}	Broken commitment: {0}
+cause.promise_kept	Dodržený závazek: {0}	Commitment kept: {0}
+cause.promise_made	Nový závazek vlády	A new government commitment
+cause.protest	Protest státu {0}	Protest by {0}
+cause.purge	Čistka ve vedení	Purge of the leadership
+cause.reforms	Reformy	Reforms
+cause.refused_call	Odmítnutá pomoc: {0}	Refused help: {0}
+cause.return	Návrat vlády	Return of the government
+cause.ship_lost	Ztráta lodi {0}	Loss of {0}
+cause.success	Vojenský úspěch	Military success
+cause.surrender	Kapitulace jednotky	Surrender of a unit
+cause.trend_trust	Denní vývoj: spokojenost lidí	Daily trend: public satisfaction
+cause.trend_stability	Denní vývoj: poměry ve vládě	Daily trend: state of the government
+cause.trend_cohesion	Denní vývoj: soudržnost společnosti	Daily trend: social cohesion
+cause.ultimatum	Přijali jsme ultimátum	We accepted an ultimatum
+cause.ultimatum_sent	Odeslané ultimátum	Ultimatum sent
+cause.undelivered	Nedodané zboží: {0}	Undelivered goods: {0}
+cause.unrest	Nepokoje: {0}	Unrest: {0}
+cause.victory	Vítězství	Victory
+cause.war	Válka	War
+cause.war_declared	Vyhlášení války: {0}	Declaration of war: {0}
+cause.war_lasts	Dlouhá válka	A long war
+part.base	Základ {0}	Base {0}
+part.food	Potraviny {0}	Food {0}
+part.goods	Spotřební zboží {0}	Consumer goods {0}
+part.health	Zdraví {0}	Health {0}
+part.jobs	Zaměstnanost {0}	Employment {0}
+part.corruption	Korupce {0}	Corruption {0}
+part.reliability	Dodržování slova {0}	Reliability {0}
+part.laws	Zákony {0}	Laws {0}
+part.services	Veřejné služby {0}	Public services {0}
+part.taxes	Daně {0}	Taxes {0}
+part.weariness	Únava z války {0}	War weariness {0}
+part.war	Válka {0}	War {0}
+part.unrest	Nepokoje {0}	Unrest {0}
+part.trust	Důvěra {0}	Trust {0}
+part.cabinet	Kabinet {0}	Cabinet {0}
+part.party	Podpora vládní strany {0}	Support for the ruling party {0}
+part.coalition	Koalice {0}	Coalition {0}
+part.crisis	Vládní krize {0}	Government crisis {0}
+part.loyalty	Loajalita krajů {0}	Regional loyalty {0}
+part.admin	Zatížení správy {0}	Administrative burden {0}
+part.regime	Zřízení {0}	Regime {0}
+part.support	Podpora {0}	Support {0}
+part.threat	Vnější hrozba {0}	External threat {0}
+part.unity	Národní jednota {0}	National unity {0}
+why.ally	Jsme spojenci {0}	We are allies {0}
+why.bad_members	Nevěříme jiným členům {0}	We distrust other members {0}
+why.bluff	Hrozbě nevěříme {0}	We do not believe the threat {0}
+why.broken	Porušené sliby z minulosti {0}	Promises broken in the past {0}
+why.claims	Územní nároky {0}	Territorial claims {0}
+why.common_war	Společný nepřítel {0}	A common enemy {0}
+why.embargo	Embargo {0}	Embargo {0}
+why.fear	Obava z odvety {0}	Fear of retaliation {0}
+why.front	Situace na frontě {0}	Situation at the front {0}
+why.gain	Vlastní prospěch {0}	Our own gain {0}
+why.gift	Dostaneme něco navíc {0}	We receive something extra {0}
+why.independence	Samostatnost {0}	Independence {0}
+why.land	Cena území {0}	Value of the land {0}
+why.money	Cena {0}	Price {0}
+why.need	Zboží potřebujeme {0}	We need the goods {0}
+why.neutrality	Neutralita {0}	Neutrality {0}
+why.occupied	Držené území {0}	Territory held {0}
+why.other_alliance	Závazky v jiné alianci {0}	Obligations in another alliance {0}
+why.others	Stejného nepřítele zaměstnávají i jiné mocnosti {0}	Other powers are fighting the same enemy {0}
+why.politics	Rozdíl v zřízení {0}	Political differences {0}
+why.price	Výhodnost ceny {0}	Attractiveness of the price {0}
+why.speaker	Za celou stranu rozhoduje jiný stát {0}	Another state decides for the whole side {0}
+why.prospects	Vyhlídky války {0}	Prospects of the war {0}
+why.protection	Potřebujeme ochranu {0}	We need protection {0}
+why.relations	Vzájemné vztahy {0}	Mutual relations {0}
+why.reliability	Vaše spolehlivost {0}	Your reliability {0}
+why.reputation	Vaše pověst {0}	Your reputation {0}
+why.security	Naše bezpečnost {0}	Our security {0}
+why.sovereignty	Zásah do svrchovanosti {0}	Infringement of sovereignty {0}
+why.spare	Přebytek zásob {0}	Surplus of stocks {0}
+why.subject	Závislé postavení {0}	Dependent status {0}
+why.threat	Vnější hrozba {0}	External threat {0}
+why.trade_law	Zákon o zahraničním obchodu {0}	Trade law {0}
+why.war	Jsme ve válce {0}	We are at war {0}
+why.war_risk	Riziko zatažení do války {0}	Risk of being drawn into war {0}
+why.weariness	Únava z války {0}	War weariness {0}
+why.will	Vůle pokračovat {0}	Will to continue {0}
+rel.aggression	Útočná válka	War of aggression
+rel.aid	Poskytnutá pomoc	Aid given
+rel.ally	Spojenectví	Alliance
+rel.betrayed	Zrada závazku	Betrayed commitment
+rel.broken	Porušená smlouva	Broken treaty
+rel.embargo	Embargo	Embargo
+rel.event	Události	Events
+rel.guarantee	Záruka	Guarantee
+rel.helped	Pomoc ve válce	Help in war
+rel.improve	Zlepšování vztahů	Improved relations
+rel.left_alliance	Odchod z aliance	Left the alliance
+rel.mediation	Zprostředkování	Mediation
+rel.mobilise	Mobilizace u hranic	Mobilisation near the border
+rel.pact	Pakt o neútočení	Non-aggression pact
+rel.promise	Sliby	Promises
+rel.protest	Protest	Protest
+rel.trade	Obchod	Trade
+rel.ultimatum	Ultimátum	Ultimatum
+rel.undelivered	Nedodané zboží	Undelivered goods
+rel.war	Válka	War
+rel.base	Dlouhodobý postoj	Long-term attitude
+rel.regime	Zřízení	Regime
+rel.same_side	Společný boj	Fighting side by side
+offer.trade	Obchodní smlouva	Trade treaty
+offer.transit	Průjezd zboží	Transit of goods
+offer.nonaggression	Pakt o neútočení	Non-aggression pact
+offer.guarantee	Záruka nezávislosti	Guarantee of independence
+offer.access	Průchod vojsk	Military access
+offer.ports	Využití přístavů	Use of ports
+offer.airfields	Využití letišť	Use of airfields
+offer.intel	Sdílení zpráv	Intelligence sharing
+offer.milaid	Vojenská pomoc	Military aid
+offer.ecoaid	Hospodářská pomoc	Economic aid
+offer.licence	Výrobní licence	Production licence
+offer.invite	Pozvání do aliance	Invitation to an alliance
+offer.join	Žádost o členství v alianci	Request to join an alliance
+offer.territory	Předání území	Transfer of territory
+offer.mediate	Zprostředkování míru	Peace mediation
+offer.ultimatum	Ultimátum	Ultimatum
+offer.ceasefire	Příměří	Ceasefire
+offer.peace	Mírový návrh	Peace proposal
+offer.reconstruction	Program obnovy	Reconstruction programme
+offer.demand	Požadavek	Demand
+offer.amount	Neplatné množství	Invalid amount
+offer.at_war	Státy jsou ve válce	The states are at war
+offer.exists	Taková smlouva už platí	Such a treaty is already in force
+offer.gone	Protistrana už neexistuje	The other party no longer exists
+offer.no_alliance	Stát není v žádné alianci	The state is not in any alliance
+offer.no_treaty	Taková smlouva neplatí	No such treaty is in force
+offer.no_war	Státy spolu neválčí	The states are not at war
+offer.other_alliance	Stát je v jiné alianci	The state is in another alliance
+offer.pending	Na podobnou nabídku se čeká	A similar offer is pending
+offer.recent	O tomhle se jednalo nedávno	This was discussed recently
+offer.regions	Vyberte kraje	Select regions
+offer.self	Nelze jednat sám se sebou	You cannot negotiate with yourself
+offer.subject	Závislý stát o tom nerozhoduje	A dependent state cannot decide this
+treaty.Trade	Obchodní smlouva	Trade treaty
+treaty.Transit	Průjezd zboží	Transit of goods
+treaty.NonAggression	Pakt o neútočení	Non-aggression pact
+treaty.Guarantee	Záruka nezávislosti	Guarantee of independence
+treaty.MilitaryAccess	Průchod vojsk	Military access
+treaty.PortAccess	Využití přístavů	Use of ports
+treaty.AirAccess	Využití letišť	Use of airfields
+treaty.IntelSharing	Sdílení zpráv	Intelligence sharing
+treaty.MilitaryAid	Vojenská pomoc	Military aid
+treaty.EconomicAid	Hospodářská pomoc	Economic aid
+treaty.Licence	Výrobní licence	Production licence
+treaty.Alliance	Spojenectví	Alliance
+treaty.Embargo	Embargo	Embargo
+treaty.Truce	Mírová lhůta	Truce
+treaty.Reconstruction	Program obnovy	Reconstruction programme
+treaty.Demilitarised	Demilitarizované pásmo	Demilitarised zone
+promise.k_deliver	Dodat zboží domácnostem	Deliver goods to households
+promise.k_build	Dokončit stavbu	Complete a building
+promise.k_reserve	Udržet rezervu	Keep a reserve
+promise.k_share	Podíl civilní výroby	Share of civilian production
+promise.k_staff	Zajistit personál	Provide staff
+promise.k_law	Přijmout zákon	Pass a law
+promise.k_ally	Pomoci spojenci	Help an ally
+promise.amount	Neplatné množství	Invalid amount
+promise.closed	Závazek už je uzavřen	The commitment is closed
+promise.deadline	Neplatný termín	Invalid deadline
+promise.many	Vláda už má příliš mnoho závazků	The government already has too many commitments
+promise.refused_change	Partner změnu odmítl	The partner refused the change
+promise.too_many	Vláda už má příliš mnoho závazků	The government already has too many commitments
+promise.why_ally	Spojenec potřebuje pomoc	An ally needs help
+promise.why_build	Kraji chybí služby	The region lacks services
+promise.why_food	V kraji je málo jídla	The region is short of food
+promise.why_goods	V obchodech chybí zboží	The shops lack goods
+promise.why_reserve	Zásoby jsou příliš nízké	Stocks are too low
+promise.why_share	Průmysl vyrábí hlavně pro armádu	Industry works mainly for the army
+promise.why_staff	Nemocnice nemají personál	Hospitals lack staff
+war.ally	Na spojence nelze zaútočit	You cannot attack an ally
+war.ceasefire	Platí příměří	A ceasefire is in force
+war.support	Veřejnost válku nepodporuje	The public does not support a war
+war.truce	Platí mírová lhůta	A truce is in force
+war.exile	Exilová vláda nemůže vyhlásit válku	A government in exile cannot declare war
+war.end_attackers	zvítězili útočníci	the attackers won
+war.end_defenders	zvítězili obránci	the defenders won
+war.end_peace	uzavřen mír	peace was made
+war.end_settle	vyrovnání	settlement
+war.end_conference	mírová konference	peace conference
+war.join_alliance	{0} plní alianční závazek	{0} honours its alliance
+war.join_guarantee	{0} plní záruku	{0} honours its guarantee
+war.join_attacked	{0} byl napaden	{0} was attacked
+war.join_subject	{0} následuje nadřízený stát	{0} follows its overlord
+war.join_overlord	{0} brání závislý stát	{0} defends its subject
+war.scw	Španělská občanská válka	Spanish Civil War
+war.ww2	Druhá světová válka	Second World War
+war.sino_war	Čínsko-japonská válka	Sino-Japanese War
+war.sino	Čínsko-japonská válka	Sino-Japanese War
+war.pacific_war	Válka v Tichomoří	Pacific War
+war.winter_war	Zimní válka	Winter War
+war.continuation_war	Pokračovací válka	Continuation War
+war.czech_war	Válka o Československo	War over Czechoslovakia
+war.austrian_war	Válka o Rakousko	War over Austria
+war.memel_war	Válka o Klaipėdu	War over Klaipėda
+war.bessarabia_war	Válka o Besarábii	War over Bessarabia
+war.iraq_war	Válka v Iráku	War in Iraq
+war.chinese_civil_war	Čínská občanská válka	Chinese Civil War
+war.pair	Válka: {0} – {1}	War: {0} – {1}
+alliance.axis	Osa	Axis
+alliance.allies	Spojenci	Allies
+alliance.united_front	Jednotná fronta	United Front
+alliance.united_nations	Spojené národy	United Nations
+alliance.atlantic	Atlantický pakt	Atlantic Pact
+alliance.own	Aliance státu {0}	Alliance of {0}
+vote.war	vstup do války	entering the war
+vote.expel	vyloučení člena	expelling a member
+vote.project	společný projekt	joint project
+vote.leader	volba vedoucího státu	election of the leading state
+vote.share	společné zásoby	shared supplies
+vote.council	společný štáb	joint staff
+peace.contradiction	Podmínky si odporují	The terms contradict each other
+peace.double	Kraj je v návrhu dvakrát	A region appears twice in the proposal
+peace.empty	Návrh nemá žádné podmínky	The proposal contains no terms
+peace.no_state	Neznámý stát	Unknown state
+peace.no_war	Taková válka už neprobíhá	There is no such war
+peace.not_held	Kraj není v rukou předkladatele	The region is not held by the proposer
+peace.not_owner	Kraj nepatří uvedenému státu	The region does not belong to that state
+peace.region	Neznámý kraj	Unknown region
+peace.k_white	Mír beze změn hranic	Peace without territorial change
+peace.k_cede	Předání krajů	Transfer of regions
+peace.k_return	Návrat krajů	Return of regions
+peace.k_restore	Obnovení státu	Restoration of a state
+peace.k_found	Založení státu	Foundation of a state
+peace.k_release	Osamostatnění krajů	Release of regions
+peace.k_joint	Společná správa	Joint administration
+peace.k_reparations	Reparace	Reparations
+peace.k_demilitarise	Demilitarizace	Demilitarisation
+peace.k_prisoners	Návrat zajatců	Return of prisoners
+peace.k_puppet	Závislé postavení	Dependent status
+peace.k_annex	Připojení státu	Annexation
+peace.k_regions	Územní zisk	Territorial gain
+peace.k_disarm	Omezení armády	Limits on the army
+peace.k_supervise	Mezinárodní dohled	International supervision
+peace.k_reconstruction	Program obnovy	Reconstruction programme
+err.influence	Chybí politický vliv	Not enough influence
+err.money	Chybí peníze	Not enough money
+err.unknown	Neznámý příkaz	Unknown order
+err.dead	Stát už neexistuje	The state no longer exists
+err.args	Neúplný příkaz	Incomplete order
+event.gone	O události už bylo rozhodnuto	This event has already been decided
+event.option	Tuto možnost teď nelze zvolit	This option is not available now
+gov.candidate	Kandidáta nelze jmenovat	The candidate cannot be appointed
+gov.head	Hlavu státu nelze odvolat	The head of state cannot be dismissed
+gov.post	Neznámý úřad	Unknown post
+law.current	Tento zákon už platí	This law is already in force
+law.majority	Pro zákon není většina	There is no majority for the law
+law.pending	O jiném zákonu se už jedná	Another law is already pending
+law.recent	Zákon se změnil nedávno	The law was changed recently
+law.regime	Zřízení tento zákon neumožňuje	The regime does not allow this law
+law.unknown	Neznámý zákon	Unknown law
+law.war_only	Zákon lze přijmout jen za války nebo ohrožení	This law requires war or a serious threat
+law.war_support	Chybí podpora válečných opatření	War measures lack support
+line.glut	Sklady jsou plné, výroba zpomalila	Depots are full, production has slowed
+line.lost	Závod už nespravujete	You no longer control the plant
+line.no_plant	V kraji není vhodný závod	The region has no suitable plant
+line.tech	Chybí technologie	The technology is missing
+line.unknown	Neznámý výrobek	Unknown product
+line.wrong_plant	Závod tento výrobek nevyrábí	The plant cannot make this product
+line.money	Chybějí peníze na výrobu	There is no money for production
+line.energy	Chybí energie	Energy is short
+line.labour	Chybějí pracovníci	Workers are short
+build.already	Stavba už probíhá	Construction is already under way
+build.lost	Kraj už nespravujete	You no longer control the region
+build.max	Kraj dosáhl nejvyšší úrovně	The region has reached the maximum level
+build.no_coast	Kraj nemá pobřeží	The region has no coast
+build.no_damage	Není co opravovat	There is nothing to repair
+build.not_yours	Kraj nespravujete	You do not control the region
+build.unknown	Neznámá stavba	Unknown building
+research.known	Technologii už znáte	You already know this technology
+research.requires	Chybí předchozí výzkum	Earlier research is missing
+research.running	Výzkum už běží	Research is already under way
+research.slots	Všechny výzkumné skupiny pracují	All research teams are busy
+research.unknown	Neznámá technologie	Unknown technology
+design.created	Nová varianta: {0}	New variant: {0}
+design.many	Příliš mnoho variant	Too many variants
+design.name	Neplatný název	Invalid name
+design.points	Překročený rozpočet úprav	The modification budget was exceeded
+design.unknown	Neznámý vzor	Unknown design
+template.in_use	Vzor používají divize	Divisions use this template
+template.last	Poslední vzor nelze smazat	The last template cannot be deleted
+template.many	Příliš mnoho vzorů	Too many templates
+template.saved	Vzor uložen: {0}	Template saved: {0}
+template.size	Divize musí mít 1 až 14 praporů	A division must have 1 to 14 battalions
+template.support	Nejvýš šest podpůrných složek	No more than six support units
+template.tech	Chybí technologie pro některou složku	The technology for a component is missing
+template.unknown	Neznámý vzor	Unknown template
+army.busy	Jednotka právě bojuje nebo se přepravuje	The unit is fighting or in transit
+army.created	Armáda vytvořena	Army created
+army.cycle	Řetěz velení by byl v kruhu	The chain of command would be circular
+army.many	Příliš mnoho jednotek	Too many units
+army.n	{0}. armáda	Army {0}
+army.no_commander	Velitel není k dispozici	The commander is not available
+army.no_recruits	Chybějí branci	Recruits are short
+army.not_ready	Jednotka není připravena	The unit is not ready
+army.not_training	Jednotka není ve výcviku	The unit is not in training
+army.unknown	Neznámá armáda	Unknown army
+order.at_sea	Jednotka je na moři	The unit is at sea
+order.border	Hranici nelze překročit bez války nebo dohody	The border cannot be crossed without war or an agreement
+order.exhausted	Soudržnost je příliš nízká	Cohesion is too low
+order.no_path	K cíli nevede cesta	There is no path to the target
+order.no_rail	Chybí souvislá trať	There is no continuous railway
+order.rail_full	Trať nemá volnou kapacitu	The railway has no free capacity
+order.repatriate	Návrat domů po míru	Returning home after the peace
+order.strait	Úžinu blokuje nepřátelské loďstvo	The strait is blocked by an enemy fleet
+order.training	Jednotka je ve výcviku	The unit is in training
+air.fuel	Chybí palivo	Fuel is short
+air.full	Letiště je plné	The airfield is full
+air.in_transfer	Křídlo se přesouvá	The wing is transferring
+air.no_field	V kraji není letiště	The region has no airfield
+air.no_target	V dosahu není cíl	There is no target in range
+air.none_ready	Žádné letadlo není připravené	No aircraft is ready
+air.range	Cíl je mimo dolet	The target is out of range
+air.runway	Letiště nestačí na více vzletů	The airfield cannot handle more sorties
+air.tired	Osádky jsou vyčerpané	The crews are exhausted
+air.unknown	Neznámé křídlo	Unknown wing
+air.weather	Počasí nedovoluje let	The weather does not allow flying
+air.wrong_type	Letadla tento úkol neplní	The aircraft cannot perform this mission
+air.crews	Chybějí osádky	Crews are short
+air.ready	Omezuje počet připravených letadel	Limited by aircraft ready
+navy.damaged	Lodě jsou poškozené	The ships are damaged
+navy.empty	Svaz nemá lodě	The task force has no ships
+navy.fuel	Chybí palivo	Fuel is short
+navy.no_path	K cíli nevede cesta	There is no route to the target
+navy.no_port	Není dostupný přístav	No port is available
+navy.no_zone	Neznámá námořní oblast	Unknown sea zone
+navy.not_in_port	Svaz není v přístavu	The task force is not in port
+navy.not_together	Svazy nejsou na stejném místě	The task forces are not in the same place
+navy.range	Cíl je mimo dosah	The target is out of range
+navy.tired	Posádky jsou vyčerpané	The crews are exhausted
+navy.unknown	Neznámý svaz	Unknown task force
+sea.busy	Přeprava už probíhá	A transport is already under way
+sea.no_coast	Cíl neleží na pobřeží	The target is not on the coast
+sea.no_port	V kraji není použitelný přístav	The region has no usable port
+sea.no_right	Přístav nesmíte používat	You may not use the port
+sea.no_units	Žádné jednotky k nalodění	No units to embark
+sea.not_together	Jednotky nejsou ve stejném přístavu	The units are not in the same port
+sea.port_damaged	Přístav je příliš poškozen	The port is too badly damaged
+sea.ships	Chybějí volné lodě	There are no free ships
+sea.storm	Bouře brání vyplutí	A storm prevents sailing
+sea.unsafe	Trasu ohrožuje nepřátelské loďstvo	The route is threatened by an enemy fleet
+ship.rerouted	Zásilka změnila trasu	The shipment was rerouted
+ship.route_cut	Trasa je přerušena	The route is cut
+op.aborted	Operace zastavena	Operation stopped
+op.air_blocked	Letectvo nemůže zasáhnout	The air force cannot intervene
+op.all_tired	Všechny jednotky jsou vyčerpané	All units are exhausted
+op.approved	Operace schválena	Operation approved
+op.cancelled	Operace zrušena	Operation cancelled
+op.condition	Neplatná podmínka	Invalid condition
+op.done	Operace splněna	Operation accomplished
+op.kind	Neznámý druh fáze	Unknown phase type
+op.landing_failed	Vylodění se nezdařilo	The landing failed
+op.many	Příliš mnoho operací	Too many operations
+op.many_phases	Příliš mnoho fází	Too many phases
+op.no_phases	Operace nemá žádnou fázi	The operation has no phase
+op.no_target	Fáze nemá cíl	The phase has no target
+op.no_units	Operace nemá jednotky	The operation has no units
+op.no_units_left	V operaci nezbyly jednotky	No units are left in the operation
+op.ok	Podmínky jsou splněny	The conditions are met
+op.phase_done	Fáze splněna	Phase accomplished
+op.phase_started	Fáze zahájena	Phase started
+op.retreated	Jednotky ustoupily	The units have withdrawn
+op.running	Operace už běží	The operation is already running
+op.saved	Plán uložen	Plan saved
+op.stalled	Postup se zastavil	The advance has stalled
+op.unit_blocked	Jednotka nemá cestu	A unit has no path
+op.unit_supply	Jednotka nemá zásoby	A unit has no supplies
+op.unknown	Neznámá operace	Unknown operation
+seaname	{0}	{0}
+div.infantry	{0}. pěší divize	{0}. Infantry Division
+div.garrison	{0}. posádková divize	{0}. Garrison Division
+div.cavalry	{0}. jezdecká divize	{0}. Cavalry Division
+div.motorized	{0}. motorizovaná divize	{0}. Motorised Division
+div.armoured	{0}. obrněná divize	{0}. Armoured Division
+div.mountain	{0}. horská divize	{0}. Mountain Division
+div.marine	{0}. námořní pěší divize	{0}. Marine Division
+div.airborne	{0}. výsadková divize	{0}. Airborne Division
+tpl.infantry	Pěší divize	Infantry division
+tpl.garrison	Posádková divize	Garrison division
+tpl.cavalry	Jezdecká divize	Cavalry division
+tpl.motorized	Motorizovaná divize	Motorised division
+tpl.armoured	Obrněná divize	Armoured division
+tpl.mountain	Horská divize	Mountain division
+tpl.marine	Námořní pěchota	Marines
+wing.Fighters	{0}. stíhací křídlo	{0}. Fighter Wing
+wing.Bombers	{0}. bombardovací křídlo	{0}. Bomber Wing
+wing.NavalPlanes	{0}. námořní letecké křídlo	{0}. Naval Air Wing
+wing.TransportPlanes	{0}. dopravní křídlo	{0}. Transport Wing
+wing.ReconPlanes	{0}. průzkumné křídlo	{0}. Reconnaissance Wing
+fleet.main	{0}. hlavní svaz	{0}. Battle Group
+fleet.sub	{0}. ponorková flotila	{0}. Submarine Flotilla
+fleet.escort	{0}. doprovodná skupina	{0}. Escort Group
+fleet.new	{0}. nový svaz	{0}. New Task Force
+status.independent	nezávislý stát	independent state
+status.puppet	závislý stát	puppet state
+status.colony	kolonie	colony
+status.dominion	dominium	dominion
+status.protectorate	protektorát	protectorate
+status.supervised	pod dohledem	under supervision
+score.success	úspěch	success
+score.partial	částečný úspěch	partial success
+score.failure	neúspěch	failure
+score.none	bez hodnocení	not evaluated
+cause.trend_corruption	Denní vývoj: kontrola úřadů	Daily trend: control of the offices
+cause.trend_mobilisation	Denní vývoj: ochota nastoupit do armády	Daily trend: readiness to join the army
+cause.trend_reputation	Denní vývoj: pověst v zahraničí	Daily trend: standing abroad
+cause.trend_warsupport	Denní vývoj: postoj k válce	Daily trend: attitude to the war
+log.divided	Rozdělené území: {0} ztrácí část země, kterou drží jiní vítězové, vzniká tam {1}	A divided land: {0} loses the part held by other victors, {1} is founded there
+log.founded	{0}: vznikl nový stát, vláda sídlí v kraji {1}	{0}: a new state has been founded, its government sits in {1}
+log.hopeless	{0}: vláda uznala, že proti přesile už válku nelze vyhrát	{0}: the government has accepted that the war cannot be won against such odds

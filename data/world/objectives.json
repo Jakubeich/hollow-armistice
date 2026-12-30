@@ -1,0 +1,1414 @@
+[
+{
+"id": "cze_hold",
+"tags": [
+"CZE"
+],
+"measure": "own",
+"target": 100,
+"arg": "CZ_BOHEMIA,CZ_SUDETEN,SK_SOUTH,SK_NORTH",
+"icon": "map"
+},
+{
+"id": "cze_forts",
+"tags": [
+"CZE"
+],
+"measure": "building",
+"target": 125,
+"arg": "Fort",
+"relative": true,
+"when": [
+"controls CZ_SUDETEN"
+],
+"icon": "fort"
+},
+{
+"id": "cze_industry",
+"tags": [
+"CZE"
+],
+"measure": "industry",
+"target": 120,
+"arg": "",
+"relative": true,
+"when": [
+"!exile"
+],
+"icon": "factory"
+},
+{
+"id": "cze_allies",
+"tags": [
+"CZE"
+],
+"measure": "allies",
+"target": 2,
+"arg": "",
+"icon": "treaty"
+},
+{
+"id": "cze_free",
+"tags": [
+"CZE"
+],
+"measure": "independent",
+"target": 1,
+"arg": "",
+"icon": "flag"
+},
+{
+"id": "pol_hold",
+"tags": [
+"POL"
+],
+"measure": "own",
+"target": 90,
+"arg": "P_WARTHE,P_SILESIA,P_CORRIDOR,P_GENGOV,P_BIALYSTOK,P_VILNIUS,P_WBELARUS,P_WUKRAINE",
+"icon": "map"
+},
+{
+"id": "pol_cop",
+"tags": [
+"POL"
+],
+"measure": "building",
+"target": 180,
+"arg": "ArmsFactory",
+"relative": true,
+"when": [
+"!exile"
+],
+"icon": "factory"
+},
+{
+"id": "pol_free",
+"tags": [
+"POL"
+],
+"measure": "independent",
+"target": 1,
+"arg": "",
+"icon": "flag"
+},
+{
+"id": "pol_care",
+"tags": [
+"POL"
+],
+"measure": "goods",
+"target": 90,
+"arg": "",
+"icon": "crowd"
+},
+{
+"id": "ger_economy",
+"tags": [
+"GER"
+],
+"measure": "reserve",
+"target": 90,
+"arg": "Oil",
+"icon": "trade"
+},
+{
+"id": "ger_industry",
+"tags": [
+"GER"
+],
+"measure": "industry",
+"target": 130,
+"arg": "",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "ger_hold",
+"tags": [
+"GER"
+],
+"measure": "own",
+"target": 95,
+"arg": "GERMANY,G_SILESIA,G_POMERANIA,G_EASTPRUSSIA",
+"icon": "map"
+},
+{
+"id": "ger_trust",
+"tags": [
+"GER"
+],
+"measure": "reputation",
+"target": 45,
+"arg": "",
+"icon": "treaty"
+},
+{
+"id": "fra_hold",
+"tags": [
+"FRA"
+],
+"measure": "own",
+"target": 100,
+"arg": "F_OCC,F_ALSACE,F_FREE",
+"icon": "map"
+},
+{
+"id": "fra_word",
+"tags": [
+"FRA"
+],
+"measure": "reliability",
+"target": 60,
+"arg": "",
+"icon": "treaty"
+},
+{
+"id": "fra_gov",
+"tags": [
+"FRA"
+],
+"measure": "stability",
+"target": 55,
+"arg": "",
+"icon": "parliament"
+},
+{
+"id": "fra_air",
+"tags": [
+"FRA"
+],
+"measure": "building",
+"target": 150,
+"arg": "AircraftPlant",
+"relative": true,
+"icon": "plane"
+},
+{
+"id": "ukg_home",
+"tags": [
+"UKG"
+],
+"measure": "own",
+"target": 100,
+"arg": "GREATBRITAIN,N_IRELAND",
+"icon": "map"
+},
+{
+"id": "ukg_food",
+"tags": [
+"UKG"
+],
+"measure": "reserve",
+"target": 60,
+"arg": "Food",
+"icon": "ship"
+},
+{
+"id": "ukg_health",
+"tags": [
+"UKG"
+],
+"measure": "health",
+"target": 85,
+"arg": "",
+"icon": "hospital"
+},
+{
+"id": "ukg_debt",
+"tags": [
+"UKG"
+],
+"measure": "debt",
+"target": 60,
+"arg": "",
+"icon": "trade"
+},
+{
+"id": "ita_debt",
+"tags": [
+"ITA"
+],
+"measure": "debt",
+"target": 90,
+"arg": "",
+"icon": "trade"
+},
+{
+"id": "ita_hold",
+"tags": [
+"ITA"
+],
+"measure": "own",
+"target": 100,
+"arg": "ITALY,I_ISTRIA",
+"icon": "map"
+},
+{
+"id": "ita_goods",
+"tags": [
+"ITA"
+],
+"measure": "goods",
+"target": 90,
+"arg": "",
+"icon": "crowd"
+},
+{
+"id": "ita_steel",
+"tags": [
+"ITA"
+],
+"measure": "building",
+"target": 150,
+"arg": "Steelworks",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "sov_east",
+"tags": [
+"SOV"
+],
+"measure": "industry",
+"target": 140,
+"arg": "",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "sov_hold",
+"tags": [
+"SOV"
+],
+"measure": "own",
+"target": 100,
+"arg": "S_RUSSIA_NW,S_RUSSIA_C,S_UKRAINE,S_BELARUS,S_CAUCASUS",
+"icon": "map"
+},
+{
+"id": "sov_goods",
+"tags": [
+"SOV"
+],
+"measure": "goods",
+"target": 95,
+"arg": "",
+"icon": "crowd"
+},
+{
+"id": "sov_trust",
+"tags": [
+"SOV"
+],
+"measure": "trust",
+"target": 55,
+"arg": "",
+"icon": "parliament"
+},
+{
+"id": "usa_jobs",
+"tags": [
+"USA"
+],
+"measure": "industry",
+"target": 125,
+"arg": "",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "usa_trust",
+"tags": [
+"USA"
+],
+"measure": "trust",
+"target": 60,
+"arg": "",
+"icon": "parliament"
+},
+{
+"id": "usa_navy",
+"tags": [
+"USA"
+],
+"measure": "ships",
+"target": 130,
+"arg": "",
+"relative": true,
+"icon": "ship"
+},
+{
+"id": "usa_lead",
+"tags": [
+"USA"
+],
+"measure": "influence",
+"target": 60,
+"arg": "",
+"icon": "treaty"
+},
+{
+"id": "chi_hold",
+"tags": [
+"CHI"
+],
+"measure": "own",
+"target": 85,
+"arg": "C_HEBEI,C_SHANDONG,C_SHANXI,C_JIANGNAN,C_WUHAN,C_CANTON,C_SICHUAN,C_HUNAN,C_HENAN",
+"icon": "map"
+},
+{
+"id": "chi_corruption",
+"tags": [
+"CHI"
+],
+"measure": "corruption",
+"target": 25,
+"arg": "",
+"icon": "parliament"
+},
+{
+"id": "chi_food",
+"tags": [
+"CHI"
+],
+"measure": "food",
+"target": 95,
+"arg": "",
+"icon": "farm"
+},
+{
+"id": "chi_army",
+"tags": [
+"CHI"
+],
+"measure": "building",
+"target": 200,
+"arg": "ArmsFactory",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "jap_oil",
+"tags": [
+"JAP"
+],
+"measure": "reserve",
+"target": 120,
+"arg": "Oil",
+"icon": "trade"
+},
+{
+"id": "jap_home",
+"tags": [
+"JAP"
+],
+"measure": "own",
+"target": 100,
+"arg": "JAPAN",
+"icon": "map"
+},
+{
+"id": "jap_peace",
+"tags": [
+"JAP"
+],
+"measure": "weariness",
+"target": 20,
+"arg": "",
+"icon": "treaty"
+},
+{
+"id": "jap_industry",
+"tags": [
+"JAP"
+],
+"measure": "industry",
+"target": 130,
+"arg": "",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "bra_steel",
+"tags": [
+"BRA"
+],
+"measure": "building",
+"target": 2,
+"arg": "Steelworks",
+"icon": "factory"
+},
+{
+"id": "bra_dev",
+"tags": [
+"BRA"
+],
+"measure": "development",
+"target": 115,
+"arg": "",
+"relative": true,
+"icon": "road"
+},
+{
+"id": "bra_neutral",
+"tags": [
+"BRA"
+],
+"measure": "reputation",
+"target": 60,
+"arg": "",
+"icon": "treaty"
+},
+{
+"id": "bra_goods",
+"tags": [
+"BRA"
+],
+"measure": "goods",
+"target": 92,
+"arg": "",
+"icon": "crowd"
+},
+{
+"id": "tur_peace",
+"tags": [
+"TUR"
+],
+"measure": "own",
+"target": 100,
+"arg": "TURKEY",
+"icon": "map"
+},
+{
+"id": "tur_school",
+"tags": [
+"TUR"
+],
+"measure": "building",
+"target": 200,
+"arg": "University",
+"relative": true,
+"icon": "school"
+},
+{
+"id": "tur_army",
+"tags": [
+"TUR"
+],
+"measure": "allies",
+"target": 1,
+"arg": "",
+"icon": "treaty"
+},
+{
+"id": "tur_industry",
+"tags": [
+"TUR"
+],
+"measure": "industry",
+"target": 150,
+"arg": "",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "independent",
+"tags": [
+"ALB",
+"AUT",
+"BEL",
+"BUL",
+"DEN",
+"DNZ",
+"EST",
+"FIN",
+"GRE",
+"HUN",
+"IRL",
+"LAT",
+"LIT",
+"LUX",
+"NED",
+"NOR",
+"POR",
+"ROM",
+"SPA",
+"SPN",
+"SWE",
+"SUI",
+"YUG",
+"AFG",
+"BHU",
+"PRC",
+"XIN",
+"IRN",
+"IRQ",
+"MAN",
+"MEN",
+"MON",
+"NEP",
+"OMA",
+"SAU",
+"SIA",
+"TIB",
+"TAN",
+"YEM",
+"PHI",
+"RAJ",
+"EGY",
+"ETH",
+"LIB",
+"MEX",
+"GUA",
+"HON",
+"SAL",
+"NIC",
+"COS",
+"PAN",
+"CUB",
+"HAI",
+"DOM",
+"COL",
+"VEN",
+"ECU",
+"PER",
+"BOL",
+"PAR",
+"URU",
+"ARG",
+"CHL",
+"SLO",
+"CRO",
+"VIC",
+"RNG",
+"ICE",
+"KOR",
+"GDR"
+],
+"measure": "independent",
+"target": 1,
+"arg": "",
+"icon": "flag"
+},
+{
+"id": "peace",
+"tags": [
+"AUT",
+"BEL",
+"DEN",
+"NED",
+"NOR",
+"SWE",
+"SUI",
+"CAN",
+"MEX",
+"GUA",
+"HON",
+"SAL",
+"NIC",
+"COS",
+"PAN",
+"CUB",
+"HAI",
+"DOM",
+"COL",
+"VEN",
+"ECU",
+"PER",
+"BOL",
+"PAR",
+"URU",
+"ARG",
+"CHL",
+"AUS",
+"NZL",
+"VIC"
+],
+"measure": "peace",
+"target": 1,
+"arg": "",
+"icon": "treaty"
+},
+{
+"id": "industry",
+"tags": [
+"ALB",
+"BUL",
+"DNZ",
+"EST",
+"FIN",
+"GRE",
+"HUN",
+"IRL",
+"LAT",
+"LIT",
+"LUX",
+"POR",
+"ROM",
+"SPA",
+"SPN",
+"YUG",
+"AFG",
+"BHU",
+"PRC",
+"XIN",
+"IRN",
+"IRQ",
+"MAN",
+"MEN",
+"MON",
+"NEP",
+"OMA",
+"SAU",
+"SIA",
+"TIB",
+"TAN",
+"YEM",
+"PHI",
+"RAJ",
+"EGY",
+"ETH",
+"LIB",
+"SAF",
+"MEX",
+"GUA",
+"HON",
+"SAL",
+"NIC",
+"COS",
+"PAN",
+"CUB",
+"HAI",
+"DOM",
+"COL",
+"VEN",
+"ECU",
+"PER",
+"BOL",
+"PAR",
+"URU",
+"ARG",
+"CHL",
+"SLO",
+"CRO",
+"RNG",
+"ICE",
+"KOR"
+],
+"measure": "industry",
+"target": 200,
+"arg": "",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "food",
+"tags": [
+"AFG",
+"BHU",
+"PRC",
+"XIN",
+"IRN",
+"IRQ",
+"MAN",
+"MEN",
+"MON",
+"NEP",
+"OMA",
+"SAU",
+"SIA",
+"TIB",
+"TAN",
+"YEM",
+"PHI",
+"RAJ",
+"EGY",
+"ETH",
+"LIB",
+"SAF",
+"MEX",
+"GUA",
+"HON",
+"SAL",
+"NIC",
+"COS",
+"PAN",
+"CUB",
+"HAI",
+"DOM",
+"COL",
+"VEN",
+"ECU",
+"PER",
+"BOL",
+"PAR",
+"URU",
+"ARG",
+"CHL",
+"RNG",
+"KOR"
+],
+"measure": "reserve",
+"target": 90,
+"arg": "Food",
+"icon": "farm"
+},
+{
+"id": "health",
+"tags": [
+"ALB",
+"BUL",
+"DNZ",
+"EST",
+"FIN",
+"GRE",
+"HUN",
+"IRL",
+"LAT",
+"LIT",
+"LUX",
+"POR",
+"ROM",
+"SPA",
+"SPN",
+"YUG",
+"BHU",
+"IRQ",
+"MAN",
+"MEN",
+"MON",
+"NEP",
+"TAN",
+"PHI",
+"RAJ",
+"EGY",
+"SAF",
+"MEX",
+"GUA",
+"HON",
+"SAL",
+"NIC",
+"COS",
+"PAN",
+"CUB",
+"HAI",
+"DOM",
+"COL",
+"VEN",
+"ECU",
+"PER",
+"BOL",
+"PAR",
+"URU",
+"ARG",
+"CHL",
+"SLO",
+"CRO",
+"RNG",
+"ICE",
+"KOR"
+],
+"measure": "health",
+"target": 75,
+"arg": "",
+"icon": "hospital"
+},
+{
+"id": "goods",
+"tags": [
+"ALB",
+"AUT",
+"BEL",
+"BUL",
+"DEN",
+"DNZ",
+"EST",
+"FIN",
+"GRE",
+"HUN",
+"IRL",
+"LAT",
+"LIT",
+"LUX",
+"NED",
+"NOR",
+"POR",
+"ROM",
+"SPA",
+"SPN",
+"SWE",
+"SUI",
+"YUG",
+"CAN",
+"AUS",
+"NZL",
+"SLO",
+"CRO",
+"VIC",
+"ICE",
+"KOR",
+"GDR"
+],
+"measure": "goods",
+"target": 97,
+"arg": "",
+"icon": "crowd"
+},
+{
+"id": "debt",
+"tags": [
+"ALB",
+"AUT",
+"BEL",
+"BUL",
+"DEN",
+"DNZ",
+"EST",
+"FIN",
+"GRE",
+"HUN",
+"IRL",
+"LAT",
+"LIT",
+"LUX",
+"NED",
+"NOR",
+"POR",
+"ROM",
+"SPA",
+"SPN",
+"SWE",
+"SUI",
+"YUG",
+"CAN",
+"MEX",
+"GUA",
+"HON",
+"SAL",
+"NIC",
+"COS",
+"PAN",
+"CUB",
+"HAI",
+"DOM",
+"COL",
+"VEN",
+"ECU",
+"PER",
+"BOL",
+"PAR",
+"URU",
+"ARG",
+"CHL",
+"AUS",
+"NZL",
+"SLO",
+"CRO",
+"VIC",
+"ICE"
+],
+"measure": "debt",
+"target": 60,
+"arg": "",
+"icon": "trade"
+},
+{
+"id": "trust",
+"tags": [
+"ALB",
+"AUT",
+"BEL",
+"BUL",
+"DEN",
+"DNZ",
+"EST",
+"FIN",
+"GRE",
+"HUN",
+"IRL",
+"LAT",
+"LIT",
+"LUX",
+"NED",
+"NOR",
+"POR",
+"ROM",
+"SPA",
+"SPN",
+"SWE",
+"SUI",
+"YUG",
+"CAN",
+"AUS",
+"NZL",
+"SLO",
+"CRO",
+"VIC",
+"ICE",
+"KOR",
+"GDR"
+],
+"measure": "trust",
+"target": 60,
+"arg": "",
+"icon": "parliament"
+},
+{
+"id": "clean",
+"tags": [
+"AFG",
+"BHU",
+"PRC",
+"XIN",
+"IRN",
+"IRQ",
+"MAN",
+"MEN",
+"MON",
+"NEP",
+"SIA",
+"TAN",
+"PHI",
+"RAJ",
+"EGY",
+"ETH",
+"LIB",
+"SAF",
+"MEX",
+"GUA",
+"HON",
+"SAL",
+"NIC",
+"COS",
+"PAN",
+"CUB",
+"HAI",
+"DOM",
+"COL",
+"VEN",
+"ECU",
+"PER",
+"BOL",
+"PAR",
+"URU",
+"ARG",
+"CHL",
+"RNG"
+],
+"measure": "corruption",
+"target": 18,
+"arg": "",
+"icon": "parliament"
+},
+{
+"id": "rails",
+"tags": [
+"ALB",
+"BUL",
+"DNZ",
+"EST",
+"FIN",
+"GRE",
+"HUN",
+"IRL",
+"LAT",
+"LIT",
+"LUX",
+"POR",
+"ROM",
+"SPA",
+"SPN",
+"YUG",
+"AFG",
+"BHU",
+"PRC",
+"XIN",
+"IRN",
+"IRQ",
+"MAN",
+"MEN",
+"MON",
+"NEP",
+"OMA",
+"SAU",
+"SIA",
+"TIB",
+"TAN",
+"YEM",
+"PHI",
+"RAJ",
+"EGY",
+"ETH",
+"LIB",
+"SAF",
+"SLO",
+"CRO",
+"RNG",
+"ICE",
+"KOR",
+"GDR"
+],
+"measure": "building",
+"target": 130,
+"arg": "Railway",
+"relative": true,
+"icon": "road"
+},
+{
+"id": "merchant",
+"tags": [
+"GRE",
+"NOR",
+"DEN",
+"NED",
+"SWE",
+"PAN",
+"HON",
+"ARG",
+"YUG",
+"EST"
+],
+"measure": "allies",
+"target": 1,
+"arg": "",
+"icon": "ship"
+},
+{
+"id": "coal_reserve",
+"tags": [
+"SWE",
+"DEN",
+"SUI",
+"FIN",
+"NOR",
+"IRL",
+"ICE"
+],
+"measure": "reserve",
+"target": 60,
+"arg": "Coal",
+"icon": "trade"
+},
+{
+"id": "spa_republic",
+"tags": [
+"SPA"
+],
+"measure": "own",
+"target": 60,
+"arg": "SPAIN_REP,SPAIN_NORTH,SPAIN_NAT",
+"icon": "map"
+},
+{
+"id": "spn_recover",
+"tags": [
+"SPN"
+],
+"measure": "goods",
+"target": 90,
+"arg": "",
+"icon": "crowd"
+},
+{
+"id": "fin_karelia",
+"tags": [
+"FIN"
+],
+"measure": "own",
+"target": 100,
+"arg": "FINLAND,FI_KARELIA,FI_PETSAMO",
+"icon": "map"
+},
+{
+"id": "hun_trianon",
+"tags": [
+"HUN"
+],
+"measure": "reputation",
+"target": 45,
+"arg": "",
+"icon": "treaty"
+},
+{
+"id": "rom_oil",
+"tags": [
+"ROM"
+],
+"measure": "building",
+"target": 140,
+"arg": "Refinery",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "rom_hold",
+"tags": [
+"ROM"
+],
+"measure": "own",
+"target": 100,
+"arg": "ROMANIA,R_NTRANS,R_BESSARABIA,R_BUKOVINA,R_SDOBRUJA",
+"when": [
+"owns R_BESSARABIA"
+],
+"icon": "map"
+},
+{
+"id": "yug_unity",
+"tags": [
+"YUG"
+],
+"measure": "stability",
+"target": 55,
+"arg": "",
+"icon": "parliament"
+},
+{
+"id": "gre_hold",
+"tags": [
+"GRE"
+],
+"measure": "own",
+"target": 100,
+"arg": "G_MAINLAND,G_WEST,G_THRACE,G_CRETE",
+"icon": "map"
+},
+{
+"id": "ned_indies",
+"tags": [
+"NED"
+],
+"measure": "own",
+"target": 100,
+"arg": "NEI_SUMATRA,NEI_JAVA,NEI_BORNEO,NEI_EAST",
+"icon": "ship"
+},
+{
+"id": "bel_neutral",
+"tags": [
+"BEL"
+],
+"measure": "own",
+"target": 100,
+"arg": "BELGIUM",
+"icon": "map"
+},
+{
+"id": "raj_free",
+"tags": [
+"RAJ"
+],
+"measure": "independent",
+"target": 1,
+"arg": "",
+"icon": "flag"
+},
+{
+"id": "raj_development",
+"tags": [
+"RAJ"
+],
+"measure": "development",
+"target": 120,
+"arg": "",
+"relative": true,
+"icon": "road"
+},
+{
+"id": "eth_free",
+"tags": [
+"ETH"
+],
+"measure": "own",
+"target": 100,
+"arg": "ETHIOPIA",
+"icon": "map"
+},
+{
+"id": "prc_reform",
+"tags": [
+"PRC"
+],
+"measure": "trust",
+"target": 65,
+"arg": "",
+"icon": "farm"
+},
+{
+"id": "xin_balance",
+"tags": [
+"XIN"
+],
+"measure": "peace",
+"target": 1,
+"arg": "",
+"icon": "treaty"
+},
+{
+"id": "tib_quiet",
+"tags": [
+"TIB"
+],
+"measure": "peace",
+"target": 1,
+"arg": "",
+"icon": "treaty"
+},
+{
+"id": "irn_transit",
+"tags": [
+"IRN"
+],
+"measure": "building",
+"target": 200,
+"arg": "Railway",
+"relative": true,
+"icon": "road"
+},
+{
+"id": "sau_oil",
+"tags": [
+"SAU"
+],
+"measure": "building",
+"target": 2,
+"arg": "Refinery",
+"icon": "factory"
+},
+{
+"id": "phi_ready",
+"tags": [
+"PHI"
+],
+"measure": "divisions",
+"target": 200,
+"arg": "",
+"relative": true,
+"icon": "war"
+},
+{
+"id": "arg_steel",
+"tags": [
+"ARG"
+],
+"measure": "building",
+"target": 2,
+"arg": "Steelworks",
+"icon": "factory"
+},
+{
+"id": "mex_oil",
+"tags": [
+"MEX"
+],
+"measure": "building",
+"target": 150,
+"arg": "Refinery",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "chl_copper",
+"tags": [
+"CHL"
+],
+"measure": "debt",
+"target": 40,
+"arg": "",
+"icon": "trade"
+},
+{
+"id": "can_convoy",
+"tags": [
+"CAN"
+],
+"measure": "ships",
+"target": 200,
+"arg": "",
+"relative": true,
+"icon": "ship"
+},
+{
+"id": "aus_defence",
+"tags": [
+"AUS"
+],
+"measure": "own",
+"target": 100,
+"arg": "AUSTRALIA_E,AUSTRALIA_W,NEWGUINEA",
+"icon": "map"
+},
+{
+"id": "nzl_farm",
+"tags": [
+"NZL"
+],
+"measure": "reserve",
+"target": 200,
+"arg": "Food",
+"icon": "farm"
+},
+{
+"id": "saf_unity",
+"tags": [
+"SAF"
+],
+"measure": "trust",
+"target": 55,
+"arg": "",
+"icon": "parliament"
+},
+{
+"id": "man_industry",
+"tags": [
+"MAN"
+],
+"measure": "building",
+"target": 150,
+"arg": "Steelworks",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "vic_free",
+"tags": [
+"VIC"
+],
+"measure": "own",
+"target": 90,
+"arg": "F_OCC,F_FREE",
+"icon": "map"
+},
+{
+"id": "ice_trade",
+"tags": [
+"ICE"
+],
+"measure": "reserve",
+"target": 90,
+"arg": "Food",
+"icon": "ship"
+},
+{
+"id": "gdr_industry",
+"tags": [
+"GDR"
+],
+"measure": "industry",
+"target": 120,
+"arg": "",
+"relative": true,
+"icon": "factory"
+},
+{
+"id": "gdr_homes",
+"tags": [
+"GDR"
+],
+"measure": "health",
+"target": 75,
+"arg": "",
+"icon": "crowd"
+}
+]

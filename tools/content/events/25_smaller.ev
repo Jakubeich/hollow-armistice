@@ -1,0 +1,271 @@
+# Own events of smaller states. Dates and facts follow common reference works; effects are game estimates.
+# ---------------------------------------------------------------- Finland
+E fin_games | tags=FIN from=1938-07-20 until=1939-08-31 pic=road | !war | Olympijské hry pro Helsinky | Tokio se pořadatelství vzdalo a hry roku 1940 připadly nám. Stadion už stojí, chybějí silnice, hotely a letiště. | The Olympic Games for Helsinki | Tokyo has given up the Games and those of 1940 have fallen to us. The stadium stands already; roads, hotels and an airport are missing.
+O build | 90 | money -18 ; mod Construction 40 400 ; ind Reputation 50 ; ind Cohesion 30 | Dostavíme všechno včas. | Finish everything in time.
+O modest | 60 | money -6 ; ind Reputation 20 | Uspořádáme skromné hry. | Hold modest Games.
+O guns | 40 | stock Artillery 15 ; money -10 ; ind Reputation -20 | Peníze potřebuje armáda. | The army needs the money.
+E fin_isthmus | tags=FIN from=1939-06-01 until=1939-11-20 pic=fort | !war ; exists SOV ; controls FI_KARELIA | Letní práce na šíji | Studenti i úředníci se hlásí, že o dovolené budou zdarma kopat zákopy na Karelské šíji. | Summer work on the Isthmus | Students and clerks volunteer to spend their holidays digging trenches on the Karelian Isthmus.
+O dig | 100 | build Fort 30 ; mod Entrench 120 400 ; ind WarSupport 60 | Přijmeme každé ruce. | Accept every pair of hands.
+O quiet | 40 | rel SOV 40 ; ind Cohesion -20 | Nechceme dráždit souseda. | We do not want to provoke our neighbour.
+E fin_settlers | tags=FIN from=1945-05-05 until=1948-12-31 pic=farm | peace ; !exile ; !controls FI_KARELIA | Půda pro Karelany | Více než čtyři sta tisíc lidí přišlo o domov. Zákon by jim přidělil půdu státu, obcí i velkých statků. | Land for the Karelians | More than four hundred thousand people have lost their homes. A law would give them land from the state, the municipalities and large estates.
+O land | 100 | money -20 ; mod Farming 50 1000 ; ind Trust 60 ; ind Cohesion 40 | Rozdělíme půdu. | Divide the land.
+O towns | 50 | money -12 ; mod Production 40 700 ; ind Cohesion -20 | Najdeme jim práci ve městech. | Find them work in the towns.
+# ---------------------------------------------------------------- Sweden
+E swe_ore | tags=SWE from=1939-09-05 until=1944-06-30 repeat=900 pic=trade | !war ; war GER UKG ; exists GER | Ruda z Kiruny | Německé hutě stojí na naší rudě a Londýn žádá, abychom vývoz omezili. Výměnou z Německa přichází uhlí. | Ore from Kiruna | German steelworks depend on our ore and London asks us to limit exports. In return, coal comes from Germany.
+O sell | 90 | money 30 ; stock Coal 20 ; rel GER 60 ; rel UKG -60 | Smlouvy dodržíme. | Honour the contracts.
+O limit | 70 | money 12 ; stock Coal 6 ; rel UKG 40 ; rel GER -30 ; ind Influence 20 | Omezíme vývoz na předválečné množství. | Limit exports to the pre-war level.
+O stop | 15 | rel UKG 120 ; rel GER -250 ; mod Energy -60 300 | Vývoz zastavíme. | Stop the exports.
+E swe_loan | tags=SWE from=1940-04-20 until=1941-12-31 pic=war | !war ; war GER UKG | Obranná půjčka | Válka je za všemi našimi hranicemi. Vláda vypisuje půjčku a obchodníci ji nabízejí i ve výlohách. | The defence loan | War stands behind all our borders. The government floats a loan and shopkeepers advertise it in their windows.
+O loan | 100 | money 25 ; mod ArmsOutput 70 700 ; ind WarSupport 30 ; mobilise 400 | Zbrojíme z půjčky. | Arm on credit.
+O tax | 40 | law taxes_high ; mod ArmsOutput 50 700 ; ind Trust -20 | Raději zvýšíme daně. | Raise taxes instead.
+E swe_woodgas | tags=SWE,FIN,DEN,SUI from=1940-06-01 until=1944-12-31 repeat=4000 pic=road | !war ; war GER UKG | Auta na dříví | Dovoz benzinu vysychá. Dílny montují na nákladní auta kotle na dřevoplyn. | Cars that run on wood | Petrol imports are drying up. Workshops fit wood-gas generators to lorries.
+O fit | 100 | money -8 ; mod Fuel -80 900 ; stock Timber -10 | Přestavíme co nejvíc vozů. | Convert as many vehicles as possible.
+O ration | 60 | mod Fuel -40 500 ; mod Transport -30 500 | Benzin jen pro nejnutnější jízdy. | Petrol only for essential journeys.
+E swe_nordic | tags=SWE from=1948-05-01 until=1949-12-31 major pic=treaty | peace ; exists NOR ; exists DEN | Severský obranný svaz | Navrhujeme Norsku a Dánsku společnou obranu mimo velmocenské bloky. Oslo váhá, protože chce zbraně ze Západu. | A Nordic defence union | We propose a joint defence to Norway and Denmark outside the great-power blocs. Oslo hesitates because it wants arms from the West.
+O offer | 100 | treaty Guarantee NOR 1825 ; treaty Guarantee DEN 1825 ; rel NOR 80 ; rel DEN 80 | Převezmeme závazek první. | Take on the commitment first.
+O alone | 80 | mod ArmsOutput 40 700 ; ind Influence 20 | Zůstaneme neutrální sami. | Stay neutral on our own.
+# ---------------------------------------------------------------- Norway
+E nor_guard | tags=NOR from=1939-09-05 until=1940-04-05 pic=ship | !war ; war GER UKG | Hlídky podél pobřeží | Tisíce kilometrů fjordů hlídají staré lodě. Obě válčící strany chtějí využít naše vody. | Patrols along the coast | Thousands of kilometres of fjords are guarded by old ships. Both belligerents want to use our waters.
+O mobilise | 60 | mobilise 500 ; money -14 ; ind WarSupport 50 | Povoláme zálohy na jih země. | Call up reserves in the south.
+O navy | 80 | money -8 ; mod Detection 60 400 ; ind WarSupport 20 | Posílíme pobřežní hlídky. | Strengthen the coastal patrols.
+O trust | 50 | ind Trust 20 ; ind WarSupport -20 | Neutralita nás ochrání. | Neutrality will protect us.
+E nor_fleet | tags=NOR from=1940-04-20 until=1941-12-31 major pic=ship | exile | Obchodní loďstvo ve světě | Více než tisíc našich lodí je na mořích mimo dosah okupantů. Vláda je může převzít pod jednu správu. | The merchant fleet abroad | More than a thousand of our ships are at sea beyond the reach of the occupiers. The government can take them under one administration.
+O state | 100 | money 60 ; mod Convoys 150 1800 ; ind Influence 80 ; rel UKG 100 | Zrekvírujeme je pro společnou věc. | Requisition them for the common cause. | 500 mode historical
+O owners | 20 | money 15 ; ind Influence 20 | Ponecháme je majitelům. | Leave them to their owners.
+E nor_north | tags=NOR from=1945-05-10 until=1949-06-30 pic=road | peace ; !exile | Obnova severu | Finnmark ustupující vojska vypálila. Lidé se vracejí do sklepů a stanů. | Rebuilding the north | Retreating troops burned Finnmark. People are returning to cellars and tents.
+O rebuild | 100 | money -25 ; mod Construction 80 700 ; ind Cohesion 60 ; ind Trust 40 | Obnovíme každou obec. | Rebuild every village.
+O centres | 50 | money -12 ; ind Cohesion -30 ; mod Construction 40 400 | Soustředíme lidi do měst. | Concentrate people in the towns.
+# ---------------------------------------------------------------- Denmark
+E den_bridge | tags=DEN from=1937-09-26 until=1938-06-30 pic=road | !war | Most přes Storstrøm | Nový most spojil Sjælland s Falsterem. Inženýři už mají plány na další. | The Storstrøm Bridge | The new bridge has linked Zealand with Falster. The engineers already have plans for more.
+O more | 90 | money -15 ; mod Transport 50 900 | Stavme dál. | Keep building.
+O harbours | 60 | money -8 ; mod Convoys 30 700 | Raději přístavy. | Harbours instead.
+E den_pact | tags=DEN from=1939-05-20 until=1939-08-31 pic=treaty | !war ; exists GER ; !treaty NonAggression GER | Berlín nabízí smlouvu | Německo navrhlo severským státům pakty o neútočení. Švédsko, Norsko a Finsko odmítly. | Berlin offers a treaty | Germany has proposed non-aggression pacts to the Nordic states. Sweden, Norway and Finland declined.
+O sign | 100 | treaty NonAggression GER 3650 ; rel GER 60 ; rel UKG -20 | Podepíšeme. | Sign. | 400 mode historical
+O decline | 40 | rel GER -80 ; rel SWE 40 ; rel NOR 40 | Odmítneme jako sousedé. | Decline like our neighbours.
+E den_farms | tags=DEN from=1945-05-10 until=1948-12-31 pic=farm | peace ; !exile | Máslo a slanina pro Anglii | Británie zase kupuje naše potraviny, ale platí méně, než stojí krmivo. | Butter and bacon for England | Britain buys our food again but pays less than the fodder costs.
+O sell | 90 | money 18 ; rel UKG 60 ; ind Trust -10 | Udržíme trh i za nízkou cenu. | Keep the market even at a low price.
+O machines | 70 | money -15 ; mod Farming 70 900 | Koupíme statkům stroje. | Buy machines for the farms.
+# ---------------------------------------------------------------- Netherlands
+E ned_polder | tags=NED from=1937-07-15 until=1940-04-30 pic=farm | !war | Nová země ze dna moře | Hráze budoucího Noordoostpolderu rostou v bývalém Zuiderzee. Práce živí tisíce nezaměstnaných. | New land from the sea bed | The dykes of the future Noordoostpolder are rising in the former Zuiderzee. The work feeds thousands of unemployed.
+O speed | 90 | money -18 ; mod Farming 60 1400 ; ind Trust 30 | Urychlíme stavbu. | Speed up the work.
+O defence | 50 | build Fort 25 ; money -10 | Peníze dáme na vodní obrannou linii. | Spend the money on the water defence line.
+E ned_oil_talks | tags=NED from=1940-09-12 until=1941-06-30 major pic=trade | exists JAP ; !war JAP ; controls NEI_SUMATRA | Japonská delegace v Batávii | Vyjednavači z Tokia žádají pětkrát více ropy než dosud a dlouhodobou smlouvu. | A Japanese delegation in Batavia | Negotiators from Tokyo ask for five times more oil than before and for a long contract.
+O less | 100 | money 12 ; rel JAP -40 ; rel USA 30 | Nabídneme jen část. | Offer only a part. | 300 mode historical
+O refuse | 40 | rel JAP -160 ; rel USA 80 ; rel UKG 60 | Odmítneme. | Refuse.
+O sell | 25 | money 40 ; rel JAP 120 ; rel USA -120 | Prodáme, oč žádají. | Sell what they ask for.
+E ned_indonesia | tags=NED from=1945-08-17 until=1949-12-31 major pic=map | !exile ; owns NEI_JAVA ; !war JAP | Vyhlášení v Jakartě | Sukarno a Hatta vyhlásili nezávislost Indonésie. Na Jávě vznikají vlastní úřady i vojsko. | A proclamation in Jakarta | Sukarno and Hatta have proclaimed the independence of Indonesia. Java is forming offices and troops of its own.
+O talk | 80 | law localgov_autonomy ; ind Reputation 60 ; ind Stability -40 ; money -10 | Budeme jednat o federaci. | Negotiate a federation.
+O force | 70 | money -35 ; ind Reputation -120 ; ind Weariness 60 ; rel USA -80 ; mobilise 400 | Pošleme vojsko. | Send troops.
+# ---------------------------------------------------------------- Belgium
+E bel_line | tags=BEL from=1939-09-05 until=1940-05-05 pic=fort | !war ; war GER FRA | Linie od Antverp k Namuru | Generální štáb chce mezi pevnostmi postavit ocelové zátarasy a bunkry. | A line from Antwerp to Namur | The general staff wants steel barriers and bunkers between the fortresses.
+O build | 100 | money -18 ; build Fort 45 ; mod Entrench 80 400 | Postavíme ji. | Build it.
+O staff | 40 | rel FRA 120 ; rel UKG 100 ; rel GER -120 ; mod Planning 80 400 | Tajně sladíme plány s Francií. | Secretly coordinate plans with France.
+E bel_coal | tags=BEL from=1945-02-15 until=1947-12-31 pic=factory | !exile ; !losing | Bitva o uhlí | Doly pracují na polovinu a bez uhlí stojí všechno ostatní. | The battle for coal | The mines work at half capacity, and without coal everything else stands still.
+O miners | 100 | money -15 ; mod Extraction 120 700 ; mod Energy 50 700 ; ind Trust 30 | Horníkům vyšší mzdy, byty a dovolenou. | Higher wages, housing and holidays for miners.
+O prisoners | 50 | mod Extraction 90 500 ; ind Reputation -40 | Nasadíme zajatce a cizí dělníky. | Use prisoners and foreign workers.
+E bel_king | tags=BEL from=1945-07-16 until=1949-12-31 major pic=parliament | peace ; !exile | Královská otázka | Král je po válce v cizině. Jedna polovina země ho chce zpátky, druhá hrozí stávkou. | The royal question | The king is abroad after the war. One half of the country wants him back, the other threatens to strike.
+O regent | 100 | ind Stability 20 ; ind Cohesion -20 | Ponecháme regenta. | Keep the regent. | 300 mode historical
+O vote | 50 | ind Trust 40 ; ind Cohesion -60 ; ind Stability -20 | Rozhodne lidové hlasování. | Let the people vote.
+O return | 30 | ind Stability -80 ; party Conservative 50 ; ind Cohesion -40 | Pozveme krále zpět. | Invite the king back.
+# ---------------------------------------------------------------- Switzerland
+E sui_landi | tags=SUI from=1939-05-06 until=1939-08-31 pic=crowd | !war | Zemská výstava v Curychu | Výstava ukazuje řemesla, stroje i obranu země a přicházejí na ni miliony lidí. | The national exhibition in Zurich | The exhibition shows crafts, machines and the defence of the country, and millions of people come to see it.
+O unity | 100 | money -6 ; ind Cohesion 80 ; ind WarSupport 40 | Ukážeme, že jsme jedna země. | Show that we are one country.
+O trade | 50 | money 10 ; ind Reputation 20 | Využijeme ji pro obchod. | Use it for business.
+E sui_redoubt | tags=SUI from=1940-07-01 until=1941-12-31 major pic=fort | !war ; war UKG GER ; exists GER | Hlášení na Rütli | Osa nás obklopila. Generál Guisan svolal velitele na louku Rütli a navrhuje stáhnout armádu do alpské pevnosti. | The report on the Rütli | The Axis surrounds us. General Guisan has called his commanders to the Rütli meadow and proposes to withdraw the army into an Alpine fortress.
+O alps | 100 | build Fort 50 ; mod FortBonus 150 1500 ; mod Entrench 100 1500 ; ind WarSupport 80 ; money -20 | Bránit budeme Alpy. | We will defend the Alps. | 400 mode historical
+O border | 40 | mobilise 700 ; money -15 ; ind Trust 20 | Budeme bránit i nížinu. | Defend the lowlands too.
+O demob | 25 | mobilise 0 ; money 15 ; ind WarSupport -80 ; rel GER 60 | Vojáky pošleme domů. | Send the soldiers home.
+E sui_wahlen | tags=SUI from=1940-11-15 until=1942-12-31 pic=farm | !war ; war GER UKG | Brambory na fotbalových hřištích | Friedrich Traugott Wahlen navrhuje rozorat louky i parky, abychom nebyli závislí na dovozu. | Potatoes on football pitches | Friedrich Traugott Wahlen proposes to plough up meadows and parks so that we depend less on imports.
+O plough | 100 | mod Farming 140 1500 ; money -8 ; ind Cohesion 40 | Orat budeme všude. | Plough everywhere.
+O import | 40 | money -18 ; stock Food 15 | Nakoupíme zásoby, dokud to jde. | Buy stores while we can.
+# ---------------------------------------------------------------- Nationalist Spain
+E spn_ruins | tags=SPN from=1939-04-10 until=1942-12-31 major pic=crowd | !exists SPA ; !war | Země po občanské válce | Mosty jsou stržené, pole neosetá a věznice plné. | A country after the civil war | Bridges are down, fields unsown and prisons full.
+O autarky | 100 | law trade_closed ; mod Construction 50 900 ; mod Farming -30 900 ; ind Corruption 60 | Postavíme se na vlastní nohy. | Rely on ourselves alone. | 300 mode historical
+O trade | 50 | law trade_limited ; money -15 ; stock Food 20 ; rel USA 40 ; rel UKG 40 | Koupíme obilí v zámoří. | Buy grain overseas.
+O amnesty | 15 | ind Cohesion 100 ; ind Reputation 80 ; party Fascist -60 ; ind Stability -40 | Vyhlásíme amnestii. | Declare an amnesty.
+E spn_hendaye | tags=SPN from=1940-10-20 until=1941-06-30 major pic=treaty | !war ; exists GER ; war GER UKG ; !exists SPA | Vlak v Hendaye | Německý vůdce žádá vstup do války. My potřebujeme obilí, benzin a čas. | A train at Hendaye | The German leader asks us to enter the war. We need grain, petrol and time.
+O demands | 100 | rel GER -20 ; ind Influence 40 | Předložíme nesplnitelné požadavky. | Present demands that cannot be met. | 500 mode historical
+O volunteers | 40 | rel GER 100 ; rel UKG -100 ; stock Fuel 10 | Nabídneme přístavy a dobrovolníky. | Offer harbours and volunteers.
+E spn_isolation | tags=SPN from=1946-12-12 until=1949-12-31 pic=parliament | peace ; gov Military,Fascist,Authoritarian | Velvyslanci odjíždějí | Spojené národy doporučily odvolat z Madridu velvyslance. | The ambassadors are leaving | The United Nations have recommended recalling ambassadors from Madrid.
+O endure | 90 | relall Democratic -40 ; ind Cohesion 40 ; ind WarSupport 20 | Vydržíme to. | We will endure.
+O argentina | 70 | rel ARG 120 ; stock Food 20 ; money -10 | Domluvíme obilí z Argentiny. | Arrange grain from Argentina.
+# ---------------------------------------------------------------- Portugal
+E por_expo | tags=POR from=1939-10-01 until=1940-12-02 pic=crowd | !war | Výstava portugalského světa | Osm století státu chceme oslavit výstavou v Lisabonu, zatímco městem procházejí uprchlíci z celé Evropy. | The Portuguese World Exhibition | We want to celebrate eight centuries of the state with an exhibition in Lisbon while refugees from all Europe pass through the city.
+O show | 90 | money -10 ; ind Cohesion 50 ; ind Reputation 20 | Otevřeme ji. | Open it.
+O visas | 40 | money -6 ; people 40000 ; ind Reputation 90 ; rel GER -30 | Otevřeme raději hranice uprchlíkům. | Rather open the border to refugees.
+E por_wolfram | tags=POR,SPN from=1941-06-01 until=1944-05-31 repeat=4000 pic=trade | !war ; war GER UKG ; exists GER | Horečka kolem wolframu | Ruda na tvrdou ocel stojí desetkrát víc než před válkou. Kupují ji agenti obou stran. | The wolfram rush | Ore for hard steel costs ten times what it did before the war. Agents of both sides are buying it.
+O both | 100 | money 45 ; ind Corruption 30 | Prodáme oběma. | Sell to both.
+O allies | 50 | money 22 ; rel UKG 80 ; rel USA 60 ; rel GER -80 | Jen Spojencům. | Only to the Allies.
+O axis | 25 | money 35 ; rel GER 80 ; rel UKG -100 | Jen Němcům. | Only to the Germans.
+E por_azores | tags=POR from=1943-06-15 until=1944-12-31 major pic=plane | !war ; war GER UKG ; exists UKG | Základny na Azorách | Londýn se odvolává na spojeneckou smlouvu z roku 1373 a žádá letiště uprostřed Atlantiku. | Bases in the Azores | London invokes the alliance of 1373 and asks for airfields in the middle of the Atlantic.
+O grant | 100 | treaty AirAccess UKG 1200 ; treaty PortAccess UKG 1200 ; rel UKG 150 ; rel GER -100 ; stock Fighters 40 | Vyhovíme za zbraně. | Agree in return for arms. | 400 mode historical
+O refuse | 40 | rel UKG -100 ; rel GER 40 | Zůstaneme stranou. | Keep out of it.
+# ---------------------------------------------------------------- Greece
+E gre_line | tags=GRE from=1937-08-01 until=1940-09-30 pic=fort | !war | Pevnosti na bulharské hranici | Generálové chtějí dokončit podzemní pevnosti v horách nad Strumou. | Forts on the Bulgarian border | The generals want to complete the underground forts in the mountains above the Struma.
+O finish | 90 | money -22 ; build Fort 55 ; mod FortBonus 60 1200 | Dokončíme je. | Finish them.
+O army | 60 | stock Artillery 30 ; money -15 | Koupíme horská děla. | Buy mountain guns.
+O social | 40 | money -10 ; ind Trust 60 | Zavedeme sociální pojištění. | Introduce social insurance.
+E gre_civil | tags=GRE from=1946-03-31 until=1949-10-31 major pic=war | peace ; !exile ; !gov Communist | Boje v horách | Volby bojkotovala levice a v horách se tvoří ozbrojené oddíly. | Fighting in the mountains | The left boycotted the elections and armed units are forming in the mountains.
+O army | 80 | money -25 ; ind Stability 30 ; ind Cohesion -80 ; ind Weariness 80 ; dead 9000 | Zakročí armáda. | Send in the army.
+O amnesty | 50 | ind Cohesion 60 ; ind Stability -50 ; party Communist 60 ; ind Trust 20 | Nabídneme amnestii a nové volby. | Offer an amnesty and new elections.
+E gre_aid | tags=GRE from=1947-03-12 until=1949-12-31 major pic=trade | !exile ; exists USA ; !war USA ; !gov Communist | Pomoc z Washingtonu | Británie už naše náklady platit nemůže. Americký prezident požádal Kongres o stovky milionů dolarů. | Aid from Washington | Britain can no longer pay our costs. The American president has asked Congress for hundreds of millions of dollars.
+O accept | 100 | treaty EconomicAid USA 1000 ; rel USA 120 ; money 40 ; mod Construction 60 900 ; rel SOV -80 | Přijmeme ji. | Accept.
+O food | 50 | stock Food 25 ; money 15 ; rel USA 60 | Vezmeme jen potraviny a léky. | Take only food and medicine.
+# ---------------------------------------------------------------- Yugoslavia
+E yug_concordat | tags=YUG from=1937-07-19 until=1938-02-28 major pic=parliament | !war | Spor o konkordát | Smlouva s Vatikánem pobouřila pravoslavnou církev a v Bělehradě se střetla policie s procesím. | The concordat dispute | The treaty with the Vatican has outraged the Orthodox Church, and police clashed with a procession in Belgrade.
+O withdraw | 100 | ind Stability 20 ; ind Cohesion -20 ; ind Influence -40 | Smlouvu stáhneme. | Withdraw the treaty. | 400 mode historical
+O insist | 40 | ind Stability -80 ; rel ITA 30 ; ind Cohesion -40 | Prosadíme ji. | Push it through.
+E yug_banovina | tags=YUG from=1939-08-20 until=1940-12-31 major pic=map | !war ; !flag banovina | Dohoda o Chorvatsku | Předseda vlády Cvetković a vůdce chorvatské rolnické strany Maček vyjednali samosprávu Chorvatska. | An agreement on Croatia | Prime Minister Cvetković and the Croatian Peasant Party leader Maček have negotiated self-government for Croatia.
+O sign | 100 | flag banovina ; law localgov_autonomy ; ind Cohesion 120 ; ind Stability 40 ; party Agrarian 40 | Podepíšeme. | Sign. | 500 mode historical
+O refuse | 25 | ind Cohesion -100 ; ind Stability -30 | Stát zůstane jednotný. | The state remains unitary.
+E yug_tito | tags=YUG from=1944-10-20 until=1947-12-31 major pic=parliament | !exile ; !exists CRO ; gov Transitional,Parliamentary | Partyzáni v Bělehradě | Partyzáni Josipa Broze Tita ovládají většinu země. Královská vláda se vrací s dohodou, že o zřízení rozhodnou volby. | The partisans in Belgrade | Josip Broz Tito's partisans hold most of the country. The royal government returns with an agreement that elections will decide the form of the state.
+O front | 100 | gov Communist Communist ; minister head reformer Josip_Broz_Tito ; ind Cohesion 80 ; ind Reputation -40 ; rel SOV 150 ; rel UKG -60 ; rel USA -60 | Vládu převezme Lidová fronta. | The People's Front takes over the government. | 500 mode historical
+O coalition | 30 | ind Trust 60 ; ind Stability -80 ; party Communist 80 ; rel UKG 60 | Trváme na svobodných volbách. | Insist on free elections. | 0 mode historical
+E yug_split | tags=YUG from=1948-06-28 until=1949-12-31 major pic=radio | peace ; !exile ; exists SOV ; gov Communist | Rezoluce Informbyra | Moskva nás vyloučila z hnutí a vyzývá stranu, aby svrhla vlastní vedení. | The Cominform resolution | Moscow has expelled us from the movement and calls on the party to overthrow its own leaders.
+O own | 100 | rel SOV -400 ; rel USA 150 ; rel UKG 100 ; ind Cohesion 80 ; ind WarSupport 100 ; ind Influence 80 | Půjdeme vlastní cestou. | Go our own way. | 500 mode historical
+O yield | 20 | rel SOV 150 ; ind Trust -100 ; ind Influence -80 | Podrobíme se. | Submit.
+# ---------------------------------------------------------------- Bulgaria
+E bul_arms | tags=BUL from=1938-07-25 until=1939-08-31 pic=treaty | !war ; exists GRE ; exists YUG | Soluňská dohoda | Balkánští sousedé jsou ochotni zrušit omezení naší armády z roku 1919 výměnou za slib nepoužít sílu. | The Salonika Agreement | Our Balkan neighbours are willing to lift the limits put on our army in 1919 in return for a promise not to use force.
+O sign | 100 | treaty NonAggression GRE 900 ; treaty NonAggression YUG 900 ; law conscription_general ; ind Reputation 40 | Podepíšeme. | Sign. | 400 mode historical
+O claims | 30 | ind WarSupport 60 ; rel GRE -100 ; rel YUG -80 ; rel GER 60 | Nevzdáme se nároků. | Do not give up our claims.
+E bul_deport | tags=BUL from=1943-03-09 until=1944-08-31 major pic=parliament | exists GER ; allied GER ; !exile | Vlaky, které nesmějí odjet | Berlín žádá vydání našich židovských občanů. Poslanci v čele s Dimitarem Peševem, biskupové i prostí lidé protestují. | Trains that must not leave | Berlin demands that we hand over our Jewish citizens. Deputies led by Dimitar Peshev, bishops and ordinary people protest.
+O refuse | 100 | rel GER -80 ; ind Trust 60 ; ind Reputation 120 ; ind Cohesion 40 | Nevydáme je. | We will not hand them over.
+O delay | 60 | rel GER -30 ; ind Reputation 30 ; ind Cohesion -20 | Budeme věc odkládat. | Keep delaying.
+E bul_tobacco | tags=BUL,GRE from=1937-10-01 until=1940-08-31 repeat=4000 pic=trade | !war ; exists GER | Tabák za stroje | Německo skoupí celou sklizeň tabáku, ale platí jen zbožím. | Tobacco for machines | Germany will buy the whole tobacco crop but pays only in goods.
+O accept | 90 | mod Production 40 700 ; rel GER 80 ; ind Influence -30 | Přijmeme stroje. | Accept the machines.
+O west | 50 | money 8 ; rel UKG 40 ; rel GER -30 | Najdeme jiné kupce. | Find other buyers.
+# ---------------------------------------------------------------- Hungary
+E hun_gyor | tags=HUN from=1938-03-05 until=1939-06-30 pic=factory | !war | Program z Győru | Předseda vlády Darányi vyhlásil v Győru miliardový program zbrojení a silnic. | The Győr programme | Prime Minister Darányi has announced a billion-pengő programme of armament and roads in Győr.
+O arms | 100 | money -28 ; build ArmsFactory 50 ; mod ArmsOutput 80 900 ; ind WarSupport 30 | Většinu dostane armáda. | Most of it goes to the army.
+O roads | 50 | money -24 ; mod Transport 60 900 ; ind Trust 30 | Raději silnice a železnice. | Roads and railways instead.
+E hun_oil | tags=HUN from=1937-11-21 until=1939-12-31 pic=factory | !war | Ropa v Zale | Vrty u Budafapuszty narazily na ropu. Koncesi má americká společnost. | Oil in Zala | Wells near Budafapuszta have struck oil. An American company holds the concession.
+O company | 90 | money 8 ; stock Oil 20 ; rel USA 40 ; mod Extraction 40 1200 | Necháme ji těžit. | Let it produce.
+O state | 50 | money -15 ; build Refinery 30 ; rel USA -30 | Postavíme státní rafinerii. | Build a state refinery.
+E hun_forint | tags=HUN from=1946-07-01 until=1947-12-31 major pic=trade | peace ; !exile | Bankovka se dvaceti nulami | Ceny se zdvojnásobují během několika hodin a mzdy se vyplácejí v jídle. | A banknote with twenty zeros | Prices double within hours and wages are paid in food.
+O forint | 100 | money 25 ; law spending_austere ; ind Trust 60 ; ind Stability 40 | Zavedeme novou měnu, forint. | Introduce a new currency, the forint. | 400 mode historical
+O print | 15 | money 10 ; ind Trust -120 ; ind Stability -80 | Budeme tisknout dál. | Keep printing.
+# ---------------------------------------------------------------- Ireland
+E irl_constitution | tags=IRL from=1937-12-29 until=1938-06-30 pic=parliament | !war | Nová ústava | Ústava schválená v červenci lidovým hlasováním vstupuje v platnost a stát se jmenuje Éire. | A new constitution | The constitution approved by the people in July comes into force and the state is called Éire.
+O celebrate | 100 | ind Cohesion 60 ; ind Trust 30 ; rel UKG -20 | Vyvěsíme vlajky. | Hoist the flags.
+O calm | 50 | ind Stability 30 ; rel UKG 20 | Obejdeme se bez oslav. | Do without celebrations.
+E irl_ports | tags=IRL from=1938-04-25 until=1939-08-31 major pic=ship | !war ; exists UKG | Návrat přístavů | Londýn nabízí konec celní války a vrácení tří námořních základen za jednorázovou platbu. | The return of the ports | London offers an end to the tariff war and the return of three naval bases for a single payment.
+O pay | 100 | money -20 ; rel UKG 100 ; mod TaxIncome 40 1000 ; ind Influence 50 ; ind Cohesion 40 | Zaplatíme. | Pay. | 400 mode historical
+O hold | 25 | rel UKG -60 ; mod TaxIncome -30 500 | Chceme je zadarmo. | We want them for nothing.
+E irl_turf | tags=IRL from=1941-04-01 until=1945-12-31 pic=farm | !war ; stock Coal < 40 | Rašelina místo uhlí | Uhlí z Británie skoro nechodí. Armáda i dobrovolníci mohou v létě rýpat rašelinu. | Turf instead of coal | Hardly any coal comes from Britain. The army and volunteers can cut turf in summer.
+O dig | 100 | stock Coal 25 ; mod Energy 70 900 ; money -8 ; ind Cohesion 20 | Všichni na rašeliniště. | Everyone to the bogs.
+O ration | 40 | mod Energy -30 400 ; ind Trust -20 | Omezíme vlaky a plyn. | Cut trains and gas.
+# ---------------------------------------------------------------- Egypt
+E egy_courts | tags=EGY from=1937-10-15 until=1938-12-31 pic=parliament | !war | Konec kapitulací | Podle dohody z Montreux ztrácejí cizinci výsady před soudy i úřady. | The end of the Capitulations | Under the Montreux agreement foreigners lose their privileges before courts and offices.
+O tax | 90 | mod TaxIncome 50 1200 ; ind Influence 40 ; rel FRA -30 ; ind Cohesion 40 | Zdaníme i zahraniční firmy. | Tax foreign firms too.
+O slowly | 50 | mod TaxIncome 20 1200 ; rel UKG 30 ; rel FRA 20 | Budeme postupovat pomalu. | Proceed slowly.
+E egy_abdeen | tags=EGY from=1942-02-04 until=1943-05-31 major pic=parliament | exists UKG ; war UKG GER ; !war UKG | Tanky před palácem | Britský velvyslanec obklíčil palác Abdín a žádá krále, aby jmenoval vládu strany Wafd. | Tanks outside the palace | The British ambassador has surrounded Abdeen Palace and demands that the king appoint a Wafd government.
+O yield | 100 | rel UKG 40 ; ind Trust -60 ; ind Cohesion -60 ; party Democratic 50 | Král ustoupí. | The king gives way. | 500 mode historical
+O refuse | 20 | rel UKG -200 ; ind WarSupport 80 ; ind Stability -60 | Král odmítne. | The king refuses.
+E egy_evacuation | tags=EGY from=1946-02-09 until=1949-12-31 pic=crowd | peace ; exists UKG | Studenti žádají odchod Britů | Na káhirském mostě se střetla policie se studenty. Žádají stažení cizích vojsk. | Students demand that the British leave | Police clashed with students on a Cairo bridge. They demand the withdrawal of foreign troops.
+O negotiate | 90 | ind Influence 50 ; rel UKG -40 ; ind Trust 40 | Otevřeme jednání o smlouvě. | Open talks on the treaty.
+O order | 50 | ind Stability 20 ; ind Trust -70 ; rel UKG 30 | Obnovíme pořádek. | Restore order.
+# ---------------------------------------------------------------- Iran
+E irn_railway | tags=IRN from=1938-08-20 until=1939-12-31 major pic=road | !war | Od Kaspického moře k zálivu | Transíránská dráha je hotová. Zaplatily ji daně z čaje a cukru, bez zahraniční půjčky. | From the Caspian to the Gulf | The Trans-Iranian Railway is complete. It was paid for by taxes on tea and sugar, without a foreign loan.
+O branch | 90 | money -20 ; mod Transport 100 1200 ; ind Cohesion 40 | Postavíme odbočky. | Build branch lines.
+O relief | 60 | ind Trust 60 ; mod Transport 40 900 | Snížíme daň z čaje a cukru. | Lower the tax on tea and sugar.
+E irn_azerbaijan | tags=IRN from=1945-12-12 until=1947-06-30 major pic=map | !exile ; exists SOV ; peace | Vláda v Tabrízu | V Ázerbájdžánu vznikla vláda, kterou podporuje Moskva, a sovětské jednotky zatím neodešly. | A government in Tabriz | A government backed by Moscow has formed in Azerbaijan and Soviet units have not yet left.
+O un | 100 | ind Influence 80 ; rel USA 100 ; rel SOV -80 ; ind Reputation 40 | Obrátíme se na Spojené národy. | Turn to the United Nations. | 300 mode historical
+O oil | 60 | rel SOV 80 ; ind Trust -30 ; ind Stability 20 | Slíbíme Moskvě ropnou koncesi. | Promise Moscow an oil concession.
+E irn_company | tags=IRN from=1947-10-22 until=1949-12-31 pic=trade | peace ; exists UKG | Podíl z ropy | Britská společnost odvádí Londýnu na daních víc než nám za těžbu. | Our share of the oil | The British company pays London more in taxes than it pays us for the oil.
+O renegotiate | 90 | money 20 ; rel UKG -60 ; ind Trust 50 | Budeme žádat větší podíl. | Demand a larger share.
+O keep | 40 | money 8 ; rel UKG 40 ; ind Trust -50 | Zůstaneme u staré smlouvy. | Keep the old contract.
+# ---------------------------------------------------------------- British Raj
+E raj_ministries | tags=RAJ from=1937-07-15 until=1939-08-31 pic=parliament | !war | Kongres ve vládách provincií | Po volbách převzal Kongres vládu ve většině provincií. Žádá snížit pozemkovou daň a otevřít školy. | Congress in provincial government | After the elections Congress has taken office in most provinces. It asks for a lower land tax and for schools.
+O support | 90 | money -12 ; ind Cohesion 60 ; ind Trust 50 | Podpoříme reformy. | Support the reforms.
+O block | 50 | ind Cohesion -80 ; ind Stability 20 ; rel UKG 20 | Guvernéři je zastaví. | Let the governors block them.
+E raj_quit | tags=RAJ from=1942-08-08 until=1943-06-30 major pic=crowd | war ; overlord UKG | Odejděte z Indie | Kongres vyzval Brity k odchodu. Vedení je ve vězení a davy trhají koleje. | Quit India | Congress has called on the British to leave. Its leaders are in prison and crowds are tearing up the rails.
+O arrest | 100 | ind Stability -40 ; ind Cohesion -120 ; ind Trust -80 ; damage Railway 200 ; dead 1000 | Potlačíme nepokoje. | Suppress the unrest. | 400 mode historical
+O promise | 40 | ind Cohesion 80 ; ind Trust 60 ; law localgov_autonomy ; rel UKG -60 | Slíbíme samosprávu hned. | Promise self-government now.
+E raj_bengal | tags=RAJ from=1943-05-01 until=1944-06-30 major pic=farm | war JAP / war UKG JAP | Hladomor v Bengálsku | Rýže zdražila několikanásobně, dovoz z Barmy ustal a lodě jsou vyhrazené válce. | The Bengal famine | The price of rice has risen several times over, imports from Burma have stopped and ships are reserved for the war.
+O ships | 100 | money -30 ; stock Food 8 ; dead 300000 ; mod Convoys -60 200 ; ind Trust 20 | Vynutíme lodě s obilím. | Insist on ships with grain.
+O army | 80 | money -15 ; dead 700000 ; mod Transport -40 200 ; ind Trust -40 | Zásoby rozveze armáda. | Let the army distribute supplies.
+O market | 25 | dead 1500000 ; ind Trust -150 ; ind Reputation -120 | Trh se urovná sám. | The market will settle itself.
+# ---------------------------------------------------------------- Siam
+E sia_name | tags=SIA from=1939-06-24 until=1940-06-30 pic=map | !war | Země s novým jménem | Premiér Phibunsongkhram mění jméno státu na Thajsko a vydává nařízení o oblékání i chování. | A country with a new name | Prime Minister Phibunsongkhram is changing the name of the state to Thailand and issues decrees on dress and behaviour.
+O mandates | 90 | ind Cohesion 40 ; ind WarSupport 60 ; party Fascist 40 ; ind Trust -20 | Přijmeme nařízení. | Adopt the decrees.
+O name | 50 | ind Cohesion 20 ; ind Influence 20 | Změníme jen jméno. | Change only the name.
+E sia_free | tags=SIA from=1942-02-01 until=1945-08-31 major pic=radio | war JAP UKG ; exists JAP ; !war JAP ; exists USA | Svobodní Thajci | Velvyslanec ve Washingtonu Seni Pramoj odmítl uznat spojenectví s Japonskem a organizuje odboj. | The Free Thai | The ambassador in Washington, Seni Pramoj, has refused to recognise the alliance with Japan and is organising resistance.
+O secretly | 90 | rel USA 120 ; rel UKG 40 ; mod Intel 60 1200 ; ind Influence 30 | Tajně mu pomůžeme. | Help him in secret.
+O denounce | 50 | rel JAP 80 ; rel USA -120 | Zřekneme se ho. | Disown him.
+E sia_rice | tags=SIA from=1945-09-02 until=1948-12-31 pic=farm | peace ; exists UKG | Rýže jako náhrada | Britové žádají rýži pro hladovějící Asii, zadarmo nebo pod cenou. | Rice as reparation | The British ask for rice for starving Asia, free or below its price.
+O deliver | 90 | stock Food -10 ; rel UKG 100 ; ind Reputation 60 | Dodáme ji. | Deliver it.
+O smuggle | 40 | money 15 ; ind Corruption 60 ; ind Reputation -30 | Přivřeme oči nad pašováním. | Turn a blind eye to smuggling.
+E tib_dalai | tags=TIB from=1940-02-22 until=1940-12-31 pic=crowd | !war | Nový dalajlama | Ve Lhase byl uveden na trůn čtyřletý chlapec z Amda. Správu povede regent. | A new Dalai Lama | A four-year-old boy from Amdo has been enthroned in Lhasa. A regent will govern.
+O regent | 100 | ind Stability 60 ; ind Cohesion 60 | Pokloníme se mu. | Pay him homage.
+O envoys | 40 | rel CHI 60 ; rel RAJ 60 ; ind Influence 30 | Pozveme cizí vyslance. | Invite foreign envoys.
+# ---------------------------------------------------------------- Argentina
+E arg_coup | tags=ARG from=1943-06-04 until=1944-06-30 major pic=parliament | !war ; !gov Military | Vojáci před Růžovým domem | Skupina důstojníků ukončila vládu, kterou držely při moci zfalšované volby. | Soldiers before the Pink House | A group of officers has ended a government kept in power by rigged elections.
+O junta | 100 | gov Military Conservative ; ind Stability 20 ; ind Reputation -60 ; rel USA -80 | Moc převezme armáda. | The army takes power. | 500 mode historical
+O elections | 30 | sys early_election ; ind Trust 60 ; ind Stability -60 | Vypíšeme čestné volby. | Call honest elections.
+E arg_october | tags=ARG from=1945-10-17 until=1946-12-31 major pic=crowd | gov Military | Sedmnáctý říjen | Dělníci z předměstí zaplnili náměstí Plaza de Mayo a žádají propuštění plukovníka Peróna. | The seventeenth of October | Workers from the suburbs have filled the Plaza de Mayo and demand the release of Colonel Perón.
+O release | 100 | gov Presidential Socialist ; minister head cautious Juan_Perón ; ind Trust 100 ; rel USA -60 ; law health_insurance | Propustíme ho a vypíšeme volby. | Release him and call elections. | 500 mode historical
+O disperse | 20 | ind Stability -100 ; ind Trust -80 ; dead 60 | Rozeženeme je. | Disperse them.
+E arg_railways | tags=ARG from=1947-02-13 until=1949-12-31 pic=road | peace ; exists UKG ; !law industry_nationalised | Britské koleje na prodej | Británie potřebuje maso a peníze, my máme pohledávky z války. Dráhy lze vykoupit. | British rails for sale | Britain needs meat and money; we hold claims from the war. The railways can be bought.
+O buy | 100 | money -35 ; mod Transport 40 1000 ; ind Cohesion 80 ; rel UKG 40 | Koupíme je. | Buy them.
+O industry | 50 | money -20 ; build CivilFactory 60 ; mod Production 30 700 | Raději postavíme továrny. | Build factories instead.
+# ---------------------------------------------------------------- Mexico
+E mex_expropriation | tags=MEX from=1938-03-18 until=1938-12-31 major pic=factory | !war | Ropa patří národu | Zahraniční společnosti odmítly rozsudek nejvyššího soudu o mzdách. Prezident Cárdenas zvažuje vyvlastnění. | The oil belongs to the nation | Foreign companies have rejected a supreme court ruling on wages. President Cárdenas is considering expropriation.
+O take | 100 | law industry_nationalised ; ind Cohesion 150 ; ind Trust 80 ; rel UKG -200 ; rel USA -100 ; mod Extraction -60 500 | Vyvlastníme je. | Expropriate them. | 500 mode historical
+O settle | 30 | money 15 ; rel USA 40 ; ind Trust -80 | Dohodneme se. | Come to terms.
+E mex_workers | tags=MEX from=1942-08-04 until=1945-12-31 pic=farm | exists USA ; war USA JAP / war USA GER | Sezonní dělníci na sever | Americkým farmám chybějí ruce. Nabízejí smlouvu se zaručenou mzdou. | Seasonal workers for the north | American farms lack hands. They offer a contract with a guaranteed wage.
+O agree | 100 | money 18 ; rel USA 80 ; mod Farming -20 700 | Podepíšeme. | Sign.
+O home | 40 | mod Farming 40 700 ; money -8 ; rel USA -20 | Lidi potřebujeme doma. | We need the people at home.
+E mex_volcano | tags=MEX from=1943-02-20 until=1943-12-31 pic=farm | | Sopka v kukuřičném poli | Rolníkovi v Michoacánu se na poli otevřela země. Sopka Paricutín roste každým dnem. | A volcano in a cornfield | The ground opened in a farmer's field in Michoacán. The volcano Paricutín grows every day.
+O move | 100 | money -5 ; ind Trust 30 | Přestěhujeme vesnice. | Move the villages.
+O science | 60 | money -3 ; mod Research 15 500 ; ind Reputation 30 | Pozveme vědce z celého světa. | Invite scientists from all over the world.
+# ---------------------------------------------------------------- Canada
+E can_airtraining | tags=CAN from=1939-12-17 until=1941-12-31 major pic=plane | war ; exists UKG ; allied UKG | Letiště v prériích | Londýn chce v Kanadě cvičit letce z celého Společenství. Zaplatíme většinu. | Airfields on the prairies | London wants to train airmen from the whole Commonwealth in Canada. We would pay most of it.
+O build | 100 | money -30 ; build Airfield 60 ; mod Training 100 1500 ; mod AirCombat 50 1500 ; rel UKG 120 | Postavíme školy a letiště. | Build schools and airfields.
+O own | 40 | money -12 ; mod Training 50 1200 | Vycvičíme jen vlastní. | Train only our own.
+E can_plebiscite | tags=CAN from=1942-04-27 until=1943-12-31 major pic=parliament | war ; !law conscription_general | Hlasování o odvodech | Anglicky mluvící provincie odvody chtějí, Quebec je proti. Premiér říká: odvody nejsou nutné, ale mohou být. | The conscription plebiscite | The English-speaking provinces want conscription, Quebec is against. The prime minister says: not necessarily conscription, but conscription if necessary.
+O wait | 100 | ind Stability 20 ; ind WarSupport 20 | Zatím je nevyhlásíme. | Do not introduce it yet.
+O draft | 50 | law conscription_general ; ind Cohesion -120 ; ind WarSupport 40 | Vyhlásíme je. | Introduce it.
+E can_oil | tags=CAN from=1947-02-13 until=1949-12-31 pic=factory | peace | Leduc číslo jedna | U Edmontonu vytryskla ropa po více než sto třiceti suchých vrtech. | Leduc No. 1 | Oil has gushed near Edmonton after more than a hundred and thirty dry wells.
+O pipeline | 90 | money -20 ; stock Oil 30 ; mod Extraction 80 900 | Postavíme ropovod. | Build a pipeline.
+O export | 60 | money 20 ; rel USA 60 ; stock Oil 10 | Prodáme práva Američanům. | Sell the rights to the Americans.
+# ---------------------------------------------------------------- Australia
+E aus_fires | tags=AUS from=1939-01-13 until=1939-04-30 major pic=flood | | Černý pátek | Ve Viktorii shořely miliony akrů buše a celé pilařské osady. | Black Friday | Millions of acres of bush and whole sawmill settlements have burned in Victoria.
+O service | 100 | dead 71 ; money -8 ; ind Trust 30 ; stock Timber -5 | Zřídíme lesní požární službu. | Set up a forest fire service.
+O relief | 60 | dead 71 ; money -4 ; stock Timber -10 | Pomůžeme postiženým. | Help the victims.
+E aus_america | tags=AUS from=1941-12-27 until=1942-12-31 major pic=radio | war JAP ; exists USA | Austrálie se obrací k Americe | Premiér Curtin napsal, že země hledá oporu ve Spojených státech, bez výčitek kvůli starým poutům s Británií. | Australia looks to America | Prime Minister Curtin wrote that the country looks to the United States, free of any pangs about its old links with Britain.
+O america | 100 | treaty MilitaryAccess USA 1500 ; treaty AirAccess USA 1500 ; treaty PortAccess USA 1500 ; rel USA 150 ; rel UKG -40 | Otevřeme přístavy Američanům. | Open the ports to the Americans. | 400 mode historical
+O empire | 30 | rel UKG 80 ; ind Trust -40 | Spoléháme na Londýn. | We rely on London.
+E aus_people | tags=AUS from=1945-08-02 until=1949-12-31 pic=ship | peace | Zalidnit, nebo zahynout | Ministr Calwell chce ročně přijmout desetitisíce přistěhovalců, i lidi z evropských táborů. | Populate or perish | Minister Calwell wants to admit tens of thousands of immigrants a year, including people from the camps in Europe.
+O ships | 100 | money -18 ; people 150000 ; mod Construction 50 900 ; ind Reputation 60 | Pošleme pro ně lodě. | Send ships for them.
+O few | 40 | people 30000 ; ind Reputation -20 | Přijmeme jen Brity. | Admit only the British.
+# ---------------------------------------------------------------- South Africa
+E saf_trek | tags=SAF from=1938-08-08 until=1939-08-31 pic=crowd | !war | Vozy míří k Pretorii | Sto let po Velkém treku táhnou zemí volské povozy a afrikánští nacionalisté získávají stoupence. | The wagons head for Pretoria | A hundred years after the Great Trek ox-wagons cross the country, and Afrikaner nationalists win followers.
+O attend | 70 | ind Cohesion -30 ; party Conservative 50 ; ind Stability 20 | Vláda se oslav zúčastní. | The government will attend.
+O reconcile | 60 | ind Cohesion 40 ; rel UKG 20 ; party Conservative -30 | Zdůrazníme smíření. | Stress reconciliation.
+E saf_apartheid | tags=SAF from=1948-05-26 until=1949-12-31 major pic=parliament | peace ; !exile | Volby a rasové zákony | Národní strana chce úředně oddělit obyvatele podle rasy a vzít většině poslední práva. | The election and the race laws | The National Party wants to separate people by race in law and to take away the majority's last rights.
+O laws | 80 | party Conservative 80 ; ind Reputation -200 ; ind Cohesion -150 ; ind Trust -80 ; rel RAJ -200 ; mod Production -20 900 | Zákony přijmeme. | Pass the laws. | 300 mode historical
+O reject | 60 | ind Reputation 100 ; ind Cohesion 80 ; ind Stability -60 ; party Democratic 40 | Odmítneme je. | Reject them.
+# ---------------------------------------------------------------- Baltic states
+E est_shale | tags=EST from=1937-09-01 until=1939-08-31 pic=factory | !war | Olej z břidlice | Hořlavou břidlici z Kohtly kupuje i německé loďstvo. | Oil from shale | Even the German navy buys oil made from the shale at Kohtla.
+O expand | 90 | money -12 ; stock Fuel 20 ; mod SynthFuel 60 900 | Rozšíříme závody. | Expand the works.
+O sell | 60 | money 14 ; rel GER 40 ; rel SOV -30 | Prodáme, co jde. | Sell what we can.
+E lat_kegums | tags=LAT from=1937-08-01 until=1939-12-31 pic=factory | !war | Přehrada na Daugavě | Švédská firma staví u Ķegums největší elektrárnu v Pobaltí. | A dam on the Daugava | A Swedish company is building the largest power station in the Baltic at Ķegums.
+O finish | 100 | money -18 ; build PowerPlant 60 ; mod Energy 80 1200 | Dostavíme ji před termínem. | Finish it ahead of schedule.
+O farms | 50 | money -8 ; mod Farming 40 700 | Raději úvěry sedlákům. | Loans to farmers instead.
+E lit_ultimatum | tags=LIT from=1938-03-17 until=1938-08-31 major pic=treaty | exists POL ; !war | Polské ultimátum | Varšava žádá do 48 hodin navázání diplomatických styků, které jsme kvůli Vilniusu osmnáct let odmítali. | The Polish ultimatum | Warsaw demands within 48 hours the diplomatic relations we have refused for eighteen years because of Vilnius.
+O accept | 100 | rel POL 200 ; ind Trust -60 ; ind Stability -40 ; treaty NonAggression POL 1800 | Přijmeme. | Accept. | 500 mode historical
+O refuse | 10 | rel POL -200 ; ind WarSupport 100 ; mobilise 500 ; rel SOV 60 | Odmítneme. | Refuse.
+# ---------------------------------------------------------------- Chile
+E chl_quake | tags=CHL from=1939-01-24 until=1939-05-31 major pic=flood | | Zemětřesení v Chillánu | Krátce před půlnocí se zřítilo téměř celé město a s ním desítky vesnic. | The Chillán earthquake | Shortly before midnight almost the whole city collapsed, and dozens of villages with it.
+O corfo | 100 | dead 28000 ; money -25 ; mod Construction 60 900 ; build PowerPlant 40 ; ind Trust 60 | Obnovu spojíme s rozvojem průmyslu. | Combine rebuilding with industrial development.
+O relief | 60 | dead 30000 ; money -10 ; relall all 15 | Požádáme o pomoc sousedy. | Ask our neighbours for help.
+# ---------------------------------------------------------------- Saudi Arabia, Iraq, Austria
+E sau_oil | tags=SAU from=1938-03-04 until=1939-12-31 major pic=factory | !war | Vrt číslo sedm | Po letech suchých vrtů vytryskla v Dammámu ropa v obchodním množství. | Well number seven | After years of dry wells, oil has been struck in commercial quantity at Dammam.
+O company | 100 | money 60 ; stock Oil 60 ; mod Extraction 150 3000 ; rel USA 120 | Prodloužíme koncesi Američanům. | Extend the American concession. | 400 mode historical
+O auction | 40 | money 90 ; stock Oil 20 ; rel USA -80 ; rel JAP 40 ; rel GER 40 | Nabídneme ji i jiným. | Offer it to others too.
+E irq_wathba | tags=IRQ from=1948-01-16 until=1949-12-31 major pic=crowd | peace ; exists UKG | Smlouva z Portsmouthu | Vláda podepsala novou smlouvu s Británií a Bagdád zaplnily protesty. | The Portsmouth treaty | The government has signed a new treaty with Britain and protests have filled Baghdad.
+O drop | 100 | rel UKG -80 ; ind Trust 60 ; ind Stability -20 ; sys new_government | Smlouvu odmítneme. | Reject the treaty. | 400 mode historical
+O keep | 30 | rel UKG 80 ; ind Trust -100 ; ind Stability -80 ; dead 300 | Smlouvu udržíme. | Keep the treaty.
+E aut_kaprun | tags=AUT from=1947-07-01 until=1949-12-31 pic=factory | peace ; !exile | Přehrada pod Grossglocknerem | V Kaprunu stojí nedostavěná elektrárna, na které za války umírali nuceně nasazení. Země nemá proud. | The dam below the Grossglockner | An unfinished power station stands at Kaprun, where forced labourers died during the war. The country has no electricity.
+O finish | 100 | money -22 ; build PowerPlant 70 ; mod Energy 80 900 ; ind Cohesion 40 | Dostavíme ji a připomeneme oběti. | Finish it and remember the victims.
+O houses | 50 | money -15 ; ind Trust 40 ; mod Construction 40 500 | Nejdřív byty. | Homes first.

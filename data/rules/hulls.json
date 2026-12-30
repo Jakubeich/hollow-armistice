@@ -1,0 +1,535 @@
+[
+ {
+  "class": "Destroyer",
+  "scale": 1000,
+  "slots": [
+   {
+    "name": "guns",
+    "kinds": [
+     "gun_light"
+    ],
+    "std": "gun_light_1",
+    "fixed": true
+   },
+   {
+    "name": "aa",
+    "kinds": [
+     "aa"
+    ],
+    "std": "aa_1",
+    "fixed": true,
+    "optional": true
+   },
+   {
+    "name": "torpedo",
+    "kinds": [
+     "torpedo"
+    ],
+    "std": "torpedo_1",
+    "fixed": true
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine"
+    ],
+    "std": "engine_1",
+    "fixed": true
+   },
+   {
+    "name": "sensor",
+    "kinds": [
+     "sensor"
+    ],
+    "std": "watch",
+    "fixed": true
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "depth",
+     "torpedo",
+     "aa",
+     "mines",
+     "gun_light"
+    ],
+    "std": "depth_1"
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "depth",
+     "torpedo",
+     "aa",
+     "mines",
+     "gun_light"
+    ]
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "depth",
+     "torpedo",
+     "aa",
+     "mines",
+     "gun_light"
+    ],
+    "tech": "welded_hulls"
+   }
+  ]
+ },
+ {
+  "class": "Escort",
+  "scale": 1000,
+  "slots": [
+   {
+    "name": "guns",
+    "kinds": [
+     "gun_light"
+    ],
+    "std": "gun_light_1",
+    "fixed": true
+   },
+   {
+    "name": "aa",
+    "kinds": [
+     "aa"
+    ],
+    "std": "aa_1",
+    "fixed": true,
+    "optional": true
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine"
+    ],
+    "std": "engine_1",
+    "fixed": true
+   },
+   {
+    "name": "sensor",
+    "kinds": [
+     "sensor"
+    ],
+    "std": "watch",
+    "fixed": true
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "depth",
+     "aa",
+     "mines"
+    ],
+    "std": "depth_1"
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "depth",
+     "aa",
+     "mines"
+    ]
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "depth",
+     "aa",
+     "mines"
+    ],
+    "tech": "welded_hulls"
+   }
+  ]
+ },
+ {
+  "class": "LightCruiser",
+  "scale": 1500,
+  "slots": [
+   {
+    "name": "guns",
+    "kinds": [
+     "gun_medium"
+    ],
+    "std": "gun_medium_1",
+    "fixed": true
+   },
+   {
+    "name": "aa",
+    "kinds": [
+     "aa"
+    ],
+    "std": "aa_1",
+    "fixed": true,
+    "optional": true
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine"
+    ],
+    "std": "engine_1",
+    "fixed": true
+   },
+   {
+    "name": "armour",
+    "kinds": [
+     "armour"
+    ],
+    "std": "armour_1",
+    "fixed": true
+   },
+   {
+    "name": "sensor",
+    "kinds": [
+     "sensor"
+    ],
+    "std": "watch",
+    "fixed": true
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "torpedo",
+     "gun_medium",
+     "aa",
+     "catapult",
+     "mines",
+     "depth"
+    ],
+    "std": "torpedo_1"
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "torpedo",
+     "gun_medium",
+     "aa",
+     "catapult",
+     "mines",
+     "depth"
+    ]
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "torpedo",
+     "gun_medium",
+     "aa",
+     "catapult",
+     "mines",
+     "depth"
+    ],
+    "tech": "welded_hulls"
+   }
+  ]
+ },
+ {
+  "class": "HeavyCruiser",
+  "scale": 2000,
+  "slots": [
+   {
+    "name": "guns",
+    "kinds": [
+     "gun_heavy"
+    ],
+    "std": "gun_heavy_1",
+    "fixed": true
+   },
+   {
+    "name": "second",
+    "kinds": [
+     "second"
+    ],
+    "std": "second_1",
+    "fixed": true
+   },
+   {
+    "name": "aa",
+    "kinds": [
+     "aa"
+    ],
+    "std": "aa_1",
+    "fixed": true,
+    "optional": true
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine"
+    ],
+    "std": "engine_1",
+    "fixed": true
+   },
+   {
+    "name": "armour",
+    "kinds": [
+     "armour"
+    ],
+    "std": "armour_1",
+    "fixed": true
+   },
+   {
+    "name": "sensor",
+    "kinds": [
+     "sensor"
+    ],
+    "std": "watch",
+    "fixed": true
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "gun_heavy",
+     "torpedo",
+     "aa",
+     "catapult"
+    ]
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "gun_heavy",
+     "torpedo",
+     "aa",
+     "catapult"
+    ]
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "gun_heavy",
+     "torpedo",
+     "aa",
+     "catapult"
+    ],
+    "tech": "welded_hulls"
+   }
+  ]
+ },
+ {
+  "class": "Battleship",
+  "scale": 3000,
+  "slots": [
+   {
+    "name": "guns",
+    "kinds": [
+     "gun_main"
+    ],
+    "std": "gun_main_1",
+    "fixed": true
+   },
+   {
+    "name": "second",
+    "kinds": [
+     "second"
+    ],
+    "std": "second_1",
+    "fixed": true
+   },
+   {
+    "name": "aa",
+    "kinds": [
+     "aa"
+    ],
+    "std": "aa_1",
+    "fixed": true,
+    "optional": true
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine"
+    ],
+    "std": "engine_1",
+    "fixed": true
+   },
+   {
+    "name": "armour",
+    "kinds": [
+     "armour"
+    ],
+    "std": "armour_1",
+    "fixed": true
+   },
+   {
+    "name": "sensor",
+    "kinds": [
+     "sensor"
+    ],
+    "std": "watch",
+    "fixed": true
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "gun_main",
+     "second",
+     "aa",
+     "catapult"
+    ],
+    "std": "gun_main_1"
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "gun_main",
+     "second",
+     "aa",
+     "catapult"
+    ]
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "gun_main",
+     "second",
+     "aa",
+     "catapult"
+    ],
+    "tech": "welded_hulls"
+   }
+  ]
+ },
+ {
+  "class": "Carrier",
+  "scale": 3000,
+  "slots": [
+   {
+    "name": "hangar",
+    "kinds": [
+     "hangar"
+    ],
+    "std": "hangar_1",
+    "fixed": true
+   },
+   {
+    "name": "second",
+    "kinds": [
+     "second"
+    ],
+    "std": "second_1",
+    "fixed": true
+   },
+   {
+    "name": "aa",
+    "kinds": [
+     "aa"
+    ],
+    "std": "aa_1",
+    "fixed": true,
+    "optional": true
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine"
+    ],
+    "std": "engine_1",
+    "fixed": true
+   },
+   {
+    "name": "armour",
+    "kinds": [
+     "armour"
+    ],
+    "std": "armour_1",
+    "fixed": true
+   },
+   {
+    "name": "sensor",
+    "kinds": [
+     "sensor"
+    ],
+    "std": "watch",
+    "fixed": true
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "hangar",
+     "aa",
+     "second"
+    ],
+    "std": "hangar_1"
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "hangar",
+     "aa",
+     "second"
+    ]
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "hangar",
+     "aa",
+     "second"
+    ],
+    "tech": "welded_hulls"
+   }
+  ]
+ },
+ {
+  "class": "Submarine",
+  "scale": 1000,
+  "slots": [
+   {
+    "name": "tubes",
+    "kinds": [
+     "tubes"
+    ],
+    "std": "tubes_1",
+    "fixed": true
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine"
+    ],
+    "std": "engine_1",
+    "fixed": true
+   },
+   {
+    "name": "sensor",
+    "kinds": [
+     "sensor"
+    ],
+    "std": "watch",
+    "fixed": true
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "deck",
+     "tubes",
+     "mines",
+     "tanks"
+    ],
+    "std": "deck_gun"
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "deck",
+     "tubes",
+     "mines",
+     "tanks"
+    ]
+   },
+   {
+    "name": "free",
+    "kinds": [
+     "deck",
+     "tubes",
+     "mines",
+     "tanks"
+    ],
+    "tech": "welded_hulls"
+   }
+  ]
+ }
+]

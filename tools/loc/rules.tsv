@@ -1,0 +1,445 @@
+good.Food	Potraviny	Food
+good.Coal	Uhlí	Coal
+good.Iron	Železná ruda	Iron ore
+good.Steel	Ocel	Steel
+good.Oil	Ropa	Oil
+good.Fuel	Palivo	Fuel
+good.Aluminium	Hliník	Aluminium
+good.Copper	Měď	Copper
+good.Rubber	Kaučuk	Rubber
+good.Timber	Dřevo	Timber
+good.Materials	Stavební materiál	Construction materials
+good.Components	Průmyslové součástky	Industrial components
+good.Consumer	Spotřební zboží	Consumer goods
+good.SpareParts	Náhradní díly	Spare parts
+good.Uniforms	Vojenská výstroj	Uniforms and kit
+good.Munitions	Munice	Ammunition
+good.SmallArms	Pěchotní výzbroj	Infantry arms
+good.Support	Podpůrné, spojovací a zdravotnické vybavení	Support, signals and medical equipment
+good.Trucks	Nákladní automobily	Trucks
+good.Artillery	Dělostřelecká technika	Artillery
+good.AntiAir	Protivzdušná technika	Anti-aircraft guns
+good.LightTanks	Lehké tanky a obrněné automobily	Light tanks and armoured cars
+good.MediumTanks	Střední tanky	Medium tanks
+good.HeavyTanks	Těžké tanky	Heavy tanks
+good.Fighters	Stíhací letadla	Fighters
+good.Bombers	Bombardovací letadla	Bombers
+good.TransportPlanes	Dopravní letadla	Transport aircraft
+good.NavalPlanes	Námořní letadla	Naval aircraft
+good.ReconPlanes	Průzkumná letadla	Reconnaissance aircraft
+good.Trains	Lokomotivy a vagony	Locomotives and wagons
+bld.CivilFactory	Civilní továrna	Civilian factory
+bld.Engineering	Strojírenský závod	Engineering works
+bld.ArmsFactory	Vojenská továrna	Arms factory
+bld.VehiclePlant	Automobilový závod	Vehicle plant
+bld.AircraftPlant	Letecký závod	Aircraft plant
+bld.Shipyard	Loděnice	Shipyard
+bld.Steelworks	Huť	Steelworks
+bld.Refinery	Rafinerie	Refinery
+bld.Mine	Důl	Mine
+bld.PowerPlant	Elektrárna	Power station
+bld.Agriculture	Zemědělské objekty	Farm buildings
+bld.Research	Výzkumné centrum	Research centre
+bld.University	Univerzita	University
+bld.Hospital	Nemocnice	Hospital
+bld.Barracks	Kasárna	Barracks
+bld.Airfield	Letiště	Airfield
+bld.Port	Přístav	Port
+bld.Railway	Železniční trať	Railway
+bld.Road	Silnice	Roads
+bld.Warehouse	Sklad	Warehouse
+bld.LogisticsHub	Logistické centrum	Logistics hub
+bld.Fort	Pozemní opevnění	Land fortifications
+bld.CoastalFort	Pobřežní obrana	Coastal defences
+bld.AntiAirDefence	Protivzdušná obrana	Air defences
+bld.Radar	Radar a pozorovací stanice	Radar and observation posts
+bld.NavalBase	Námořní základna	Naval base
+bld.ArmyBase	Vojenská základna	Army base
+bld.TrainingCentre	Výcvikové centrum	Training centre
+bld.Bridge	Mosty	Bridges
+prod.consumer	Spotřební zboží	Consumer goods
+prod.materials	Stavební materiál	Construction materials
+prod.uniforms	Vojenská výstroj	Uniforms and kit
+prod.components	Průmyslové součástky	Industrial components
+prod.spares	Náhradní díly	Spare parts
+prod.trains	Lokomotivy a vagony	Locomotives and wagons
+prod.munitions	Munice	Ammunition
+prod.small_arms	Pěchotní výzbroj	Infantry arms
+prod.support	Podpůrné vybavení	Support equipment
+prod.artillery	Děla	Artillery
+prod.anti_air	Protiletadlová děla	Anti-aircraft guns
+prod.trucks	Nákladní automobily	Trucks
+prod.light_tanks	Lehké tanky	Light tanks
+prod.medium_tanks	Střední tanky	Medium tanks
+prod.heavy_tanks	Těžké tanky	Heavy tanks
+prod.fighters	Stíhačky	Fighters
+prod.bombers	Bombardéry	Bombers
+prod.transport_planes	Dopravní letadla	Transport aircraft
+prod.naval_planes	Námořní letadla	Naval aircraft
+prod.recon_planes	Průzkumná letadla	Reconnaissance aircraft
+prod.merchant	Obchodní loď	Merchant ship
+prod.escort	Doprovodná loď	Escort
+prod.destroyer	Torpédoborec	Destroyer
+prod.submarine	Ponorka	Submarine
+prod.light_cruiser	Lehký křižník	Light cruiser
+prod.heavy_cruiser	Těžký křižník	Heavy cruiser
+prod.battleship	Bitevní loď	Battleship
+prod.carrier	Letadlová loď	Aircraft carrier
+bat.Infantry	Pěchota	Infantry
+bat.Motorized	Motorizovaná pěchota	Motorised infantry
+bat.Mechanized	Mechanizovaná pěchota	Mechanised infantry
+bat.Cavalry	Jízda	Cavalry
+bat.Mountain	Horská pěchota	Mountain infantry
+bat.Marine	Námořní pěchota	Marines
+bat.Airborne	Výsadkáři	Airborne infantry
+bat.LightArmour	Lehké tanky	Light armour
+bat.MediumArmour	Střední tanky	Medium armour
+bat.HeavyArmour	Těžké tanky	Heavy armour
+bat.Recon	Průzkum	Reconnaissance
+bat.Engineer	Ženisté	Engineers
+bat.Artillery	Dělostřelectvo	Artillery
+bat.AntiAir	Protivzdušná a protitanková obrana	Anti-air and anti-tank guns
+bat.Medical	Zdravotníci	Medical unit
+bat.Logistics	Zásobovací kolona	Supply column
+bat.Signals	Spojaři	Signals
+bat.Garrison	Posádka	Garrison troops
+bat.LightHunter	Lehké stíhače tanků	Light tank destroyers
+bat.MediumHunter	Střední stíhače tanků	Medium tank destroyers
+bat.HeavyHunter	Těžké stíhače tanků	Heavy tank destroyers
+bat.LightHowitzer	Lehké samohybné dělostřelectvo	Light self-propelled artillery
+bat.MediumHowitzer	Střední samohybné dělostřelectvo	Medium self-propelled artillery
+bat.HeavyHowitzer	Těžké samohybné dělostřelectvo	Heavy self-propelled artillery
+bat.LightFlak	Lehké samohybné PVO	Light self-propelled anti-air
+bat.MediumFlak	Střední samohybné PVO	Medium self-propelled anti-air
+bat.HeavyFlak	Těžké samohybné PVO	Heavy self-propelled anti-air
+ter.Plains	Rovina	Plains
+ter.Forest	Les	Forest
+ter.Hills	Pahorkatina	Hills
+ter.Mountains	Hory	Mountains
+ter.Pass	Průsmyk	Mountain pass
+ter.Marsh	Bažina	Marsh
+ter.Desert	Poušť	Desert
+ter.Tundra	Tundra	Tundra
+ter.Jungle	Džungle	Jungle
+ter.Urban	Město	City
+ship.Transport	Transportní a obchodní lodě	Transports and merchantmen
+ship.Escort	Doprovodná plavidla	Escorts
+ship.Destroyer	Torpédoborce	Destroyers
+ship.LightCruiser	Lehké křižníky	Light cruisers
+ship.HeavyCruiser	Těžké křižníky	Heavy cruisers
+ship.Battleship	Bitevní lodě	Battleships
+ship.Carrier	Letadlové lodě	Aircraft carriers
+ship.Submarine	Ponorky	Submarines
+law.conscription_volunteer	Dobrovolná armáda	Volunteer army
+law.conscription_limited	Omezená branná povinnost	Limited conscription
+law.conscription_general	Všeobecná branná povinnost	General conscription
+law.conscription_extended	Rozšířený odvod	Extended draft
+law.conscription_total	Úplná mobilizace mužstva	Total levy
+law.economy_civilian	Mírové hospodářství	Peace economy
+law.economy_early	Předběžná příprava průmyslu	Early industrial preparation
+law.economy_partial	Částečná mobilizace hospodářství	Partial economic mobilisation
+law.economy_war	Válečné hospodářství	War economy
+law.economy_total	Totální válečné hospodářství	Total war economy
+law.trade_closed	Uzavřené hospodářství	Closed economy
+law.trade_limited	Omezený vývoz	Limited exports
+law.trade_export	Podpora vývozu	Export promotion
+law.trade_free	Volný obchod	Free trade
+law.workhours_forty	Čtyřicetihodinový týden	Forty-hour week
+law.workhours_standard	Osmačtyřicetihodinový týden	Forty-eight-hour week
+law.workhours_long	Prodloužené směny	Extended shifts
+law.workhours_emergency	Nouzový pracovní režim	Emergency working hours
+law.taxes_low	Nízké daně	Low taxes
+law.taxes_normal	Běžné daně	Normal taxes
+law.taxes_high	Vysoké daně	High taxes
+law.taxes_war	Válečné daně	War taxes
+law.spending_austere	Úsporný rozpočet	Austerity budget
+law.spending_balanced	Vyrovnaný rozpočet	Balanced budget
+law.spending_stimulus	Veřejné práce	Public works programme
+law.rationing_none	Bez přídělů	No rationing
+law.rationing_basic	Základní příděly	Basic rationing
+law.rationing_strict	Přísné příděly	Strict rationing
+law.education_basic	Základní školství	Basic schooling
+law.education_public	Veřejné školství	Public education
+law.education_technical	Technické školství	Technical education
+law.researchpolicy_civil	Civilní výzkum	Civil research
+law.researchpolicy_mixed	Smíšený výzkum	Mixed research
+law.researchpolicy_military	Vojenský výzkum	Military research
+law.industry_private	Soukromý průmysl	Private industry
+law.industry_licensed	Státní zakázky	State contracts
+law.industry_directed	Řízený průmysl	Directed industry
+law.industry_nationalised	Znárodněný průmysl	Nationalised industry
+law.health_minimal	Minimální péče	Minimal care
+law.health_insurance	Zdravotní pojištění	Health insurance
+law.health_public	Veřejné zdravotnictví	Public health service
+law.localgov_central	Centrální správa	Central administration
+law.localgov_mixed	Okresní samospráva	District self-government
+law.localgov_autonomy	Zemská autonomie	Regional autonomy
+law.occupation_lenient	Mírná správa	Lenient administration
+law.occupation_civil	Civilní správa	Civil administration
+law.occupation_military	Vojenská správa	Military administration
+law.occupation_extractive	Tvrdé využívání	Harsh exploitation
+lawkind.Conscription	Odvod do armády	Conscription
+lawkind.Economy	Mobilizace ekonomiky	Economic mobilisation
+lawkind.Trade	Zahraniční obchod	Foreign trade
+lawkind.WorkHours	Pracovní doba	Working hours
+lawkind.Taxes	Daně	Taxation
+lawkind.Spending	Státní rozpočet	State budget
+lawkind.Rationing	Přídělový systém	Rationing
+lawkind.Education	Vzdělávání	Education
+lawkind.ResearchPolicy	Výzkum	Research policy
+lawkind.Industry	Průmyslová výroba	Industrial policy
+lawkind.Health	Zdravotnictví	Health care
+lawkind.LocalGov	Místní samospráva	Local government
+lawkind.Occupation	Správa okupovaných oblastí	Occupation policy
+tech.assembly	Pásová výroba	Assembly lines
+tech.machine_tools	Přesné obráběcí stroje	Precision machine tools
+tech.standard_parts	Normalizované díly	Standardised parts
+tech.dispersed	Rozptýlený průmysl	Dispersed industry
+tech.statistics_control	Statistická kontrola jakosti	Statistical quality control
+tech.flow_plants	Proudová výroba	Flow production
+tech.steel_frames	Ocelové konstrukce	Steel framing
+tech.earth_machinery	Zemní stroje	Earth-moving machinery
+tech.prefabrication	Prefabrikace	Prefabrication
+tech.field_works	Polní opevňování	Field fortification
+tech.reconstruction_plans	Plány obnovy	Reconstruction planning
+tech.regional_grid	Regionální rozvodná síť	Regional grid
+tech.efficient_boilers	Vysokotlaké kotle	High-pressure boilers
+tech.synthetic_fuel	Syntetické palivo	Synthetic fuel
+tech.synthetic_fuel_2	Zdokonalená hydrogenace	Improved hydrogenation
+tech.national_grid	Celostátní soustava	National grid
+tech.fertilisers	Průmyslová hnojiva	Industrial fertilisers
+tech.tractors	Traktorové stanice	Tractor stations
+tech.seed_selection	Šlechtěné osivo	Selected seed
+tech.food_preserving	Konzervace potravin	Food preservation
+tech.heavy_rails	Těžké kolejnice	Heavy rails
+tech.signalling	Ústřední řízení provozu	Centralised traffic control
+tech.diesel_traction	Motorová trakce	Diesel traction
+tech.container_loading	Jednotné nakládání	Unit loading
+tech.motor_columns	Motorové kolony	Motor columns
+tech.field_depots	Polní sklady	Field depots
+tech.supply_statistics	Plánování zásob	Supply planning
+tech.forward_repair	Předsunuté opravny	Forward workshops
+tech.field_hospitals	Polní nemocnice	Field hospitals
+tech.sulfa_drugs	Sulfonamidy	Sulfa drugs
+tech.blood_service	Transfuzní služba	Blood transfusion service
+tech.antibiotics	Antibiotika	Antibiotics
+tech.field_radio	Polní radiostanice	Field radio
+tech.army_networks	Armádní spojovací sítě	Army signal networks
+tech.air_ground_link	Spojení letectva a pěchoty	Air-ground liaison
+tech.state_broadcasting	Státní rozhlas	State broadcasting
+tech.radio_ranging	Radiolokace	Radio ranging
+tech.calculating_machines	Počítací stroje	Calculating machines
+tech.warning_chain	Řetězec hlásných stanic	Warning chain
+tech.cipher_machines	Šifrovací stroje	Cipher machines
+tech.centimetric_radar	Centimetrový radar	Centimetric radar
+tech.electronic_computer	Elektronkový počítač	Electronic computer
+tech.rifles_1936	Moderní pušky	Modern rifles
+tech.automatic_weapons	Automatické zbraně	Automatic weapons
+tech.squad_weapons	Zbraně družstva	Squad weapons
+tech.assault_weapons	Úderné zbraně	Assault weapons
+tech.modern_guns	Moderní děla	Modern field guns
+tech.long_guns	Dalekonosná děla	Long-range guns
+tech.rocket_guns	Salvové dělostřelectvo	Rocket artillery
+tech.dual_guns	Víceúčelové kanony	Dual-purpose guns
+tech.heavy_guns	Těžké protitankové kanony	Heavy anti-tank guns
+tech.marines	Námořní pěchota	Marines
+tech.airborne	Výsadkové vojsko	Airborne forces
+tech.motorisation	Motorizace pěchoty	Motorised infantry
+tech.support_kit	Moderní podpůrné vybavení	Modern support kit
+tech.light_tank_2	Nové lehké tanky	Improved light tanks
+tech.medium_armour	Střední tanky	Medium tanks
+tech.medium_tank_2	Zdokonalené střední tanky	Improved medium tanks
+tech.medium_tank_3	Pozdní střední tanky	Late medium tanks
+tech.heavy_armour	Těžké tanky	Heavy tanks
+tech.heavy_tank_2	Zdokonalené těžké tanky	Improved heavy tanks
+tech.mechanisation	Mechanizovaná pěchota	Mechanised infantry
+tech.metal_fighters	Celokovové stíhačky	All-metal fighters
+tech.fighter_2	Stíhačky nové generace	New generation fighters
+tech.fighter_3	Pozdní pístové stíhačky	Late piston fighters
+tech.jet_fighters	Proudové stíhačky	Jet fighters
+tech.fast_bombers	Rychlé bombardéry	Fast bombers
+tech.heavy_bombers	Dálkové bombardéry	Long-range bombers
+tech.bomb_sights	Přesné zaměřovače	Precision sights
+tech.air_transport	Dopravní letectvo	Air transport
+tech.observation_planes	Dálkový průzkum	Long-range reconnaissance
+tech.airfield_service	Letištní služba	Airfield service
+tech.naval_aviation	Námořní letectvo	Naval aviation
+tech.carrier_aviation	Palubní letectvo	Carrier aviation
+tech.torpedo_planes	Torpédové letouny	Torpedo aircraft
+tech.sonar	Podvodní lokátor	Sonar
+tech.convoy_system	Soustava konvojů	Convoy system
+tech.long_subs	Oceánské ponorky	Ocean-going submarines
+tech.fast_subs	Rychlé ponorky	Fast submarines
+tech.fire_control	Řízení palby	Fire control
+tech.radar_fire	Radarové řízení palby	Radar fire control
+tech.landing_craft	Výsadkové čluny	Landing craft
+tech.welded_hulls	Svařované trupy	Welded hulls
+tech.patrol_methods	Metody hlídkování	Patrol methods
+tech.photo_reading	Čtení leteckých snímků	Photo interpretation
+tech.deep_recon	Hloubkový průzkum	Deep reconnaissance
+tech.signals_intercept	Radiový odposlech	Signals interception
+tech.staff_work	Štábní práce	Staff work
+tech.training_reform	Reforma výcviku	Training reform
+tech.corps_system	Sborové velení	Corps command
+tech.replacement_system	Doplňovací systém	Replacement system
+tech.civil_administration	Reforma správy	Administrative reform
+tech.combined_arms	Součinnost zbraní	Combined arms
+tech.deep_operations	Hluboké operace	Deep operations
+tech.elastic_defence	Pružná obrana	Elastic defence
+tech.fire_preparation	Dělostřelecká příprava	Artillery preparation
+tech.joint_operations	Společné operace	Joint operations
+tech.winter_warfare	Zimní boj	Winter warfare
+tech.synthetic_rubber	Syntetický kaučuk	Synthetic rubber
+tech.synthetic_rubber_2	Velkovýroba kaučuku	Mass synthetic rubber
+tech.rocketry	Raketový výzkum	Rocket research
+tech.nuclear_physics	Jaderná fyzika	Nuclear physics
+tech.reactor	Pokusný reaktor	Experimental reactor
+tech.penicillin_mass	Velkovýroba léčiv	Mass drug production
+tech.world_economy	Poválečná hospodářská spolupráce	Post-war economic cooperation
+branch.industry	Průmyslová výroba	Industrial production
+branch.construction	Stavebnictví	Construction
+branch.energy	Energetika	Energy
+branch.agriculture	Zemědělství	Agriculture
+branch.transport	Doprava	Transport
+branch.logistics	Logistika	Logistics
+branch.medicine	Zdravotnictví	Medicine
+branch.communication	Komunikace	Communications
+branch.electronics	Elektronika	Electronics
+branch.land	Pozemní vybavení	Land equipment
+branch.armour	Obrněná technika	Armour
+branch.aviation	Letecká technika	Aviation
+branch.naval	Námořní technika	Naval technology
+branch.recon	Průzkum	Reconnaissance
+branch.organisation	Vojenská organizace	Military organisation
+branch.doctrine	Vojenské doktríny	Military doctrine
+branch.special	Zvláštní projekty	Special projects
+trait.industrialist	Průmyslník	Industrialist
+trait.financier	Finančník	Financier
+trait.diplomat	Zkušený vyjednavač	Seasoned negotiator
+trait.reformer	Reformátor	Reformer
+trait.populist	Lidový řečník	Popular orator
+trait.hardliner	Zastánce tvrdé linie	Hard-liner
+trait.pacifist	Odpůrce války	Opponent of war
+trait.organiser	Organizátor	Organiser
+trait.scientist	Vědec	Scientist
+trait.agrarian	Znalec venkova	Man of the countryside
+trait.policeman	Strážce pořádku	Guardian of order
+trait.strategist	Stratég	Strategist
+trait.drillmaster	Vychovatel vojska	Drillmaster
+trait.fortifier	Stavitel pevností	Fortress builder
+trait.tank_advocate	Zastánce obrněných vojsk	Armour advocate
+trait.air_advocate	Zastánce letectva	Air power advocate
+trait.sea_lord	Znalec moře	Man of the sea
+trait.frugal	Úsporný správce	Frugal manager
+trait.corrupt	Prospěchář	Profiteer
+trait.cautious	Opatrný	Cautious
+mod.Production	Výroba	Production
+mod.ArmsOutput	Zbrojní výroba	Arms output
+mod.Construction	Rychlost výstavby	Construction speed
+mod.Extraction	Těžba	Extraction
+mod.Farming	Zemědělství	Farming
+mod.Energy	Výkon elektráren	Power output
+mod.Research	Výzkum	Research
+mod.Transport	Dopravní kapacita	Transport capacity
+mod.SupplyUse	Spotřeba zásob	Supply use
+mod.Fuel	Spotřeba paliva	Fuel use
+mod.TaxIncome	Daňové příjmy	Tax income
+mod.ConsumerNeed	Potřeba spotřebního zboží	Consumer goods need
+mod.Recruit	Branci z 1 000 obyvatel	Recruits per 1,000 people
+mod.Training	Rychlost výcviku	Training speed
+mod.Stability	Stabilita	Stability
+mod.Trust	Důvěra	Trust
+mod.WarSupport	Podpora války	War support
+mod.Weariness	Růst únavy z války	War weariness growth
+mod.AdminCost	Náklady správy	Administration cost
+mod.Corruption	Korupce	Corruption
+mod.LandPressure	Útočný tlak	Attack pressure
+mod.LandResistance	Obranná odolnost	Defensive resistance
+mod.Cohesion	Soudržnost	Cohesion
+mod.Recovery	Zotavení jednotek	Unit recovery
+mod.Speed	Rychlost pochodu	March speed
+mod.Entrench	Zakopání	Entrenchment
+mod.Planning	Příprava operací	Operation planning
+mod.ArmourPower	Účinnost tanků	Armour power
+mod.ArtilleryPower	Účinnost dělostřelectva	Artillery power
+mod.AirCombat	Letecký boj	Air combat
+mod.AirSupport	Letecká podpora	Air support
+mod.AirRange	Dolet	Air range
+mod.NavalCombat	Námořní boj	Naval combat
+mod.SubCombat	Ponorkový boj	Submarine combat
+mod.AntiSub	Boj proti ponorkám	Anti-submarine warfare
+mod.Convoys	Ochrana konvojů	Convoy protection
+mod.Detection	Zjišťování cílů	Detection
+mod.Intel	Zpravodajství	Intelligence
+mod.Medical	Zdravotní péče	Medical care
+mod.Repair	Opravy	Repairs
+mod.Resistance	Odpor v okupovaných oblastech	Resistance in occupied areas
+mod.Occupation	Výnos okupace	Occupation yield
+mod.Diplomacy	Diplomatická váha	Diplomatic weight
+mod.Influence	Politický vliv	Political influence
+mod.SynthFuel	Syntetické palivo	Synthetic fuel
+mod.SynthRubber	Syntetický kaučuk	Synthetic rubber
+mod.FortBonus	Účinek opevnění	Fortification effect
+mod.WinterFight	Boj v zimě	Winter fighting
+mod.Landing	Vylodění	Amphibious landing
+mod.AntiAirFire	Protivzdušná palba	Anti-air fire
+mod.FactoryLimit	Meze průmyslu	Industrial limits
+gov.Parliamentary	Parlamentní demokracie	Parliamentary democracy
+gov.Presidential	Prezidentská republika	Presidential republic
+gov.ConstitutionalMonarchy	Konstituční monarchie	Constitutional monarchy
+gov.AbsoluteMonarchy	Absolutní monarchie	Absolute monarchy
+gov.Authoritarian	Autoritářská vláda	Authoritarian government
+gov.Military	Vojenská vláda	Military government
+gov.Communist	Komunistická vláda	Communist government
+gov.Fascist	Fašistický režim	Fascist regime
+gov.Transitional	Přechodná vláda	Transitional government
+gov.Exile	Exilová vláda	Government in exile
+bloc.Democratic	Demokraté	Democrats
+bloc.Conservative	Konzervativci	Conservatives
+bloc.Socialist	Socialisté	Socialists
+bloc.Communist	Komunisté	Communists
+bloc.Fascist	Fašisté	Fascists
+bloc.Agrarian	Agrárníci	Agrarians
+ind.Trust	Důvěra obyvatelstva	Public trust
+ind.Stability	Stabilita vlády	Government stability
+ind.Cohesion	Soudržnost kabinetu	Cabinet cohesion
+ind.Mobilisation	Podpora mobilizace	Support for mobilisation
+ind.WarSupport	Podpora války	War support
+ind.Weariness	Únava z války	War weariness
+ind.Influence	Politický vliv	Political influence
+ind.Reputation	Mezinárodní pověst	International reputation
+ind.Corruption	Korupce	Corruption
+ind.Reliability	Důvěryhodnost závazků	Reliability of commitments
+cat.Food	Základní potřeby	Basic needs
+cat.Promise	Vládní závazky	Government commitments
+cat.Industry	Průmysl	Industry
+cat.Military	Armáda	Military
+cat.Humanitarian	Humanitární doprava	Humanitarian transport
+cat.Trade	Zahraniční obchod	Foreign trade
+cat.Construction	Výstavba	Construction
+wx.Clear	Jasno	Clear
+wx.Overcast	Zataženo	Overcast
+wx.Rain	Déšť	Rain
+wx.HeavyRain	Silný déšť	Heavy rain
+wx.Thunder	Bouřky	Thunderstorms
+wx.Snow	Sněžení	Snow
+wx.Frost	Mráz	Frost
+wx.Heat	Vedra	Heat
+wx.Mud	Bláto	Mud
+wx.Fog	Mlha	Fog
+wx.SeaStorm	Námořní bouře	Storm at sea
+wx.Flood	Záplavy	Flood
+post.head	Hlava státu	Head of state
+post.pm	Předseda vlády	Head of government
+post.foreign	Ministr zahraničí	Foreign minister
+post.defence	Ministr obrany	Defence minister
+post.finance	Ministr financí	Finance minister
+post.industry	Ministr průmyslu	Industry minister
+post.transport	Ministr dopravy	Transport minister
+post.interior	Ministr vnitra	Interior minister
+post.agriculture	Ministr zemědělství	Agriculture minister
+post.research	Ministr výzkumu a školství	Education and research minister
+post.staff	Náčelník generálního štábu	Chief of the general staff
+post.army	Velitel pozemních sil	Commander of land forces
+post.air	Velitel letectva	Commander of the air force
+post.navy	Velitel námořnictva	Commander of the navy

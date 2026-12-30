@@ -1,0 +1,226 @@
+# ---------------------------------------------------------------- Czechoslovakia
+E cze_forts | tags=CZE from=1937-07-10 until=1938-08-31 days=14 pic=fort | !war ; controls CZ_SUDETEN | Kde stavět dřív | Betonu, oceli i kopáčů je málo. Ředitelství opevňovacích prací chce vědět, zda dokončit severní pásmo, nebo začít na jihu u Dunaje. | Where to build first | Concrete, steel and diggers are scarce. The fortification directorate asks whether to complete the northern belt or to begin in the south along the Danube.
+O north | 100 | build Fort 35 ; mod FortBonus 80 720 ; money -15 | Dokončíme sever. | Complete the north.
+O light | 70 | mod Entrench 120 720 ; money -6 | Postavíme levnější lehké opevnění. | Build cheaper light works.
+O economy | 40 | mod Production 25 365 ; ind WarSupport -30 | Beton potřebují i továrny a byty. | Factories and homes need the concrete too.
+E cze_engineering | tags=CZE from=1937-08-01 until=1939-02-28 pic=factory | !war | Zakázky pro strojírny | Plzeňské a pražské strojírny mají poptávku z Balkánu i Íránu. Vývoz přinese peníze, armáda ale čeká na vlastní děla. | Orders for the engineering works | The works in Plzeň and Prague have orders from the Balkans and Iran. Exports bring money, but our own army is waiting for guns.
+O export | 80 | money 30 ; rel ROM 60 ; rel YUG 60 ; rel IRN 40 ; mod ArmsOutput -30 180 | Vyvážejme. | Export.
+O army | 80 | stock Artillery 45 ; money -15 ; ind WarSupport 20 | Přednost má armáda. | The army comes first.
+O tools | 50 | mod Production 40 365 ; money -10 | Obnovíme obráběcí stroje. | Renew the machine tools.
+E cze_borderland | tags=CZE from=1937-09-01 until=1938-09-30 days=10 pic=crowd | !war ; controls CZ_SUDETEN | Nezaměstnanost v pohraničí | Sklárny a textilky v pohraničí se z krize vzpamatovaly nejméně. Na nespokojenosti stavějí radikálové podporovaní z ciziny. | Unemployment in the borderlands | The glass and textile works of the borderlands have recovered least from the depression. Radicals backed from abroad build on the discontent.
+O works | 100 | money -25 ; ind Cohesion 60 ; ind Stability 30 ; party Fascist -30 | Rozdělíme tam veřejné zakázky. | Place public contracts there.
+O autonomy | 45 | law localgov_autonomy ; ind Stability -30 ; ind Cohesion 30 | Posílíme místní samosprávu. | Strengthen local self-government.
+O police | 45 | ind Stability 40 ; ind Cohesion -50 ; ind Reputation -20 | Posílíme četnictvo. | Reinforce the gendarmerie.
+E cze_slovakia | tags=CZE from=1937-11-01 until=1938-12-31 pic=map | !war ; controls SK_NORTH | Silnice a dráhy na Slovensko | Spojení republiky vede po několika tratích, které leží příliš blízko hranice. Bratislava zároveň žádá více průmyslu. | Roads and railways to Slovakia | The republic is held together by a few lines that run too close to the border. Bratislava also asks for more industry.
+O rail | 100 | money -20 ; mod Transport 60 720 ; ind Cohesion 30 | Postavíme trať středem země. | Build a line through the middle of the country.
+O factories | 70 | money -25 ; build ArmsFactory 40 ; ind Cohesion 50 | Přesuneme část zbrojovek na Považí. | Move part of the arms works to the Váh valley.
+O later | 30 | ind Cohesion -40 | Na obojí teď není. | We cannot afford either now.
+E cze_neighbours | tags=CZE from=1938-01-10 until=1938-08-31 pic=treaty | !war ; exists ROM ; exists YUG | Malá dohoda | Rumunsko a Jugoslávie jsou zavázány jen proti Maďarsku. Ministr zahraničí navrhuje smlouvu rozšířit. | The Little Entente | Romania and Yugoslavia are bound only against Hungary. The foreign minister proposes to extend the treaty.
+O extend | 100 | rel ROM 80 ; rel YUG 80 ; treaty MilitaryAid ROM 500 SmallArms 3 ; treaty Transit YUG 1000 | Nabídneme výzbroj za podporu. | Offer arms in return for support.
+O poland | 40 | rel POL 160 ; money -5 | Raději urovnáme spor s Polskem. | Rather settle the dispute with Poland.
+O none | 20 | ind Influence 40 | Spoléháme na Francii. | We rely on France.
+E cze_mobilised | tags=CZE from=1938-05-20 until=1938-09-11 days=4 pic=war | !flag munich ; exists GER ; rel GER < -100 ; !war | Květnová mobilizace | Zpravodajství hlásí přesuny německých vojsk k hranicím. Generální štáb žádá povolat ročník záložníků a obsadit opevnění. | The May mobilisation | Intelligence reports German troops moving towards the border. The general staff asks to call up a class of reservists and to man the fortifications.
+O all | 100 | mobilise 900 ; ind Mobilisation 120 ; ind Cohesion 80 ; money -20 ; mod Production -40 60 | Vyhlásíme všeobecnou mobilizaci. | Order general mobilisation.
+O part | 200 | mobilise 500 ; ind Cohesion 60 ; ind Mobilisation 60 ; money -8 ; mod Entrench 60 150 | Povoláme jeden ročník a obsadíme hranici. | Call up one class and man the border.
+O wait | 20 | ind Cohesion -60 ; ind WarSupport -30 | Zprávy nejprve ověříme. | Verify the reports first.
+E cze_refugees | tags=CZE from=1938-10-05 until=1939-03-10 pic=crowd | flag munich | Lidé z pohraničí | Do vnitrozemí přicházejí rodiny s kufry a na nádražích se tvoří fronty na příděl. | People from the borderlands | Families with suitcases arrive inland and queues for rations form at the stations.
+O help | 100 | money -20 ; ind Trust 60 ; ind Cohesion 50 | Otevřeme školy a sokolovny. | Open schools and gymnasiums.
+O disperse | 40 | ind Trust -30 ; money -6 | Rozdělíme je mezi obce. | Distribute them among the municipalities.
+E cze_exile_army | tags=CZE from=1939-10-01 until=1945-05-01 pic=war | exile | Uznání zahraniční vlády | Hostitelská země je ochotna uznat naši vládu, pokud postavíme vlastní jednotky a předáme zpravodajské spojení s domovem. | Recognition of the government abroad | The host country is willing to recognise our government if we raise our own units and share intelligence links with home.
+O pilots | 100 | ind Influence 60 ; ind Reputation 60 ; ind Trust 40 ; mod AirCombat 60 1500 | Nabídneme letce. | Offer airmen.
+O intelligence | 70 | ind Influence 80 ; mod Intel 80 1500 | Nabídneme zprávy z domova. | Offer reports from home.
+E cze_nationalise | tags=CZE from=1945-05-10 until=1948-12-31 pic=factory | peace ; !law industry_nationalised | Znárodnění klíčového průmyslu | Majitelé mnoha závodů uprchli nebo kolaborovali. Koalice se shoduje na dolech a energetice, u ostatních se pře. | Nationalising key industry | The owners of many plants fled or collaborated. The coalition agrees on mines and energy and argues about the rest.
+O key | 100 | law industry_directed ; ind Trust 40 ; ind Stability 20 | Jen doly, hutě a elektrárny. | Only mines, steelworks and power stations.
+O all | 60 | law industry_nationalised ; party Communist 60 ; ind Corruption 20 | Všechny velké závody. | All large plants.
+O return | 30 | law industry_licensed ; rel USA 40 ; party Communist 30 | Vrátíme je soukromníkům. | Return them to private owners.
+# ---------------------------------------------------------------- Poland
+E pol_cop | tags=POL from=1937-07-15 until=1939-06-30 pic=factory | !war | Centrální průmyslový okruh | Mezi Vislou a Sanem má vyrůst nový průmyslový kraj, dál od obou velkých sousedů. | The Central Industrial Region | A new industrial district is to rise between the Vistula and the San, further away from both great neighbours.
+O big | 100 | money -30 ; build ArmsFactory 45 ; mod Construction 80 540 ; ind Cohesion 30 | Soustředíme tam státní prostředky. | Concentrate state funds there.
+O roads | 50 | money -12 ; mod Transport 50 540 | Nejprve silnice a elektřina. | Roads and power first.
+O private | 30 | money 10 ; law industry_licensed | Přenecháme to soukromníkům. | Leave it to private investors.
+E pol_minorities | tags=POL from=1937-10-01 until=1939-08-15 pic=crowd | !war ; controls P_WUKRAINE | Napětí na východě země | Ukrajinské družstevnictví a školy žádají práva slíbená ústavou, místní úřady odpovídají zákazy. | Tension in the east of the country | Ukrainian cooperatives and schools ask for the rights promised by the constitution; local offices reply with bans.
+O schools | 60 | ind Cohesion 60 ; ind Stability -20 ; money -6 | Povolíme školy i spolky. | Allow schools and associations.
+O order | 80 | ind Cohesion -60 ; ind Stability 30 ; ind Reputation -30 | Trváme na jednotné správě. | Insist on uniform administration.
+E pol_army | tags=POL from=1938-02-01 until=1939-08-01 pic=war | !war | Koně, nebo motory | Jezdectvo je pyšné a rychlé, ale motorizovaná brigáda ukázala na manévrech, co dovedou nákladní auta. | Horses or engines | The cavalry is proud and fast, but at the manoeuvres the motorised brigade showed what trucks can do.
+O motor | 70 | tech motorisation ; money -25 ; stock Trucks 90 | Motorizujeme další brigádu. | Motorise another brigade.
+O guns | 90 | stock Artillery 40 ; stock AntiAir 20 ; money -20 | Koupíme protitanková a protiletadlová děla. | Buy anti-tank and anti-aircraft guns.
+O horses | 30 | mod Speed 20 365 ; ind WarSupport 20 | Tradice obstojí. | Tradition will do.
+E pol_danzig | tags=POL from=1938-10-24 until=1939-08-25 major pic=map | exists GER ; !war ; exists DNZ | Berlín chce Gdaňsk | Německý ministr navrhuje vrátit Gdaňsk Říši a postavit dálnici přes koridor. Nabízí za to dlouhodobou smlouvu. | Berlin wants Danzig | The German minister proposes returning Danzig to the Reich and building a motorway through the Corridor. In return he offers a long treaty.
+O refuse | 100 | rel GER -150 ; ind WarSupport 120 ; rel FRA 60 ; rel UKG 80 ; mobilise 250 | Odmítneme. | Refuse. | 500 mode historical
+O road | 25 | rel GER 80 ; treaty Transit GER 2000 ; ind Trust -80 | Nabídneme jen dopravní koridor. | Offer only a transport corridor. | 0 mode historical
+E pol_forts | tags=POL from=1939-04-01 until=1939-08-25 pic=fort | !war ; exists GER ; gflag prague | Zákopy podél západní hranice | Hranice je po obsazení českých zemí delší o celý jižní úsek. | Trenches along the western border | Since the occupation of the Czech lands the border is longer by its whole southern stretch.
+O dig | 100 | mod Entrench 150 240 ; money -10 ; ind WarSupport 40 | Opevníme přechody řek. | Fortify the river crossings.
+O reserve | 60 | mod Planning 100 240 ; mobilise 350 | Soustředíme zálohy za Vislou. | Assemble reserves behind the Vistula.
+E pol_ciphers | tags=POL from=1939-07-20 until=1939-08-31 pic=radio | !war ; exists UKG ; exists FRA | Schůzka v Pyrském lese | Polští matematici dokážou číst část německých šifer. Mohou metodu předat spojencům. | The meeting in the Pyry forest | Polish mathematicians can read part of the German ciphers. They can hand their method to the allies.
+O share | 100 | rel UKG 100 ; rel FRA 100 ; treaty IntelSharing UKG ; treaty IntelSharing FRA ; ind Reputation 40 | Předáme stroje i postupy. | Hand over the machines and the methods. | 400 mode historical
+O keep | 25 | mod Intel 60 700 | Necháme si je. | Keep them to ourselves.
+E pol_underground | tags=POL from=1939-11-01 until=1944-12-31 pic=radio | exile | Státní správa v podzemí | Doma vznikají tajné soudy, školy i vojenské velení a čekají na pokyny vlády. | A state underground | Secret courts, schools and a military command are forming at home and wait for the government's instructions.
+O build | 100 | ind Trust 80 ; ind Influence 40 ; mod Resistance 120 1500 | Budeme budovat podzemní stát. | Build an underground state.
+O sabotage | 50 | mod Resistance 180 900 ; ind Weariness 40 | Vyzveme k sabotážím. | Call for sabotage.
+# ---------------------------------------------------------------- Germany
+E ger_balance | tags=GER from=1937-11-05 until=1939-06-30 pic=factory | !war | Zbrojení naráží na devizy | Dovoz rudy, gumy a tuků spolkl devizy. Ministr hospodářství žádá zpomalit zbrojení, vedení žádá zrychlit. | Rearmament runs out of foreign exchange | Imports of ore, rubber and fats have swallowed the foreign exchange. The economics minister wants to slow rearmament, the leadership wants to speed it up.
+O faster | 100 | mod ArmsOutput 70 540 ; money -40 ; ind Trust -30 ; tech synthetic_rubber | Zrychlíme a vsadíme na náhražky. | Speed up and rely on substitutes. | 300 mode historical
+O balance | 50 | money 30 ; ind Trust 40 ; mod ArmsOutput -30 365 | Vyrovnáme rozpočet. | Balance the budget.
+E ger_pogrom | tags=GER from=1938-11-09 until=1938-12-31 pic=crowd | bloc Fascist | Listopadový pogrom | Vedení strany podnítilo násilí proti Židům po celé zemi. Hoří synagogy, tisíce lidí byly odvlečeny do táborů. Svět reaguje odporem. | The November pogrom | The party leadership has incited violence against Jews across the country. Synagogues are burning and thousands have been taken to camps. The world reacts with revulsion.
+O consequence | 100 | ind Reputation -160 ; relall Democratic -120 ; rel USA -120 ; ind Cohesion -30 ; people -1 ; money -5 | Režim nese odpovědnost i mezinárodní následky. | The regime bears responsibility and the international consequences.
+E ger_rations | tags=GER from=1941-10-01 until=1944-12-31 pic=crowd | war | Zima bez zimních kabátů | Sbírky vlny odhalily, že výstroj na východě nepočítala se zimou. | A winter without winter coats | The wool collections revealed that equipment in the east had not allowed for winter.
+O collect | 100 | stock Uniforms 20 ; ind Trust -40 ; ind Weariness 30 | Vyhlásíme sbírku. | Organise a collection.
+O industry | 60 | mod Production -30 120 ; tech winter_warfare | Změníme plány výroby. | Change the production plans.
+# ---------------------------------------------------------------- France
+E fra_forty | tags=FRA from=1937-07-15 until=1939-08-31 pic=factory | !war ; law workhours_forty | Čtyřicet hodin týdně | Odbory brání zkrácený týden, letecké továrny ale nestíhají zakázky. | Forty hours a week | The unions defend the shorter week, but the aircraft works cannot keep up with orders.
+O exception | 100 | law workhours_standard ; ind Trust -60 ; mod ArmsOutput 60 540 | Povolíme výjimky pro zbrojovky. | Allow exceptions for the arms works.
+O keep | 50 | ind Trust 50 ; party Socialist 30 | Zákon platí pro všechny. | The law applies to everyone.
+E fra_line | tags=FRA from=1937-09-01 until=1940-04-30 pic=fort | exists GER ; !losing | Kam končí Maginotova linie | Opevnění končí u belgických hranic. Belgie se vrátila k neutralitě a nechce slyšet o společném plánu. | Where the Maginot Line ends | The fortifications end at the Belgian border. Belgium has returned to neutrality and will not hear of a joint plan.
+O extend | 60 | money -40 ; build Fort 40 ; rel BEL -40 ; mod FortBonus 50 900 | Prodloužíme ji k moři. | Extend it to the sea.
+O mobile | 60 | money -30 ; stock MediumTanks 60 ; stock Trucks 120 | Peníze dostanou obrněné divize. | Give the money to the armoured divisions.
+O plan | 100 | mod Planning 80 700 ; money -4 | Vstoupíme do Belgie až po útoku. | Enter Belgium only after an attack. | 250 mode historical
+E fra_spain | tags=FRA from=1937-07-10 until=1939-04-30 pic=map | exists SPA ; war SPA SPN | Hranice v Pyrenejích | Španělská republika žádá průjezd zbraní. Londýn varuje před rozšířením války. | The Pyrenees border | The Spanish Republic asks for the passage of arms. London warns against widening the war.
+O open | 40 | rel SPA 150 ; rel SPN -150 ; treaty Transit SPA 700 ; treaty MilitaryAid SPA 500 Munitions 4 ; rel UKG -40 ; party Conservative 20 | Hranici potichu otevřeme. | Quietly open the border.
+O closed | 100 | rel SPA -60 ; rel UKG 40 | Zůstaneme u nevměšování. | Keep to non-intervention. | 250 mode historical
+E fra_refugees | tags=FRA from=1938-01-01 until=1939-12-31 pic=crowd | !exists SPA | Půl milionu lidí v horách | Poražení republikáni i civilisté přecházejí ve sněhu hranici. | Half a million people in the mountains | Defeated Republicans and civilians are crossing the border in the snow.
+O admit | 100 | people 300000 ; money -25 ; ind Reputation 60 ; ind Stability -30 | Pustíme je dovnitř. | Let them in.
+O camps | 60 | people 200000 ; money -8 ; ind Reputation -50 | Umístíme je do táborů na pláži. | Put them in camps on the beach.
+E fra_air | tags=FRA from=1938-03-01 until=1940-05-01 pic=plane | exists USA | Letadla za zlato | Vlastní továrny dodají jen zlomek plánu. Americké firmy mohou dodat stovky strojů, žádají však hotové peníze. | Aircraft for gold | Our own works will deliver only a fraction of the plan. American firms can supply hundreds of machines but want cash.
+O buy | 100 | money -45 ; stock Fighters 90 ; rel USA 60 | Zaplatíme zlatem. | Pay in gold.
+O own | 60 | tech flow_plants ; mod ArmsOutput 40 540 ; money -20 | Zmodernizujeme vlastní závody. | Modernise our own works.
+E fra_popular | tags=FRA from=1937-07-01 until=1939-08-01 pic=parliament | !war ; ind Trust < 600 | Vláda bez většiny | Radikálové a socialisté se neshodnou na daních ani na zbrojení. | A government without a majority | Radicals and socialists cannot agree on taxes or on rearmament.
+O arms | 100 | ind Stability 30 ; ind WarSupport 50 ; party Socialist -40 ; party Conservative 30 ; law economy_early | Většinu najdeme pro zbrojní rozpočet. | Find a majority for the arms budget.
+O social | 60 | ind Trust 60 ; money -20 ; party Socialist 30 | Zachráníme sociální reformy. | Save the social reforms.
+# ---------------------------------------------------------------- United Kingdom
+E ukg_shadow | tags=UKG from=1937-07-10 until=1939-08-31 pic=factory | !war | Stínové továrny | Automobilky mohou mít vedle svých hal připravené závody na letadla. V míru budou stát napůl prázdné. | Shadow factories | Car makers can keep aircraft plants ready beside their halls. In peacetime these will stand half empty.
+O build | 100 | money -30 ; build AircraftPlant 45 ; mod ArmsOutput 40 900 | Postavíme je. | Build them.
+O wait | 40 | money 5 ; ind Trust 10 | Zatím stačí plány. | Plans will do for now.
+E ukg_radar | tags=UKG from=1937-08-01 until=1939-12-31 pic=radio | | Věže na pobřeží | Řetěz vysílačů zachytí letadla nad mořem dřív, než je uvidí pozorovatelé. Potřebuje ale telefonní síť a vycvičené operátorky. | Towers on the coast | A chain of transmitters can detect aircraft over the sea before observers see them. But it needs a telephone network and trained operators.
+O chain | 100 | money -18 ; tech radio_ranging ; mod Detection 80 1800 | Dokončíme celý řetěz. | Complete the whole chain.
+O bombers | 40 | stock Bombers 40 ; money -20 | Peníze dostanou bombardéry. | Give the money to the bombers.
+E ukg_blitz | tags=UKG from=1940-08-01 until=1943-12-31 pic=war | war GER ; !exists FRA / exists VIC / fired fra_armistice | Noci v podzemí | Lidé spí v podzemních stanicích a každé ráno odklízejí sutiny. | Nights in the Underground | People sleep in Underground stations and clear away rubble every morning.
+O shelter | 100 | money -15 ; ind Trust 60 ; ind Cohesion 80 ; dead 4000 | Otevřeme stanice a posílíme hasiče. | Open the stations and reinforce the fire service.
+O strike | 40 | ind WarSupport 60 ; dead 9000 ; rel GER -60 | Odpovíme náletem na jejich města. | Answer with a raid on their cities.
+E ukg_palestine | tags=UKG from=1937-07-07 until=1939-12-31 pic=map | controls PALESTINE | Zpráva o Palestině | Komise navrhuje mandátní území rozdělit. Odmítají to arabští zástupci a část židovských organizací. | The report on Palestine | A commission proposes partitioning the mandate. Arab representatives and some Jewish organisations reject it.
+O partition | 40 | rel EGY -60 ; rel IRQ -80 ; rel SAU -60 ; ind Stability -20 | Rozdělení podpoříme. | Support partition.
+O limit | 80 | rel EGY 30 ; rel IRQ 40 ; rel SAU 40 ; ind Reputation -40 | Návrh odložíme a omezíme přistěhovalectví. | Shelve the plan and limit immigration.
+O troops | 50 | money -12 ; ind Weariness 10 | Pošleme další prapory. | Send more battalions.
+E ukg_health | tags=UKG from=1942-12-01 until=1949-12-31 pic=hospital | !exile | Beveridgeova zpráva | Zpráva Williama Beveridge navrhuje pojištění pro každého od kolébky až po hrob. Lidé na ni stojí fronty jako na chleba. | The Beveridge Report | William Beveridge's report proposes insurance for everyone from the cradle to the grave. People queue for it as they do for bread.
+O service | 100 | law health_public ; money -30 ; ind Trust 100 | Zřídíme národní zdravotní službu. | Set up a national health service.
+O insurance | 40 | law health_insurance ; ind Trust 20 | Rozšíříme pojištění. | Extend insurance.
+# ---------------------------------------------------------------- Italy
+E ita_ethiopia | tags=ITA from=1937-07-10 until=1940-05-31 pic=map | controls ETHIOPIA | Impérium stojí peníze | Silnice, posádky a mosty v Etiopii polykají víc, než kolonie přináší. Odboj neustává a jeho krvavé potlačování mu přidává stoupence. | The empire costs money | Roads, garrisons and bridges in Ethiopia swallow more than the colony brings in. Resistance continues and its bloody suppression wins it followers.
+O roads | 80 | money -25 ; mod Occupation 40 720 | Dostavíme silnice. | Finish the roads.
+O cut | 60 | money 10 ; mod Occupation -40 720 ; ind Stability -20 | Omezíme posádky na města. | Confine garrisons to the towns.
+E ita_army | tags=ITA from=1938-01-10 until=1940-12-31 pic=war | | Osm milionů bajonetů | Propaganda mluví o milionech vojáků. Náčelník štábu předkládá skutečné stavy děl a bot. | Eight million bayonets | Propaganda talks of millions of soldiers. The chief of staff presents the real figures for guns and boots.
+O truth | 70 | mod Training 60 540 ; ind WarSupport -30 ; stock Artillery 40 ; money -20 | Méně divizí, ale vyzbrojených. | Fewer divisions, but properly armed.
+O parade | 80 | ind WarSupport 50 ; ind Corruption 30 ; divisions 3 | Přehlídka musí být. | The parade must go on.
+E ita_wheat | tags=ITA from=1937-09-01 until=1942-12-31 pic=farm | | Bitva o obilí | Soběstačnost v pšenici zabrala pastviny a vinice. Chléb je domácí, ale maso i vývoz ubývají. | The battle for grain | Self-sufficiency in wheat has taken over pastures and vineyards. The bread is home-grown, but meat and exports decline.
+O continue | 70 | mod Farming 60 540 ; money -10 | Budeme pokračovat. | Carry on.
+O trade | 50 | money 15 ; mod Farming -20 540 ; ind Trust 20 | Vrátíme se k vývozu ovoce a vína. | Go back to exporting fruit and wine.
+E ita_libya | tags=ITA from=1938-06-01 until=1940-10-31 pic=map | controls LIBYA | Přístav Tobruk | Vojska v poušti závisejí na dvou malých přístavech a jediné pobřežní silnici. | The port of Tobruk | Troops in the desert depend on two small ports and a single coastal road.
+O port | 100 | money -20 ; mod SupplyUse -40 900 ; mod Convoys 40 900 | Prohloubíme přístavy. | Deepen the ports.
+O tanks | 50 | stock LightTanks 60 ; money -12 | Pošleme další tančíky. | Send more light tanks.
+# ---------------------------------------------------------------- Soviet Union
+E sov_purge | tags=SOV from=1937-07-02 until=1938-12-31 pic=parliament | bloc Communist ; !war GER | Zatýkání velitelů | Tajná policie předkládá další seznamy důstojníků. Tisíce lidí byly popraveny nebo poslány do táborů na základě vynucených přiznání. | The arrest of commanders | The secret police submit further lists of officers. Thousands have been executed or sent to camps on the basis of forced confessions.
+O continue | 100 | mod Training -150 1100 ; mod Planning -150 1100 ; mod Cohesion -40 900 ; ind Stability 60 ; ind Trust -80 ; ind Reputation -100 | Čistky pokračují. | The purges continue. | 400 mode historical
+O stop | 30 | ind Stability -60 ; mod Training 40 700 ; ind Trust 60 | Zatýkání v armádě zastavíme. | Stop the arrests in the army. | 0 mode historical
+E sov_plan | tags=SOV from=1938-01-05 until=1941-05-31 pic=factory | !war | Třetí pětiletka | Plánovací úřad žádá rozhodnout, co má vyrůst za Uralem. | The third five-year plan | The planning office asks what should be built beyond the Urals.
+O east | 100 | mod Construction 100 900 ; money -30 ; build Steelworks 40 | Hutě a strojírny na východě. | Steel and engineering works in the east.
+O consumer | 40 | ind Trust 80 ; build CivilFactory 45 ; money -25 | Boty, látky a nádobí. | Shoes, cloth and kitchenware.
+O arms | 70 | mod ArmsOutput 60 700 ; ind Trust -20 | Zbrojovky. | Arms works.
+E sov_khasan | tags=SOV from=1938-07-29 until=1939-12-31 pic=war | exists JAP ; !war JAP ; war JAP CHI | Srážka u hranic Mandžuska | Pohraničníci obsadili kopec, na který si činí nárok obě strany. | A clash on the Manchurian border | Border guards have occupied a hill claimed by both sides.
+O fight | 100 | rel JAP -100 ; mod Planning 40 365 ; ind WarSupport 30 ; stock Munitions -5 | Omezený úder dělostřelectva a tanků. | A limited blow by artillery and tanks.
+O talk | 60 | rel JAP 30 | Vyřešíme to jednáním. | Settle it by negotiation.
+# ---------------------------------------------------------------- China
+E chi_river | tags=CHI from=1938-06-05 until=1939-12-31 major pic=flood | war JAP ; controls C_HENAN | Hráze na Žluté řece | Generálové navrhují prolomit hráze a zastavit postup vodou. Vesnice po proudu by nedostaly varování včas. | The dykes of the Yellow River | Generals propose breaching the dykes to stop the advance with water. Villages downstream would not be warned in time.
+O breach | 60 | dead 400000 ; people 900000 ; ind Trust -150 ; ind Reputation -80 ; mod LandResistance 120 120 ; mod Farming -80 365 | Prolomíme hráze. | Breach the dykes.
+O hold | 60 | ind Cohesion 40 ; mod LandResistance -40 60 | Hráze zůstanou. | The dykes stay.
+E chi_road | tags=CHI from=1938-01-01 until=1941-12-31 pic=road | war JAP ; controls C_YUNNAN | Silnice do Barmy | Dvě stě tisíc dělníků může prorazit silnici přes hory k přístavu Rangún. | The road to Burma | Two hundred thousand labourers can cut a road through the mountains to the port of Rangoon.
+O build | 100 | money -20 ; treaty Transit UKG 2500 ; mod Transport 40 1500 ; rel UKG 40 ; dead 3000 | Začneme hned. | Start at once.
+O rail | 40 | treaty Transit FRA 1500 ; rel FRA 40 ; money -8 | Rozšíříme trať do Indočíny. | Extend the railway to Indochina.
+E chi_warlords | tags=CHI from=1937-07-01 until=1941-12-31 pic=map | | Provinční armády | Velitelé provincií poslouchají vládu, jen když dostávají žold a zbraně. | Provincial armies | Provincial commanders obey the government only as long as they receive pay and arms.
+O pay | 80 | money -20 ; ind Cohesion 60 ; ind Corruption 40 | Zaplatíme jim. | Pay them.
+O unify | 60 | ind Stability -60 ; mod Training 60 700 ; mod Planning 40 700 | Podřídíme je jednotnému štábu. | Put them under a single staff.
+E chi_inflation | tags=CHI from=1939-01-01 until=1949-12-31 repeat=700 pic=trade | debt > 60 | Ceny rostou každý týden | Stát platí vojáky tištěním peněz. Úředníci si přivydělávají, jak umějí. | Prices rise every week | The state pays its soldiers by printing money. Officials earn on the side as best they can.
+O reform | 60 | ind Trust -30 ; ind Corruption -60 ; money 30 ; ind Stability -40 | Zavedeme novou měnu a tresty. | Introduce a new currency and penalties.
+O print | 80 | money 60 ; ind Trust -100 ; ind Corruption 60 | Natiskneme další. | Print more.
+E chi_guerrilla | tags=CHI,PRC from=1938-01-01 until=1944-12-31 pic=war | war JAP | Válka v týlu | Venkov za frontou je v noci náš. | War in the rear | The countryside behind the front is ours at night.
+O arm | 100 | stock SmallArms -40 ; mod Resistance 150 720 ; ind WarSupport 40 | Pošleme partyzánům pušky. | Send rifles to the partisans.
+O regular | 50 | mod Training 40 365 | Soustředíme se na pravidelnou armádu. | Concentrate on the regular army.
+E chi_land | tags=CHI,PRC from=1946-01-01 until=1949-12-31 repeat=3000 pic=farm | | Komu patří půda | Rolníci platí polovinu úrody za pronájem. Statkáři zároveň vedou místní správu. | Who owns the land | Peasants pay half the harvest in rent. The landlords also run local government.
+O reform | 60 | ind Trust 150 ; ind Stability -80 ; mod Farming 40 700 | Půdu rozdělíme. | Divide the land. | 300 bloc Communist
+O rent | 80 | ind Trust 40 ; ind Stability -20 | Snížíme pachtovné. | Reduce rents.
+# ---------------------------------------------------------------- Japan
+E jap_plan | tags=JAP from=1937-07-01 until=1939-12-31 pic=factory | | Armáda, nebo loďstvo | Oba štáby předložily program, který spotřebuje všechnu ocel země. | Army or navy | Both staffs have submitted programmes that would consume all the country's steel.
+O navy | 80 | tech carrier_aviation ; mod NavalCombat 50 900 ; money -30 | Přednost má loďstvo. | The navy has priority.
+O army | 80 | stock Artillery 70 ; stock MediumTanks 30 ; money -30 | Přednost má armáda. | The army has priority.
+O split | 40 | ind Stability -40 ; mod ArmsOutput 30 540 ; money -20 | Rozdělíme ocel napůl. | Split the steel in half.
+E jap_nanking | tags=JAP from=1937-11-15 until=1939-12-31 major pic=crowd | war CHI ; holds Nanking | Zločiny v Nankingu | Vojáci v dobytém městě hromadně vraždí zajatce a civilisty a znásilňují ženy. Zprávy zahraničních svědků obcházejí svět. | Crimes in Nanjing | Soldiers in the captured city are murdering prisoners and civilians en masse and raping women. Reports by foreign witnesses are going round the world.
+O silence | 100 | dead 150000 ; ind Reputation -250 ; relall all -80 ; rel CHI -300 ; region resistance 300 | Velení nezasáhlo. | The command did not intervene. | 400 mode historical
+O trial | 20 | dead 40000 ; ind Reputation -100 ; ind Stability -60 ; region resistance 150 | Velitele odvoláme a postavíme před soud. | Recall the commanders and put them on trial. | 0 mode historical
+E jap_mobilisation | tags=JAP from=1938-04-01 until=1940-12-31 pic=parliament | war CHI | Zákon o všeobecné mobilizaci | Vláda chce řídit práci, ceny i tisk bez parlamentu. | The general mobilisation law | The government wants to control labour, prices and the press without parliament.
+O pass | 100 | law economy_war ; ind Trust -60 ; mod ArmsOutput 50 900 ; ind Mobilisation 60 | Prosadíme jej celý. | Pass it in full.
+O soft | 50 | law economy_partial ; ind Trust 10 | Omezíme jej na průmysl. | Limit it to industry.
+E jap_oil | tags=JAP from=1938-01-01 until=1941-11-30 repeat=500 pic=ship | exists USA ; !war USA | Závislost na americké ropě | Čtyři pětiny ropy připlouvají ze Spojených států. | Dependence on American oil | Four fifths of the oil arrives from the United States.
+O stock | 100 | money -35 ; stock Fuel 60 | Nakoupíme zásoby, dokud to jde. | Buy stocks while we can.
+O synth | 50 | money -25 ; tech synthetic_fuel | Postavíme závody na umělý benzin. | Build synthetic fuel plants.
+E jap_nomonhan | tags=JAP from=1939-05-11 until=1940-06-30 pic=war | exists SOV ; !war SOV ; exists MON ; war CHI | Řeka Chalchyn gol | Armáda v Mandžusku zahájila bez svolení Tokia boje o hranici s Mongolskem. | The Khalkhin Gol river | Without permission from Tokyo the army in Manchuria has begun fighting over the border with Mongolia.
+O recall | 100 | rel SOV -80 ; ind Weariness 20 ; stock Munitions -6 ; treaty NonAggression SOV 1800 ; ind Stability -20 | Boje ukončíme a uzavřeme s Moskvou smlouvu. | End the fighting and conclude a treaty with Moscow. | 400 mode historical
+O press | 30 | rel SOV -200 ; ind WarSupport 40 ; stock Munitions -12 | Pošleme posily. | Send reinforcements.
+E jap_colonies | tags=JAP from=1939-06-01 until=1944-12-31 pic=map | controls KOREA | Nucená práce z Koreje | Doly a loděnice nemají dost lidí. Generální guvernér v Koreji navrhuje povinné nasazení. | Forced labour from Korea | Mines and shipyards lack workers. The Governor-General of Korea proposes compulsory labour.
+O force | 80 | mod Production 40 900 ; ind Reputation -80 ; region resistance 100 | Nařídíme nucenou práci. | Order forced labour. | 300 mode historical
+O hire | 40 | money -20 ; mod Production 20 540 | Nabídneme mzdy a ubytování. | Offer wages and housing.
+E jap_reforms | tags=JAP from=1945-09-02 until=1949-12-31 pic=parliament | peace | Nová ústava | Země leží v troskách. Vojenská vrstva ztratila důvěru a mluví se o ústavě, která válku zakáže. | A new constitution | The country lies in ruins. The military class has lost all trust and there is talk of a constitution that would renounce war.
+O adopt | 100 | gov ConstitutionalMonarchy Democratic ; ind Trust 150 ; ind Reputation 150 ; relall Democratic 100 | Ústavu přijmeme. | Adopt the constitution.
+O old | 20 | ind Trust -80 ; ind Stability -60 | Stačí opravit starou. | Amending the old one is enough.
+# ---------------------------------------------------------------- Brazil
+E bra_estado | tags=BRA from=1937-11-10 until=1938-12-31 major pic=parliament | !war ; !gov Authoritarian | Nový stát | Prezident chce před volbami rozpustit kongres. Jako důvod uvádí plán komunistického povstání, o jehož pravosti jsou pochybnosti. | The New State | Before the elections the president wants to dissolve congress. He cites a plan for a Communist uprising, the authenticity of which is in doubt.
+O coup | 100 | gov Authoritarian Conservative ; ind Stability 80 ; ind Trust -40 ; ind Reputation -40 | Rozpustíme kongres a vydáme ústavu. | Dissolve congress and issue a constitution. | 500 mode historical
+O vote | 50 | ind Trust 60 ; ind Stability -60 ; ind Reputation 40 | Volby proběhnou. | The elections will go ahead. | 0 mode historical
+E bra_putsch | tags=BRA from=1938-05-10 until=1939-12-31 pic=war | gov Authoritarian ; !war | Útok na palác Guanabara | Ozbrojení integralisté se pokusili zajmout prezidenta v jeho sídle. | The attack on the Guanabara Palace | Armed Integralists tried to capture the president in his residence.
+O ban | 100 | party Fascist -80 ; ind Stability 50 ; rel GER -60 | Hnutí zakážeme. | Ban the movement.
+O amnesty | 25 | ind Stability -40 ; party Fascist 30 | Nabídneme smír. | Offer reconciliation.
+E bra_steel | tags=BRA from=1939-06-01 until=1943-12-31 major pic=factory | industry > 5 | Ocelárna Volta Redonda | Velkou huť nabízí postavit americká banka i německá firma. Každá chce něco jiného. | The Volta Redonda steelworks | An American bank and a German firm both offer to build a large steelworks. Each wants something different.
+O usa | 100 | build Steelworks 50 ; rel USA 150 ; treaty AirAccess USA 2500 ; rel GER -40 | Americký úvěr výměnou za letiště. | An American loan in exchange for airfields. | 300 mode historical
+O ger | 40 | build Steelworks 40 ; rel GER 120 ; rel USA -100 ; money -10 | Německé stroje za bavlnu a kávu. | German machinery for cotton and coffee.
+O own | 40 | build Steelworks 25 ; money -45 ; ind Trust 40 | Postavíme ji sami. | Build it ourselves.
+E bra_coffee | tags=BRA from=1937-08-01 until=1941-12-31 repeat=700 pic=farm | | Pytle kávy v peci | Úroda opět převýšila odbyt. Stát už léta kávu pálí, aby udržel cenu. | Sacks of coffee in the furnace | The harvest has again exceeded demand. For years the state has burnt coffee to hold up the price.
+O burn | 60 | money -10 ; ind Trust 20 | Vykoupíme a zničíme přebytek. | Buy up and destroy the surplus.
+O diversify | 80 | money -15 ; mod Farming 50 700 ; mod Extraction 20 700 | Podpoříme bavlnu a kaučuk. | Support cotton and rubber.
+E bra_rubber | tags=BRA from=1942-01-01 until=1945-12-31 pic=farm | exists USA ; war USA JAP / war USA GER | Kaučuková armáda | Spojenci ztratili plantáže v Asii. Do pralesa může odejít padesát tisíc sběračů z vyprahlého severovýchodu. | The rubber army | The Allies have lost the plantations of Asia. Fifty thousand tappers from the parched north-east could go to the rainforest.
+O send | 100 | mod Extraction 120 900 ; dead 5000 ; money 20 ; rel USA 80 | Pošleme je hned. | Send them at once.
+O doctors | 60 | mod Extraction 70 900 ; money 5 ; ind Trust 40 ; rel USA 50 | Nejdřív lékaře a zásoby. | Doctors and supplies first.
+E bra_war | tags=BRA from=1942-08-22 until=1944-12-31 major pic=war | war USA GER ; !war | Torpédované lodě | Ponorky potopily během několika dnů pět našich lodí. V ulicích se žádá válka. | Torpedoed ships | Submarines have sunk five of our ships within days. The streets demand war.
+O war | 100 | join USA ; ind WarSupport 200 ; ind Cohesion 80 ; rel USA 120 | Vyhlásíme válku. | Declare war. | 400 mode historical
+O escort | 40 | mod AntiSub 60 900 ; ind Trust -60 | Omezíme se na doprovody. | Confine ourselves to escorts.
+E bra_expedition | tags=BRA from=1943-08-01 until=1945-06-30 pic=war | war GER ; port | Kouřící hadi | Posměváčci říkali, že Brazílie půjde do války, až had začne kouřit dýmku. Štáb navrhuje poslat sbor do Evropy. | The smoking snakes | Mockers said that Brazil would go to war when a snake smoked a pipe. The staff proposes sending a corps to Europe.
+O send | 100 | divisions 2 ; ind Reputation 80 ; money -20 ; mod Training 50 700 | Sbor vycvičíme a pošleme. | Train and send the corps.
+O coast | 50 | build CoastalFort 50 ; mod AntiSub 40 700 | Hlídejme vlastní pobřeží. | Guard our own coast.
+E bra_labour | tags=BRA from=1940-05-01 until=1944-12-31 pic=factory | | Minimální mzda | Dělníci ve městech žádají zákoník práce, statkáři se bojí, že se rozšíří i na venkov. | The minimum wage | Workers in the cities demand a labour code; landowners fear that it will spread to the countryside.
+O code | 100 | ind Trust 100 ; money -10 ; mod Production 15 700 ; party Conservative -20 | Vyhlásíme zákoník práce. | Proclaim a labour code.
+O cities | 50 | ind Trust 30 ; ind Cohesion -20 | Jen pro státní podniky. | Only for state enterprises.
+E bra_return | tags=BRA from=1945-10-01 until=1947-12-31 pic=parliament | gov Authoritarian ; peace | Generálové žádají volby | Vojáci bojovali v Evropě proti diktatuře a doma jednu mají. | The generals demand elections | The soldiers fought a dictatorship in Europe and have one at home.
+O elections | 100 | gov Presidential Democratic ; ind Trust 100 ; ind Reputation 80 | Prezident odstoupí. | The president resigns.
+O stay | 25 | ind Stability -150 ; ind Trust -80 | Prezident zůstane. | The president stays.
+# ---------------------------------------------------------------- Turkey
+E tur_sadabad | tags=TUR from=1937-07-08 until=1938-12-31 pic=treaty | exists IRN ; exists IRQ ; exists AFG | Pakt ze Sa'dábádu | Írán, Irák a Afghánistán jednají o společném paktu o neútočení. | The Treaty of Saadabad | Iran, Iraq and Afghanistan are negotiating a joint non-aggression pact.
+O sign | 100 | rel IRN 80 ; rel IRQ 80 ; rel AFG 60 ; ind Influence 40 ; treaty NonAggression AFG 1800 | Podepíšeme. | Sign.
+O alone | 20 | ind Influence 20 | Nechceme být vázáni. | We do not want to be bound.
+E tur_ataturk | tags=TUR from=1938-11-10 until=1939-06-30 major pic=parliament | | Zemřel zakladatel republiky | Mustafa Kemal Atatürk zemřel v paláci Dolmabahçe. Parlament volí nástupce. | The founder of the republic has died | Mustafa Kemal Atatürk has died in the Dolmabahçe Palace. Parliament elects a successor.
+O inonu | 100 | minister head cautious İsmet_İnönü ; ind Stability 40 ; ind Cohesion 60 | Zvolíme İsmeta İnönü. | Elect İsmet İnönü. | 500 mode historical
+O council | 20 | ind Stability -80 ; ind Trust 40 | Moc rozdělíme mezi více mužů. | Divide power among several men. | 0 mode historical
+E tur_quake | tags=TUR from=1939-12-27 until=1940-03-31 major pic=flood | | Zemětřesení v Erzincanu | V mrazivé noci se zřítilo celé město. Tratě zavál sníh. | The Erzincan earthquake | A whole city collapsed on a freezing night. The railways are blocked by snow.
+O army | 100 | dead 25000 ; money -30 ; ind Trust 80 ; damage Railway 200 | Na pomoc pošleme armádu. | Send the army to help.
+O appeal | 50 | dead 33000 ; money -8 ; relall all 20 ; ind Trust -40 | Požádáme svět o pomoc. | Appeal to the world for help.
+E tur_chrome | tags=TUR from=1940-01-10 until=1944-04-30 repeat=700 pic=trade | war UKG GER | Chromová ruda pro dvě strany | Bez chromu není pancíř. Londýn i Berlín nabízejí ceny, jaké jsme nikdy neviděli. | Chromium ore for both sides | Without chromium there is no armour. London and Berlin offer prices we have never seen.
+O allies | 80 | money 25 ; rel UKG 80 ; rel GER -60 | Prodáme Britům. | Sell to the British.
+O axis | 50 | money 35 ; rel GER 80 ; rel UKG -80 | Prodáme Němcům. | Sell to the Germans.
+O both | 80 | money 40 ; ind Reputation -20 | Prodáme oběma. | Sell to both.
+E tur_institutes | tags=TUR from=1940-04-17 until=1943-12-31 pic=school | !war | Vesnické instituty | Děti z vesnic by se mohly vyučit učiteli, zedníky i zahradníky a vrátit se domů. | Village institutes | Village children could train as teachers, masons and gardeners and return home.
+O found | 100 | money -18 ; law education_public ; ind Trust 60 ; mod Farming 30 1500 | Založíme dvacet institutů. | Found twenty institutes.
+O few | 40 | money -5 ; ind Trust 10 | Začneme jedním. | Start with one.
+E tur_tax | tags=TUR from=1942-11-11 until=1944-03-31 pic=trade | peace ; treasury < 60 | Daň z majetku | Mobilizovaná armáda vyčerpala pokladnu. Úřady chtějí daň vyměřovat bez odvolání a nemuslimským obchodníkům několikanásobně vyšší. | The wealth tax | The mobilised army has emptied the treasury. The offices want to assess the tax without appeal and to charge non-Muslim merchants several times more.
+O levy | 70 | money 90 ; ind Reputation -120 ; ind Cohesion -100 | Vybereme ji podle návrhu. | Levy it as proposed. | 300 mode historical
+O fair | 60 | money 40 ; law taxes_high ; ind Trust -30 | Všem stejnou sazbu. | The same rate for everyone.
+E tur_war | tags=TUR from=1941-04-10 until=1944-12-31 repeat=900 major pic=map | war GER UKG ; !war ; exists GER | Válka na dohled | Fronta dosáhla našich hranic. Obě strany nabízejí zbraně a obě chtějí průchod úžinami. | War within sight | The front has reached our borders. Both sides offer arms and both want passage through the Straits.
+O neutral | 100 | mobilise 500 ; money -15 ; treaty NonAggression GER 1200 ; ind Influence 40 | Zůstaneme ozbrojeně neutrální. | Remain an armed neutral. | 400 mode historical
+O allies | 30 | treaty MilitaryAccess UKG 1500 ; rel UKG 200 ; rel GER -300 ; ind WarSupport 80 | Otevřeme úžiny Britům. | Open the Straits to the British. | 0 mode historical
+E tur_multiparty | tags=TUR from=1945-06-07 until=1949-12-31 pic=parliament | peace ; !gov Parliamentary | Čtyři poslanci | Čtyři poslanci vládní strany žádají více svobody a chtějí založit vlastní stranu. | Four deputies | Four deputies of the ruling party demand more freedom and want to found a party of their own.
+O allow | 100 | gov Parliamentary Democratic ; ind Trust 80 ; ind Reputation 80 ; rel USA 80 | Povolíme opozici. | Permit an opposition.
+O expel | 35 | ind Stability 20 ; ind Trust -60 | Vyloučíme je. | Expel them.

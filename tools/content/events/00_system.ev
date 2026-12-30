@@ -1,0 +1,21 @@
+# decisions opened by the simulation itself
+E sys_call_attack | trig repeat=0 kind=system days=3 | | Spojenec žádá o účast v útoku | Náš spojenec zahájil válku a zve nás k ní. Smlouva nás k útočné válce nenutí, odmítnutí ale zhorší vztahy v alianci. | An ally asks us to join an attack | Our ally has opened a war and invites us to it. The treaty does not oblige us to attack, but a refusal will harm relations inside the alliance.
+O yes | 60 | sys call_yes | Vstoupíme do války po boku spojence. | We enter the war at the side of our ally.
+O no | 100 | sys call_no | Útočné války se nezúčastníme. | We will not take part in an attack.
+E sys_call_defence | trig repeat=0 kind=system days=3 pic=war | | Napadený spojenec volá o pomoc | Stát, kterému jsme slíbili ochranu, byl napaden. Tuto povinnost lze v jednom konfliktu uplatnit jen jednou. Když ji odmítneme, závazek zanikne a svět si to zapamatuje. | An attacked ally calls for help | A state we promised to protect has been attacked. This duty can be invoked only once in a conflict. If we refuse, the commitment ends and the world will remember it.
+O yes | 140 | sys call_yes | Závazek dodržíme. | We honour our commitment.
+O no | 40 | sys call_no | Pomoc odmítneme a přijmeme následky. | We refuse and accept the consequences.
+E sys_conference | trig repeat=0 kind=system days=10 pic=treaty | | Mírová konference | Boje skončily a nastal čas uspořádat poměry. Návrh můžeme sestavit v obrazovce míru. Pokud to neuděláme, konferenci uzavřou ostatní účastníci. | Peace conference | The fighting is over and it is time to settle matters. We can draw up a proposal on the peace screen. If we do not, the other participants will close the conference.
+O auto | 100 | sys conference_auto | Návrh nechám připravit diplomatům. | Let the diplomats prepare the proposal.
+E sys_crisis_parliament | trig repeat=0 kind=system days=7 pic=parliament | | Vládní krize | Vláda ztratila důvěru veřejnosti už před dvěma týdny a parlament žádá odpověď. | Government crisis | The government lost public trust more than two weeks ago and parliament demands an answer.
+O confidence | 80 | sys confidence | Požádáme o hlasování o důvěře. | We ask for a vote of confidence.
+O resign | 90 | sys new_government | Kabinet odstoupí a novou vládu sestaví opozice. | The cabinet resigns and the opposition forms a new one.
+O election | 60 | sys early_election ; ind Trust 60 | Vyhlásíme předčasné volby. | We call an early election. | | peace
+O reforms | 70 | sys reforms ; money -40 ; ind Influence -120 | Přijmeme balík ústupků a sociálních výdajů. | We accept a package of concessions and social spending. | | ind Influence > 120
+E sys_crisis_regime | trig repeat=0 kind=system days=7 pic=parliament | | Krize režimu | Nespokojenost pronikla do armády i úřadů. Pokud vedení nic neudělá, rozhodnou za ně jiní. | Crisis of the regime | Discontent has reached the army and the offices. If the leadership does nothing, others will decide for it.
+O purge | 80 | sys purge ; ind Stability 40 | Vyměníme nespolehlivé úředníky a důstojníky. | We replace unreliable officials and officers.
+O reforms | 80 | sys reforms ; money -30 | Slíbíme úlevy a nápravu zásobování. | We promise relief and better supply.
+O step_down | 40 | sys new_government | Vedení předá moc jiné skupině. | The leadership hands power to another group.
+E sys_crisis_party | trig repeat=0 kind=system days=7 pic=parliament | | Napětí ve vedení strany | Ztráta důvěry vyvolala spor uvnitř vládnoucí strany. Část vedení žádá změnu kurzu. | Tension in the party leadership | The loss of trust has caused a dispute inside the ruling party. Part of the leadership demands a change of course.
+O purge | 110 | sys purge ; ind Trust 40 ; ind Corruption 20 | Odstraníme kritiky z vedení. | We remove the critics from the leadership.
+O reforms | 60 | sys reforms ; money -30 | Upravíme hospodářský plán ve prospěch spotřeby. | We change the economic plan in favour of consumption.

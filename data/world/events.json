@@ -1,0 +1,11525 @@
+[
+{
+"id": "sys_call_attack",
+"options": [
+{
+"id": "yes",
+"effects": [
+"sys call_yes"
+],
+"ai": 60
+},
+{
+"id": "no",
+"effects": [
+"sys call_no"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"once": false,
+"cooldown": 0,
+"kind": "system",
+"days": 3
+},
+{
+"id": "sys_call_defence",
+"options": [
+{
+"id": "yes",
+"effects": [
+"sys call_yes"
+],
+"ai": 140
+},
+{
+"id": "no",
+"effects": [
+"sys call_no"
+],
+"ai": 40
+}
+],
+"triggered": true,
+"once": false,
+"cooldown": 0,
+"kind": "system",
+"days": 3,
+"picture": "war"
+},
+{
+"id": "sys_conference",
+"options": [
+{
+"id": "auto",
+"effects": [
+"sys conference_auto"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"once": false,
+"cooldown": 0,
+"kind": "system",
+"days": 10,
+"picture": "treaty"
+},
+{
+"id": "sys_crisis_parliament",
+"options": [
+{
+"id": "confidence",
+"effects": [
+"sys confidence"
+],
+"ai": 80
+},
+{
+"id": "resign",
+"effects": [
+"sys new_government"
+],
+"ai": 90
+},
+{
+"id": "election",
+"effects": [
+"sys early_election",
+"ind Trust 60"
+],
+"ai": 60,
+"when": [
+"peace"
+]
+},
+{
+"id": "reforms",
+"effects": [
+"sys reforms",
+"money -40",
+"ind Influence -120"
+],
+"ai": 70,
+"when": [
+"ind Influence > 120"
+]
+}
+],
+"triggered": true,
+"once": false,
+"cooldown": 0,
+"kind": "system",
+"days": 7,
+"picture": "parliament"
+},
+{
+"id": "sys_crisis_regime",
+"options": [
+{
+"id": "purge",
+"effects": [
+"sys purge",
+"ind Stability 40"
+],
+"ai": 80
+},
+{
+"id": "reforms",
+"effects": [
+"sys reforms",
+"money -30"
+],
+"ai": 80
+},
+{
+"id": "step_down",
+"effects": [
+"sys new_government"
+],
+"ai": 40
+}
+],
+"triggered": true,
+"once": false,
+"cooldown": 0,
+"kind": "system",
+"days": 7,
+"picture": "parliament"
+},
+{
+"id": "sys_crisis_party",
+"options": [
+{
+"id": "purge",
+"effects": [
+"sys purge",
+"ind Trust 40",
+"ind Corruption 20"
+],
+"ai": 110
+},
+{
+"id": "reforms",
+"effects": [
+"sys reforms",
+"money -30"
+],
+"ai": 60
+}
+],
+"triggered": true,
+"once": false,
+"cooldown": 0,
+"kind": "system",
+"days": 7,
+"picture": "parliament"
+},
+{
+"id": "sino_bridge",
+"options": [
+{
+"id": "war",
+"effects": [
+"gflag sino_war",
+"war CHI C_HEBEI,C_SHANDONG,C_SHANXI,C_JIANGNAN,C_WUHAN,C_CANTON sino_war",
+"flag drive",
+"flag line.PRC",
+"flag limited_war",
+"mod LandPressure 450 480",
+"ind WarSupport 80",
+"ind Reputation -120",
+"relall Democratic -60"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "local",
+"effects": [
+"ind Stability -80",
+"ind WarSupport -60",
+"rel CHI 60"
+],
+"ai": 60,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1937-07-07",
+"until": "1938-06-30",
+"major": true,
+"days": 5,
+"picture": "war",
+"when": [
+"exists CHI",
+"!war CHI"
+]
+},
+{
+"id": "sino_front",
+"options": [
+{
+"id": "accept",
+"effects": [
+"flag stand_long",
+"alliance united_front PRC",
+"rel PRC 200",
+"join CHI",
+"ind WarSupport 80",
+"ind Cohesion 40",
+"will 150",
+"flag resolve",
+"mod LandResistance 100 2600",
+"stock SmallArms 2500"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"flag stand_long",
+"rel PRC -120",
+"ind Stability -30"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"CHI"
+],
+"from": "1937-07-20",
+"until": "1940-12-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"war JAP",
+"exists PRC",
+"!allied PRC"
+]
+},
+{
+"id": "sino_front_prc",
+"options": [
+{
+"id": "join",
+"effects": [
+"join CHI",
+"will 100",
+"flag resolve",
+"mod LandResistance 600 2600",
+"divisions 4"
+],
+"ai": 100
+}
+],
+"tags": [
+"PRC"
+],
+"from": "1937-07-20",
+"until": "1945-12-31",
+"when": [
+"allied CHI",
+"war CHI JAP",
+"!war JAP"
+]
+},
+{
+"id": "jap_shanghai",
+"options": [
+{
+"id": "land",
+"effects": [
+"flag landings.CHI",
+"divisions 10",
+"mod Landing 250 500",
+"ind WarSupport 20",
+"money -10"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "north",
+"effects": [
+"mod LandPressure 80 300",
+"ind Weariness -10"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1937-08-13",
+"until": "1937-12-31",
+"major": true,
+"days": 5,
+"picture": "ship",
+"when": [
+"war CHI",
+"!flag landings.CHI"
+]
+},
+{
+"id": "sino_soviet_pact",
+"options": [
+{
+"id": "aid",
+"effects": [
+"treaty NonAggression CHI",
+"treaty MilitaryAid CHI 1200 SmallArms 12",
+"treaty MilitaryAid CHI 1200 Artillery 2",
+"rel JAP -60"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "pact",
+"effects": [
+"treaty NonAggression CHI"
+],
+"ai": 40
+},
+{
+"id": "none",
+"effects": [
+"rel CHI -40"
+],
+"ai": 15
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1937-08-21",
+"until": "1939-12-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"war CHI JAP",
+"!treaty NonAggression CHI"
+]
+},
+{
+"id": "ita_anticomintern",
+"options": [
+{
+"id": "join",
+"effects": [
+"rel GER 120",
+"rel JAP 80",
+"rel SOV -120",
+"relall Democratic -40",
+"ind Reputation -60",
+"flag anticomintern"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "decline",
+"effects": [
+"rel GER -80",
+"relall Democratic 30"
+],
+"ai": 40
+}
+],
+"tags": [
+"ITA"
+],
+"from": "1937-11-06",
+"until": "1938-12-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"exists GER",
+"!war GER",
+"rel GER > 0"
+]
+},
+{
+"id": "jap_stalemate",
+"options": [
+{
+"id": "hold",
+"effects": [
+"flag stand_long",
+"flag line.CHI",
+"flag line.CHI MAN",
+"flag line.CHI MEN",
+"flag line.CHI RNG",
+"flag line.PRC",
+"mod LandPressure -350 1500",
+"ind Weariness 30",
+"trigger chi_deep CHI"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "advance",
+"effects": [
+"money -30",
+"ind Weariness 60",
+"ind WarSupport -30",
+"trigger chi_deep CHI"
+],
+"ai": 40,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1937-12-05",
+"until": "1941-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"war CHI",
+"date > 1938-10-24 | occupies > 10",
+"occupies > 4"
+]
+},
+{
+"id": "chi_deep",
+"options": [
+{
+"id": "space",
+"effects": [
+"flag stand_long",
+"flag line.JAP",
+"flag line.JAP PRC",
+"will 300",
+"flag resolve",
+"mod LandResistance 450 2600",
+"ind Cohesion 80",
+"divisions 30",
+"stock SmallArms 5000",
+"stock Munitions 400"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"major": true,
+"picture": "map",
+"when": [
+"exists JAP"
+]
+},
+{
+"id": "chi_changsha",
+"options": [
+{
+"id": "move",
+"effects": [
+"money -20",
+"mod Production -40 90",
+"mod Construction 100 365",
+"ind WarSupport 30"
+],
+"ai": 100
+},
+{
+"id": "stay",
+"effects": [
+"mod ArmsOutput 40 120"
+],
+"ai": 30
+}
+],
+"tags": [
+"CHI"
+],
+"from": "1937-08-15",
+"until": "1941-12-31",
+"picture": "factory",
+"when": [
+"war JAP",
+"ind Trust > 200"
+]
+},
+{
+"id": "ger_anschluss",
+"options": [
+{
+"id": "demand",
+"effects": [
+"trigger aut_ultimatum AUT",
+"ind Reputation -100",
+"relall Democratic -50"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "wait",
+"effects": [
+"rel AUT 40",
+"ind Stability -20"
+],
+"ai": 50,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1938-03-11",
+"until": "1939-08-31",
+"major": true,
+"picture": "map",
+"when": [
+"exists AUT",
+"!war",
+"neighbour AUT",
+"bloc Fascist"
+]
+},
+{
+"id": "aut_ultimatum",
+"options": [
+{
+"id": "yield",
+"effects": [
+"gflag anschluss",
+"trigger ger_anschluss_done GER"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical",
+"40 ind Cohesion > 600"
+]
+},
+{
+"id": "fight",
+"effects": [
+"will 200",
+"ind WarSupport 200",
+"trigger ger_anschluss_war GER"
+],
+"ai": 15,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 2,
+"picture": "map",
+"when": [
+"exists GER"
+]
+},
+{
+"id": "ger_anschluss_done",
+"options": [
+{
+"id": "annex",
+"effects": [
+"annex AUT",
+"goal CZE",
+"rel ITA 40",
+"relall Democratic -60",
+"ind Stability 40"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"major": true,
+"picture": "map"
+},
+{
+"id": "ger_anschluss_war",
+"options": [
+{
+"id": "war",
+"effects": [
+"war AUT annex austrian_war"
+],
+"ai": 100
+},
+{
+"id": "back",
+"effects": [
+"ind Stability -120",
+"ind Reputation -40"
+],
+"ai": 10
+}
+],
+"triggered": true,
+"major": true,
+"picture": "war",
+"when": [
+"exists AUT"
+]
+},
+{
+"id": "cze_may",
+"options": [
+{
+"id": "mobilise",
+"effects": [
+"mobilise 350",
+"ind WarSupport 80",
+"ind Mobilisation 60",
+"money -10",
+"rel GER -60",
+"ind Trust 30"
+],
+"ai": 100,
+"ai_if": [
+"300 mode historical"
+]
+},
+{
+"id": "quiet",
+"effects": [
+"ind Trust -30",
+"ind WarSupport -30",
+"rel GER 20"
+],
+"ai": 40
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1938-05-20",
+"until": "1938-08-31",
+"major": true,
+"picture": "war",
+"when": [
+"exists GER",
+"!war",
+"controls CZ_SUDETEN",
+"rel GER < 0"
+]
+},
+{
+"id": "ger_sudeten",
+"options": [
+{
+"id": "demand",
+"effects": [
+"goal CZE",
+"gflag sudeten_crisis",
+"trigger ukg_munich UKG",
+"ind Reputation -80"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "attack",
+"effects": [
+"goal CZE",
+"war CZE CZ_SUDETEN,CZ_BOHEMIA czech_war"
+],
+"ai": 15,
+"ai_if": [
+"0 mode historical"
+]
+},
+{
+"id": "drop",
+"effects": [
+"rel CZE 60",
+"ind Stability -40",
+"ind WarSupport -40"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1938-09-12",
+"until": "1939-08-31",
+"major": true,
+"picture": "map",
+"when": [
+"exists CZE",
+"controls CZ_SUDETEN CZE",
+"!war",
+"bloc Fascist",
+"!exists AUT | mode open"
+]
+},
+{
+"id": "ukg_munich",
+"options": [
+{
+"id": "mediate",
+"effects": [
+"trigger fra_munich FRA",
+"ind WarSupport -30",
+"ind Reputation -40"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "warn",
+"effects": [
+"treaty Guarantee CZE 730",
+"rel GER -120",
+"ind WarSupport 80",
+"trigger ger_defied GER"
+],
+"ai": 35,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 5,
+"picture": "treaty",
+"when": [
+"exists CZE",
+"exists GER"
+]
+},
+{
+"id": "fra_munich",
+"options": [
+{
+"id": "agree",
+"effects": [
+"flag refuse.CZE",
+"endtreaty Guarantee CZE",
+"ind Reliability -140",
+"ind Reputation -80",
+"rel CZE -300",
+"trigger cze_munich CZE"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "honour",
+"effects": [
+"flag honour.CZE",
+"mobilise 300",
+"ind WarSupport 60",
+"ind Trust -40",
+"ind Reliability 40",
+"trigger ger_defied GER"
+],
+"ai": 45,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 4,
+"picture": "treaty",
+"when": [
+"exists CZE",
+"exists GER"
+]
+},
+{
+"id": "cze_munich",
+"options": [
+{
+"id": "accept",
+"effects": [
+"cede CZ_SUDETEN GER",
+"ind Trust -220",
+"ind Stability -120",
+"ind Cohesion -120",
+"mobilise 0",
+"people 150000",
+"endtreaty Guarantee SOV",
+"flag munich",
+"law economy_early",
+"trigger pol_tesin POL"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "fight",
+"effects": [
+"will 250",
+"ind WarSupport 250",
+"ind Trust 120",
+"mobilise 700",
+"flag czech_stand",
+"trigger ger_sudeten_war GER"
+],
+"ai": 40,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 3,
+"picture": "map",
+"when": [
+"exists GER"
+]
+},
+{
+"id": "ger_sudeten_war",
+"options": [
+{
+"id": "war",
+"effects": [
+"war CZE CZ_SUDETEN,CZ_BOHEMIA czech_war",
+"relall all -60"
+],
+"ai": 100
+},
+{
+"id": "back",
+"effects": [
+"ind Stability -150",
+"ind WarSupport -80",
+"ind Reputation -30"
+],
+"ai": 25,
+"ai_if": [
+"200 power CZE < 250"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 3,
+"picture": "war",
+"when": [
+"exists CZE"
+]
+},
+{
+"id": "ger_defied",
+"options": [
+{
+"id": "back",
+"effects": [
+"ind Stability -150",
+"ind Trust -80",
+"ind WarSupport -60"
+],
+"ai": 60
+},
+{
+"id": "war",
+"effects": [
+"war CZE CZ_SUDETEN,CZ_BOHEMIA czech_war"
+],
+"ai": 40,
+"ai_if": [
+"200 power CZE > 500"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 3,
+"picture": "treaty",
+"when": [
+"exists CZE"
+]
+},
+{
+"id": "pol_tesin",
+"options": [
+{
+"id": "demand",
+"effects": [
+"cede CZ_TESIN POL force",
+"rel CZE -250",
+"ind Reputation -80",
+"relall Democratic -40"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "leave",
+"effects": [
+"rel CZE 150",
+"ind Reputation 30"
+],
+"ai": 40
+}
+],
+"triggered": true,
+"major": true,
+"days": 5,
+"picture": "map",
+"when": [
+"controls CZ_TESIN CZE",
+"exists CZE"
+]
+},
+{
+"id": "hun_award1",
+"options": [
+{
+"id": "take",
+"effects": [
+"cede SK_SOUTH HUN force",
+"rel CZE -200",
+"rel GER 100",
+"rel ITA 80",
+"ind Trust 60",
+"ind Reputation -30"
+],
+"ai": 100
+},
+{
+"id": "refuse",
+"effects": [
+"rel CZE 200",
+"ind Trust -60"
+],
+"ai": 5,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"HUN"
+],
+"from": "1938-11-02",
+"until": "1939-12-31",
+"major": true,
+"picture": "map",
+"when": [
+"flag munich CZE",
+"controls SK_SOUTH CZE",
+"exists CZE",
+"!war"
+]
+},
+{
+"id": "cze_march",
+"options": [
+{
+"id": "yield",
+"effects": [
+"release SLO SK_NORTH",
+"trigger slo_state SLO",
+"cede CZ_RUTHENIA HUN",
+"trigger ger_protectorate GER",
+"occupy CZ_BOHEMIA GER",
+"exile UKG"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "fight",
+"effects": [
+"release SLO SK_NORTH",
+"trigger slo_state SLO",
+"will 300",
+"ind WarSupport 300",
+"trigger ger_march_war GER"
+],
+"ai": 20,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1939-03-14",
+"until": "1939-12-31",
+"major": true,
+"days": 2,
+"picture": "map",
+"when": [
+"flag munich",
+"exists GER",
+"!war",
+"controls CZ_SUDETEN GER"
+]
+},
+{
+"id": "slo_state",
+"options": [
+{
+"id": "army",
+"effects": [
+"stock SmallArms 800",
+"stock Artillery 60",
+"stock Munitions 60",
+"stock Support 40",
+"divisions 3"
+],
+"ai": 100
+},
+{
+"id": "small",
+"effects": [
+"stock SmallArms 300",
+"stock Munitions 20",
+"divisions 1",
+"money 4"
+],
+"ai": 20
+}
+],
+"triggered": true,
+"picture": "map"
+},
+{
+"id": "ger_protectorate",
+"options": [
+{
+"id": "take",
+"effects": [
+"puppet SLO",
+"gflag prague",
+"stock SmallArms 300",
+"stock Artillery 90",
+"stock LightTanks 60",
+"relall Democratic -150",
+"ind Reputation -150"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"major": true,
+"picture": "map"
+},
+{
+"id": "ger_march_war",
+"options": [
+{
+"id": "war",
+"effects": [
+"puppet SLO",
+"war CZE annex czech_war",
+"relall Democratic -150"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"major": true,
+"picture": "war",
+"when": [
+"exists CZE"
+]
+},
+{
+"id": "ger_memel",
+"options": [
+{
+"id": "demand",
+"effects": [
+"trigger lit_memel LIT"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "leave",
+"effects": [
+"rel LIT 80"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1939-03-20",
+"until": "1939-12-31",
+"major": true,
+"picture": "map",
+"when": [
+"gflag prague",
+"controls L_MEMEL LIT",
+"!war"
+]
+},
+{
+"id": "lit_memel",
+"options": [
+{
+"id": "yield",
+"effects": [
+"cede L_MEMEL GER",
+"ind Trust -120",
+"ind Stability -60",
+"treaty PortAccess GER"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"will 150",
+"trigger ger_memel_war GER"
+],
+"ai": 10,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 3,
+"picture": "map",
+"when": [
+"exists GER"
+]
+},
+{
+"id": "ger_memel_war",
+"options": [
+{
+"id": "war",
+"effects": [
+"war LIT L_MEMEL memel_war"
+],
+"ai": 100
+},
+{
+"id": "back",
+"effects": [
+"ind Reputation -20"
+],
+"ai": 30
+}
+],
+"triggered": true,
+"picture": "war",
+"when": [
+"exists LIT"
+]
+},
+{
+"id": "ukg_guarantee",
+"options": [
+{
+"id": "all",
+"effects": [
+"treaty Guarantee POL",
+"treaty Guarantee ROM",
+"treaty Guarantee GRE",
+"flag honour.POL",
+"flag honour.GRE",
+"flag honour.FRA",
+"flag honour.BEL",
+"flag refuse.ROM",
+"flag refuse.POL ROM",
+"rel GER -120",
+"ind WarSupport 180",
+"law conscription_limited",
+"law economy_partial",
+"flag honour.POL FRA"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "none",
+"effects": [
+"ind Reputation -80",
+"ind Trust -30"
+],
+"ai": 40,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"UKG"
+],
+"from": "1939-03-31",
+"until": "1939-08-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"gflag prague",
+"exists POL",
+"!war"
+]
+},
+{
+"id": "ita_albania",
+"options": [
+{
+"id": "annex",
+"effects": [
+"endtreaty Guarantee ALB",
+"annex ALB",
+"ind Reputation -90",
+"rel GRE -120",
+"rel YUG -80",
+"rel UKG -60"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "leave",
+"effects": [
+"rel ALB 60",
+"rel GRE 40"
+],
+"ai": 40,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"ITA"
+],
+"from": "1939-04-07",
+"until": "1940-12-31",
+"major": true,
+"picture": "map",
+"when": [
+"exists ALB",
+"!war"
+]
+},
+{
+"id": "fra_hatay",
+"options": [
+{
+"id": "cede",
+"effects": [
+"cede HATAY TUR",
+"rel TUR 200",
+"treaty NonAggression TUR 3650"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "keep",
+"effects": [
+"rel TUR -120"
+],
+"ai": 40
+}
+],
+"tags": [
+"FRA"
+],
+"from": "1939-06-23",
+"until": "1939-12-31",
+"picture": "map",
+"when": [
+"owns HATAY",
+"exists TUR",
+"!war TUR"
+]
+},
+{
+"id": "ger_steel",
+"options": [
+{
+"id": "sign",
+"effects": [
+"alliance axis ITA",
+"flag refuse.GER ITA",
+"rel ITA 60",
+"relall Democratic -40"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "loose",
+"effects": [
+"treaty NonAggression ITA 3650"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1939-05-22",
+"until": "1940-12-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"exists ITA",
+"rel ITA > 100",
+"!allied ITA",
+"!war ITA"
+]
+},
+{
+"id": "ger_pact",
+"options": [
+{
+"id": "sign",
+"effects": [
+"treaty NonAggression SOV 3650",
+"treaty Transit SOV 1000",
+"gflag secret_pact",
+"goal POL",
+"rel SOV 200",
+"rel JAP -80"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical",
+"30 rel SOV < -300"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"rel SOV -40"
+],
+"ai": 40,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1939-08-23",
+"until": "1941-03-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"exists SOV",
+"!war SOV",
+"!treaty NonAggression SOV",
+"!allied SOV"
+]
+},
+{
+"id": "sov_sphere",
+"options": [
+{
+"id": "take",
+"effects": [
+"goal FIN",
+"goal EST",
+"goal LAT",
+"goal LIT",
+"goal ROM",
+"ind Influence 40"
+],
+"ai": 100
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1939-08-23",
+"until": "1941-03-31",
+"picture": "treaty",
+"when": [
+"gflag secret_pact"
+]
+},
+{
+"id": "ger_poland",
+"options": [
+{
+"id": "war",
+"effects": [
+"endtreaty NonAggression POL",
+"endtreaty Transit POL",
+"annex DNZ",
+"gflag ww2",
+"war POL P_WARTHE,P_SILESIA,P_CORRIDOR,P_GENGOV ww2",
+"mod LandPressure 200 45",
+"mod Speed 100 45",
+"mod Planning 200 45",
+"ind WarSupport 60",
+"relall Democratic -200"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "danzig",
+"effects": [
+"annex DNZ",
+"rel POL -200",
+"relall Democratic -80"
+],
+"ai": 20,
+"ai_if": [
+"0 mode historical"
+]
+},
+{
+"id": "wait",
+"effects": [
+"ind Stability -30"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1939-09-01",
+"until": "1941-05-31",
+"major": true,
+"picture": "war",
+"when": [
+"exists POL",
+"!war POL",
+"gflag secret_pact",
+"!allied POL"
+]
+},
+{
+"id": "ukg_war",
+"options": [
+{
+"id": "war",
+"effects": [
+"join POL",
+"ind WarSupport 150",
+"ind Reliability 40"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "protest",
+"effects": [
+"ind Reliability -200",
+"ind Reputation -150"
+],
+"ai": 10,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"UKG"
+],
+"from": "1939-09-03",
+"until": "1940-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"war GER POL",
+"!war GER",
+"exists POL"
+]
+},
+{
+"id": "fra_war",
+"options": [
+{
+"id": "war",
+"effects": [
+"join POL",
+"ind WarSupport 80",
+"mobilise 700",
+"treaty MilitaryAccess UKG",
+"law economy_war",
+"alliance allies UKG",
+"flag stand_back",
+"flag stand_back UKG"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "protest",
+"effects": [
+"ind Reliability -200",
+"ind Reputation -120"
+],
+"ai": 15,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"FRA"
+],
+"from": "1939-09-03",
+"until": "1940-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"war GER POL",
+"!war GER",
+"exists POL"
+]
+},
+{
+"id": "dominion_war",
+"options": [
+{
+"id": "join",
+"effects": [
+"join UKG",
+"ind WarSupport 100"
+],
+"ai": 100
+},
+{
+"id": "aid",
+"effects": [
+"treaty EconomicAid UKG 700",
+"rel UKG -60"
+],
+"ai": 10,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"CAN",
+"AUS",
+"NZL",
+"SAF",
+"RAJ"
+],
+"from": "1939-09-04",
+"until": "1945-01-01",
+"once": false,
+"cooldown": 2000,
+"picture": "war",
+"when": [
+"war UKG GER",
+"!war GER"
+]
+},
+{
+"id": "sov_poland",
+"options": [
+{
+"id": "enter",
+"effects": [
+"cede P_BIALYSTOK,P_VILNIUS,P_WBELARUS,P_WUKRAINE SOV force",
+"rel POL -400",
+"relall Democratic -100",
+"ind Reputation -100"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "stay",
+"effects": [
+"rel POL 60",
+"rel GER -60"
+],
+"ai": 20,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1939-09-17",
+"until": "1940-06-30",
+"major": true,
+"picture": "map",
+"when": [
+"gflag secret_pact",
+"war GER POL",
+"exists POL",
+"controls P_WBELARUS POL"
+]
+},
+{
+"id": "pol_exile",
+"options": [
+{
+"id": "go",
+"effects": [
+"will -500",
+"ind Reliability 40",
+"ind WarSupport 100"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "stay",
+"effects": [
+"will 150"
+],
+"ai": 40,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"POL"
+],
+"from": "1939-09-25",
+"until": "1940-12-31",
+"major": true,
+"days": 3,
+"picture": "map",
+"when": [
+"war GER",
+"home < 420",
+"exists UKG"
+]
+},
+{
+"id": "sov_finland",
+"options": [
+{
+"id": "demand",
+"effects": [
+"trigger fin_demand FIN"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "drop",
+"effects": [
+"rel FIN 60"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1939-10-12",
+"until": "1940-12-31",
+"major": true,
+"picture": "map",
+"when": [
+"gflag secret_pact",
+"exists FIN",
+"!war",
+"controls FI_KARELIA FIN"
+]
+},
+{
+"id": "fin_demand",
+"options": [
+{
+"id": "refuse",
+"effects": [
+"will 400",
+"flag resolve",
+"ind WarSupport 250",
+"ind Cohesion 120",
+"mobilise 1000",
+"mod LandResistance 700 130",
+"mod WinterFight 250 130",
+"mod Cohesion 150 130",
+"divisions 3",
+"stock Munitions 30",
+"trigger sov_winter SOV"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "cede",
+"effects": [
+"cede FI_KARELIA SOV",
+"treaty NonAggression SOV 3650",
+"ind Trust -150",
+"people 200000"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 7,
+"picture": "map",
+"when": [
+"exists SOV"
+]
+},
+{
+"id": "sov_winter",
+"options": [
+{
+"id": "war",
+"effects": [
+"endtreaty NonAggression FIN",
+"war FIN FI_KARELIA winter_war",
+"flag stand_back",
+"mod LandPressure -550 80",
+"mod LandPressure -200 120",
+"relall Democratic -120",
+"ind Reputation -120"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "wait",
+"effects": [
+"ind Reputation -20"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 40,
+"picture": "war",
+"when": [
+"exists FIN"
+]
+},
+{
+"id": "sov_winter_end",
+"options": [
+{
+"id": "peace",
+"effects": [
+"peace FIN FI_KARELIA",
+"ind Reputation -40"
+],
+"ai": 100
+},
+{
+"id": "continue",
+"effects": [
+"ind Weariness 40"
+],
+"ai": 15
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1940-03-12",
+"until": "1941-05-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"war FIN",
+"after sov_winter 90",
+"mode historical"
+]
+},
+{
+"id": "sov_bases",
+"options": [
+{
+"id": "annex",
+"effects": [
+"annex LIT",
+"annex LAT",
+"annex EST",
+"ind Reputation -150",
+"relall Democratic -100"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "leave",
+"effects": [
+"rel LIT 60",
+"rel LAT 60",
+"rel EST 60"
+],
+"ai": 20,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1940-06-14",
+"until": "1941-05-31",
+"major": true,
+"picture": "map",
+"when": [
+"gflag secret_pact",
+"exists LIT",
+"!war GER"
+]
+},
+{
+"id": "sov_bessarabia",
+"options": [
+{
+"id": "demand",
+"effects": [
+"trigger rom_bessarabia ROM"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "leave",
+"effects": [
+"rel ROM 60"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1940-06-26",
+"until": "1941-05-31",
+"major": true,
+"picture": "map",
+"when": [
+"gflag secret_pact",
+"controls R_BESSARABIA ROM",
+"exists ROM",
+"!war GER"
+]
+},
+{
+"id": "rom_bessarabia",
+"options": [
+{
+"id": "yield",
+"effects": [
+"cede R_BESSARABIA,R_BUKOVINA,R_BUDJAK SOV",
+"ind Trust -180",
+"ind Stability -100",
+"goal SOV",
+"people 120000",
+"endtreaty Guarantee UKG",
+"flag bessarabia_lost"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"will 200",
+"ind WarSupport 200",
+"trigger sov_bessarabia_war SOV"
+],
+"ai": 20,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 2,
+"picture": "map",
+"when": [
+"exists SOV"
+]
+},
+{
+"id": "sov_bessarabia_war",
+"options": [
+{
+"id": "war",
+"effects": [
+"war ROM R_BESSARABIA,R_BUKOVINA,R_BUDJAK bessarabia_war"
+],
+"ai": 100
+},
+{
+"id": "back",
+"effects": [
+"ind Reputation -30"
+],
+"ai": 40
+}
+],
+"triggered": true,
+"picture": "war",
+"when": [
+"exists ROM"
+]
+},
+{
+"id": "ger_waiting",
+"options": [
+{
+"id": "wait",
+"effects": [
+"flag stand_back",
+"mod Training 80 210",
+"mod ArmsOutput 60 210",
+"divisions 10"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "strike",
+"effects": [
+"ind Weariness 30",
+"mod Planning 60 60"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1939-10-06",
+"until": "1940-04-30",
+"major": true,
+"picture": "war",
+"when": [
+"war FRA",
+"exists FRA",
+"!war NED"
+]
+},
+{
+"id": "ger_north",
+"options": [
+{
+"id": "both",
+"effects": [
+"trigger den_ultimatum DEN",
+"war NOR puppet ww2",
+"relall Democratic -80"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "leave",
+"effects": [
+"rel SWE 40",
+"rel NOR 40"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1940-04-09",
+"until": "1941-06-01",
+"major": true,
+"picture": "war",
+"when": [
+"war UKG",
+"exists NOR",
+"exists DEN",
+"!war NOR"
+]
+},
+{
+"id": "den_ultimatum",
+"options": [
+{
+"id": "yield",
+"effects": [
+"release ICE ICELAND",
+"occupy FAROE UKG",
+"subject GER protectorate",
+"treaty MilitaryAccess GER",
+"ind Trust -120"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "fight",
+"effects": [
+"will 200",
+"trigger ger_denmark_war GER"
+],
+"ai": 15,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 1,
+"picture": "map",
+"when": [
+"exists GER"
+]
+},
+{
+"id": "ger_denmark_war",
+"options": [
+{
+"id": "war",
+"effects": [
+"war DEN puppet ww2"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"picture": "war",
+"when": [
+"exists DEN"
+]
+},
+{
+"id": "ger_west",
+"options": [
+{
+"id": "strike",
+"effects": [
+"unflag stand_back",
+"war NED puppet ww2",
+"war BEL puppet ww2",
+"war LUX annex ww2",
+"mod LandPressure 280 60",
+"mod Planning 250 60",
+"mod Speed 150 60",
+"mod Cohesion 80 60",
+"relall Democratic -100"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "wall",
+"effects": [
+"mod Entrench 80 180"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1940-05-10",
+"until": "1941-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"war FRA",
+"exists BEL",
+"!war BEL",
+"exists NED",
+"exists FRA"
+]
+},
+{
+"id": "ukg_coalition",
+"options": [
+{
+"id": "coalition",
+"effects": [
+"minister head strategist Winston_Churchill",
+"ind Stability 80",
+"ind WarSupport 180",
+"ind Trust 80",
+"law economy_war",
+"flag resolve"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "keep",
+"effects": [
+"ind Trust -80"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"UKG"
+],
+"from": "1940-05-10",
+"until": "1941-12-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"war GER",
+"ind Trust < 700"
+]
+},
+{
+"id": "ita_enter",
+"options": [
+{
+"id": "war",
+"effects": [
+"join GER",
+"ind WarSupport 40",
+"relall Democratic -120"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "neutral",
+"effects": [
+"rel GER -60",
+"relall Democratic 40"
+],
+"ai": 35,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"ITA"
+],
+"from": "1940-06-10",
+"until": "1941-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"war GER FRA",
+"allied GER",
+"!war",
+"losing FRA | home > 500"
+]
+},
+{
+"id": "fra_armistice",
+"options": [
+{
+"id": "armistice",
+"effects": [
+"cede F_ALSACE GER",
+"release VIC F_FREE,INDOCHINA_N,INDOCHINA_S,SYRIA,TUNISIA,ALGERIA,MOROCCO,FR_WAFRICA,MADAGASCAR,DJIBOUTI,FR_WINDIES,FR_GUIANA,FR_PACIFIC",
+"trigger vic_state VIC",
+"trigger ger_armistice GER",
+"occupy F_OCC GER force",
+"will -300",
+"ind Trust -200"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "africa",
+"effects": [
+"will 250",
+"ind WarSupport 100",
+"mod Cohesion 40 120"
+],
+"ai": 45,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"FRA"
+],
+"from": "1940-06-16",
+"until": "1942-12-31",
+"major": true,
+"days": 3,
+"picture": "treaty",
+"when": [
+"war GER",
+"home < 620",
+"exists UKG"
+]
+},
+{
+"id": "vic_state",
+"options": [
+{
+"id": "army",
+"effects": [
+"stock SmallArms 1500",
+"stock Artillery 120",
+"stock Munitions 150",
+"stock Support 60",
+"divisions 9"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"picture": "treaty"
+},
+{
+"id": "ger_armistice",
+"options": [
+{
+"id": "sign",
+"effects": [
+"treaty Truce VIC 900",
+"rel VIC 80",
+"ind WarSupport 60",
+"stock Trucks 300",
+"stock Fuel 20"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"major": true,
+"picture": "treaty"
+},
+{
+"id": "hun_award2",
+"options": [
+{
+"id": "take",
+"effects": [
+"cede R_NTRANS HUN force",
+"rel ROM -250",
+"rel GER 80",
+"ind Trust 60",
+"flag award ROM"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"rel ROM 100",
+"rel GER -60"
+],
+"ai": 15,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"HUN"
+],
+"from": "1940-08-30",
+"until": "1941-12-31",
+"major": true,
+"picture": "map",
+"when": [
+"exists ROM",
+"controls R_NTRANS ROM",
+"exists GER",
+"rel GER > 0",
+"!war ROM"
+]
+},
+{
+"id": "bul_craiova",
+"options": [
+{
+"id": "sign",
+"effects": [
+"cede R_SDOBRUJA BUL force",
+"rel ROM 80",
+"ind Trust 80"
+],
+"ai": 100
+}
+],
+"tags": [
+"BUL"
+],
+"from": "1940-09-07",
+"until": "1941-12-31",
+"picture": "map",
+"when": [
+"controls R_SDOBRUJA ROM",
+"exists ROM",
+"!war ROM"
+]
+},
+{
+"id": "rom_regime",
+"options": [
+{
+"id": "axis",
+"effects": [
+"gov Military Fascist",
+"minister pm hardliner Ion_Antonescu",
+"rel GER 200",
+"rel SOV -200",
+"treaty MilitaryAccess GER",
+"goal SOV"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "neutral",
+"effects": [
+"ind Stability -80",
+"rel UKG 40"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"ROM"
+],
+"from": "1940-09-06",
+"until": "1941-12-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"flag bessarabia_lost",
+"!war"
+]
+},
+{
+"id": "ger_tripartite",
+"options": [
+{
+"id": "sign",
+"effects": [
+"treaty Guarantee JAP 3650",
+"rel JAP 150",
+"rel USA -150",
+"gflag tripartite"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "no",
+"effects": [
+"rel USA 30"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1940-09-27",
+"until": "1941-12-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"exists JAP",
+"!war JAP",
+"war UKG"
+]
+},
+{
+"id": "axis_small",
+"options": [
+{
+"id": "join",
+"effects": [
+"alliance axis",
+"treaty MilitaryAccess GER",
+"rel GER 80",
+"relall Democratic -60"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "no",
+"effects": [
+"rel GER -100"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"HUN",
+"ROM",
+"SLO",
+"BUL"
+],
+"from": "1940-11-20",
+"until": "1942-12-31",
+"once": false,
+"cooldown": 2000,
+"major": true,
+"picture": "treaty",
+"when": [
+"gflag tripartite",
+"exists GER",
+"!allied GER",
+"rel GER > 100",
+"!war GER"
+]
+},
+{
+"id": "ita_greece",
+"options": [
+{
+"id": "attack",
+"effects": [
+"war GRE G_WEST ww2",
+"ind Stability -30"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "no",
+"effects": [
+"rel GRE 40"
+],
+"ai": 45,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"ITA"
+],
+"from": "1940-10-28",
+"until": "1941-06-30",
+"major": true,
+"picture": "war",
+"when": [
+"exists GRE",
+"!war GRE",
+"war UKG",
+"!exists ALB"
+]
+},
+{
+"id": "yug_coup",
+"options": [
+{
+"id": "defy",
+"effects": [
+"ind WarSupport 200",
+"ind Stability -80",
+"rel GER -400",
+"rel UKG 200",
+"trigger ger_balkans GER"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "pact",
+"effects": [
+"alliance axis",
+"ind Trust -120"
+],
+"ai": 40,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"YUG"
+],
+"from": "1941-03-25",
+"until": "1941-12-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"gflag tripartite",
+"exists GER",
+"!war"
+]
+},
+{
+"id": "ger_balkans",
+"options": [
+{
+"id": "strike",
+"effects": [
+"war YUG Y_SLOVENIA_N,Y_SERBIA ww2",
+"war GRE puppet ww2",
+"gflag balkans"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "talk",
+"effects": [
+"rel YUG 60"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 12,
+"picture": "war",
+"when": [
+"exists YUG"
+]
+},
+{
+"id": "usa_lendlease",
+"options": [
+{
+"id": "pass",
+"effects": [
+"treaty EconomicAid UKG 1500",
+"treaty MilitaryAid UKG 1500 Trucks 6",
+"treaty MilitaryAid CHI 1500 SmallArms 10",
+"rel GER -120",
+"ind WarSupport 60"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "cash",
+"effects": [
+"rel UKG 20"
+],
+"ai": 40,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"USA"
+],
+"from": "1941-03-11",
+"until": "1944-12-31",
+"major": true,
+"picture": "trade",
+"when": [
+"war UKG GER",
+"!war",
+"exists UKG",
+"rel UKG > 100"
+]
+},
+{
+"id": "usa_twoocean",
+"options": [
+{
+"id": "build",
+"effects": [
+"law economy_early",
+"law conscription_limited",
+"mod ArmsOutput 80 700",
+"ind WarSupport 80"
+],
+"ai": 100
+},
+{
+"id": "less",
+"effects": [
+"ind Trust 20"
+],
+"ai": 30
+}
+],
+"tags": [
+"USA"
+],
+"from": "1940-06-22",
+"until": "1941-12-31",
+"picture": "factory",
+"when": [
+"!war",
+"exile FRA | losing FRA | war UKG"
+]
+},
+{
+"id": "sov_service",
+"options": [
+{
+"id": "pass",
+"effects": [
+"law conscription_general",
+"mobilise 500",
+"divisions 45",
+"stock SmallArms 2500",
+"stock Artillery 600",
+"ind WarSupport 40"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "wait",
+"effects": [
+"ind Stability 20"
+],
+"ai": 20
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1939-09-01",
+"until": "1941-06-01",
+"major": true,
+"picture": "war",
+"when": [
+"bloc Communist"
+]
+},
+{
+"id": "sov_covering",
+"options": [
+{
+"id": "move",
+"effects": [
+"divisions 95",
+"stock SmallArms 5000",
+"stock Artillery 1200",
+"stock Munitions 120",
+"stock Trucks 800",
+"mod LandResistance 230 1600",
+"mod ArmsOutput 180 1400",
+"ind Weariness 10"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "calm",
+"effects": [
+"rel GER 20"
+],
+"ai": 25
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1941-04-15",
+"until": "1941-06-20",
+"picture": "fort",
+"when": [
+"!war GER",
+"bloc Communist",
+"after sov_service 200"
+]
+},
+{
+"id": "usa_service",
+"options": [
+{
+"id": "pass",
+"effects": [
+"law conscription_general",
+"divisions 14",
+"stock SmallArms 2500",
+"stock Artillery 400",
+"ind WarSupport 60"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "wait",
+"effects": [
+"ind Stability 20"
+],
+"ai": 20,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"USA"
+],
+"from": "1940-09-16",
+"until": "1941-12-31",
+"major": true,
+"picture": "crowd",
+"when": [
+"war GER UKG",
+"!war"
+]
+},
+{
+"id": "usa_arsenal",
+"options": [
+{
+"id": "all",
+"effects": [
+"law economy_war",
+"mod ArmsOutput 300 1400",
+"mod Production 100 1400",
+"divisions 30",
+"stock SmallArms 4000",
+"stock Artillery 700",
+"stock Trucks 1500"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "part",
+"effects": [
+"mod ArmsOutput 120 900",
+"divisions 12"
+],
+"ai": 20
+}
+],
+"tags": [
+"USA"
+],
+"from": "1942-01-06",
+"until": "1943-12-31",
+"major": true,
+"picture": "factory",
+"when": [
+"war"
+]
+},
+{
+"id": "ger_directive",
+"options": [
+{
+"id": "prepare",
+"effects": [
+"flag prepare.SOV",
+"mod Planning 40 200",
+"money -5",
+"ind Weariness 5"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "wait",
+"effects": [
+"rel SOV 10"
+],
+"ai": 20,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1940-12-18",
+"until": "1941-06-15",
+"major": true,
+"picture": "map",
+"when": [
+"exists SOV",
+"!war SOV",
+"!allied SOV",
+"bloc Fascist",
+"neighbour SOV"
+]
+},
+{
+"id": "ger_barbarossa",
+"options": [
+{
+"id": "attack",
+"effects": [
+"war SOV P_BIALYSTOK,P_VILNIUS,P_WBELARUS,P_WUKRAINE,S_BELARUS,S_UKRAINE ww2",
+"mod LandPressure 420 160",
+"mod Planning 150 130",
+"mod Speed 100 130",
+"mod LandResistance 180 850",
+"ind Weariness 20",
+"gflag barbarossa",
+"trigger sov_shock SOV"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "trade",
+"effects": [
+"treaty NonAggression SOV 3650"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1941-06-22",
+"until": "1942-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"exists SOV",
+"!war SOV",
+"!allied SOV",
+"bloc Fascist"
+]
+},
+{
+"id": "sov_patriotic",
+"options": [
+{
+"id": "evacuate",
+"effects": [
+"law economy_total",
+"law conscription_total",
+"mobilise 1000",
+"ind WarSupport 300",
+"ind Cohesion 120",
+"will 300",
+"flag resolve",
+"mod Construction 250 400",
+"divisions 24",
+"mod LandResistance 130 900",
+"mod WinterFight 150 900"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "counter",
+"effects": [
+"mobilise 1000",
+"ind WarSupport 250",
+"mod LandPressure 100 30",
+"will 200",
+"divisions 16"
+],
+"ai": 25
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1941-06-22",
+"until": "1943-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"war GER"
+]
+},
+{
+"id": "sov_siberian",
+"options": [
+{
+"id": "move",
+"effects": [
+"divisions 42",
+"stock SmallArms 3000",
+"stock Artillery 700",
+"stock Munitions 120",
+"mod LandResistance 180 700",
+"mod WinterFight 200 180",
+"ind WarSupport 80",
+"will 120"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "keep",
+"effects": [
+"rel JAP -40",
+"ind Stability 20"
+],
+"ai": 20,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1941-11-15",
+"until": "1942-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"war GER",
+"home < 880"
+]
+},
+{
+"id": "sov_noretreat",
+"options": [
+{
+"id": "issue",
+"effects": [
+"divisions 60",
+"stock SmallArms 5000",
+"stock Artillery 1300",
+"stock Munitions 200",
+"stock MediumTanks 500",
+"mod LandResistance 280 900",
+"mod ArmsOutput 150 900",
+"ind Weariness 40",
+"ind Trust -30",
+"will 150"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "depth",
+"effects": [
+"mod Speed 80 300",
+"mod LandResistance 80 500",
+"divisions 25",
+"ind WarSupport -40"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1942-07-28",
+"until": "1943-12-31",
+"major": true,
+"picture": "fort",
+"when": [
+"war GER",
+"home < 780"
+]
+},
+{
+"id": "sov_shock",
+"options": [
+{
+"id": "learn",
+"effects": [
+"mod LandPressure -340 515",
+"mod LandResistance -120 150",
+"mod Cohesion -50 120",
+"mod Training 150 900"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"major": true,
+"picture": "war",
+"when": [
+"war GER"
+]
+},
+{
+"id": "ger_armaments",
+"options": [
+{
+"id": "series",
+"effects": [
+"mod ArmsOutput 350 1100",
+"ind Corruption 20",
+"mod ConsumerNeed -80 1100"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "keep",
+"effects": [
+"ind Cohesion 30"
+],
+"ai": 25
+}
+],
+"tags": [
+"GER"
+],
+"from": "1942-02-15",
+"until": "1943-12-31",
+"major": true,
+"picture": "factory",
+"when": [
+"war SOV",
+"bloc Fascist"
+]
+},
+{
+"id": "ger_defence",
+"options": [
+{
+"id": "elastic",
+"effects": [
+"flag stand_back",
+"will 200",
+"flag resolve",
+"mod LandResistance 390 800",
+"mod Entrench 200 800",
+"mod Recruit 8 800",
+"ind Weariness 40"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "attack",
+"effects": [
+"mod LandPressure 150 90",
+"ind Weariness 80"
+],
+"ai": 25
+}
+],
+"tags": [
+"GER"
+],
+"from": "1942-09-10",
+"until": "1945-03-31",
+"major": true,
+"picture": "war",
+"when": [
+"war SOV",
+"bloc Fascist"
+]
+},
+{
+"id": "spa_defence",
+"options": [
+{
+"id": "dig",
+"effects": [
+"will 250",
+"flag resolve",
+"mod LandResistance 650 520",
+"mod Entrench 200 520",
+"divisions 3",
+"trigger spn_slow SPN"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "strike",
+"effects": [
+"mod LandPressure 200 60",
+"divisions 3"
+],
+"ai": 30
+}
+],
+"tags": [
+"SPA"
+],
+"from": "1937-07-20",
+"until": "1938-12-31",
+"major": true,
+"picture": "fort",
+"when": [
+"war SPN"
+]
+},
+{
+"id": "spn_slow",
+"options": [
+{
+"id": "steady",
+"effects": [
+"flag stand_back",
+"mod LandPressure -250 420",
+"ind Stability 30"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"picture": "war",
+"when": [
+"exists SPA"
+]
+},
+{
+"id": "ukg_soviet",
+"options": [
+{
+"id": "aid",
+"effects": [
+"rel SOV 250",
+"treaty MilitaryAid SOV 1400 MediumTanks 2",
+"treaty MilitaryAccess SOV 1400",
+"trigger irn_corridor IRN"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "words",
+"effects": [
+"rel SOV 60"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"UKG"
+],
+"from": "1941-06-23",
+"until": "1944-12-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"war GER",
+"war GER SOV",
+"exists SOV"
+]
+},
+{
+"id": "irn_corridor",
+"options": [
+{
+"id": "accept",
+"effects": [
+"treaty Transit UKG 1500",
+"treaty Transit SOV 1500",
+"treaty MilitaryAccess UKG 1500",
+"treaty MilitaryAccess SOV 1500",
+"ind Trust -80",
+"ind Stability -60"
+],
+"ai": 100
+},
+{
+"id": "refuse",
+"effects": [
+"ind WarSupport 80",
+"rel UKG -150",
+"rel SOV -150"
+],
+"ai": 10,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 3,
+"picture": "map",
+"when": [
+"exists UKG",
+"exists SOV"
+]
+},
+{
+"id": "fin_continue",
+"options": [
+{
+"id": "war",
+"effects": [
+"war SOV FI_KARELIA ww2",
+"ind WarSupport 100",
+"will 300",
+"flag resolve",
+"mod LandResistance 800 1100",
+"mod WinterFight 250 1100",
+"flag stand_back"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "neutral",
+"effects": [
+"rel SOV 80",
+"rel GER -80"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"FIN"
+],
+"from": "1941-06-25",
+"until": "1942-06-30",
+"major": true,
+"picture": "war",
+"when": [
+"war GER SOV",
+"!war SOV",
+"controls FI_KARELIA SOV"
+]
+},
+{
+"id": "irq_coup",
+"options": [
+{
+"id": "defy",
+"effects": [
+"gov Military Fascist",
+"endtreaty Guarantee UKG",
+"endtreaty MilitaryAccess UKG",
+"war UKG KUWAIT iraq_war"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "yield",
+"effects": [
+"rel UKG 40",
+"ind Stability -60"
+],
+"ai": 40
+}
+],
+"tags": [
+"IRQ"
+],
+"from": "1941-04-01",
+"until": "1941-12-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"war UKG GER",
+"exists UKG",
+"!war"
+]
+},
+{
+"id": "usa_soviet_aid",
+"options": [
+{
+"id": "send",
+"effects": [
+"treaty MilitaryAid SOV 1500 Trucks 12",
+"treaty EconomicAid SOV 1500",
+"rel SOV 200"
+],
+"ai": 100
+},
+{
+"id": "no",
+"effects": [
+"rel SOV -40"
+],
+"ai": 25
+}
+],
+"tags": [
+"USA"
+],
+"from": "1941-10-01",
+"until": "1944-12-31",
+"picture": "trade",
+"when": [
+"war GER SOV",
+"exists SOV"
+]
+},
+{
+"id": "usa_embargo",
+"options": [
+{
+"id": "embargo",
+"effects": [
+"treaty Embargo JAP",
+"endtreaty Trade JAP",
+"rel JAP -200",
+"gflag oil_embargo"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "talk",
+"effects": [
+"rel JAP 30",
+"rel CHI -60"
+],
+"ai": 40,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"USA"
+],
+"from": "1941-07-26",
+"until": "1941-12-31",
+"major": true,
+"picture": "trade",
+"when": [
+"exists JAP",
+"war JAP CHI | gflag sino_war",
+"!war JAP"
+]
+},
+{
+"id": "chi_exhausted",
+"options": [
+{
+"id": "hold",
+"effects": [
+"flag stand_long",
+"flag stand_long PRC",
+"flag line.JAP",
+"flag line.JAP PRC",
+"flag resolve",
+"will 200",
+"mod LandPressure -300 1300",
+"mod LandResistance 150 1300",
+"ind Cohesion 20"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "push",
+"effects": [
+"money -20",
+"mod LandPressure 60 200",
+"ind Weariness 60"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"CHI"
+],
+"from": "1941-05-01",
+"until": "1941-12-06",
+"major": true,
+"picture": "war",
+"when": [
+"war JAP"
+]
+},
+{
+"id": "jap_indochina",
+"options": [
+{
+"id": "enter",
+"effects": [
+"treaty MilitaryAccess VIC 3000",
+"treaty PortAccess VIC 3000",
+"treaty AirAccess VIC 3000",
+"rel USA -120",
+"rel UKG -80",
+"goal NED"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "leave",
+"effects": [
+"rel USA 40"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1940-09-22",
+"until": "1941-12-31",
+"major": true,
+"picture": "map",
+"when": [
+"exists VIC",
+"war CHI | gflag sino_war"
+]
+},
+{
+"id": "jap_pearl",
+"options": [
+{
+"id": "strike",
+"effects": [
+"unflag limited_war",
+"stock Fuel 60",
+"war USA USA_PACIFIC pacific_war",
+"war UKG HONGKONG,MALAYA,BURMA pacific_war",
+"war NED NEI_SUMATRA,NEI_JAVA,NEI_BORNEO,NEI_EAST pacific_war",
+"trigger usa_pearl USA",
+"trigger sia_passage SIA",
+"gflag pacific_war",
+"mod NavalCombat 120 180",
+"mod Landing 200 240",
+"flag stand_long",
+"mod LandPressure -200 1200",
+"trigger chi_allies CHI"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "south",
+"effects": [
+"unflag limited_war",
+"stock Fuel 60",
+"war NED NEI_SUMATRA,NEI_JAVA,NEI_BORNEO,NEI_EAST pacific_war",
+"rel USA -300"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+},
+{
+"id": "withdraw",
+"effects": [
+"ind Stability -250",
+"ind Trust -120",
+"rel USA 250",
+"rel CHI 120"
+],
+"ai": 15,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1941-12-07",
+"until": "1942-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"gflag oil_embargo",
+"exists USA",
+"!war USA",
+"war CHI | gflag sino_war"
+]
+},
+{
+"id": "chi_allies",
+"options": [
+{
+"id": "hold",
+"effects": [
+"flag stand_long",
+"will 400",
+"flag resolve",
+"divisions 25",
+"stock SmallArms 4500",
+"stock Munitions 500",
+"mod LandResistance 350 1500",
+"ind WarSupport 120",
+"ind Weariness -60"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "push",
+"effects": [
+"will 250",
+"flag resolve",
+"divisions 15",
+"stock SmallArms 2500",
+"mod LandPressure 150 400"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"picture": "treaty",
+"when": [
+"war JAP"
+]
+},
+{
+"id": "usa_pearl",
+"options": [
+{
+"id": "war",
+"effects": [
+"ind WarSupport 500",
+"ind Cohesion 200",
+"ind Trust 120",
+"will 300",
+"law economy_war",
+"law conscription_general",
+"mobilise 700",
+"divisions 12",
+"trigger ger_usa GER"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"major": true,
+"days": 2,
+"picture": "war",
+"when": [
+"war JAP"
+]
+},
+{
+"id": "ger_usa",
+"options": [
+{
+"id": "war",
+"effects": [
+"war USA ALASKA ww2"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "no",
+"effects": [
+"rel JAP -150",
+"endtreaty Guarantee JAP"
+],
+"ai": 45,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 4,
+"picture": "war",
+"when": [
+"exists USA",
+"!war USA"
+]
+},
+{
+"id": "usa_atlantic",
+"options": [
+{
+"id": "war",
+"effects": [
+"join UKG",
+"ind WarSupport 350",
+"ind Cohesion 80",
+"will 250",
+"law economy_war",
+"law conscription_general",
+"mobilise 700",
+"divisions 12"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "escort",
+"effects": [
+"mod AntiSub 150 720",
+"rel UKG 80",
+"rel GER -150"
+],
+"ai": 40,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"USA"
+],
+"from": "1942-03-01",
+"until": "1943-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"war UKG GER",
+"!war GER",
+"exists UKG",
+"exile FRA | losing SOV | losing UKG"
+]
+},
+{
+"id": "usa_europe",
+"options": [
+{
+"id": "join",
+"effects": [
+"alliance united_nations UKG CAN AUS NZL SAF RAJ FRA POL NED NOR BEL GRE YUG CZE",
+"rel UKG 100",
+"rel SOV 80"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "alone",
+"effects": [
+"ind Reputation -40"
+],
+"ai": 15,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"USA"
+],
+"from": "1941-12-11",
+"until": "1943-12-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"war GER",
+"exists UKG",
+"!allied UKG"
+]
+},
+{
+"id": "sia_passage",
+"options": [
+{
+"id": "allow",
+"effects": [
+"treaty MilitaryAccess JAP 1500",
+"treaty Transit JAP 1500",
+"ind Stability -50",
+"rel UKG -150"
+],
+"ai": 100
+},
+{
+"id": "fight",
+"effects": [
+"will 200",
+"trigger jap_siam_war JAP"
+],
+"ai": 10,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 2,
+"picture": "map",
+"when": [
+"exists JAP"
+]
+},
+{
+"id": "jap_siam_war",
+"options": [
+{
+"id": "war",
+"effects": [
+"war SIA puppet pacific_war"
+],
+"ai": 100
+}
+],
+"triggered": true,
+"picture": "war",
+"when": [
+"exists SIA"
+]
+},
+{
+"id": "mex_oil",
+"options": [
+{
+"id": "war",
+"effects": [
+"join USA",
+"rel USA 120",
+"ind WarSupport 100"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "protest",
+"effects": [
+"rel USA -20"
+],
+"ai": 40
+}
+],
+"tags": [
+"MEX"
+],
+"from": "1942-05-22",
+"until": "1944-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"war USA GER",
+"!war GER"
+]
+},
+{
+"id": "ita_armistice",
+"options": [
+{
+"id": "armistice",
+"effects": [
+"gov Transitional Conservative",
+"minister head cautious Pietro_Badoglio",
+"will -400",
+"peace UKG",
+"ind Trust 100",
+"ind Reliability -80"
+],
+"ai": 100
+},
+{
+"id": "fight",
+"effects": [
+"will 120",
+"ind Stability -80"
+],
+"ai": 40
+}
+],
+"tags": [
+"ITA"
+],
+"from": "1942-06-01",
+"until": "1945-12-31",
+"major": true,
+"days": 5,
+"picture": "parliament",
+"when": [
+"war UKG",
+"home < 850",
+"ind Trust < 520 | home < 700"
+]
+},
+{
+"id": "rom_switch",
+"options": [
+{
+"id": "leave",
+"effects": [
+"peace SOV",
+"ind Reliability -120",
+"rel GER -400",
+"ind Stability -40"
+],
+"ai": 100,
+"ai_if": [
+"30 bloc Fascist"
+]
+},
+{
+"id": "stay",
+"effects": [
+"will 80"
+],
+"ai": 60
+}
+],
+"tags": [
+"ROM",
+"BUL",
+"FIN",
+"HUN"
+],
+"from": "1943-06-01",
+"until": "1945-12-31",
+"once": false,
+"cooldown": 3000,
+"major": true,
+"days": 5,
+"picture": "parliament",
+"when": [
+"war SOV",
+"war GER SOV",
+"losing GER | losing",
+"home < 900 | threat > 500"
+]
+},
+{
+"id": "sov_japan",
+"options": [
+{
+"id": "war",
+"effects": [
+"war JAP KARAFUTO pacific_war",
+"ind Reputation 20"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "no",
+"effects": [
+"rel USA -80",
+"rel JAP 100"
+],
+"ai": 35
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1945-08-08",
+"until": "1946-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"exists JAP",
+"war USA JAP",
+"!war JAP",
+"!war GER"
+]
+},
+{
+"id": "usa_un",
+"options": [
+{
+"id": "found",
+"effects": [
+"gflag united_nations",
+"relall all 60",
+"ind Reputation 100"
+],
+"ai": 100
+},
+{
+"id": "home",
+"effects": [
+"ind Trust 40",
+"ind Reputation -80"
+],
+"ai": 20,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"USA"
+],
+"from": "1945-04-25",
+"until": "1948-12-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"!war GER",
+"ind Influence > 200"
+]
+},
+{
+"id": "usa_marshall",
+"options": [
+{
+"id": "offer",
+"effects": [
+"treaty EconomicAid UKG 900 2",
+"treaty EconomicAid FRA 900 2",
+"treaty EconomicAid ITA 900 2",
+"treaty EconomicAid NED 900 2",
+"treaty EconomicAid BEL 900 2",
+"treaty EconomicAid GRE 900 2",
+"relall Communist -80",
+"ind Influence 60",
+"gflag marshall"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "loans",
+"effects": [
+"ind Trust 30"
+],
+"ai": 40
+}
+],
+"tags": [
+"USA"
+],
+"from": "1947-06-05",
+"until": "1949-12-31",
+"major": true,
+"picture": "trade",
+"when": [
+"peace"
+]
+},
+{
+"id": "usa_pact",
+"options": [
+{
+"id": "found",
+"effects": [
+"alliance atlantic UKG FRA CAN BEL NED LUX NOR DEN ICE ITA POR",
+"rel SOV -120"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "no",
+"effects": [
+"ind Reputation -40"
+],
+"ai": 25
+}
+],
+"tags": [
+"USA"
+],
+"from": "1949-04-04",
+"until": "1949-12-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"peace",
+"exists UKG",
+"exists SOV",
+"rel SOV < 100"
+]
+},
+{
+"id": "chi_civil",
+"options": [
+{
+"id": "war",
+"effects": [
+"war PRC annex chinese_civil_war",
+"ind Weariness 60",
+"ind Corruption 40"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "coalition",
+"effects": [
+"ind Stability -40",
+"rel PRC 150"
+],
+"ai": 35
+}
+],
+"tags": [
+"CHI"
+],
+"from": "1946-06-26",
+"until": "1949-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"exists PRC",
+"!war JAP",
+"!war PRC"
+]
+},
+{
+"id": "ukg_india",
+"options": [
+{
+"id": "leave",
+"effects": [
+"free RAJ",
+"rel RAJ 200",
+"ind Reputation 80",
+"ind Influence -40"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "delay",
+"effects": [
+"rel RAJ -250",
+"ind Trust -40"
+],
+"ai": 25
+}
+],
+"tags": [
+"UKG"
+],
+"from": "1947-08-15",
+"until": "1949-12-31",
+"major": true,
+"picture": "map",
+"when": [
+"overlord RAJ | exists RAJ",
+"exists RAJ",
+"peace"
+]
+},
+{
+"id": "usa_philippines",
+"options": [
+{
+"id": "free",
+"effects": [
+"free PHI",
+"treaty Guarantee PHI",
+"rel PHI 150",
+"ind Reputation 40",
+"ind Reliability 40"
+],
+"ai": 100
+},
+{
+"id": "delay",
+"effects": [
+"rel PHI -250",
+"ind Reliability -80"
+],
+"ai": 10
+}
+],
+"tags": [
+"USA"
+],
+"from": "1946-07-04",
+"until": "1949-12-31",
+"picture": "map",
+"when": [
+"exists PHI",
+"controls PHILIPPINES PHI"
+]
+},
+{
+"id": "cze_february",
+"options": [
+{
+"id": "accept",
+"effects": [
+"gov Communist Communist",
+"minister head hardliner Klement_Gottwald",
+"rel SOV 250",
+"relall Democratic -120",
+"endtreaty EconomicAid USA"
+],
+"ai": 100,
+"ai_if": [
+"300 mode historical"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"ind Stability -100",
+"ind Trust 60",
+"rel SOV -200",
+"rel USA 120"
+],
+"ai": 60,
+"ai_if": [
+"200 rel SOV < 0"
+]
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1948-02-20",
+"until": "1949-12-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"peace",
+"exists SOV",
+"ind Trust < 700",
+"!bloc Communist"
+]
+},
+{
+"id": "exile_join",
+"options": [
+{
+"id": "join",
+"effects": [
+"join UKG",
+"ind Trust 60",
+"ind WarSupport 80"
+],
+"ai": 100
+}
+],
+"tags": [
+"CZE",
+"POL"
+],
+"from": "1939-09-03",
+"until": "1945-12-31",
+"once": false,
+"cooldown": 2000,
+"major": true,
+"picture": "war",
+"when": [
+"exile",
+"war UKG GER",
+"!war GER"
+]
+},
+{
+"id": "cze_forts",
+"options": [
+{
+"id": "north",
+"effects": [
+"build Fort 35",
+"mod FortBonus 80 720",
+"money -15"
+],
+"ai": 100
+},
+{
+"id": "light",
+"effects": [
+"mod Entrench 120 720",
+"money -6"
+],
+"ai": 70
+},
+{
+"id": "economy",
+"effects": [
+"mod Production 25 365",
+"ind WarSupport -30"
+],
+"ai": 40
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1937-07-10",
+"until": "1938-08-31",
+"days": 14,
+"picture": "fort",
+"when": [
+"!war",
+"controls CZ_SUDETEN"
+]
+},
+{
+"id": "cze_engineering",
+"options": [
+{
+"id": "export",
+"effects": [
+"money 30",
+"rel ROM 60",
+"rel YUG 60",
+"rel IRN 40",
+"mod ArmsOutput -30 180"
+],
+"ai": 80
+},
+{
+"id": "army",
+"effects": [
+"stock Artillery 45",
+"money -15",
+"ind WarSupport 20"
+],
+"ai": 80
+},
+{
+"id": "tools",
+"effects": [
+"mod Production 40 365",
+"money -10"
+],
+"ai": 50
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1937-08-01",
+"until": "1939-02-28",
+"picture": "factory",
+"when": [
+"!war"
+]
+},
+{
+"id": "cze_borderland",
+"options": [
+{
+"id": "works",
+"effects": [
+"money -25",
+"ind Cohesion 60",
+"ind Stability 30",
+"party Fascist -30"
+],
+"ai": 100
+},
+{
+"id": "autonomy",
+"effects": [
+"law localgov_autonomy",
+"ind Stability -30",
+"ind Cohesion 30"
+],
+"ai": 45
+},
+{
+"id": "police",
+"effects": [
+"ind Stability 40",
+"ind Cohesion -50",
+"ind Reputation -20"
+],
+"ai": 45
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1937-09-01",
+"until": "1938-09-30",
+"days": 10,
+"picture": "crowd",
+"when": [
+"!war",
+"controls CZ_SUDETEN"
+]
+},
+{
+"id": "cze_slovakia",
+"options": [
+{
+"id": "rail",
+"effects": [
+"money -20",
+"mod Transport 60 720",
+"ind Cohesion 30"
+],
+"ai": 100
+},
+{
+"id": "factories",
+"effects": [
+"money -25",
+"build ArmsFactory 40",
+"ind Cohesion 50"
+],
+"ai": 70
+},
+{
+"id": "later",
+"effects": [
+"ind Cohesion -40"
+],
+"ai": 30
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1937-11-01",
+"until": "1938-12-31",
+"picture": "map",
+"when": [
+"!war",
+"controls SK_NORTH"
+]
+},
+{
+"id": "cze_neighbours",
+"options": [
+{
+"id": "extend",
+"effects": [
+"rel ROM 80",
+"rel YUG 80",
+"treaty MilitaryAid ROM 500 SmallArms 3",
+"treaty Transit YUG 1000"
+],
+"ai": 100
+},
+{
+"id": "poland",
+"effects": [
+"rel POL 160",
+"money -5"
+],
+"ai": 40
+},
+{
+"id": "none",
+"effects": [
+"ind Influence 40"
+],
+"ai": 20
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1938-01-10",
+"until": "1938-08-31",
+"picture": "treaty",
+"when": [
+"!war",
+"exists ROM",
+"exists YUG"
+]
+},
+{
+"id": "cze_mobilised",
+"options": [
+{
+"id": "all",
+"effects": [
+"mobilise 900",
+"ind Mobilisation 120",
+"ind Cohesion 80",
+"money -20",
+"mod Production -40 60"
+],
+"ai": 100
+},
+{
+"id": "part",
+"effects": [
+"mobilise 500",
+"ind Cohesion 60",
+"ind Mobilisation 60",
+"money -8",
+"mod Entrench 60 150"
+],
+"ai": 200
+},
+{
+"id": "wait",
+"effects": [
+"ind Cohesion -60",
+"ind WarSupport -30"
+],
+"ai": 20
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1938-05-20",
+"until": "1938-09-11",
+"days": 4,
+"picture": "war",
+"when": [
+"!flag munich",
+"exists GER",
+"rel GER < -100",
+"!war"
+]
+},
+{
+"id": "cze_refugees",
+"options": [
+{
+"id": "help",
+"effects": [
+"money -20",
+"ind Trust 60",
+"ind Cohesion 50"
+],
+"ai": 100
+},
+{
+"id": "disperse",
+"effects": [
+"ind Trust -30",
+"money -6"
+],
+"ai": 40
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1938-10-05",
+"until": "1939-03-10",
+"picture": "crowd",
+"when": [
+"flag munich"
+]
+},
+{
+"id": "cze_exile_army",
+"options": [
+{
+"id": "pilots",
+"effects": [
+"ind Influence 60",
+"ind Reputation 60",
+"ind Trust 40",
+"mod AirCombat 60 1500"
+],
+"ai": 100
+},
+{
+"id": "intelligence",
+"effects": [
+"ind Influence 80",
+"mod Intel 80 1500"
+],
+"ai": 70
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1939-10-01",
+"until": "1945-05-01",
+"picture": "war",
+"when": [
+"exile"
+]
+},
+{
+"id": "cze_nationalise",
+"options": [
+{
+"id": "key",
+"effects": [
+"law industry_directed",
+"ind Trust 40",
+"ind Stability 20"
+],
+"ai": 100
+},
+{
+"id": "all",
+"effects": [
+"law industry_nationalised",
+"party Communist 60",
+"ind Corruption 20"
+],
+"ai": 60
+},
+{
+"id": "return",
+"effects": [
+"law industry_licensed",
+"rel USA 40",
+"party Communist 30"
+],
+"ai": 30
+}
+],
+"tags": [
+"CZE"
+],
+"from": "1945-05-10",
+"until": "1948-12-31",
+"picture": "factory",
+"when": [
+"peace",
+"!law industry_nationalised"
+]
+},
+{
+"id": "pol_cop",
+"options": [
+{
+"id": "big",
+"effects": [
+"money -30",
+"build ArmsFactory 45",
+"mod Construction 80 540",
+"ind Cohesion 30"
+],
+"ai": 100
+},
+{
+"id": "roads",
+"effects": [
+"money -12",
+"mod Transport 50 540"
+],
+"ai": 50
+},
+{
+"id": "private",
+"effects": [
+"money 10",
+"law industry_licensed"
+],
+"ai": 30
+}
+],
+"tags": [
+"POL"
+],
+"from": "1937-07-15",
+"until": "1939-06-30",
+"picture": "factory",
+"when": [
+"!war"
+]
+},
+{
+"id": "pol_minorities",
+"options": [
+{
+"id": "schools",
+"effects": [
+"ind Cohesion 60",
+"ind Stability -20",
+"money -6"
+],
+"ai": 60
+},
+{
+"id": "order",
+"effects": [
+"ind Cohesion -60",
+"ind Stability 30",
+"ind Reputation -30"
+],
+"ai": 80
+}
+],
+"tags": [
+"POL"
+],
+"from": "1937-10-01",
+"until": "1939-08-15",
+"picture": "crowd",
+"when": [
+"!war",
+"controls P_WUKRAINE"
+]
+},
+{
+"id": "pol_army",
+"options": [
+{
+"id": "motor",
+"effects": [
+"tech motorisation",
+"money -25",
+"stock Trucks 90"
+],
+"ai": 70
+},
+{
+"id": "guns",
+"effects": [
+"stock Artillery 40",
+"stock AntiAir 20",
+"money -20"
+],
+"ai": 90
+},
+{
+"id": "horses",
+"effects": [
+"mod Speed 20 365",
+"ind WarSupport 20"
+],
+"ai": 30
+}
+],
+"tags": [
+"POL"
+],
+"from": "1938-02-01",
+"until": "1939-08-01",
+"picture": "war",
+"when": [
+"!war"
+]
+},
+{
+"id": "pol_danzig",
+"options": [
+{
+"id": "refuse",
+"effects": [
+"rel GER -150",
+"ind WarSupport 120",
+"rel FRA 60",
+"rel UKG 80",
+"mobilise 250"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "road",
+"effects": [
+"rel GER 80",
+"treaty Transit GER 2000",
+"ind Trust -80"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"POL"
+],
+"from": "1938-10-24",
+"until": "1939-08-25",
+"major": true,
+"picture": "map",
+"when": [
+"exists GER",
+"!war",
+"exists DNZ"
+]
+},
+{
+"id": "pol_forts",
+"options": [
+{
+"id": "dig",
+"effects": [
+"mod Entrench 150 240",
+"money -10",
+"ind WarSupport 40"
+],
+"ai": 100
+},
+{
+"id": "reserve",
+"effects": [
+"mod Planning 100 240",
+"mobilise 350"
+],
+"ai": 60
+}
+],
+"tags": [
+"POL"
+],
+"from": "1939-04-01",
+"until": "1939-08-25",
+"picture": "fort",
+"when": [
+"!war",
+"exists GER",
+"gflag prague"
+]
+},
+{
+"id": "pol_ciphers",
+"options": [
+{
+"id": "share",
+"effects": [
+"rel UKG 100",
+"rel FRA 100",
+"treaty IntelSharing UKG",
+"treaty IntelSharing FRA",
+"ind Reputation 40"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "keep",
+"effects": [
+"mod Intel 60 700"
+],
+"ai": 25
+}
+],
+"tags": [
+"POL"
+],
+"from": "1939-07-20",
+"until": "1939-08-31",
+"picture": "radio",
+"when": [
+"!war",
+"exists UKG",
+"exists FRA"
+]
+},
+{
+"id": "pol_underground",
+"options": [
+{
+"id": "build",
+"effects": [
+"ind Trust 80",
+"ind Influence 40",
+"mod Resistance 120 1500"
+],
+"ai": 100
+},
+{
+"id": "sabotage",
+"effects": [
+"mod Resistance 180 900",
+"ind Weariness 40"
+],
+"ai": 50
+}
+],
+"tags": [
+"POL"
+],
+"from": "1939-11-01",
+"until": "1944-12-31",
+"picture": "radio",
+"when": [
+"exile"
+]
+},
+{
+"id": "ger_balance",
+"options": [
+{
+"id": "faster",
+"effects": [
+"mod ArmsOutput 70 540",
+"money -40",
+"ind Trust -30",
+"tech synthetic_rubber"
+],
+"ai": 100,
+"ai_if": [
+"300 mode historical"
+]
+},
+{
+"id": "balance",
+"effects": [
+"money 30",
+"ind Trust 40",
+"mod ArmsOutput -30 365"
+],
+"ai": 50
+}
+],
+"tags": [
+"GER"
+],
+"from": "1937-11-05",
+"until": "1939-06-30",
+"picture": "factory",
+"when": [
+"!war"
+]
+},
+{
+"id": "ger_pogrom",
+"options": [
+{
+"id": "consequence",
+"effects": [
+"ind Reputation -160",
+"relall Democratic -120",
+"rel USA -120",
+"ind Cohesion -30",
+"people -1",
+"money -5"
+],
+"ai": 100
+}
+],
+"tags": [
+"GER"
+],
+"from": "1938-11-09",
+"until": "1938-12-31",
+"picture": "crowd",
+"when": [
+"bloc Fascist"
+]
+},
+{
+"id": "ger_rations",
+"options": [
+{
+"id": "collect",
+"effects": [
+"stock Uniforms 20",
+"ind Trust -40",
+"ind Weariness 30"
+],
+"ai": 100
+},
+{
+"id": "industry",
+"effects": [
+"mod Production -30 120",
+"tech winter_warfare"
+],
+"ai": 60
+}
+],
+"tags": [
+"GER"
+],
+"from": "1941-10-01",
+"until": "1944-12-31",
+"picture": "crowd",
+"when": [
+"war"
+]
+},
+{
+"id": "fra_forty",
+"options": [
+{
+"id": "exception",
+"effects": [
+"law workhours_standard",
+"ind Trust -60",
+"mod ArmsOutput 60 540"
+],
+"ai": 100
+},
+{
+"id": "keep",
+"effects": [
+"ind Trust 50",
+"party Socialist 30"
+],
+"ai": 50
+}
+],
+"tags": [
+"FRA"
+],
+"from": "1937-07-15",
+"until": "1939-08-31",
+"picture": "factory",
+"when": [
+"!war",
+"law workhours_forty"
+]
+},
+{
+"id": "fra_line",
+"options": [
+{
+"id": "extend",
+"effects": [
+"money -40",
+"build Fort 40",
+"rel BEL -40",
+"mod FortBonus 50 900"
+],
+"ai": 60
+},
+{
+"id": "mobile",
+"effects": [
+"money -30",
+"stock MediumTanks 60",
+"stock Trucks 120"
+],
+"ai": 60
+},
+{
+"id": "plan",
+"effects": [
+"mod Planning 80 700",
+"money -4"
+],
+"ai": 100,
+"ai_if": [
+"250 mode historical"
+]
+}
+],
+"tags": [
+"FRA"
+],
+"from": "1937-09-01",
+"until": "1940-04-30",
+"picture": "fort",
+"when": [
+"exists GER",
+"!losing"
+]
+},
+{
+"id": "fra_spain",
+"options": [
+{
+"id": "open",
+"effects": [
+"rel SPA 150",
+"rel SPN -150",
+"treaty Transit SPA 700",
+"treaty MilitaryAid SPA 500 Munitions 4",
+"rel UKG -40",
+"party Conservative 20"
+],
+"ai": 40
+},
+{
+"id": "closed",
+"effects": [
+"rel SPA -60",
+"rel UKG 40"
+],
+"ai": 100,
+"ai_if": [
+"250 mode historical"
+]
+}
+],
+"tags": [
+"FRA"
+],
+"from": "1937-07-10",
+"until": "1939-04-30",
+"picture": "map",
+"when": [
+"exists SPA",
+"war SPA SPN"
+]
+},
+{
+"id": "fra_refugees",
+"options": [
+{
+"id": "admit",
+"effects": [
+"people 300000",
+"money -25",
+"ind Reputation 60",
+"ind Stability -30"
+],
+"ai": 100
+},
+{
+"id": "camps",
+"effects": [
+"people 200000",
+"money -8",
+"ind Reputation -50"
+],
+"ai": 60
+}
+],
+"tags": [
+"FRA"
+],
+"from": "1938-01-01",
+"until": "1939-12-31",
+"picture": "crowd",
+"when": [
+"!exists SPA"
+]
+},
+{
+"id": "fra_air",
+"options": [
+{
+"id": "buy",
+"effects": [
+"money -45",
+"stock Fighters 90",
+"rel USA 60"
+],
+"ai": 100
+},
+{
+"id": "own",
+"effects": [
+"tech flow_plants",
+"mod ArmsOutput 40 540",
+"money -20"
+],
+"ai": 60
+}
+],
+"tags": [
+"FRA"
+],
+"from": "1938-03-01",
+"until": "1940-05-01",
+"picture": "plane",
+"when": [
+"exists USA"
+]
+},
+{
+"id": "fra_popular",
+"options": [
+{
+"id": "arms",
+"effects": [
+"ind Stability 30",
+"ind WarSupport 50",
+"party Socialist -40",
+"party Conservative 30",
+"law economy_early"
+],
+"ai": 100
+},
+{
+"id": "social",
+"effects": [
+"ind Trust 60",
+"money -20",
+"party Socialist 30"
+],
+"ai": 60
+}
+],
+"tags": [
+"FRA"
+],
+"from": "1937-07-01",
+"until": "1939-08-01",
+"picture": "parliament",
+"when": [
+"!war",
+"ind Trust < 600"
+]
+},
+{
+"id": "ukg_shadow",
+"options": [
+{
+"id": "build",
+"effects": [
+"money -30",
+"build AircraftPlant 45",
+"mod ArmsOutput 40 900"
+],
+"ai": 100
+},
+{
+"id": "wait",
+"effects": [
+"money 5",
+"ind Trust 10"
+],
+"ai": 40
+}
+],
+"tags": [
+"UKG"
+],
+"from": "1937-07-10",
+"until": "1939-08-31",
+"picture": "factory",
+"when": [
+"!war"
+]
+},
+{
+"id": "ukg_radar",
+"options": [
+{
+"id": "chain",
+"effects": [
+"money -18",
+"tech radio_ranging",
+"mod Detection 80 1800"
+],
+"ai": 100
+},
+{
+"id": "bombers",
+"effects": [
+"stock Bombers 40",
+"money -20"
+],
+"ai": 40
+}
+],
+"tags": [
+"UKG"
+],
+"from": "1937-08-01",
+"until": "1939-12-31",
+"picture": "radio"
+},
+{
+"id": "ukg_blitz",
+"options": [
+{
+"id": "shelter",
+"effects": [
+"money -15",
+"ind Trust 60",
+"ind Cohesion 80",
+"dead 4000"
+],
+"ai": 100
+},
+{
+"id": "strike",
+"effects": [
+"ind WarSupport 60",
+"dead 9000",
+"rel GER -60"
+],
+"ai": 40
+}
+],
+"tags": [
+"UKG"
+],
+"from": "1940-08-01",
+"until": "1943-12-31",
+"picture": "war",
+"when": [
+"war GER",
+"!exists FRA | exists VIC | fired fra_armistice"
+]
+},
+{
+"id": "ukg_palestine",
+"options": [
+{
+"id": "partition",
+"effects": [
+"rel EGY -60",
+"rel IRQ -80",
+"rel SAU -60",
+"ind Stability -20"
+],
+"ai": 40
+},
+{
+"id": "limit",
+"effects": [
+"rel EGY 30",
+"rel IRQ 40",
+"rel SAU 40",
+"ind Reputation -40"
+],
+"ai": 80
+},
+{
+"id": "troops",
+"effects": [
+"money -12",
+"ind Weariness 10"
+],
+"ai": 50
+}
+],
+"tags": [
+"UKG"
+],
+"from": "1937-07-07",
+"until": "1939-12-31",
+"picture": "map",
+"when": [
+"controls PALESTINE"
+]
+},
+{
+"id": "ukg_health",
+"options": [
+{
+"id": "service",
+"effects": [
+"law health_public",
+"money -30",
+"ind Trust 100"
+],
+"ai": 100
+},
+{
+"id": "insurance",
+"effects": [
+"law health_insurance",
+"ind Trust 20"
+],
+"ai": 40
+}
+],
+"tags": [
+"UKG"
+],
+"from": "1942-12-01",
+"until": "1949-12-31",
+"picture": "hospital",
+"when": [
+"!exile"
+]
+},
+{
+"id": "ita_ethiopia",
+"options": [
+{
+"id": "roads",
+"effects": [
+"money -25",
+"mod Occupation 40 720"
+],
+"ai": 80
+},
+{
+"id": "cut",
+"effects": [
+"money 10",
+"mod Occupation -40 720",
+"ind Stability -20"
+],
+"ai": 60
+}
+],
+"tags": [
+"ITA"
+],
+"from": "1937-07-10",
+"until": "1940-05-31",
+"picture": "map",
+"when": [
+"controls ETHIOPIA"
+]
+},
+{
+"id": "ita_army",
+"options": [
+{
+"id": "truth",
+"effects": [
+"mod Training 60 540",
+"ind WarSupport -30",
+"stock Artillery 40",
+"money -20"
+],
+"ai": 70
+},
+{
+"id": "parade",
+"effects": [
+"ind WarSupport 50",
+"ind Corruption 30",
+"divisions 3"
+],
+"ai": 80
+}
+],
+"tags": [
+"ITA"
+],
+"from": "1938-01-10",
+"until": "1940-12-31",
+"picture": "war"
+},
+{
+"id": "ita_wheat",
+"options": [
+{
+"id": "continue",
+"effects": [
+"mod Farming 60 540",
+"money -10"
+],
+"ai": 70
+},
+{
+"id": "trade",
+"effects": [
+"money 15",
+"mod Farming -20 540",
+"ind Trust 20"
+],
+"ai": 50
+}
+],
+"tags": [
+"ITA"
+],
+"from": "1937-09-01",
+"until": "1942-12-31",
+"picture": "farm"
+},
+{
+"id": "ita_libya",
+"options": [
+{
+"id": "port",
+"effects": [
+"money -20",
+"mod SupplyUse -40 900",
+"mod Convoys 40 900"
+],
+"ai": 100
+},
+{
+"id": "tanks",
+"effects": [
+"stock LightTanks 60",
+"money -12"
+],
+"ai": 50
+}
+],
+"tags": [
+"ITA"
+],
+"from": "1938-06-01",
+"until": "1940-10-31",
+"picture": "map",
+"when": [
+"controls LIBYA"
+]
+},
+{
+"id": "sov_purge",
+"options": [
+{
+"id": "continue",
+"effects": [
+"mod Training -150 1100",
+"mod Planning -150 1100",
+"mod Cohesion -40 900",
+"ind Stability 60",
+"ind Trust -80",
+"ind Reputation -100"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "stop",
+"effects": [
+"ind Stability -60",
+"mod Training 40 700",
+"ind Trust 60"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1937-07-02",
+"until": "1938-12-31",
+"picture": "parliament",
+"when": [
+"bloc Communist",
+"!war GER"
+]
+},
+{
+"id": "sov_plan",
+"options": [
+{
+"id": "east",
+"effects": [
+"mod Construction 100 900",
+"money -30",
+"build Steelworks 40"
+],
+"ai": 100
+},
+{
+"id": "consumer",
+"effects": [
+"ind Trust 80",
+"build CivilFactory 45",
+"money -25"
+],
+"ai": 40
+},
+{
+"id": "arms",
+"effects": [
+"mod ArmsOutput 60 700",
+"ind Trust -20"
+],
+"ai": 70
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1938-01-05",
+"until": "1941-05-31",
+"picture": "factory",
+"when": [
+"!war"
+]
+},
+{
+"id": "sov_khasan",
+"options": [
+{
+"id": "fight",
+"effects": [
+"rel JAP -100",
+"mod Planning 40 365",
+"ind WarSupport 30",
+"stock Munitions -5"
+],
+"ai": 100
+},
+{
+"id": "talk",
+"effects": [
+"rel JAP 30"
+],
+"ai": 60
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1938-07-29",
+"until": "1939-12-31",
+"picture": "war",
+"when": [
+"exists JAP",
+"!war JAP",
+"war JAP CHI"
+]
+},
+{
+"id": "chi_river",
+"options": [
+{
+"id": "breach",
+"effects": [
+"dead 400000",
+"people 900000",
+"ind Trust -150",
+"ind Reputation -80",
+"mod LandResistance 120 120",
+"mod Farming -80 365"
+],
+"ai": 60
+},
+{
+"id": "hold",
+"effects": [
+"ind Cohesion 40",
+"mod LandResistance -40 60"
+],
+"ai": 60
+}
+],
+"tags": [
+"CHI"
+],
+"from": "1938-06-05",
+"until": "1939-12-31",
+"major": true,
+"picture": "flood",
+"when": [
+"war JAP",
+"controls C_HENAN"
+]
+},
+{
+"id": "chi_road",
+"options": [
+{
+"id": "build",
+"effects": [
+"money -20",
+"treaty Transit UKG 2500",
+"mod Transport 40 1500",
+"rel UKG 40",
+"dead 3000"
+],
+"ai": 100
+},
+{
+"id": "rail",
+"effects": [
+"treaty Transit FRA 1500",
+"rel FRA 40",
+"money -8"
+],
+"ai": 40
+}
+],
+"tags": [
+"CHI"
+],
+"from": "1938-01-01",
+"until": "1941-12-31",
+"picture": "road",
+"when": [
+"war JAP",
+"controls C_YUNNAN"
+]
+},
+{
+"id": "chi_warlords",
+"options": [
+{
+"id": "pay",
+"effects": [
+"money -20",
+"ind Cohesion 60",
+"ind Corruption 40"
+],
+"ai": 80
+},
+{
+"id": "unify",
+"effects": [
+"ind Stability -60",
+"mod Training 60 700",
+"mod Planning 40 700"
+],
+"ai": 60
+}
+],
+"tags": [
+"CHI"
+],
+"from": "1937-07-01",
+"until": "1941-12-31",
+"picture": "map"
+},
+{
+"id": "chi_inflation",
+"options": [
+{
+"id": "reform",
+"effects": [
+"ind Trust -30",
+"ind Corruption -60",
+"money 30",
+"ind Stability -40"
+],
+"ai": 60
+},
+{
+"id": "print",
+"effects": [
+"money 60",
+"ind Trust -100",
+"ind Corruption 60"
+],
+"ai": 80
+}
+],
+"tags": [
+"CHI"
+],
+"from": "1939-01-01",
+"until": "1949-12-31",
+"once": false,
+"cooldown": 700,
+"picture": "trade",
+"when": [
+"debt > 60"
+]
+},
+{
+"id": "chi_guerrilla",
+"options": [
+{
+"id": "arm",
+"effects": [
+"stock SmallArms -40",
+"mod Resistance 150 720",
+"ind WarSupport 40"
+],
+"ai": 100
+},
+{
+"id": "regular",
+"effects": [
+"mod Training 40 365"
+],
+"ai": 50
+}
+],
+"tags": [
+"CHI",
+"PRC"
+],
+"from": "1938-01-01",
+"until": "1944-12-31",
+"picture": "war",
+"when": [
+"war JAP"
+]
+},
+{
+"id": "chi_land",
+"options": [
+{
+"id": "reform",
+"effects": [
+"ind Trust 150",
+"ind Stability -80",
+"mod Farming 40 700"
+],
+"ai": 60,
+"ai_if": [
+"300 bloc Communist"
+]
+},
+{
+"id": "rent",
+"effects": [
+"ind Trust 40",
+"ind Stability -20"
+],
+"ai": 80
+}
+],
+"tags": [
+"CHI",
+"PRC"
+],
+"from": "1946-01-01",
+"until": "1949-12-31",
+"once": false,
+"cooldown": 3000,
+"picture": "farm"
+},
+{
+"id": "jap_plan",
+"options": [
+{
+"id": "navy",
+"effects": [
+"tech carrier_aviation",
+"mod NavalCombat 50 900",
+"money -30"
+],
+"ai": 80
+},
+{
+"id": "army",
+"effects": [
+"stock Artillery 70",
+"stock MediumTanks 30",
+"money -30"
+],
+"ai": 80
+},
+{
+"id": "split",
+"effects": [
+"ind Stability -40",
+"mod ArmsOutput 30 540",
+"money -20"
+],
+"ai": 40
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1937-07-01",
+"until": "1939-12-31",
+"picture": "factory"
+},
+{
+"id": "jap_nanking",
+"options": [
+{
+"id": "silence",
+"effects": [
+"dead 150000",
+"ind Reputation -250",
+"relall all -80",
+"rel CHI -300",
+"region resistance 300"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "trial",
+"effects": [
+"dead 40000",
+"ind Reputation -100",
+"ind Stability -60",
+"region resistance 150"
+],
+"ai": 20,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1937-11-15",
+"until": "1939-12-31",
+"major": true,
+"picture": "crowd",
+"when": [
+"war CHI",
+"holds Nanking"
+]
+},
+{
+"id": "jap_mobilisation",
+"options": [
+{
+"id": "pass",
+"effects": [
+"law economy_war",
+"ind Trust -60",
+"mod ArmsOutput 50 900",
+"ind Mobilisation 60"
+],
+"ai": 100
+},
+{
+"id": "soft",
+"effects": [
+"law economy_partial",
+"ind Trust 10"
+],
+"ai": 50
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1938-04-01",
+"until": "1940-12-31",
+"picture": "parliament",
+"when": [
+"war CHI"
+]
+},
+{
+"id": "jap_oil",
+"options": [
+{
+"id": "stock",
+"effects": [
+"money -35",
+"stock Fuel 60"
+],
+"ai": 100
+},
+{
+"id": "synth",
+"effects": [
+"money -25",
+"tech synthetic_fuel"
+],
+"ai": 50
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1938-01-01",
+"until": "1941-11-30",
+"once": false,
+"cooldown": 500,
+"picture": "ship",
+"when": [
+"exists USA",
+"!war USA"
+]
+},
+{
+"id": "jap_nomonhan",
+"options": [
+{
+"id": "recall",
+"effects": [
+"rel SOV -80",
+"ind Weariness 20",
+"stock Munitions -6",
+"treaty NonAggression SOV 1800",
+"ind Stability -20"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "press",
+"effects": [
+"rel SOV -200",
+"ind WarSupport 40",
+"stock Munitions -12"
+],
+"ai": 30
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1939-05-11",
+"until": "1940-06-30",
+"picture": "war",
+"when": [
+"exists SOV",
+"!war SOV",
+"exists MON",
+"war CHI"
+]
+},
+{
+"id": "jap_colonies",
+"options": [
+{
+"id": "force",
+"effects": [
+"mod Production 40 900",
+"ind Reputation -80",
+"region resistance 100"
+],
+"ai": 80,
+"ai_if": [
+"300 mode historical"
+]
+},
+{
+"id": "hire",
+"effects": [
+"money -20",
+"mod Production 20 540"
+],
+"ai": 40
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1939-06-01",
+"until": "1944-12-31",
+"picture": "map",
+"when": [
+"controls KOREA"
+]
+},
+{
+"id": "jap_reforms",
+"options": [
+{
+"id": "adopt",
+"effects": [
+"gov ConstitutionalMonarchy Democratic",
+"ind Trust 150",
+"ind Reputation 150",
+"relall Democratic 100"
+],
+"ai": 100
+},
+{
+"id": "old",
+"effects": [
+"ind Trust -80",
+"ind Stability -60"
+],
+"ai": 20
+}
+],
+"tags": [
+"JAP"
+],
+"from": "1945-09-02",
+"until": "1949-12-31",
+"picture": "parliament",
+"when": [
+"peace"
+]
+},
+{
+"id": "bra_estado",
+"options": [
+{
+"id": "coup",
+"effects": [
+"gov Authoritarian Conservative",
+"ind Stability 80",
+"ind Trust -40",
+"ind Reputation -40"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "vote",
+"effects": [
+"ind Trust 60",
+"ind Stability -60",
+"ind Reputation 40"
+],
+"ai": 50,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"BRA"
+],
+"from": "1937-11-10",
+"until": "1938-12-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"!war",
+"!gov Authoritarian"
+]
+},
+{
+"id": "bra_putsch",
+"options": [
+{
+"id": "ban",
+"effects": [
+"party Fascist -80",
+"ind Stability 50",
+"rel GER -60"
+],
+"ai": 100
+},
+{
+"id": "amnesty",
+"effects": [
+"ind Stability -40",
+"party Fascist 30"
+],
+"ai": 25
+}
+],
+"tags": [
+"BRA"
+],
+"from": "1938-05-10",
+"until": "1939-12-31",
+"picture": "war",
+"when": [
+"gov Authoritarian",
+"!war"
+]
+},
+{
+"id": "bra_steel",
+"options": [
+{
+"id": "usa",
+"effects": [
+"build Steelworks 50",
+"rel USA 150",
+"treaty AirAccess USA 2500",
+"rel GER -40"
+],
+"ai": 100,
+"ai_if": [
+"300 mode historical"
+]
+},
+{
+"id": "ger",
+"effects": [
+"build Steelworks 40",
+"rel GER 120",
+"rel USA -100",
+"money -10"
+],
+"ai": 40
+},
+{
+"id": "own",
+"effects": [
+"build Steelworks 25",
+"money -45",
+"ind Trust 40"
+],
+"ai": 40
+}
+],
+"tags": [
+"BRA"
+],
+"from": "1939-06-01",
+"until": "1943-12-31",
+"major": true,
+"picture": "factory",
+"when": [
+"industry > 5"
+]
+},
+{
+"id": "bra_coffee",
+"options": [
+{
+"id": "burn",
+"effects": [
+"money -10",
+"ind Trust 20"
+],
+"ai": 60
+},
+{
+"id": "diversify",
+"effects": [
+"money -15",
+"mod Farming 50 700",
+"mod Extraction 20 700"
+],
+"ai": 80
+}
+],
+"tags": [
+"BRA"
+],
+"from": "1937-08-01",
+"until": "1941-12-31",
+"once": false,
+"cooldown": 700,
+"picture": "farm"
+},
+{
+"id": "bra_rubber",
+"options": [
+{
+"id": "send",
+"effects": [
+"mod Extraction 120 900",
+"dead 5000",
+"money 20",
+"rel USA 80"
+],
+"ai": 100
+},
+{
+"id": "doctors",
+"effects": [
+"mod Extraction 70 900",
+"money 5",
+"ind Trust 40",
+"rel USA 50"
+],
+"ai": 60
+}
+],
+"tags": [
+"BRA"
+],
+"from": "1942-01-01",
+"until": "1945-12-31",
+"picture": "farm",
+"when": [
+"exists USA",
+"war USA JAP | war USA GER"
+]
+},
+{
+"id": "bra_war",
+"options": [
+{
+"id": "war",
+"effects": [
+"join USA",
+"ind WarSupport 200",
+"ind Cohesion 80",
+"rel USA 120"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "escort",
+"effects": [
+"mod AntiSub 60 900",
+"ind Trust -60"
+],
+"ai": 40
+}
+],
+"tags": [
+"BRA"
+],
+"from": "1942-08-22",
+"until": "1944-12-31",
+"major": true,
+"picture": "war",
+"when": [
+"war USA GER",
+"!war"
+]
+},
+{
+"id": "bra_expedition",
+"options": [
+{
+"id": "send",
+"effects": [
+"divisions 2",
+"ind Reputation 80",
+"money -20",
+"mod Training 50 700"
+],
+"ai": 100
+},
+{
+"id": "coast",
+"effects": [
+"build CoastalFort 50",
+"mod AntiSub 40 700"
+],
+"ai": 50
+}
+],
+"tags": [
+"BRA"
+],
+"from": "1943-08-01",
+"until": "1945-06-30",
+"picture": "war",
+"when": [
+"war GER",
+"port"
+]
+},
+{
+"id": "bra_labour",
+"options": [
+{
+"id": "code",
+"effects": [
+"ind Trust 100",
+"money -10",
+"mod Production 15 700",
+"party Conservative -20"
+],
+"ai": 100
+},
+{
+"id": "cities",
+"effects": [
+"ind Trust 30",
+"ind Cohesion -20"
+],
+"ai": 50
+}
+],
+"tags": [
+"BRA"
+],
+"from": "1940-05-01",
+"until": "1944-12-31",
+"picture": "factory"
+},
+{
+"id": "bra_return",
+"options": [
+{
+"id": "elections",
+"effects": [
+"gov Presidential Democratic",
+"ind Trust 100",
+"ind Reputation 80"
+],
+"ai": 100
+},
+{
+"id": "stay",
+"effects": [
+"ind Stability -150",
+"ind Trust -80"
+],
+"ai": 25
+}
+],
+"tags": [
+"BRA"
+],
+"from": "1945-10-01",
+"until": "1947-12-31",
+"picture": "parliament",
+"when": [
+"gov Authoritarian",
+"peace"
+]
+},
+{
+"id": "tur_sadabad",
+"options": [
+{
+"id": "sign",
+"effects": [
+"rel IRN 80",
+"rel IRQ 80",
+"rel AFG 60",
+"ind Influence 40",
+"treaty NonAggression AFG 1800"
+],
+"ai": 100
+},
+{
+"id": "alone",
+"effects": [
+"ind Influence 20"
+],
+"ai": 20
+}
+],
+"tags": [
+"TUR"
+],
+"from": "1937-07-08",
+"until": "1938-12-31",
+"picture": "treaty",
+"when": [
+"exists IRN",
+"exists IRQ",
+"exists AFG"
+]
+},
+{
+"id": "tur_ataturk",
+"options": [
+{
+"id": "inonu",
+"effects": [
+"minister head cautious İsmet_İnönü",
+"ind Stability 40",
+"ind Cohesion 60"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "council",
+"effects": [
+"ind Stability -80",
+"ind Trust 40"
+],
+"ai": 20,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"TUR"
+],
+"from": "1938-11-10",
+"until": "1939-06-30",
+"major": true,
+"picture": "parliament"
+},
+{
+"id": "tur_quake",
+"options": [
+{
+"id": "army",
+"effects": [
+"dead 25000",
+"money -30",
+"ind Trust 80",
+"damage Railway 200"
+],
+"ai": 100
+},
+{
+"id": "appeal",
+"effects": [
+"dead 33000",
+"money -8",
+"relall all 20",
+"ind Trust -40"
+],
+"ai": 50
+}
+],
+"tags": [
+"TUR"
+],
+"from": "1939-12-27",
+"until": "1940-03-31",
+"major": true,
+"picture": "flood"
+},
+{
+"id": "tur_chrome",
+"options": [
+{
+"id": "allies",
+"effects": [
+"money 25",
+"rel UKG 80",
+"rel GER -60"
+],
+"ai": 80
+},
+{
+"id": "axis",
+"effects": [
+"money 35",
+"rel GER 80",
+"rel UKG -80"
+],
+"ai": 50
+},
+{
+"id": "both",
+"effects": [
+"money 40",
+"ind Reputation -20"
+],
+"ai": 80
+}
+],
+"tags": [
+"TUR"
+],
+"from": "1940-01-10",
+"until": "1944-04-30",
+"once": false,
+"cooldown": 700,
+"picture": "trade",
+"when": [
+"war UKG GER"
+]
+},
+{
+"id": "tur_institutes",
+"options": [
+{
+"id": "found",
+"effects": [
+"money -18",
+"law education_public",
+"ind Trust 60",
+"mod Farming 30 1500"
+],
+"ai": 100
+},
+{
+"id": "few",
+"effects": [
+"money -5",
+"ind Trust 10"
+],
+"ai": 40
+}
+],
+"tags": [
+"TUR"
+],
+"from": "1940-04-17",
+"until": "1943-12-31",
+"picture": "school",
+"when": [
+"!war"
+]
+},
+{
+"id": "tur_tax",
+"options": [
+{
+"id": "levy",
+"effects": [
+"money 90",
+"ind Reputation -120",
+"ind Cohesion -100"
+],
+"ai": 70,
+"ai_if": [
+"300 mode historical"
+]
+},
+{
+"id": "fair",
+"effects": [
+"money 40",
+"law taxes_high",
+"ind Trust -30"
+],
+"ai": 60
+}
+],
+"tags": [
+"TUR"
+],
+"from": "1942-11-11",
+"until": "1944-03-31",
+"picture": "trade",
+"when": [
+"peace",
+"treasury < 60"
+]
+},
+{
+"id": "tur_war",
+"options": [
+{
+"id": "neutral",
+"effects": [
+"mobilise 500",
+"money -15",
+"treaty NonAggression GER 1200",
+"ind Influence 40"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "allies",
+"effects": [
+"treaty MilitaryAccess UKG 1500",
+"rel UKG 200",
+"rel GER -300",
+"ind WarSupport 80"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"TUR"
+],
+"from": "1941-04-10",
+"until": "1944-12-31",
+"once": false,
+"cooldown": 900,
+"major": true,
+"picture": "map",
+"when": [
+"war GER UKG",
+"!war",
+"exists GER"
+]
+},
+{
+"id": "tur_multiparty",
+"options": [
+{
+"id": "allow",
+"effects": [
+"gov Parliamentary Democratic",
+"ind Trust 80",
+"ind Reputation 80",
+"rel USA 80"
+],
+"ai": 100
+},
+{
+"id": "expel",
+"effects": [
+"ind Stability 20",
+"ind Trust -60"
+],
+"ai": 35
+}
+],
+"tags": [
+"TUR"
+],
+"from": "1945-06-07",
+"until": "1949-12-31",
+"picture": "parliament",
+"when": [
+"peace",
+"!gov Parliamentary"
+]
+},
+{
+"id": "fin_games",
+"options": [
+{
+"id": "build",
+"effects": [
+"money -18",
+"mod Construction 40 400",
+"ind Reputation 50",
+"ind Cohesion 30"
+],
+"ai": 90
+},
+{
+"id": "modest",
+"effects": [
+"money -6",
+"ind Reputation 20"
+],
+"ai": 60
+},
+{
+"id": "guns",
+"effects": [
+"stock Artillery 15",
+"money -10",
+"ind Reputation -20"
+],
+"ai": 40
+}
+],
+"tags": [
+"FIN"
+],
+"from": "1938-07-20",
+"until": "1939-08-31",
+"picture": "road",
+"when": [
+"!war"
+]
+},
+{
+"id": "fin_isthmus",
+"options": [
+{
+"id": "dig",
+"effects": [
+"build Fort 30",
+"mod Entrench 120 400",
+"ind WarSupport 60"
+],
+"ai": 100
+},
+{
+"id": "quiet",
+"effects": [
+"rel SOV 40",
+"ind Cohesion -20"
+],
+"ai": 40
+}
+],
+"tags": [
+"FIN"
+],
+"from": "1939-06-01",
+"until": "1939-11-20",
+"picture": "fort",
+"when": [
+"!war",
+"exists SOV",
+"controls FI_KARELIA"
+]
+},
+{
+"id": "fin_settlers",
+"options": [
+{
+"id": "land",
+"effects": [
+"money -20",
+"mod Farming 50 1000",
+"ind Trust 60",
+"ind Cohesion 40"
+],
+"ai": 100
+},
+{
+"id": "towns",
+"effects": [
+"money -12",
+"mod Production 40 700",
+"ind Cohesion -20"
+],
+"ai": 50
+}
+],
+"tags": [
+"FIN"
+],
+"from": "1945-05-05",
+"until": "1948-12-31",
+"picture": "farm",
+"when": [
+"peace",
+"!exile",
+"!controls FI_KARELIA"
+]
+},
+{
+"id": "swe_ore",
+"options": [
+{
+"id": "sell",
+"effects": [
+"money 30",
+"stock Coal 20",
+"rel GER 60",
+"rel UKG -60"
+],
+"ai": 90
+},
+{
+"id": "limit",
+"effects": [
+"money 12",
+"stock Coal 6",
+"rel UKG 40",
+"rel GER -30",
+"ind Influence 20"
+],
+"ai": 70
+},
+{
+"id": "stop",
+"effects": [
+"rel UKG 120",
+"rel GER -250",
+"mod Energy -60 300"
+],
+"ai": 15
+}
+],
+"tags": [
+"SWE"
+],
+"from": "1939-09-05",
+"until": "1944-06-30",
+"once": false,
+"cooldown": 900,
+"picture": "trade",
+"when": [
+"!war",
+"war GER UKG",
+"exists GER"
+]
+},
+{
+"id": "swe_loan",
+"options": [
+{
+"id": "loan",
+"effects": [
+"money 25",
+"mod ArmsOutput 70 700",
+"ind WarSupport 30",
+"mobilise 400"
+],
+"ai": 100
+},
+{
+"id": "tax",
+"effects": [
+"law taxes_high",
+"mod ArmsOutput 50 700",
+"ind Trust -20"
+],
+"ai": 40
+}
+],
+"tags": [
+"SWE"
+],
+"from": "1940-04-20",
+"until": "1941-12-31",
+"picture": "war",
+"when": [
+"!war",
+"war GER UKG"
+]
+},
+{
+"id": "swe_woodgas",
+"options": [
+{
+"id": "fit",
+"effects": [
+"money -8",
+"mod Fuel -80 900",
+"stock Timber -10"
+],
+"ai": 100
+},
+{
+"id": "ration",
+"effects": [
+"mod Fuel -40 500",
+"mod Transport -30 500"
+],
+"ai": 60
+}
+],
+"tags": [
+"SWE",
+"FIN",
+"DEN",
+"SUI"
+],
+"from": "1940-06-01",
+"until": "1944-12-31",
+"once": false,
+"cooldown": 4000,
+"picture": "road",
+"when": [
+"!war",
+"war GER UKG"
+]
+},
+{
+"id": "swe_nordic",
+"options": [
+{
+"id": "offer",
+"effects": [
+"treaty Guarantee NOR 1825",
+"treaty Guarantee DEN 1825",
+"rel NOR 80",
+"rel DEN 80"
+],
+"ai": 100
+},
+{
+"id": "alone",
+"effects": [
+"mod ArmsOutput 40 700",
+"ind Influence 20"
+],
+"ai": 80
+}
+],
+"tags": [
+"SWE"
+],
+"from": "1948-05-01",
+"until": "1949-12-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"peace",
+"exists NOR",
+"exists DEN"
+]
+},
+{
+"id": "nor_guard",
+"options": [
+{
+"id": "mobilise",
+"effects": [
+"mobilise 500",
+"money -14",
+"ind WarSupport 50"
+],
+"ai": 60
+},
+{
+"id": "navy",
+"effects": [
+"money -8",
+"mod Detection 60 400",
+"ind WarSupport 20"
+],
+"ai": 80
+},
+{
+"id": "trust",
+"effects": [
+"ind Trust 20",
+"ind WarSupport -20"
+],
+"ai": 50
+}
+],
+"tags": [
+"NOR"
+],
+"from": "1939-09-05",
+"until": "1940-04-05",
+"picture": "ship",
+"when": [
+"!war",
+"war GER UKG"
+]
+},
+{
+"id": "nor_fleet",
+"options": [
+{
+"id": "state",
+"effects": [
+"money 60",
+"mod Convoys 150 1800",
+"ind Influence 80",
+"rel UKG 100"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "owners",
+"effects": [
+"money 15",
+"ind Influence 20"
+],
+"ai": 20
+}
+],
+"tags": [
+"NOR"
+],
+"from": "1940-04-20",
+"until": "1941-12-31",
+"major": true,
+"picture": "ship",
+"when": [
+"exile"
+]
+},
+{
+"id": "nor_north",
+"options": [
+{
+"id": "rebuild",
+"effects": [
+"money -25",
+"mod Construction 80 700",
+"ind Cohesion 60",
+"ind Trust 40"
+],
+"ai": 100
+},
+{
+"id": "centres",
+"effects": [
+"money -12",
+"ind Cohesion -30",
+"mod Construction 40 400"
+],
+"ai": 50
+}
+],
+"tags": [
+"NOR"
+],
+"from": "1945-05-10",
+"until": "1949-06-30",
+"picture": "road",
+"when": [
+"peace",
+"!exile"
+]
+},
+{
+"id": "den_bridge",
+"options": [
+{
+"id": "more",
+"effects": [
+"money -15",
+"mod Transport 50 900"
+],
+"ai": 90
+},
+{
+"id": "harbours",
+"effects": [
+"money -8",
+"mod Convoys 30 700"
+],
+"ai": 60
+}
+],
+"tags": [
+"DEN"
+],
+"from": "1937-09-26",
+"until": "1938-06-30",
+"picture": "road",
+"when": [
+"!war"
+]
+},
+{
+"id": "den_pact",
+"options": [
+{
+"id": "sign",
+"effects": [
+"treaty NonAggression GER 3650",
+"rel GER 60",
+"rel UKG -20"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "decline",
+"effects": [
+"rel GER -80",
+"rel SWE 40",
+"rel NOR 40"
+],
+"ai": 40
+}
+],
+"tags": [
+"DEN"
+],
+"from": "1939-05-20",
+"until": "1939-08-31",
+"picture": "treaty",
+"when": [
+"!war",
+"exists GER",
+"!treaty NonAggression GER"
+]
+},
+{
+"id": "den_farms",
+"options": [
+{
+"id": "sell",
+"effects": [
+"money 18",
+"rel UKG 60",
+"ind Trust -10"
+],
+"ai": 90
+},
+{
+"id": "machines",
+"effects": [
+"money -15",
+"mod Farming 70 900"
+],
+"ai": 70
+}
+],
+"tags": [
+"DEN"
+],
+"from": "1945-05-10",
+"until": "1948-12-31",
+"picture": "farm",
+"when": [
+"peace",
+"!exile"
+]
+},
+{
+"id": "ned_polder",
+"options": [
+{
+"id": "speed",
+"effects": [
+"money -18",
+"mod Farming 60 1400",
+"ind Trust 30"
+],
+"ai": 90
+},
+{
+"id": "defence",
+"effects": [
+"build Fort 25",
+"money -10"
+],
+"ai": 50
+}
+],
+"tags": [
+"NED"
+],
+"from": "1937-07-15",
+"until": "1940-04-30",
+"picture": "farm",
+"when": [
+"!war"
+]
+},
+{
+"id": "ned_oil_talks",
+"options": [
+{
+"id": "less",
+"effects": [
+"money 12",
+"rel JAP -40",
+"rel USA 30"
+],
+"ai": 100,
+"ai_if": [
+"300 mode historical"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"rel JAP -160",
+"rel USA 80",
+"rel UKG 60"
+],
+"ai": 40
+},
+{
+"id": "sell",
+"effects": [
+"money 40",
+"rel JAP 120",
+"rel USA -120"
+],
+"ai": 25
+}
+],
+"tags": [
+"NED"
+],
+"from": "1940-09-12",
+"until": "1941-06-30",
+"major": true,
+"picture": "trade",
+"when": [
+"exists JAP",
+"!war JAP",
+"controls NEI_SUMATRA"
+]
+},
+{
+"id": "ned_indonesia",
+"options": [
+{
+"id": "talk",
+"effects": [
+"law localgov_autonomy",
+"ind Reputation 60",
+"ind Stability -40",
+"money -10"
+],
+"ai": 80
+},
+{
+"id": "force",
+"effects": [
+"money -35",
+"ind Reputation -120",
+"ind Weariness 60",
+"rel USA -80",
+"mobilise 400"
+],
+"ai": 70
+}
+],
+"tags": [
+"NED"
+],
+"from": "1945-08-17",
+"until": "1949-12-31",
+"major": true,
+"picture": "map",
+"when": [
+"!exile",
+"owns NEI_JAVA",
+"!war JAP"
+]
+},
+{
+"id": "bel_line",
+"options": [
+{
+"id": "build",
+"effects": [
+"money -18",
+"build Fort 45",
+"mod Entrench 80 400"
+],
+"ai": 100
+},
+{
+"id": "staff",
+"effects": [
+"rel FRA 120",
+"rel UKG 100",
+"rel GER -120",
+"mod Planning 80 400"
+],
+"ai": 40
+}
+],
+"tags": [
+"BEL"
+],
+"from": "1939-09-05",
+"until": "1940-05-05",
+"picture": "fort",
+"when": [
+"!war",
+"war GER FRA"
+]
+},
+{
+"id": "bel_coal",
+"options": [
+{
+"id": "miners",
+"effects": [
+"money -15",
+"mod Extraction 120 700",
+"mod Energy 50 700",
+"ind Trust 30"
+],
+"ai": 100
+},
+{
+"id": "prisoners",
+"effects": [
+"mod Extraction 90 500",
+"ind Reputation -40"
+],
+"ai": 50
+}
+],
+"tags": [
+"BEL"
+],
+"from": "1945-02-15",
+"until": "1947-12-31",
+"picture": "factory",
+"when": [
+"!exile",
+"!losing"
+]
+},
+{
+"id": "bel_king",
+"options": [
+{
+"id": "regent",
+"effects": [
+"ind Stability 20",
+"ind Cohesion -20"
+],
+"ai": 100,
+"ai_if": [
+"300 mode historical"
+]
+},
+{
+"id": "vote",
+"effects": [
+"ind Trust 40",
+"ind Cohesion -60",
+"ind Stability -20"
+],
+"ai": 50
+},
+{
+"id": "return",
+"effects": [
+"ind Stability -80",
+"party Conservative 50",
+"ind Cohesion -40"
+],
+"ai": 30
+}
+],
+"tags": [
+"BEL"
+],
+"from": "1945-07-16",
+"until": "1949-12-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"peace",
+"!exile"
+]
+},
+{
+"id": "sui_landi",
+"options": [
+{
+"id": "unity",
+"effects": [
+"money -6",
+"ind Cohesion 80",
+"ind WarSupport 40"
+],
+"ai": 100
+},
+{
+"id": "trade",
+"effects": [
+"money 10",
+"ind Reputation 20"
+],
+"ai": 50
+}
+],
+"tags": [
+"SUI"
+],
+"from": "1939-05-06",
+"until": "1939-08-31",
+"picture": "crowd",
+"when": [
+"!war"
+]
+},
+{
+"id": "sui_redoubt",
+"options": [
+{
+"id": "alps",
+"effects": [
+"build Fort 50",
+"mod FortBonus 150 1500",
+"mod Entrench 100 1500",
+"ind WarSupport 80",
+"money -20"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "border",
+"effects": [
+"mobilise 700",
+"money -15",
+"ind Trust 20"
+],
+"ai": 40
+},
+{
+"id": "demob",
+"effects": [
+"mobilise 0",
+"money 15",
+"ind WarSupport -80",
+"rel GER 60"
+],
+"ai": 25
+}
+],
+"tags": [
+"SUI"
+],
+"from": "1940-07-01",
+"until": "1941-12-31",
+"major": true,
+"picture": "fort",
+"when": [
+"!war",
+"war UKG GER",
+"exists GER"
+]
+},
+{
+"id": "sui_wahlen",
+"options": [
+{
+"id": "plough",
+"effects": [
+"mod Farming 140 1500",
+"money -8",
+"ind Cohesion 40"
+],
+"ai": 100
+},
+{
+"id": "import",
+"effects": [
+"money -18",
+"stock Food 15"
+],
+"ai": 40
+}
+],
+"tags": [
+"SUI"
+],
+"from": "1940-11-15",
+"until": "1942-12-31",
+"picture": "farm",
+"when": [
+"!war",
+"war GER UKG"
+]
+},
+{
+"id": "spn_ruins",
+"options": [
+{
+"id": "autarky",
+"effects": [
+"law trade_closed",
+"mod Construction 50 900",
+"mod Farming -30 900",
+"ind Corruption 60"
+],
+"ai": 100,
+"ai_if": [
+"300 mode historical"
+]
+},
+{
+"id": "trade",
+"effects": [
+"law trade_limited",
+"money -15",
+"stock Food 20",
+"rel USA 40",
+"rel UKG 40"
+],
+"ai": 50
+},
+{
+"id": "amnesty",
+"effects": [
+"ind Cohesion 100",
+"ind Reputation 80",
+"party Fascist -60",
+"ind Stability -40"
+],
+"ai": 15
+}
+],
+"tags": [
+"SPN"
+],
+"from": "1939-04-10",
+"until": "1942-12-31",
+"major": true,
+"picture": "crowd",
+"when": [
+"!exists SPA",
+"!war"
+]
+},
+{
+"id": "spn_hendaye",
+"options": [
+{
+"id": "demands",
+"effects": [
+"rel GER -20",
+"ind Influence 40"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "volunteers",
+"effects": [
+"rel GER 100",
+"rel UKG -100",
+"stock Fuel 10"
+],
+"ai": 40
+}
+],
+"tags": [
+"SPN"
+],
+"from": "1940-10-20",
+"until": "1941-06-30",
+"major": true,
+"picture": "treaty",
+"when": [
+"!war",
+"exists GER",
+"war GER UKG",
+"!exists SPA"
+]
+},
+{
+"id": "spn_isolation",
+"options": [
+{
+"id": "endure",
+"effects": [
+"relall Democratic -40",
+"ind Cohesion 40",
+"ind WarSupport 20"
+],
+"ai": 90
+},
+{
+"id": "argentina",
+"effects": [
+"rel ARG 120",
+"stock Food 20",
+"money -10"
+],
+"ai": 70
+}
+],
+"tags": [
+"SPN"
+],
+"from": "1946-12-12",
+"until": "1949-12-31",
+"picture": "parliament",
+"when": [
+"peace",
+"gov Military,Fascist,Authoritarian"
+]
+},
+{
+"id": "por_expo",
+"options": [
+{
+"id": "show",
+"effects": [
+"money -10",
+"ind Cohesion 50",
+"ind Reputation 20"
+],
+"ai": 90
+},
+{
+"id": "visas",
+"effects": [
+"money -6",
+"people 40000",
+"ind Reputation 90",
+"rel GER -30"
+],
+"ai": 40
+}
+],
+"tags": [
+"POR"
+],
+"from": "1939-10-01",
+"until": "1940-12-02",
+"picture": "crowd",
+"when": [
+"!war"
+]
+},
+{
+"id": "por_wolfram",
+"options": [
+{
+"id": "both",
+"effects": [
+"money 45",
+"ind Corruption 30"
+],
+"ai": 100
+},
+{
+"id": "allies",
+"effects": [
+"money 22",
+"rel UKG 80",
+"rel USA 60",
+"rel GER -80"
+],
+"ai": 50
+},
+{
+"id": "axis",
+"effects": [
+"money 35",
+"rel GER 80",
+"rel UKG -100"
+],
+"ai": 25
+}
+],
+"tags": [
+"POR",
+"SPN"
+],
+"from": "1941-06-01",
+"until": "1944-05-31",
+"once": false,
+"cooldown": 4000,
+"picture": "trade",
+"when": [
+"!war",
+"war GER UKG",
+"exists GER"
+]
+},
+{
+"id": "por_azores",
+"options": [
+{
+"id": "grant",
+"effects": [
+"treaty AirAccess UKG 1200",
+"treaty PortAccess UKG 1200",
+"rel UKG 150",
+"rel GER -100",
+"stock Fighters 40"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"rel UKG -100",
+"rel GER 40"
+],
+"ai": 40
+}
+],
+"tags": [
+"POR"
+],
+"from": "1943-06-15",
+"until": "1944-12-31",
+"major": true,
+"picture": "plane",
+"when": [
+"!war",
+"war GER UKG",
+"exists UKG"
+]
+},
+{
+"id": "gre_line",
+"options": [
+{
+"id": "finish",
+"effects": [
+"money -22",
+"build Fort 55",
+"mod FortBonus 60 1200"
+],
+"ai": 90
+},
+{
+"id": "army",
+"effects": [
+"stock Artillery 30",
+"money -15"
+],
+"ai": 60
+},
+{
+"id": "social",
+"effects": [
+"money -10",
+"ind Trust 60"
+],
+"ai": 40
+}
+],
+"tags": [
+"GRE"
+],
+"from": "1937-08-01",
+"until": "1940-09-30",
+"picture": "fort",
+"when": [
+"!war"
+]
+},
+{
+"id": "gre_civil",
+"options": [
+{
+"id": "army",
+"effects": [
+"money -25",
+"ind Stability 30",
+"ind Cohesion -80",
+"ind Weariness 80",
+"dead 9000"
+],
+"ai": 80
+},
+{
+"id": "amnesty",
+"effects": [
+"ind Cohesion 60",
+"ind Stability -50",
+"party Communist 60",
+"ind Trust 20"
+],
+"ai": 50
+}
+],
+"tags": [
+"GRE"
+],
+"from": "1946-03-31",
+"until": "1949-10-31",
+"major": true,
+"picture": "war",
+"when": [
+"peace",
+"!exile",
+"!gov Communist"
+]
+},
+{
+"id": "gre_aid",
+"options": [
+{
+"id": "accept",
+"effects": [
+"treaty EconomicAid USA 1000",
+"rel USA 120",
+"money 40",
+"mod Construction 60 900",
+"rel SOV -80"
+],
+"ai": 100
+},
+{
+"id": "food",
+"effects": [
+"stock Food 25",
+"money 15",
+"rel USA 60"
+],
+"ai": 50
+}
+],
+"tags": [
+"GRE"
+],
+"from": "1947-03-12",
+"until": "1949-12-31",
+"major": true,
+"picture": "trade",
+"when": [
+"!exile",
+"exists USA",
+"!war USA",
+"!gov Communist"
+]
+},
+{
+"id": "yug_concordat",
+"options": [
+{
+"id": "withdraw",
+"effects": [
+"ind Stability 20",
+"ind Cohesion -20",
+"ind Influence -40"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "insist",
+"effects": [
+"ind Stability -80",
+"rel ITA 30",
+"ind Cohesion -40"
+],
+"ai": 40
+}
+],
+"tags": [
+"YUG"
+],
+"from": "1937-07-19",
+"until": "1938-02-28",
+"major": true,
+"picture": "parliament",
+"when": [
+"!war"
+]
+},
+{
+"id": "yug_banovina",
+"options": [
+{
+"id": "sign",
+"effects": [
+"flag banovina",
+"law localgov_autonomy",
+"ind Cohesion 120",
+"ind Stability 40",
+"party Agrarian 40"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"ind Cohesion -100",
+"ind Stability -30"
+],
+"ai": 25
+}
+],
+"tags": [
+"YUG"
+],
+"from": "1939-08-20",
+"until": "1940-12-31",
+"major": true,
+"picture": "map",
+"when": [
+"!war",
+"!flag banovina"
+]
+},
+{
+"id": "yug_tito",
+"options": [
+{
+"id": "front",
+"effects": [
+"gov Communist Communist",
+"minister head reformer Josip_Broz_Tito",
+"ind Cohesion 80",
+"ind Reputation -40",
+"rel SOV 150",
+"rel UKG -60",
+"rel USA -60"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "coalition",
+"effects": [
+"ind Trust 60",
+"ind Stability -80",
+"party Communist 80",
+"rel UKG 60"
+],
+"ai": 30,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"YUG"
+],
+"from": "1944-10-20",
+"until": "1947-12-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"!exile",
+"!exists CRO",
+"gov Transitional,Parliamentary"
+]
+},
+{
+"id": "yug_split",
+"options": [
+{
+"id": "own",
+"effects": [
+"rel SOV -400",
+"rel USA 150",
+"rel UKG 100",
+"ind Cohesion 80",
+"ind WarSupport 100",
+"ind Influence 80"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "yield",
+"effects": [
+"rel SOV 150",
+"ind Trust -100",
+"ind Influence -80"
+],
+"ai": 20
+}
+],
+"tags": [
+"YUG"
+],
+"from": "1948-06-28",
+"until": "1949-12-31",
+"major": true,
+"picture": "radio",
+"when": [
+"peace",
+"!exile",
+"exists SOV",
+"gov Communist"
+]
+},
+{
+"id": "bul_arms",
+"options": [
+{
+"id": "sign",
+"effects": [
+"treaty NonAggression GRE 900",
+"treaty NonAggression YUG 900",
+"law conscription_general",
+"ind Reputation 40"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "claims",
+"effects": [
+"ind WarSupport 60",
+"rel GRE -100",
+"rel YUG -80",
+"rel GER 60"
+],
+"ai": 30
+}
+],
+"tags": [
+"BUL"
+],
+"from": "1938-07-25",
+"until": "1939-08-31",
+"picture": "treaty",
+"when": [
+"!war",
+"exists GRE",
+"exists YUG"
+]
+},
+{
+"id": "bul_deport",
+"options": [
+{
+"id": "refuse",
+"effects": [
+"rel GER -80",
+"ind Trust 60",
+"ind Reputation 120",
+"ind Cohesion 40"
+],
+"ai": 100
+},
+{
+"id": "delay",
+"effects": [
+"rel GER -30",
+"ind Reputation 30",
+"ind Cohesion -20"
+],
+"ai": 60
+}
+],
+"tags": [
+"BUL"
+],
+"from": "1943-03-09",
+"until": "1944-08-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"exists GER",
+"allied GER",
+"!exile"
+]
+},
+{
+"id": "bul_tobacco",
+"options": [
+{
+"id": "accept",
+"effects": [
+"mod Production 40 700",
+"rel GER 80",
+"ind Influence -30"
+],
+"ai": 90
+},
+{
+"id": "west",
+"effects": [
+"money 8",
+"rel UKG 40",
+"rel GER -30"
+],
+"ai": 50
+}
+],
+"tags": [
+"BUL",
+"GRE"
+],
+"from": "1937-10-01",
+"until": "1940-08-31",
+"once": false,
+"cooldown": 4000,
+"picture": "trade",
+"when": [
+"!war",
+"exists GER"
+]
+},
+{
+"id": "hun_gyor",
+"options": [
+{
+"id": "arms",
+"effects": [
+"money -28",
+"build ArmsFactory 50",
+"mod ArmsOutput 80 900",
+"ind WarSupport 30"
+],
+"ai": 100
+},
+{
+"id": "roads",
+"effects": [
+"money -24",
+"mod Transport 60 900",
+"ind Trust 30"
+],
+"ai": 50
+}
+],
+"tags": [
+"HUN"
+],
+"from": "1938-03-05",
+"until": "1939-06-30",
+"picture": "factory",
+"when": [
+"!war"
+]
+},
+{
+"id": "hun_oil",
+"options": [
+{
+"id": "company",
+"effects": [
+"money 8",
+"stock Oil 20",
+"rel USA 40",
+"mod Extraction 40 1200"
+],
+"ai": 90
+},
+{
+"id": "state",
+"effects": [
+"money -15",
+"build Refinery 30",
+"rel USA -30"
+],
+"ai": 50
+}
+],
+"tags": [
+"HUN"
+],
+"from": "1937-11-21",
+"until": "1939-12-31",
+"picture": "factory",
+"when": [
+"!war"
+]
+},
+{
+"id": "hun_forint",
+"options": [
+{
+"id": "forint",
+"effects": [
+"money 25",
+"law spending_austere",
+"ind Trust 60",
+"ind Stability 40"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "print",
+"effects": [
+"money 10",
+"ind Trust -120",
+"ind Stability -80"
+],
+"ai": 15
+}
+],
+"tags": [
+"HUN"
+],
+"from": "1946-07-01",
+"until": "1947-12-31",
+"major": true,
+"picture": "trade",
+"when": [
+"peace",
+"!exile"
+]
+},
+{
+"id": "irl_constitution",
+"options": [
+{
+"id": "celebrate",
+"effects": [
+"ind Cohesion 60",
+"ind Trust 30",
+"rel UKG -20"
+],
+"ai": 100
+},
+{
+"id": "calm",
+"effects": [
+"ind Stability 30",
+"rel UKG 20"
+],
+"ai": 50
+}
+],
+"tags": [
+"IRL"
+],
+"from": "1937-12-29",
+"until": "1938-06-30",
+"picture": "parliament",
+"when": [
+"!war"
+]
+},
+{
+"id": "irl_ports",
+"options": [
+{
+"id": "pay",
+"effects": [
+"money -20",
+"rel UKG 100",
+"mod TaxIncome 40 1000",
+"ind Influence 50",
+"ind Cohesion 40"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "hold",
+"effects": [
+"rel UKG -60",
+"mod TaxIncome -30 500"
+],
+"ai": 25
+}
+],
+"tags": [
+"IRL"
+],
+"from": "1938-04-25",
+"until": "1939-08-31",
+"major": true,
+"picture": "ship",
+"when": [
+"!war",
+"exists UKG"
+]
+},
+{
+"id": "irl_turf",
+"options": [
+{
+"id": "dig",
+"effects": [
+"stock Coal 25",
+"mod Energy 70 900",
+"money -8",
+"ind Cohesion 20"
+],
+"ai": 100
+},
+{
+"id": "ration",
+"effects": [
+"mod Energy -30 400",
+"ind Trust -20"
+],
+"ai": 40
+}
+],
+"tags": [
+"IRL"
+],
+"from": "1941-04-01",
+"until": "1945-12-31",
+"picture": "farm",
+"when": [
+"!war",
+"stock Coal < 40"
+]
+},
+{
+"id": "egy_courts",
+"options": [
+{
+"id": "tax",
+"effects": [
+"mod TaxIncome 50 1200",
+"ind Influence 40",
+"rel FRA -30",
+"ind Cohesion 40"
+],
+"ai": 90
+},
+{
+"id": "slowly",
+"effects": [
+"mod TaxIncome 20 1200",
+"rel UKG 30",
+"rel FRA 20"
+],
+"ai": 50
+}
+],
+"tags": [
+"EGY"
+],
+"from": "1937-10-15",
+"until": "1938-12-31",
+"picture": "parliament",
+"when": [
+"!war"
+]
+},
+{
+"id": "egy_abdeen",
+"options": [
+{
+"id": "yield",
+"effects": [
+"rel UKG 40",
+"ind Trust -60",
+"ind Cohesion -60",
+"party Democratic 50"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"rel UKG -200",
+"ind WarSupport 80",
+"ind Stability -60"
+],
+"ai": 20
+}
+],
+"tags": [
+"EGY"
+],
+"from": "1942-02-04",
+"until": "1943-05-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"exists UKG",
+"war UKG GER",
+"!war UKG"
+]
+},
+{
+"id": "egy_evacuation",
+"options": [
+{
+"id": "negotiate",
+"effects": [
+"ind Influence 50",
+"rel UKG -40",
+"ind Trust 40"
+],
+"ai": 90
+},
+{
+"id": "order",
+"effects": [
+"ind Stability 20",
+"ind Trust -70",
+"rel UKG 30"
+],
+"ai": 50
+}
+],
+"tags": [
+"EGY"
+],
+"from": "1946-02-09",
+"until": "1949-12-31",
+"picture": "crowd",
+"when": [
+"peace",
+"exists UKG"
+]
+},
+{
+"id": "irn_railway",
+"options": [
+{
+"id": "branch",
+"effects": [
+"money -20",
+"mod Transport 100 1200",
+"ind Cohesion 40"
+],
+"ai": 90
+},
+{
+"id": "relief",
+"effects": [
+"ind Trust 60",
+"mod Transport 40 900"
+],
+"ai": 60
+}
+],
+"tags": [
+"IRN"
+],
+"from": "1938-08-20",
+"until": "1939-12-31",
+"major": true,
+"picture": "road",
+"when": [
+"!war"
+]
+},
+{
+"id": "irn_azerbaijan",
+"options": [
+{
+"id": "un",
+"effects": [
+"ind Influence 80",
+"rel USA 100",
+"rel SOV -80",
+"ind Reputation 40"
+],
+"ai": 100,
+"ai_if": [
+"300 mode historical"
+]
+},
+{
+"id": "oil",
+"effects": [
+"rel SOV 80",
+"ind Trust -30",
+"ind Stability 20"
+],
+"ai": 60
+}
+],
+"tags": [
+"IRN"
+],
+"from": "1945-12-12",
+"until": "1947-06-30",
+"major": true,
+"picture": "map",
+"when": [
+"!exile",
+"exists SOV",
+"peace"
+]
+},
+{
+"id": "irn_company",
+"options": [
+{
+"id": "renegotiate",
+"effects": [
+"money 20",
+"rel UKG -60",
+"ind Trust 50"
+],
+"ai": 90
+},
+{
+"id": "keep",
+"effects": [
+"money 8",
+"rel UKG 40",
+"ind Trust -50"
+],
+"ai": 40
+}
+],
+"tags": [
+"IRN"
+],
+"from": "1947-10-22",
+"until": "1949-12-31",
+"picture": "trade",
+"when": [
+"peace",
+"exists UKG"
+]
+},
+{
+"id": "raj_ministries",
+"options": [
+{
+"id": "support",
+"effects": [
+"money -12",
+"ind Cohesion 60",
+"ind Trust 50"
+],
+"ai": 90
+},
+{
+"id": "block",
+"effects": [
+"ind Cohesion -80",
+"ind Stability 20",
+"rel UKG 20"
+],
+"ai": 50
+}
+],
+"tags": [
+"RAJ"
+],
+"from": "1937-07-15",
+"until": "1939-08-31",
+"picture": "parliament",
+"when": [
+"!war"
+]
+},
+{
+"id": "raj_quit",
+"options": [
+{
+"id": "arrest",
+"effects": [
+"ind Stability -40",
+"ind Cohesion -120",
+"ind Trust -80",
+"damage Railway 200",
+"dead 1000"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "promise",
+"effects": [
+"ind Cohesion 80",
+"ind Trust 60",
+"law localgov_autonomy",
+"rel UKG -60"
+],
+"ai": 40
+}
+],
+"tags": [
+"RAJ"
+],
+"from": "1942-08-08",
+"until": "1943-06-30",
+"major": true,
+"picture": "crowd",
+"when": [
+"war",
+"overlord UKG"
+]
+},
+{
+"id": "raj_bengal",
+"options": [
+{
+"id": "ships",
+"effects": [
+"money -30",
+"stock Food 8",
+"dead 300000",
+"mod Convoys -60 200",
+"ind Trust 20"
+],
+"ai": 100
+},
+{
+"id": "army",
+"effects": [
+"money -15",
+"dead 700000",
+"mod Transport -40 200",
+"ind Trust -40"
+],
+"ai": 80
+},
+{
+"id": "market",
+"effects": [
+"dead 1500000",
+"ind Trust -150",
+"ind Reputation -120"
+],
+"ai": 25
+}
+],
+"tags": [
+"RAJ"
+],
+"from": "1943-05-01",
+"until": "1944-06-30",
+"major": true,
+"picture": "farm",
+"when": [
+"war JAP | war UKG JAP"
+]
+},
+{
+"id": "sia_name",
+"options": [
+{
+"id": "mandates",
+"effects": [
+"ind Cohesion 40",
+"ind WarSupport 60",
+"party Fascist 40",
+"ind Trust -20"
+],
+"ai": 90
+},
+{
+"id": "name",
+"effects": [
+"ind Cohesion 20",
+"ind Influence 20"
+],
+"ai": 50
+}
+],
+"tags": [
+"SIA"
+],
+"from": "1939-06-24",
+"until": "1940-06-30",
+"picture": "map",
+"when": [
+"!war"
+]
+},
+{
+"id": "sia_free",
+"options": [
+{
+"id": "secretly",
+"effects": [
+"rel USA 120",
+"rel UKG 40",
+"mod Intel 60 1200",
+"ind Influence 30"
+],
+"ai": 90
+},
+{
+"id": "denounce",
+"effects": [
+"rel JAP 80",
+"rel USA -120"
+],
+"ai": 50
+}
+],
+"tags": [
+"SIA"
+],
+"from": "1942-02-01",
+"until": "1945-08-31",
+"major": true,
+"picture": "radio",
+"when": [
+"war JAP UKG",
+"exists JAP",
+"!war JAP",
+"exists USA"
+]
+},
+{
+"id": "sia_rice",
+"options": [
+{
+"id": "deliver",
+"effects": [
+"stock Food -10",
+"rel UKG 100",
+"ind Reputation 60"
+],
+"ai": 90
+},
+{
+"id": "smuggle",
+"effects": [
+"money 15",
+"ind Corruption 60",
+"ind Reputation -30"
+],
+"ai": 40
+}
+],
+"tags": [
+"SIA"
+],
+"from": "1945-09-02",
+"until": "1948-12-31",
+"picture": "farm",
+"when": [
+"peace",
+"exists UKG"
+]
+},
+{
+"id": "tib_dalai",
+"options": [
+{
+"id": "regent",
+"effects": [
+"ind Stability 60",
+"ind Cohesion 60"
+],
+"ai": 100
+},
+{
+"id": "envoys",
+"effects": [
+"rel CHI 60",
+"rel RAJ 60",
+"ind Influence 30"
+],
+"ai": 40
+}
+],
+"tags": [
+"TIB"
+],
+"from": "1940-02-22",
+"until": "1940-12-31",
+"picture": "crowd",
+"when": [
+"!war"
+]
+},
+{
+"id": "arg_coup",
+"options": [
+{
+"id": "junta",
+"effects": [
+"gov Military Conservative",
+"ind Stability 20",
+"ind Reputation -60",
+"rel USA -80"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "elections",
+"effects": [
+"sys early_election",
+"ind Trust 60",
+"ind Stability -60"
+],
+"ai": 30
+}
+],
+"tags": [
+"ARG"
+],
+"from": "1943-06-04",
+"until": "1944-06-30",
+"major": true,
+"picture": "parliament",
+"when": [
+"!war",
+"!gov Military"
+]
+},
+{
+"id": "arg_october",
+"options": [
+{
+"id": "release",
+"effects": [
+"gov Presidential Socialist",
+"minister head cautious Juan_Perón",
+"ind Trust 100",
+"rel USA -60",
+"law health_insurance"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "disperse",
+"effects": [
+"ind Stability -100",
+"ind Trust -80",
+"dead 60"
+],
+"ai": 20
+}
+],
+"tags": [
+"ARG"
+],
+"from": "1945-10-17",
+"until": "1946-12-31",
+"major": true,
+"picture": "crowd",
+"when": [
+"gov Military"
+]
+},
+{
+"id": "arg_railways",
+"options": [
+{
+"id": "buy",
+"effects": [
+"money -35",
+"mod Transport 40 1000",
+"ind Cohesion 80",
+"rel UKG 40"
+],
+"ai": 100
+},
+{
+"id": "industry",
+"effects": [
+"money -20",
+"build CivilFactory 60",
+"mod Production 30 700"
+],
+"ai": 50
+}
+],
+"tags": [
+"ARG"
+],
+"from": "1947-02-13",
+"until": "1949-12-31",
+"picture": "road",
+"when": [
+"peace",
+"exists UKG",
+"!law industry_nationalised"
+]
+},
+{
+"id": "mex_expropriation",
+"options": [
+{
+"id": "take",
+"effects": [
+"law industry_nationalised",
+"ind Cohesion 150",
+"ind Trust 80",
+"rel UKG -200",
+"rel USA -100",
+"mod Extraction -60 500"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "settle",
+"effects": [
+"money 15",
+"rel USA 40",
+"ind Trust -80"
+],
+"ai": 30
+}
+],
+"tags": [
+"MEX"
+],
+"from": "1938-03-18",
+"until": "1938-12-31",
+"major": true,
+"picture": "factory",
+"when": [
+"!war"
+]
+},
+{
+"id": "mex_workers",
+"options": [
+{
+"id": "agree",
+"effects": [
+"money 18",
+"rel USA 80",
+"mod Farming -20 700"
+],
+"ai": 100
+},
+{
+"id": "home",
+"effects": [
+"mod Farming 40 700",
+"money -8",
+"rel USA -20"
+],
+"ai": 40
+}
+],
+"tags": [
+"MEX"
+],
+"from": "1942-08-04",
+"until": "1945-12-31",
+"picture": "farm",
+"when": [
+"exists USA",
+"war USA JAP | war USA GER"
+]
+},
+{
+"id": "mex_volcano",
+"options": [
+{
+"id": "move",
+"effects": [
+"money -5",
+"ind Trust 30"
+],
+"ai": 100
+},
+{
+"id": "science",
+"effects": [
+"money -3",
+"mod Research 15 500",
+"ind Reputation 30"
+],
+"ai": 60
+}
+],
+"tags": [
+"MEX"
+],
+"from": "1943-02-20",
+"until": "1943-12-31",
+"picture": "farm"
+},
+{
+"id": "can_airtraining",
+"options": [
+{
+"id": "build",
+"effects": [
+"money -30",
+"build Airfield 60",
+"mod Training 100 1500",
+"mod AirCombat 50 1500",
+"rel UKG 120"
+],
+"ai": 100
+},
+{
+"id": "own",
+"effects": [
+"money -12",
+"mod Training 50 1200"
+],
+"ai": 40
+}
+],
+"tags": [
+"CAN"
+],
+"from": "1939-12-17",
+"until": "1941-12-31",
+"major": true,
+"picture": "plane",
+"when": [
+"war",
+"exists UKG",
+"allied UKG"
+]
+},
+{
+"id": "can_plebiscite",
+"options": [
+{
+"id": "wait",
+"effects": [
+"ind Stability 20",
+"ind WarSupport 20"
+],
+"ai": 100
+},
+{
+"id": "draft",
+"effects": [
+"law conscription_general",
+"ind Cohesion -120",
+"ind WarSupport 40"
+],
+"ai": 50
+}
+],
+"tags": [
+"CAN"
+],
+"from": "1942-04-27",
+"until": "1943-12-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"war",
+"!law conscription_general"
+]
+},
+{
+"id": "can_oil",
+"options": [
+{
+"id": "pipeline",
+"effects": [
+"money -20",
+"stock Oil 30",
+"mod Extraction 80 900"
+],
+"ai": 90
+},
+{
+"id": "export",
+"effects": [
+"money 20",
+"rel USA 60",
+"stock Oil 10"
+],
+"ai": 60
+}
+],
+"tags": [
+"CAN"
+],
+"from": "1947-02-13",
+"until": "1949-12-31",
+"picture": "factory",
+"when": [
+"peace"
+]
+},
+{
+"id": "aus_fires",
+"options": [
+{
+"id": "service",
+"effects": [
+"dead 71",
+"money -8",
+"ind Trust 30",
+"stock Timber -5"
+],
+"ai": 100
+},
+{
+"id": "relief",
+"effects": [
+"dead 71",
+"money -4",
+"stock Timber -10"
+],
+"ai": 60
+}
+],
+"tags": [
+"AUS"
+],
+"from": "1939-01-13",
+"until": "1939-04-30",
+"major": true,
+"picture": "flood"
+},
+{
+"id": "aus_america",
+"options": [
+{
+"id": "america",
+"effects": [
+"treaty MilitaryAccess USA 1500",
+"treaty AirAccess USA 1500",
+"treaty PortAccess USA 1500",
+"rel USA 150",
+"rel UKG -40"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "empire",
+"effects": [
+"rel UKG 80",
+"ind Trust -40"
+],
+"ai": 30
+}
+],
+"tags": [
+"AUS"
+],
+"from": "1941-12-27",
+"until": "1942-12-31",
+"major": true,
+"picture": "radio",
+"when": [
+"war JAP",
+"exists USA"
+]
+},
+{
+"id": "aus_people",
+"options": [
+{
+"id": "ships",
+"effects": [
+"money -18",
+"people 150000",
+"mod Construction 50 900",
+"ind Reputation 60"
+],
+"ai": 100
+},
+{
+"id": "few",
+"effects": [
+"people 30000",
+"ind Reputation -20"
+],
+"ai": 40
+}
+],
+"tags": [
+"AUS"
+],
+"from": "1945-08-02",
+"until": "1949-12-31",
+"picture": "ship",
+"when": [
+"peace"
+]
+},
+{
+"id": "saf_trek",
+"options": [
+{
+"id": "attend",
+"effects": [
+"ind Cohesion -30",
+"party Conservative 50",
+"ind Stability 20"
+],
+"ai": 70
+},
+{
+"id": "reconcile",
+"effects": [
+"ind Cohesion 40",
+"rel UKG 20",
+"party Conservative -30"
+],
+"ai": 60
+}
+],
+"tags": [
+"SAF"
+],
+"from": "1938-08-08",
+"until": "1939-08-31",
+"picture": "crowd",
+"when": [
+"!war"
+]
+},
+{
+"id": "saf_apartheid",
+"options": [
+{
+"id": "laws",
+"effects": [
+"party Conservative 80",
+"ind Reputation -200",
+"ind Cohesion -150",
+"ind Trust -80",
+"rel RAJ -200",
+"mod Production -20 900"
+],
+"ai": 80,
+"ai_if": [
+"300 mode historical"
+]
+},
+{
+"id": "reject",
+"effects": [
+"ind Reputation 100",
+"ind Cohesion 80",
+"ind Stability -60",
+"party Democratic 40"
+],
+"ai": 60
+}
+],
+"tags": [
+"SAF"
+],
+"from": "1948-05-26",
+"until": "1949-12-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"peace",
+"!exile"
+]
+},
+{
+"id": "est_shale",
+"options": [
+{
+"id": "expand",
+"effects": [
+"money -12",
+"stock Fuel 20",
+"mod SynthFuel 60 900"
+],
+"ai": 90
+},
+{
+"id": "sell",
+"effects": [
+"money 14",
+"rel GER 40",
+"rel SOV -30"
+],
+"ai": 60
+}
+],
+"tags": [
+"EST"
+],
+"from": "1937-09-01",
+"until": "1939-08-31",
+"picture": "factory",
+"when": [
+"!war"
+]
+},
+{
+"id": "lat_kegums",
+"options": [
+{
+"id": "finish",
+"effects": [
+"money -18",
+"build PowerPlant 60",
+"mod Energy 80 1200"
+],
+"ai": 100
+},
+{
+"id": "farms",
+"effects": [
+"money -8",
+"mod Farming 40 700"
+],
+"ai": 50
+}
+],
+"tags": [
+"LAT"
+],
+"from": "1937-08-01",
+"until": "1939-12-31",
+"picture": "factory",
+"when": [
+"!war"
+]
+},
+{
+"id": "lit_ultimatum",
+"options": [
+{
+"id": "accept",
+"effects": [
+"rel POL 200",
+"ind Trust -60",
+"ind Stability -40",
+"treaty NonAggression POL 1800"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"rel POL -200",
+"ind WarSupport 100",
+"mobilise 500",
+"rel SOV 60"
+],
+"ai": 10
+}
+],
+"tags": [
+"LIT"
+],
+"from": "1938-03-17",
+"until": "1938-08-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"exists POL",
+"!war"
+]
+},
+{
+"id": "chl_quake",
+"options": [
+{
+"id": "corfo",
+"effects": [
+"dead 28000",
+"money -25",
+"mod Construction 60 900",
+"build PowerPlant 40",
+"ind Trust 60"
+],
+"ai": 100
+},
+{
+"id": "relief",
+"effects": [
+"dead 30000",
+"money -10",
+"relall all 15"
+],
+"ai": 60
+}
+],
+"tags": [
+"CHL"
+],
+"from": "1939-01-24",
+"until": "1939-05-31",
+"major": true,
+"picture": "flood"
+},
+{
+"id": "sau_oil",
+"options": [
+{
+"id": "company",
+"effects": [
+"money 60",
+"stock Oil 60",
+"mod Extraction 150 3000",
+"rel USA 120"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "auction",
+"effects": [
+"money 90",
+"stock Oil 20",
+"rel USA -80",
+"rel JAP 40",
+"rel GER 40"
+],
+"ai": 40
+}
+],
+"tags": [
+"SAU"
+],
+"from": "1938-03-04",
+"until": "1939-12-31",
+"major": true,
+"picture": "factory",
+"when": [
+"!war"
+]
+},
+{
+"id": "irq_wathba",
+"options": [
+{
+"id": "drop",
+"effects": [
+"rel UKG -80",
+"ind Trust 60",
+"ind Stability -20",
+"sys new_government"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "keep",
+"effects": [
+"rel UKG 80",
+"ind Trust -100",
+"ind Stability -80",
+"dead 300"
+],
+"ai": 30
+}
+],
+"tags": [
+"IRQ"
+],
+"from": "1948-01-16",
+"until": "1949-12-31",
+"major": true,
+"picture": "crowd",
+"when": [
+"peace",
+"exists UKG"
+]
+},
+{
+"id": "aut_kaprun",
+"options": [
+{
+"id": "finish",
+"effects": [
+"money -22",
+"build PowerPlant 70",
+"mod Energy 80 900",
+"ind Cohesion 40"
+],
+"ai": 100
+},
+{
+"id": "houses",
+"effects": [
+"money -15",
+"ind Trust 40",
+"mod Construction 40 500"
+],
+"ai": 50
+}
+],
+"tags": [
+"AUT"
+],
+"from": "1947-07-01",
+"until": "1949-12-31",
+"picture": "factory",
+"when": [
+"peace",
+"!exile"
+]
+},
+{
+"id": "ger_two",
+"options": [
+{
+"id": "claim",
+"effects": [
+"goal GDR",
+"rel GDR -150",
+"ind Cohesion 60",
+"ind Trust 30"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "contact",
+"effects": [
+"rel GDR 80",
+"ind Trust 20",
+"ind Influence 20"
+],
+"ai": 45,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1937-06-01",
+"until": "1949-12-31",
+"major": true,
+"picture": "map",
+"when": [
+"exists GDR",
+"peace",
+"!exile"
+]
+},
+{
+"id": "gdr_land",
+"options": [
+{
+"id": "divide",
+"effects": [
+"mod Farming -40 300",
+"ind Trust 90",
+"ind Cohesion 40",
+"law industry_nationalised"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "slowly",
+"effects": [
+"money -10",
+"mod Farming 20 700",
+"ind Trust 20"
+],
+"ai": 40
+}
+],
+"tags": [
+"GDR"
+],
+"from": "1937-06-01",
+"until": "1949-12-31",
+"picture": "farm",
+"when": [
+"peace",
+"!exile"
+]
+},
+{
+"id": "ger_currency",
+"options": [
+{
+"id": "reform",
+"effects": [
+"mod TaxIncome 60 900",
+"mod Production 40 900",
+"ind Trust 60",
+"rel GDR -120",
+"rel SOV -120",
+"law rationing_none",
+"trigger gdr_currency GDR"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "wait",
+"effects": [
+"ind Trust -60",
+"mod TaxIncome -30 400",
+"rel GDR 40"
+],
+"ai": 35,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1948-06-20",
+"until": "1949-12-31",
+"major": true,
+"picture": "trade",
+"when": [
+"peace",
+"!exile",
+"exists GDR"
+]
+},
+{
+"id": "gdr_currency",
+"options": [
+{
+"id": "own",
+"effects": [
+"rel GER -120",
+"law trade_closed",
+"ind Trust -20",
+"ind Cohesion 20"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "accept",
+"effects": [
+"rel GER 100",
+"ind Stability -50",
+"ind Trust 40"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 5,
+"picture": "trade",
+"when": [
+"exists GER"
+]
+},
+{
+"id": "ger_basic_law",
+"options": [
+{
+"id": "adopt",
+"effects": [
+"gov Parliamentary Conservative",
+"minister pm cautious Konrad_Adenauer",
+"ind Trust 100",
+"ind Stability 60",
+"rel USA 60",
+"rel UKG 40"
+],
+"ai": 100,
+"ai_if": [
+"400 mode historical"
+]
+},
+{
+"id": "wait",
+"effects": [
+"ind Trust -50",
+"rel GDR 60"
+],
+"ai": 25,
+"ai_if": [
+"0 mode historical"
+]
+}
+],
+"tags": [
+"GER"
+],
+"from": "1949-05-23",
+"until": "1949-12-31",
+"major": true,
+"picture": "parliament",
+"when": [
+"peace",
+"!exile",
+"exists GDR",
+"!gov Communist"
+]
+},
+{
+"id": "sov_german_offer",
+"options": [
+{
+"id": "keep",
+"effects": [
+"rel GDR 100",
+"rel GER -60",
+"treaty MilitaryAccess GDR 1500"
+],
+"ai": 100,
+"ai_if": [
+"500 mode historical",
+"160 rel USA < 0"
+]
+},
+{
+"id": "offer",
+"effects": [
+"rel GER 80",
+"ind Reputation 60",
+"trigger ger_unity GER"
+],
+"ai": 40,
+"ai_if": [
+"0 mode historical",
+"160 rel GER > 0"
+]
+}
+],
+"tags": [
+"SOV"
+],
+"from": "1946-04-01",
+"until": "1949-12-31",
+"major": true,
+"picture": "treaty",
+"when": [
+"peace",
+"exists GER",
+"exists GDR",
+"!overlord",
+"controls S_BELARUS"
+]
+},
+{
+"id": "ger_unity",
+"options": [
+{
+"id": "accept",
+"effects": [
+"annex GDR",
+"free",
+"gflag german_unity",
+"ind Cohesion 150",
+"ind Trust 120",
+"rel USA -80",
+"rel UKG -60",
+"rel SOV 150"
+],
+"ai": 70,
+"ai_if": [
+"0 mode historical"
+]
+},
+{
+"id": "refuse",
+"effects": [
+"rel SOV -80",
+"rel GDR -60",
+"rel USA 80",
+"ind Trust -30"
+],
+"ai": 100,
+"ai_if": [
+"300 mode historical"
+]
+}
+],
+"triggered": true,
+"major": true,
+"days": 14,
+"picture": "treaty",
+"when": [
+"exists GDR",
+"peace"
+]
+},
+{
+"id": "s_shortage",
+"options": [
+{
+"id": "reserve",
+"effects": [
+"stock Food -1",
+"region unrest -120",
+"ind Trust 20"
+],
+"ai": 100,
+"ai_if": [
+"0 stock Food < 5"
+]
+},
+{
+"id": "import",
+"effects": [
+"money -10",
+"stock Food 3",
+"region unrest -60"
+],
+"ai": 80
+},
+{
+"id": "wait",
+"effects": [
+"region unrest 120",
+"ind Trust -40"
+],
+"ai": 20
+}
+],
+"once": false,
+"cooldown": 300,
+"chance": 40,
+"pick": "hungry",
+"picture": "crowd",
+"when": [
+"food < 750"
+]
+},
+{
+"id": "s_hoarding",
+"options": [
+{
+"id": "raid",
+"effects": [
+"stock Food 2",
+"ind Corruption -20",
+"ind Stability -20"
+],
+"ai": 70
+},
+{
+"id": "price",
+"effects": [
+"money -6",
+"ind Trust 20"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 400,
+"chance": 20,
+"picture": "trade",
+"when": [
+"stock Food < 25"
+]
+},
+{
+"id": "s_flood",
+"options": [
+{
+"id": "army",
+"effects": [
+"money -6",
+"damage Road 120",
+"ind Trust 40",
+"mod Training -20 20"
+],
+"ai": 100
+},
+{
+"id": "money",
+"effects": [
+"money -14",
+"damage Road 180",
+"ind Trust 20"
+],
+"ai": 60
+},
+{
+"id": "local",
+"effects": [
+"damage Road 260",
+"dead 300",
+"ind Trust -40"
+],
+"ai": 25
+}
+],
+"once": false,
+"cooldown": 200,
+"chance": 250,
+"pick": "flood",
+"picture": "flood",
+"when": [
+"weather Flood"
+]
+},
+{
+"id": "s_flood_rail",
+"options": [
+{
+"id": "engineers",
+"effects": [
+"damage Railway 150",
+"stock Materials -20"
+],
+"ai": 100
+},
+{
+"id": "detour",
+"effects": [
+"damage Railway 350",
+"mod Transport -40 20"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 500,
+"chance": 100,
+"pick": "flood",
+"picture": "road",
+"when": [
+"weather Flood",
+"!peace"
+]
+},
+{
+"id": "s_drought",
+"options": [
+{
+"id": "wells",
+"effects": [
+"money -10",
+"mod Farming -20 120"
+],
+"ai": 80
+},
+{
+"id": "slaughter",
+"effects": [
+"stock Food 4",
+"mod Farming -70 240"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 500,
+"chance": 25,
+"pick": "farm",
+"picture": "farm",
+"when": [
+"season summer | season autumn",
+"weather Heat"
+]
+},
+{
+"id": "s_harvest",
+"options": [
+{
+"id": "store",
+"effects": [
+"money -6",
+"stock Food 10"
+],
+"ai": 100
+},
+{
+"id": "export",
+"effects": [
+"money 8",
+"ind Trust -10"
+],
+"ai": 80
+}
+],
+"once": false,
+"cooldown": 500,
+"chance": 20,
+"pick": "farm",
+"picture": "farm",
+"when": [
+"season autumn",
+"food > 900"
+]
+},
+{
+"id": "s_epidemic",
+"options": [
+{
+"id": "medics",
+"effects": [
+"money -10",
+"region health 40",
+"dead 200"
+],
+"ai": 100
+},
+{
+"id": "quarantine",
+"effects": [
+"region unrest 80",
+"dead 600"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 500,
+"chance": 25,
+"pick": "refugees",
+"picture": "hospital",
+"when": [
+"refugees > 40"
+]
+},
+{
+"id": "s_influenza",
+"options": [
+{
+"id": "close",
+"effects": [
+"mod Production -30 21",
+"region health 20"
+],
+"ai": 70
+},
+{
+"id": "work",
+"effects": [
+"region health -50",
+"dead 900"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 600,
+"chance": 8,
+"pick": "city",
+"picture": "hospital",
+"when": [
+"season winter"
+]
+},
+{
+"id": "s_refugees",
+"options": [
+{
+"id": "shelter",
+"effects": [
+"money -12",
+"ind Reputation 40",
+"region unrest -40"
+],
+"ai": 100
+},
+{
+"id": "work",
+"effects": [
+"people -20000",
+"money -4",
+"region unrest 20"
+],
+"ai": 60
+},
+{
+"id": "strict",
+"effects": [
+"ind Reputation -60",
+"ind Stability 10"
+],
+"ai": 30
+}
+],
+"once": false,
+"cooldown": 200,
+"chance": 40,
+"pick": "border",
+"picture": "crowd",
+"when": [
+"refugees > 25"
+]
+},
+{
+"id": "s_strike",
+"options": [
+{
+"id": "raise",
+"effects": [
+"money -12",
+"ind Trust 50"
+],
+"ai": 90
+},
+{
+"id": "wait",
+"effects": [
+"mod Production -60 25",
+"ind Stability -10"
+],
+"ai": 50
+},
+{
+"id": "break",
+"effects": [
+"mod Production -20 10",
+"ind Trust -60",
+"region unrest 120",
+"ind Reputation -20"
+],
+"ai": 30,
+"ai_if": [
+"300 gov Fascist,Communist,Military"
+]
+}
+],
+"once": false,
+"cooldown": 300,
+"chance": 25,
+"pick": "industry",
+"picture": "factory",
+"when": [
+"ind Trust < 420",
+"!law industry_directed"
+]
+},
+{
+"id": "s_miners",
+"options": [
+{
+"id": "safety",
+"effects": [
+"money -10",
+"mod Extraction -20 40",
+"ind Trust 30"
+],
+"ai": 100
+},
+{
+"id": "order",
+"effects": [
+"dead 80",
+"ind Trust -40"
+],
+"ai": 40
+}
+],
+"once": false,
+"cooldown": 500,
+"chance": 20,
+"pick": "mine",
+"picture": "factory",
+"when": [
+"stock Coal < 25"
+]
+},
+{
+"id": "s_mine_fire",
+"options": [
+{
+"id": "rescue",
+"effects": [
+"damage Mine 250",
+"dead 60",
+"ind Trust 20"
+],
+"ai": 100
+},
+{
+"id": "seal",
+"effects": [
+"damage Mine 80",
+"dead 210",
+"ind Trust -70"
+],
+"ai": 30
+}
+],
+"once": false,
+"cooldown": 700,
+"chance": 10,
+"pick": "mine",
+"picture": "factory",
+"when": [
+"industry > 12"
+]
+},
+{
+"id": "s_energy",
+"options": [
+{
+"id": "homes",
+"effects": [
+"mod Production -40 30",
+"ind Trust 20"
+],
+"ai": 60
+},
+{
+"id": "works",
+"effects": [
+"region unrest 80",
+"ind Trust -30"
+],
+"ai": 60
+},
+{
+"id": "repair",
+"effects": [
+"money -10",
+"mod Energy 40 60"
+],
+"ai": 80
+}
+],
+"once": false,
+"cooldown": 300,
+"chance": 40,
+"pick": "industry",
+"picture": "factory",
+"when": [
+"energy < 800"
+]
+},
+{
+"id": "s_coal_winter",
+"options": [
+{
+"id": "ration",
+"effects": [
+"ind Trust -20",
+"mod Energy 30 60"
+],
+"ai": 100
+},
+{
+"id": "buy",
+"effects": [
+"money -14",
+"stock Coal 12"
+],
+"ai": 70
+}
+],
+"once": false,
+"cooldown": 400,
+"chance": 40,
+"picture": "crowd",
+"when": [
+"season winter",
+"stock Coal < 20"
+]
+},
+{
+"id": "s_corruption",
+"options": [
+{
+"id": "court",
+"effects": [
+"ind Corruption -60",
+"ind Stability -20",
+"ind Trust 30"
+],
+"ai": 80
+},
+{
+"id": "hush",
+"effects": [
+"ind Corruption 30",
+"ind Trust -30"
+],
+"ai": 50
+}
+],
+"once": false,
+"cooldown": 400,
+"chance": 20,
+"picture": "parliament",
+"when": [
+"ind Corruption > 320"
+]
+},
+{
+"id": "s_audit",
+"options": [
+{
+"id": "publish",
+"effects": [
+"ind Trust 30",
+"ind Reputation 10"
+],
+"ai": 100
+}
+],
+"once": false,
+"cooldown": 700,
+"chance": 10,
+"picture": "parliament",
+"when": [
+"ind Corruption < 200",
+"peace"
+]
+},
+{
+"id": "s_debt",
+"options": [
+{
+"id": "save",
+"effects": [
+"law spending_austere",
+"ind Trust -40",
+"money 10"
+],
+"ai": 80
+},
+{
+"id": "tax",
+"effects": [
+"law taxes_high",
+"ind Trust -30"
+],
+"ai": 50
+},
+{
+"id": "pay",
+"effects": [
+"money -15"
+],
+"ai": 50
+}
+],
+"once": false,
+"cooldown": 400,
+"chance": 30,
+"picture": "trade",
+"when": [
+"debt > 90"
+]
+},
+{
+"id": "s_bank",
+"options": [
+{
+"id": "save",
+"effects": [
+"money -25",
+"ind Stability 20"
+],
+"ai": 80
+},
+{
+"id": "fall",
+"effects": [
+"ind Trust -70",
+"mod Production -30 90"
+],
+"ai": 40
+}
+],
+"once": false,
+"cooldown": 900,
+"chance": 6,
+"picture": "trade",
+"when": [
+"peace",
+"ind Stability < 450"
+]
+},
+{
+"id": "s_port",
+"options": [
+{
+"id": "wage",
+"effects": [
+"money -8",
+"ind Trust 15"
+],
+"ai": 80
+},
+{
+"id": "soldiers",
+"effects": [
+"mod Convoys -30 20",
+"region unrest 60"
+],
+"ai": 50
+}
+],
+"once": false,
+"cooldown": 400,
+"chance": 15,
+"pick": "port",
+"picture": "ship",
+"when": [
+"port"
+]
+},
+{
+"id": "s_port_storm",
+"options": [
+{
+"id": "repair",
+"effects": [
+"damage Port 120",
+"money -6"
+],
+"ai": 100
+},
+{
+"id": "later",
+"effects": [
+"damage Port 300"
+],
+"ai": 40
+}
+],
+"once": false,
+"cooldown": 500,
+"chance": 60,
+"pick": "storm",
+"picture": "ship",
+"when": [
+"port",
+"weather SeaStorm"
+]
+},
+{
+"id": "s_wreck",
+"options": [
+{
+"id": "signals",
+"effects": [
+"money -10",
+"dead 40",
+"mod Transport 20 200"
+],
+"ai": 80
+},
+{
+"id": "blame",
+"effects": [
+"dead 40",
+"damage Railway 150",
+"ind Trust -20"
+],
+"ai": 40
+}
+],
+"once": false,
+"cooldown": 600,
+"chance": 10,
+"pick": "rail",
+"picture": "road",
+"when": [
+"industry > 8"
+]
+},
+{
+"id": "s_bridge",
+"options": [
+{
+"id": "close",
+"effects": [
+"damage Bridge 150",
+"mod Transport -20 20",
+"money -5"
+],
+"ai": 100
+},
+{
+"id": "risk",
+"effects": [
+"damage Bridge 500",
+"dead 25",
+"ind Trust -30"
+],
+"ai": 30
+}
+],
+"once": false,
+"cooldown": 900,
+"chance": 8,
+"pick": "rail",
+"picture": "road",
+"when": [
+"industry > 5"
+]
+},
+{
+"id": "s_smuggling",
+"options": [
+{
+"id": "patrol",
+"effects": [
+"money -5",
+"ind Corruption -15"
+],
+"ai": 70
+},
+{
+"id": "tolerate",
+"effects": [
+"stock Consumer 3",
+"ind Corruption 25"
+],
+"ai": 50
+}
+],
+"once": false,
+"cooldown": 500,
+"chance": 15,
+"pick": "border",
+"picture": "trade",
+"when": [
+"goods < 700"
+]
+},
+{
+"id": "s_minority",
+"options": [
+{
+"id": "allow",
+"effects": [
+"money -4",
+"region loyalty 60",
+"ind Cohesion 20"
+],
+"ai": 80
+},
+{
+"id": "refuse",
+"effects": [
+"region loyalty -80",
+"region unrest 60"
+],
+"ai": 50
+}
+],
+"once": false,
+"cooldown": 600,
+"chance": 12,
+"pick": "unrest",
+"picture": "crowd",
+"when": [
+"unrest > 250"
+]
+},
+{
+"id": "s_riot",
+"options": [
+{
+"id": "talk",
+"effects": [
+"region unrest -150",
+"ind Influence -30",
+"money -6"
+],
+"ai": 80
+},
+{
+"id": "force",
+"effects": [
+"region unrest -80",
+"region loyalty -100",
+"dead 120",
+"ind Trust -40"
+],
+"ai": 60,
+"ai_if": [
+"250 gov Fascist,Communist,Military"
+]
+}
+],
+"once": false,
+"cooldown": 300,
+"chance": 60,
+"pick": "unrest",
+"picture": "crowd",
+"when": [
+"unrest > 550"
+]
+},
+{
+"id": "s_plot",
+"options": [
+{
+"id": "arrest",
+"effects": [
+"ind Stability 40",
+"mod Planning -60 180"
+],
+"ai": 70
+},
+{
+"id": "promote",
+"effects": [
+"money -12",
+"ind Corruption 20",
+"ind Stability 30"
+],
+"ai": 60
+},
+{
+"id": "ignore",
+"effects": [
+"ind Stability -120"
+],
+"ai": 30
+}
+],
+"once": false,
+"cooldown": 700,
+"chance": 25,
+"picture": "war",
+"when": [
+"gov Military,Authoritarian,Transitional",
+"ind Stability < 350"
+]
+},
+{
+"id": "s_censor",
+"options": [
+{
+"id": "answer",
+"effects": [
+"ind Trust 30",
+"ind Corruption -10"
+],
+"ai": 70
+},
+{
+"id": "ban",
+"effects": [
+"ind Trust -40",
+"ind Stability 20",
+"ind Reputation -30"
+],
+"ai": 40,
+"ai_if": [
+"300 gov Fascist,Communist,Military"
+]
+}
+],
+"once": false,
+"cooldown": 600,
+"chance": 10,
+"picture": "radio",
+"when": [
+"ind Trust < 450",
+"!war"
+]
+},
+{
+"id": "s_scientist",
+"options": [
+{
+"id": "welcome",
+"effects": [
+"money -5",
+"mod Research 40 700",
+"ind Reputation 20"
+],
+"ai": 100
+},
+{
+"id": "refuse",
+"effects": [
+"ind Reputation -20"
+],
+"ai": 30
+}
+],
+"once": false,
+"cooldown": 900,
+"chance": 12,
+"picture": "school",
+"when": [
+"ind Reputation > 450",
+"!gov Fascist"
+]
+},
+{
+"id": "s_school",
+"options": [
+{
+"id": "build",
+"effects": [
+"money -15",
+"region development 15",
+"ind Trust 30"
+],
+"ai": 80
+},
+{
+"id": "teachers",
+"effects": [
+"money -6",
+"ind Trust 10"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 900,
+"chance": 10,
+"picture": "school",
+"when": [
+"peace",
+"treasury > 90"
+]
+},
+{
+"id": "s_factory_fire",
+"options": [
+{
+"id": "rebuild",
+"effects": [
+"damage CivilFactory 250",
+"money -8",
+"dead 35"
+],
+"ai": 90
+},
+{
+"id": "push",
+"effects": [
+"damage CivilFactory 150",
+"dead 35",
+"ind Trust -25"
+],
+"ai": 40
+}
+],
+"once": false,
+"cooldown": 600,
+"chance": 10,
+"pick": "industry",
+"picture": "factory",
+"when": [
+"industry > 10"
+]
+},
+{
+"id": "s_sabotage",
+"options": [
+{
+"id": "guards",
+"effects": [
+"damage Railway 250",
+"money -6",
+"mod Occupation 20 90"
+],
+"ai": 80
+},
+{
+"id": "reprisal",
+"effects": [
+"damage Railway 250",
+"dead 400",
+"region resistance 120",
+"ind Reputation -80"
+],
+"ai": 40,
+"ai_if": [
+"250 gov Fascist"
+]
+},
+{
+"id": "ease",
+"effects": [
+"damage Railway 250",
+"region resistance -100",
+"money -10"
+],
+"ai": 50
+}
+],
+"once": false,
+"cooldown": 250,
+"chance": 40,
+"pick": "foreign",
+"picture": "war",
+"when": [
+"resistance > 350",
+"occupies > 0"
+]
+},
+{
+"id": "s_occupied_food",
+"options": [
+{
+"id": "feed",
+"effects": [
+"stock Food -2",
+"region resistance -80",
+"ind Reputation 30"
+],
+"ai": 60
+},
+{
+"id": "take",
+"effects": [
+"region resistance 200",
+"dead 5000",
+"ind Reputation -100"
+],
+"ai": 40,
+"ai_if": [
+"250 gov Fascist"
+]
+}
+],
+"once": false,
+"cooldown": 300,
+"chance": 40,
+"pick": "foreign",
+"picture": "crowd",
+"when": [
+"occupies > 0",
+"food < 700"
+]
+},
+{
+"id": "s_partisans",
+"options": [
+{
+"id": "sweep",
+"effects": [
+"region resistance -120",
+"money -10",
+"ind Weariness 15"
+],
+"ai": 70
+},
+{
+"id": "local",
+"effects": [
+"region resistance -80",
+"law occupation_lenient"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 400,
+"chance": 30,
+"pick": "foreign",
+"picture": "war",
+"when": [
+"resistance > 550",
+"occupies > 0"
+]
+},
+{
+"id": "s_volunteers",
+"options": [
+{
+"id": "all",
+"effects": [
+"divisions 1",
+"mod Production -20 60"
+],
+"ai": 80
+},
+{
+"id": "skilled",
+"effects": [
+"mod ArmsOutput 25 90"
+],
+"ai": 80
+}
+],
+"once": false,
+"cooldown": 900,
+"chance": 30,
+"picture": "war",
+"when": [
+"war",
+"ind WarSupport > 600"
+]
+},
+{
+"id": "s_weary",
+"options": [
+{
+"id": "leave",
+"effects": [
+"mod LandPressure -30 30",
+"ind Weariness -60"
+],
+"ai": 80
+},
+{
+"id": "speech",
+"effects": [
+"ind Influence -30",
+"ind Weariness -25"
+],
+"ai": 60
+},
+{
+"id": "silence",
+"effects": [
+"ind Trust -30"
+],
+"ai": 40
+}
+],
+"once": false,
+"cooldown": 300,
+"chance": 40,
+"picture": "crowd",
+"when": [
+"war",
+"ind Weariness > 450"
+]
+},
+{
+"id": "s_wounded",
+"options": [
+{
+"id": "schools",
+"effects": [
+"money -8",
+"mod Medical 60 180"
+],
+"ai": 90
+},
+{
+"id": "civil",
+"effects": [
+"region health -60",
+"mod Medical 40 120"
+],
+"ai": 40
+}
+],
+"once": false,
+"cooldown": 400,
+"chance": 30,
+"picture": "hospital",
+"when": [
+"war",
+"ind Weariness > 250"
+]
+},
+{
+"id": "s_shells",
+"options": [
+{
+"id": "shift",
+"effects": [
+"law workhours_long",
+"ind Trust -20",
+"mod ArmsOutput 50 120"
+],
+"ai": 100
+},
+{
+"id": "buy",
+"effects": [
+"money -20",
+"stock Munitions 10"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 300,
+"chance": 60,
+"picture": "factory",
+"when": [
+"war",
+"stock Munitions < 12 | losing"
+]
+},
+{
+"id": "s_retreat",
+"options": [
+{
+"id": "allow",
+"effects": [
+"mod Cohesion 60 40",
+"ind WarSupport -20"
+],
+"ai": 90
+},
+{
+"id": "hold",
+"effects": [
+"mod LandResistance 60 30",
+"ind Weariness 20"
+],
+"ai": 50
+}
+],
+"once": false,
+"cooldown": 300,
+"chance": 60,
+"picture": "war",
+"when": [
+"losing"
+]
+},
+{
+"id": "s_evacuate",
+"options": [
+{
+"id": "move",
+"effects": [
+"mod Transport -40 25",
+"mod Construction 60 200",
+"money -10"
+],
+"ai": 80
+},
+{
+"id": "work",
+"effects": [
+"mod ArmsOutput 40 40"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 700,
+"chance": 80,
+"pick": "border",
+"picture": "factory",
+"when": [
+"losing",
+"industry > 20"
+]
+},
+{
+"id": "s_war_near",
+"options": [
+{
+"id": "call",
+"effects": [
+"mobilise 300",
+"ind WarSupport 40",
+"money -8"
+],
+"ai": 80
+},
+{
+"id": "protest",
+"effects": [
+"ind Influence -20",
+"ind Reputation 10"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 500,
+"chance": 30,
+"pick": "border",
+"picture": "war",
+"when": [
+"peace",
+"threat > 550"
+]
+},
+{
+"id": "s_spy",
+"options": [
+{
+"id": "watch",
+"effects": [
+"mod Intel 50 200"
+],
+"ai": 80
+},
+{
+"id": "raid",
+"effects": [
+"ind Stability 15",
+"ind WarSupport 10"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 500,
+"chance": 12,
+"picture": "radio",
+"when": [
+"threat > 300"
+]
+},
+{
+"id": "s_trade_ship",
+"options": [
+{
+"id": "seize",
+"effects": [
+"stock Components 6",
+"ind Reputation -30"
+],
+"ai": 70
+},
+{
+"id": "release",
+"effects": [
+"ind Reputation 25"
+],
+"ai": 50
+}
+],
+"once": false,
+"cooldown": 600,
+"chance": 15,
+"picture": "ship",
+"when": [
+"war",
+"port"
+]
+},
+{
+"id": "s_mission",
+"options": [
+{
+"id": "accept",
+"effects": [
+"money -3",
+"ind Influence 40",
+"ind Reputation 20"
+],
+"ai": 100
+},
+{
+"id": "decline",
+"effects": [
+"ind Reputation -10"
+],
+"ai": 30
+}
+],
+"once": false,
+"cooldown": 900,
+"chance": 15,
+"picture": "treaty",
+"when": [
+"peace",
+"ind Reputation > 600"
+]
+},
+{
+"id": "s_jubilee",
+"options": [
+{
+"id": "feast",
+"effects": [
+"money -8",
+"ind Cohesion 40",
+"ind Trust 20"
+],
+"ai": 70
+},
+{
+"id": "modest",
+"effects": [
+"ind Cohesion 15"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 1500,
+"chance": 8,
+"picture": "parliament",
+"when": [
+"peace",
+"ind Stability > 550"
+]
+},
+{
+"id": "s_women",
+"options": [
+{
+"id": "equal",
+"effects": [
+"mod Production 50 900",
+"money -10",
+"ind Trust 20"
+],
+"ai": 80
+},
+{
+"id": "cheap",
+"effects": [
+"mod Production 40 900",
+"ind Trust -20"
+],
+"ai": 50
+}
+],
+"once": false,
+"cooldown": 3000,
+"chance": 40,
+"picture": "factory",
+"when": [
+"war",
+"ind Mobilisation > 450"
+]
+},
+{
+"id": "s_blackmarket",
+"options": [
+{
+"id": "police",
+"effects": [
+"ind Corruption -20",
+"ind Trust -10"
+],
+"ai": 60
+},
+{
+"id": "raise",
+"effects": [
+"stock Consumer -1",
+"ind Trust 20",
+"ind Corruption -10"
+],
+"ai": 70
+}
+],
+"once": false,
+"cooldown": 400,
+"chance": 30,
+"picture": "trade",
+"when": [
+"!law rationing_none",
+"goods < 800"
+]
+},
+{
+"id": "s_demob",
+"options": [
+{
+"id": "plan",
+"effects": [
+"mobilise 0",
+"money -20",
+"ind Trust 60",
+"mod Construction 60 365"
+],
+"ai": 100
+},
+{
+"id": "fast",
+"effects": [
+"mobilise 0",
+"ind Stability -30",
+"money 5"
+],
+"ai": 50
+}
+],
+"once": false,
+"cooldown": 1500,
+"chance": 80,
+"picture": "crowd",
+"when": [
+"peace",
+"ind Weariness > 200",
+"ind Mobilisation > 300"
+]
+},
+{
+"id": "s_ruins",
+"options": [
+{
+"id": "new",
+"effects": [
+"money -20",
+"region development 20",
+"mod Construction 40 365"
+],
+"ai": 60
+},
+{
+"id": "old",
+"effects": [
+"money -14",
+"region loyalty 60",
+"ind Trust 30"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 900,
+"chance": 60,
+"pick": "city",
+"picture": "factory",
+"when": [
+"peace",
+"ind Weariness > 150",
+"ind Trust < 600"
+]
+},
+{
+"id": "s_medicine",
+"options": [
+{
+"id": "army",
+"effects": [
+"mod Medical 80 365"
+],
+"ai": 50
+},
+{
+"id": "children",
+"effects": [
+"region health 60",
+"ind Trust 40"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 1500,
+"chance": 15,
+"picture": "hospital",
+"when": [
+"tech antibiotics"
+]
+},
+{
+"id": "s_locust",
+"options": [
+{
+"id": "fight",
+"effects": [
+"money -10",
+"mod Farming -30 90"
+],
+"ai": 80
+},
+{
+"id": "pray",
+"effects": [
+"mod Farming -90 120",
+"ind Trust -20"
+],
+"ai": 30
+}
+],
+"once": false,
+"cooldown": 1500,
+"chance": 12,
+"pick": "farm",
+"picture": "farm",
+"when": [
+"tag EGY,SAU,YEM,OMA,ETH,IRN,IRQ,AFG,RAJ,SAF,ARG,PAR,URU",
+"season summer | season spring"
+]
+},
+{
+"id": "s_elections",
+"options": [
+{
+"id": "debate",
+"effects": [
+"ind Trust 30",
+"ind Influence -20"
+],
+"ai": 80
+},
+{
+"id": "promise",
+"effects": [
+"money -15",
+"ind Trust 40",
+"ind Corruption 10"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 700,
+"chance": 10,
+"picture": "parliament",
+"when": [
+"gov Parliamentary,Presidential,ConstitutionalMonarchy",
+"peace",
+"ind Trust < 500"
+]
+},
+{
+"id": "s_fuel",
+"options": [
+{
+"id": "convert",
+"effects": [
+"money -6",
+"mod Fuel -60 200"
+],
+"ai": 80
+},
+{
+"id": "private",
+"effects": [
+"ind Trust -20",
+"mod Fuel -40 120"
+],
+"ai": 60
+}
+],
+"once": false,
+"cooldown": 400,
+"chance": 30,
+"picture": "trade",
+"when": [
+"stock Oil < 10 | stock Fuel < 5"
+]
+}
+]

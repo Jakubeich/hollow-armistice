@@ -1,0 +1,13 @@
+<Project Sdk="Godot.NET.Sdk/4.7.2">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <RootNamespace>HollowArmistice.Client</RootNamespace>
+    <NoWarn>$(NoWarn);CS8618;CS0649</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Simulation/HollowArmistice.Simulation.csproj" />
+    <ProjectReference Include="../Content/HollowArmistice.Content.csproj" />
+    <ProjectReference Include="../Session/HollowArmistice.Session.csproj" />
+  </ItemGroup>
+</Project>

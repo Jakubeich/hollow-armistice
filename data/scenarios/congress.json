@@ -1,0 +1,16 @@
+{
+  "title": "Zimní kongres", "start_date": "1947-01-13", "duration_days": 21, "follow_days": 90, "points_per_day": 3,
+  "treasury": 60, "concession_cost": 15, "port_work": 90, "port_open_by": 35, "supplies_goal": 560, "brigades": 8, "area_goal": 70,
+  "issues": [
+    { "id": "port", "options": ["national", "joint", "concession", "closed"] },
+    { "id": "supplies", "options": ["quota", "market", "corridor"] },
+    { "id": "area", "options": ["split", "joint_area", "plebiscite", "union_area"] },
+    { "id": "supervision", "options": ["none", "mutual", "union", "staged"] }
+  ],
+  // values are hidden from the player until the delegation is sounded out
+  "parties": [
+    { "id": "primori", "trust": 430, "threshold": 29, "values": { "port": [30, -10, 10, -20], "supplies": [5, 20, -15], "area": [0, 5, 5, -5], "supervision": [-10, 5, 10, 5] } },
+    { "id": "kordie", "trust": 330, "threshold": 36, "values": { "port": [-15, 15, 0, -5], "supplies": [0, 5, -5], "area": [20, 10, -25, -15], "supervision": [30, 5, -20, 5] } },
+    { "id": "unie", "trust": 520, "threshold": 30, "values": { "port": [0, 10, 5, -40], "supplies": [10, 5, 10], "area": [-15, 5, 20, 15], "supervision": [-40, 0, 25, 10] } }
+  ]
+}

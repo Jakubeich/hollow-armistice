@@ -1,0 +1,1354 @@
+[
+ {
+  "id": "light_tank",
+  "good": "LightTanks",
+  "gun": 1,
+  "armour": 3,
+  "engine": 3,
+  "base": {
+   "Armour": 60,
+   "Break": 60,
+   "Defence": 40,
+   "Speed": 460,
+   "Reliability": 950,
+   "Fuel": 60,
+   "Cost": 60
+  },
+  "slots": [
+   {
+    "name": "main_gun",
+    "kinds": [
+     "gun",
+     "howitzer",
+     "flak"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "turret",
+    "kinds": [
+     "turret"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ],
+    "tech": "medium_armour"
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ],
+    "tech": "medium_tank_2"
+   },
+   {
+    "name": "suspension",
+    "kinds": [
+     "suspension"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "armour_kind",
+    "kinds": [
+     "armour_kind"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_t"
+    ],
+    "fixed": true
+   }
+  ],
+  "fits": [
+   [
+    "cannon_s1",
+    "turret_2",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ],
+   [
+    "cannon_m1",
+    "casemate",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ],
+   [
+    "howitzer_m",
+    "casemate",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ],
+   [
+    "flak_s",
+    "turret_2",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ]
+  ]
+ },
+ {
+  "id": "medium_tank",
+  "good": "MediumTanks",
+  "gun": 2,
+  "armour": 5,
+  "engine": 5,
+  "base": {
+   "Armour": 100,
+   "Break": 140,
+   "Defence": 60,
+   "Speed": 420,
+   "Reliability": 930,
+   "Fuel": 110,
+   "Cost": 110
+  },
+  "slots": [
+   {
+    "name": "main_gun",
+    "kinds": [
+     "gun",
+     "howitzer",
+     "flak"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "turret",
+    "kinds": [
+     "turret"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ],
+    "tech": "medium_armour"
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ],
+    "tech": "medium_tank_2"
+   },
+   {
+    "name": "suspension",
+    "kinds": [
+     "suspension"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "armour_kind",
+    "kinds": [
+     "armour_kind"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_t"
+    ],
+    "fixed": true
+   }
+  ],
+  "fits": [
+   [
+    "cannon_m1",
+    "turret_2",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ],
+   [
+    "cannon_l1",
+    "casemate",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ],
+   [
+    "howitzer_m",
+    "casemate",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ],
+   [
+    "flak_s",
+    "turret_2",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ]
+  ]
+ },
+ {
+  "id": "heavy_tank",
+  "good": "HeavyTanks",
+  "gun": 3,
+  "armour": 9,
+  "engine": 6,
+  "base": {
+   "Armour": 180,
+   "Break": 220,
+   "Defence": 90,
+   "Speed": 330,
+   "Reliability": 900,
+   "Fuel": 180,
+   "Cost": 230
+  },
+  "slots": [
+   {
+    "name": "main_gun",
+    "kinds": [
+     "gun",
+     "howitzer",
+     "flak"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "turret",
+    "kinds": [
+     "turret"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ],
+    "tech": "medium_armour"
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_t"
+    ],
+    "tech": "medium_tank_2"
+   },
+   {
+    "name": "suspension",
+    "kinds": [
+     "suspension"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "armour_kind",
+    "kinds": [
+     "armour_kind"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_t"
+    ],
+    "fixed": true
+   }
+  ],
+  "fits": [
+   [
+    "cannon_l1",
+    "turret_3",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ],
+   [
+    "cannon_l1",
+    "casemate",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ],
+   [
+    "howitzer_l",
+    "casemate",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ],
+   [
+    "flak_s",
+    "turret_3",
+    "",
+    "",
+    "",
+    "",
+    "bogie",
+    "riveted",
+    "gasoline"
+   ]
+  ]
+ },
+ {
+  "id": "light_fighter",
+  "good": "Fighters",
+  "role": 0,
+  "plane": true,
+  "engines": 1,
+  "base": {
+   "Weight": 40,
+   "AirDefence": 100,
+   "Agility": 400,
+   "Speed": 3500,
+   "Range": 7500,
+   "Reliability": 850,
+   "Fuel": 40,
+   "Cost": 180
+  },
+  "slots": [
+   {
+    "name": "primary",
+    "kinds": [
+     "wgun"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "bomb"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "bomb"
+    ],
+    "tech": "fighter_2"
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_a"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ],
+    "tech": "fighter_2"
+   }
+  ],
+  "fits": [
+   [
+    "mg_l4",
+    "mg_l2",
+    "",
+    "engine_1",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "heavy_fighter",
+  "good": "Fighters",
+  "role": 1,
+  "plane": true,
+  "engines": 2,
+  "base": {
+   "Weight": 80,
+   "AirDefence": 190,
+   "Agility": 220,
+   "Speed": 3400,
+   "Range": 14000,
+   "Reliability": 830,
+   "Fuel": 90,
+   "Cost": 340
+  },
+  "slots": [
+   {
+    "name": "primary",
+    "kinds": [
+     "wgun"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "bomb",
+     "wturret"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "bomb",
+     "wturret"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "bomb"
+    ],
+    "tech": "fighter_2"
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_a"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ],
+    "tech": "fighter_2"
+   }
+  ],
+  "fits": [
+   [
+    "mg_l4",
+    "mg_l4",
+    "turret_a1",
+    "",
+    "engine_1",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "tech": "metal_fighters"
+ },
+ {
+  "id": "tactical",
+  "good": "Bombers",
+  "role": 0,
+  "plane": true,
+  "engines": 2,
+  "base": {
+   "Weight": 80,
+   "AirDefence": 180,
+   "Agility": 200,
+   "Speed": 3200,
+   "Range": 17000,
+   "Reliability": 830,
+   "Fuel": 90,
+   "Cost": 340
+  },
+  "slots": [
+   {
+    "name": "primary",
+    "kinds": [
+     "bay",
+     "bomb"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "bay",
+     "bomb",
+     "wgun",
+     "wturret"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "bomb",
+     "wgun",
+     "wturret"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "wturret"
+    ],
+    "tech": "fast_bombers"
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_a"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ],
+    "tech": "heavy_bombers"
+   }
+  ],
+  "fits": [
+   [
+    "bay_m",
+    "bomb_locks",
+    "turret_a1",
+    "",
+    "engine_1",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "missions": [
+   "NavalPatrol"
+  ]
+ },
+ {
+  "id": "close_support",
+  "good": "Bombers",
+  "role": 1,
+  "plane": true,
+  "engines": 1,
+  "base": {
+   "Weight": 40,
+   "AirDefence": 110,
+   "Agility": 300,
+   "Speed": 3000,
+   "Range": 8500,
+   "Reliability": 860,
+   "Fuel": 42,
+   "Cost": 190
+  },
+  "slots": [
+   {
+    "name": "primary",
+    "kinds": [
+     "bomb"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "bomb"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "bomb"
+    ],
+    "tech": "fast_bombers"
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_a"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ],
+    "tech": "heavy_bombers"
+   }
+  ],
+  "fits": [
+   [
+    "bay_s",
+    "mg_l2",
+    "",
+    "engine_1",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "strategic",
+  "good": "Bombers",
+  "role": 2,
+  "plane": true,
+  "engines": 4,
+  "base": {
+   "Weight": 180,
+   "AirDefence": 320,
+   "Agility": 80,
+   "Speed": 2900,
+   "Range": 30000,
+   "Reliability": 800,
+   "Fuel": 190,
+   "Cost": 640
+  },
+  "slots": [
+   {
+    "name": "primary",
+    "kinds": [
+     "bay_l",
+     "bay"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "bay",
+     "wturret",
+     "wgun"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wturret",
+     "wgun"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wturret",
+     "wgun"
+    ]
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_a"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ],
+    "tech": "bomb_sights"
+   }
+  ],
+  "fits": [
+   [
+    "bay_l",
+    "turret_a1",
+    "turret_a1",
+    "turret_a1",
+    "engine_1",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "tech": "heavy_bombers"
+ },
+ {
+  "id": "naval_bomber",
+  "good": "NavalPlanes",
+  "role": 0,
+  "plane": true,
+  "engines": 1,
+  "base": {
+   "Weight": 30,
+   "AirDefence": 100,
+   "Agility": 280,
+   "Speed": 2900,
+   "Range": 11000,
+   "Reliability": 840,
+   "Fuel": 44,
+   "Cost": 200
+  },
+  "slots": [
+   {
+    "name": "primary",
+    "kinds": [
+     "torpedo_a",
+     "bomb"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "bomb",
+     "wgun"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "bomb"
+    ],
+    "tech": "torpedo_planes"
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_a"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ],
+    "tech": "torpedo_planes"
+   }
+  ],
+  "fits": [
+   [
+    "torpedo_a",
+    "bomb_locks",
+    "",
+    "engine_1",
+    "camera_1",
+    "",
+    ""
+   ]
+  ],
+  "missions": [
+   "EscortSea"
+  ]
+ },
+ {
+  "id": "naval_medium",
+  "good": "NavalPlanes",
+  "role": 1,
+  "plane": true,
+  "engines": 2,
+  "base": {
+   "Weight": 80,
+   "AirDefence": 180,
+   "Agility": 190,
+   "Speed": 3000,
+   "Range": 19000,
+   "Reliability": 820,
+   "Fuel": 90,
+   "Cost": 340
+  },
+  "slots": [
+   {
+    "name": "primary",
+    "kinds": [
+     "torpedo_a",
+     "bomb"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "torpedo_a",
+     "bomb",
+     "wgun",
+     "wturret"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "wturret"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "wturret"
+    ],
+    "tech": "torpedo_planes"
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_a"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ],
+    "tech": "torpedo_planes"
+   }
+  ],
+  "fits": [
+   [
+    "torpedo_a",
+    "torpedo_a",
+    "turret_a1",
+    "",
+    "engine_1",
+    "camera_1",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "tech": "torpedo_planes",
+  "missions": [
+   "EscortSea"
+  ]
+ },
+ {
+  "id": "transport",
+  "good": "TransportPlanes",
+  "role": 0,
+  "plane": true,
+  "engines": 2,
+  "base": {
+   "Weight": 80,
+   "AirDefence": 140,
+   "Agility": 120,
+   "Speed": 2700,
+   "Range": 20000,
+   "Reliability": 880,
+   "Fuel": 90,
+   "Cost": 300
+  },
+  "slots": [
+   {
+    "name": "primary",
+    "kinds": [
+     "cargo"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "cargo",
+     "wturret",
+     "wgun"
+    ]
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_a"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ],
+    "tech": "air_transport"
+   }
+  ],
+  "fits": [
+   [
+    "cargo_1",
+    "",
+    "engine_1",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "large_transport",
+  "good": "TransportPlanes",
+  "role": 1,
+  "plane": true,
+  "engines": 4,
+  "base": {
+   "Weight": 180,
+   "AirDefence": 260,
+   "Agility": 60,
+   "Speed": 2700,
+   "Range": 32000,
+   "Reliability": 840,
+   "Fuel": 190,
+   "Cost": 560
+  },
+  "slots": [
+   {
+    "name": "primary",
+    "kinds": [
+     "cargo"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "cargo"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "cargo",
+     "wturret",
+     "wgun"
+    ]
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_a"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ],
+    "tech": "air_transport"
+   }
+  ],
+  "fits": [
+   [
+    "cargo_1",
+    "cargo_1",
+    "",
+    "engine_1",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "tech": "heavy_bombers"
+ },
+ {
+  "id": "scout",
+  "good": "ReconPlanes",
+  "role": 0,
+  "plane": true,
+  "engines": 1,
+  "base": {
+   "Weight": 40,
+   "AirDefence": 90,
+   "Agility": 320,
+   "Speed": 3000,
+   "Range": 16000,
+   "Reliability": 870,
+   "Fuel": 38,
+   "Cost": 170
+  },
+  "slots": [
+   {
+    "name": "primary",
+    "kinds": [
+     "camera"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "bomb"
+    ]
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_a"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ],
+    "tech": "observation_planes"
+   }
+  ],
+  "fits": [
+   [
+    "camera_1",
+    "",
+    "engine_1",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "missions": [
+   "NavalPatrol",
+   "EscortSea"
+  ]
+ },
+ {
+  "id": "long_scout",
+  "good": "ReconPlanes",
+  "role": 1,
+  "plane": true,
+  "engines": 2,
+  "base": {
+   "Weight": 80,
+   "AirDefence": 170,
+   "Agility": 190,
+   "Speed": 3100,
+   "Range": 26000,
+   "Reliability": 840,
+   "Fuel": 88,
+   "Cost": 310
+  },
+  "slots": [
+   {
+    "name": "primary",
+    "kinds": [
+     "camera"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "camera",
+     "wgun",
+     "wturret",
+     "bomb"
+    ]
+   },
+   {
+    "name": "weapon",
+    "kinds": [
+     "wgun",
+     "wturret"
+    ]
+   },
+   {
+    "name": "engine",
+    "kinds": [
+     "engine_a"
+    ],
+    "fixed": true
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ]
+   },
+   {
+    "name": "special",
+    "kinds": [
+     "special_a",
+     "camera"
+    ],
+    "tech": "observation_planes"
+   }
+  ],
+  "fits": [
+   [
+    "camera_1",
+    "",
+    "turret_a1",
+    "engine_1",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "tech": "observation_planes",
+  "missions": [
+   "NavalPatrol",
+   "EscortSea"
+  ]
+ }
+]

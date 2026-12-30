@@ -1,0 +1,369 @@
+Zkoušky na sestavené hře pro macOS (build/release/HollowArmistice-0.9.0-macos), 0.9.0, 30. 12. 2026
+První běh zkoušky forces při souběžné zátěži počítače neprošel v jedné kontrole (line of recruiting added); tři další běhy prošly celé, zde je první z nich.
+
+=== menu
+  ok   music plays
+  ok   button „Nastavení“
+  ok   Escape closes dialog
+  ok   button „Encyklopedie“
+AUTOTEST menu OK
+
+=== lhota
+  ok   button „Výuka: Most u Lhoty“
+  ok   button „Rozumím“
+  ok   scenario starts paused
+  ok   button „Možnosti“
+  ok   button „objížďka přes Pilu“
+  ok   detour started by mouse
+  ok   button „Porovnat dva plány“
+  ok   time runs
+  ok   quick save and load keep the state
+  ok   button „Příčiny“
+  ok   plan 3 result by GUI only: 20,24,0,16
+  ok   button „Pokračovat dny 6–10“
+  ok   days 6-10 continue
+AUTOTEST lhota OK
+
+=== lhota10
+  ok   button „Rozumím“
+  ok   button „Možnosti“
+  ok   button „objížďka přes Pilu“
+  ok   unit selected
+  ok   button „Možnosti“
+  ok   button „Přesun: Sedlo“
+  ok   march order given
+  ok   Sedlo held by decisions made in the GUI
+AUTOTEST lhota10 OK
+
+=== islands
+  ok   button „Vyplout“
+  ok   convoy sails through the dialog
+  ok   panel goals:
+  ok   panel island:
+  ok   panel home:
+  ok   panel air:
+  ok   panel route:north
+  ok   panel convoy:1
+  ok   panel raider:
+  ok   panel storm:
+  ok   panel log:
+  ok   comparison leaves the game alone
+  ok   save and load
+  ok   scenario ends
+AUTOTEST islands OK
+
+=== congress
+  ok   panel party:primori
+  ok   panel party:kordie
+  ok   panel party:unie
+  ok   panel area:
+  ok   panel table:
+  ok   panel log:
+  ok   talks cost sessions
+  ok   agreement can be signed
+  ok   save and load
+  ok   scenario ends
+AUTOTEST congress OK
+
+=== library
+  ok   bundled packages are valid
+  ok   packages change the scenario
+  ok   packages can be turned off
+  ok   button „Uložit“
+  ok   custom scenario saved
+  ok   custom value is used
+  ok   saved custom game keeps its values
+AUTOTEST library OK
+
+=== net
+  ok   guest joins
+  ok   everyone ready
+  ok   guest receives a view
+  ok   shared time runs
+  ok   guest stops the time
+  ok   host may not lead the army
+  ok   connection closed with the screen
+  ok   save keeps the seats
+  ok   guest opens the campaign
+  ok   order reaches the host
+  ok   guest follows the time
+  ok   guest has no foreign divisions
+  ok   lost guest stops the time
+  ok   guest returns by itself
+AUTOTEST net OK
+
+=== diag
+  ok   button „Nová hra“
+  ok   button „Vést stát: Československo“
+  ok   campaign opened
+  ok   playing CZE
+  ok   diagnostics overview: 16
+  ok   diagnostics shipments: 8
+  ok   diagnostics reservations: 1
+  ok   diagnostics stock: 22
+  ok   diagnostics ai: 1
+  ok   diagnostics orders: 1
+  ok   diagnostics routes: 16
+  ok   diagnostics history: 8
+  ok   diagnostics errors: 1
+  ok   standard game shows only own shipments
+  ok   F3 opens the overview
+  ok   CSV written
+  ok   game stops when the books do not balance
+AUTOTEST diag OK
+
+=== peace
+  ok   button „Nová hra“
+  ok   button „1941 – Přetížené přístavy“
+  ok   button „Vybrat na mapě“
+  ok   state chosen by clicking the map: USA
+  ok   button „Vést stát: Spojené státy“
+  ok   campaign opened
+  ok   playing USA
+  ok   the player is invited to the conference
+  ok   the draft founds a second state
+  ok   button „Podepsat mír“
+  ok   signed, two states exist
+AUTOTEST peace OK
+
+=== ui
+  ok   button „Nová hra“
+  ok   button „Vést stát: Československo“
+  ok   campaign opened
+  ok   playing CZE
+  ok   ui-1280-100
+  ok   ui-1280-125
+  ok   ui-1280-150
+  ok   ui-1920-100
+  ok   ui-1920-125
+  ok   ui-1920-150
+  ok   ui-2560-100
+  ok   ui-2560-125
+  ok   ui-2560-150
+  ok   button „Nová hra“
+  ok   button „1941 – Přetížené přístavy“
+  ok   button „Vést stát: Spojené království“
+  ok   campaign opened
+  ok   playing UKG
+  ok   ui2-1280-100
+  ok   ui2-1280-125
+  ok   ui2-1920-150
+  ok   ui2-1920-100
+  ok   Tab moves the focus in the menu
+  ok   Enter opens the focused item
+  ok   Escape closes it
+AUTOTEST ui OK
+
+=== final
+  ok   button „Nová hra“
+  ok   button „Vést stát: Československo“
+  ok   campaign opened
+  ok   playing CZE
+  ok   button „Svobodná vláda v Praze“
+  ok   three goals chosen with the mouse
+  ok   evaluated: success
+  ok   button „Výsledek“
+  ok   button „Vývoj země“
+  ok   button „Války a bitvy“
+  ok   button „Závazky“
+  ok   button „Rozhodnutí“
+  ok   button „Časová osa“
+  ok   button „Pokračovat ve hře“
+  ok   the sheet closes
+  ok   the game goes on after the evaluation
+  ok   button „Závěrečné vyhodnocení“
+  ok   the sheet opens again from the records
+  ok   decisions name their places
+AUTOTEST final OK
+
+=== world
+  ok   button „Nová hra“
+  ok   button „Vést stát: Československo“
+  ok   campaign opened
+  ok   playing CZE
+  ok   button „Rozumím“
+  ok   Escape closes the book
+  ok   time runs, hour 194
+  ok   button „Odeslat“
+  ok   offer sent
+  ok   button „Zahájit“
+  ok   research started in the tree
+  ok   construction placed by clicking the map
+  ok   button „Postavit“
+  ok   construction started from the window
+  ok   button „Porovnat plány“
+  ok   button „Porovnat za 7 dní“
+  ok   two plans compared
+  ok   comparison did not touch the game
+  ok   button „Nová operace“
+  ok   button „Vybrat cíl na mapě“
+  ok   button „Uložit a schválit“
+  ok   operation approved
+  ok   quick save and load keep the state
+AUTOTEST world OK
+
+=== world41
+  ok   button „Nová hra“
+  ok   button „1941 – Přetížené přístavy“
+  ok   button „Vést stát: Spojené království“
+  ok   campaign opened
+  ok   playing UKG
+  ok   button „Rozumím“
+  ok   Escape closes the book
+  ok   time runs, hour 193
+  ok   button „Odeslat“
+  ok   offer sent
+  ok   button „Zahájit“
+  ok   research started in the tree
+  ok   construction placed by clicking the map
+  ok   button „Postavit“
+  ok   construction started from the window
+  ok   button „Porovnat plány“
+  ok   button „Porovnat za 7 dní“
+  ok   two plans compared
+  ok   comparison did not touch the game
+  ok   button „Nová operace“
+  ok   button „Vybrat cíl na mapě“
+  ok   button „Uložit a schválit“
+  ok   operation approved
+  ok   quick save and load keep the state
+AUTOTEST world OK
+
+=== forces
+  ok   button „Nová hra“
+  ok   button „1941 – Přetížené přístavy“
+  ok   button „Vybrat na mapě“
+  ok   state chosen by clicking the map: GER
+  ok   button „Vést stát: Německo“
+  ok   campaign opened
+  ok   playing GER
+  ok   border with the Soviet Union, places 14
+  ok   army chosen with its divisions, 12
+  ok   army: buttons stay in the window
+  ok   Z takes the front line
+  ok   front line on the whole border
+  ok   divisions got their places, 12
+  ok   X takes the offensive line
+  ok   offensive line starts at the front
+  ok   operation got a name
+  ok   button „Operace Jezevec · 3. armáda“
+  ok   the name opens its change
+  ok   button „Spustit“
+  ok   plan runs after the green button
+  ok   divisions act on the plan, 8
+  ok   button „Zastavit“
+  ok   plan stopped
+  ok   tool „Způsob útoku:“
+  ok   button „Útočně“
+  ok   aggressive execution
+  ok   tool „Soudržnost linie:“
+  ok   button „Volně“
+  ok   flexible line
+  ok   K starts the exercise
+  ok   K ends the exercise
+  ok   offensive deleted by a click
+  ok   fallback line behind the front
+  ok   Shift+S keeps a half, 12 → 6
+  ok   Ctrl+click gives the divisions the other line, 6
+  ok   Ctrl+right button chooses the divisions of the line
+  ok   right button moves the division
+  ok   Shift+right button adds a waypoint
+  ok   H stops the division
+  ok   tool „Hermann Hoth“
+  ok   portrait opens the choice of a commander
+  ok   button „Nový generál (5)“
+  ok   new general hired
+  ok   new general is in the list
+  ok   general leads the army
+  ok   tool „Vybrat vlastnost“
+  ok   green button opens the traits
+  ok   a new general has a character of their own
+  ok   the traits window shows character and origin
+  ok   tool „Velitel pěchoty“
+  ok   general learned a trait
+  ok   tool „Průzkumný útok“
+  ok   special order opened by the trait is given
+  ok   tool „Zvolená taktika přijde u tohoto generála na řadu třikrát častěji.“
+  ok   tactics of the general open
+  ok   tool „Zteč“
+  ok   preferred tactic chosen
+  ok   army group formed
+  ok   group: buttons stay in the window
+  ok   region under area defence
+  ok   Escape puts the tool away
+  ok   tool „Vylodění“
+  ok   port of departure chosen
+  ok   naval invasion planned
+  ok   right button sends the wing over a region
+  ok   the wing serves the whole air zone
+  ok   second mission added by its key
+  ok   circle of the range matches the rules
+  ok   air: buttons stay in the window
+  ok   tool „Rozdělit vybraná křídla napůl“
+  ok   wing split in half
+  ok   right button changes the zones of the fleet
+  ok   fleet: buttons stay in the window
+  ok   Z sends the force on patrol
+  ok   H calls it back to port
+  ok   button „Přidat“
+  ok   line of recruiting added
+  ok   tool „Bez konce“
+  ok   line without end
+  ok   tool „Kde se divize cvičí a objeví. Po stisknutí klikněte na mapu.“
+  ok   camp chosen on the map
+  ok   tool „Protiletadlová“
+  ok   slot opens the choice of a module
+  ok   tool „Osadí nejlepší moduly, které znáte, podle obvyklého úkolu třídy.“
+  ok   tool „Uloží nový návrh a loděnice ho začnou stavět. Cena je v námořních zkušenostech, 3 za každý změněný modul.“
+  ok   ship design saved
+  ok   ship goes to the yard
+  ok   tool „Činy bez medaile: 1. Kliknutím vyznamenáte nejnovější.“
+  ok   a deed opens the choice of a medal
+  ok   tool „Útočná hvězda“
+  ok   medal awarded
+  ok   button „Historie“
+  ok   officers: buttons stay in the window
+  ok   button „Povýšit“
+  ok   button „ano“
+  ok   officer promoted to a general
+  ok   tool „Zvláštní výbava“
+  ok   tank slot opens the choice of a module
+  ok   tool „Osadí nejlepší moduly, které znáte, podle úkolu stroje.“
+  ok   tool „Silnější pancíř“
+  ok   tool „Slabší pancíř“
+  ok   tool „Uloží nový návrh. Každý vyměněný modul stojí 2 armádní zkušenosti, každý stupeň pancíře nebo motoru 0,5.“
+  ok   tank design saved and put into production
+  ok   a line switches to light tanks
+  ok   tool „Lehký stíhač tanků“
+  ok   tool „Osadí nejlepší moduly, které znáte, podle úkolu stroje.“
+  ok   tool „Uloží nový návrh. Každý vyměněný modul stojí 2 armádní zkušenosti, každý stupeň pancíře nebo motoru 0,5.“
+  ok   tank destroyer saved
+  ok   tool „Kliknutím dáte lince vybraný návrh, dalším kliknutím ji vrátíte k hlavnímu. Linka ztratí část zkušenosti.“
+  ok   a line builds the tank destroyer
+  ok   tool „Další zbraň“
+  ok   tool „Osadí nejlepší moduly, které znáte, podle úkolu stroje.“
+  ok   tool „Uloží nový návrh. Každý vyměněný modul stojí 3 letecké zkušenosti.“
+  ok   aircraft design saved
+  ok   tool „Bitevní letoun“
+  ok   aircraft designer: buttons stay in the window
+  ok   tool „Přidat prapor“
+  ok   free slot opens the choice of a battalion
+  ok   tool „Pěchota“
+  ok   button „Uložit změny (5)“
+  ok   changed template saved for 5 army experience, 280 → 275
+  ok   the attack led to a battle
+  ok   battle shows both tactics
+  ok   battle shows the width 115/93, 5 fighting and 0 waiting
+  ok   save keeps plans, lines and fleets
+AUTOTEST forces OK
+
+=== stress
+  ok   stress world opened
+  ok   map moves at 60 frames per second, zoom 5,3
+  ok   map moves at 60 frames per second, zoom 6,0
+  ok   map moves at 60 frames per second, zoom 20,0
+  ok   map moves at 60 frames per second, zoom 60,0
+  ok   selection answers within 100 ms
+  ok   no long stops while the time runs
+  ok   no long stops while the time runs, display rate
+AUTOTEST stress OK

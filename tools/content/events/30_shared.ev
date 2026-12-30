@@ -1,0 +1,165 @@
+# shared crises: any state, driven by conditions. {0} = region
+E s_shortage | repeat=300 chance=40 pick=hungry pic=crowd | food < 750 | Prázdné pulty: {0} | Lidé stojí fronty od rána a pekaři prodávají na příděl. | Empty counters: {0} | People queue from early morning and bakers sell by ration.
+O reserve | 100 | stock Food -1 ; region unrest -120 ; ind Trust 20 | Uvolníme státní rezervy. | Release state reserves. | 0 stock Food < 5
+O import | 80 | money -10 ; stock Food 3 ; region unrest -60 | Nakoupíme v zahraničí. | Buy abroad.
+O wait | 20 | region unrest 120 ; ind Trust -40 | Doporučíme trpělivost. | Recommend patience.
+E s_hoarding | repeat=400 chance=20 pic=trade | stock Food < 25 | Skladiště plná, obchody prázdné | Velkoobchodníci čekají na vyšší ceny. | Full warehouses, empty shops | Wholesalers are waiting for higher prices.
+O raid | 70 | stock Food 2 ; ind Corruption -20 ; ind Stability -20 | Necháme sklady prohledat. | Have the warehouses searched.
+O price | 60 | money -6 ; ind Trust 20 | Vykoupíme zboží za tržní cenu. | Buy the goods at market price.
+E s_flood | repeat=200 chance=250 pick=flood pic=flood | weather Flood | Řeka vystoupila z břehů: {0} | Voda zaplavila nábřeží, sklady a část silnic. | The river has burst its banks: {0} | Water has covered the embankments, warehouses and some of the roads.
+O army | 100 | money -6 ; damage Road 120 ; ind Trust 40 ; mod Training -20 20 | Pošleme vojáky s čluny. | Send soldiers with boats.
+O money | 60 | money -14 ; damage Road 180 ; ind Trust 20 | Vyplatíme náhradu. | Pay compensation.
+O local | 25 | damage Road 260 ; dead 300 ; ind Trust -40 | Postarají se obce. | Leave it to the municipalities.
+E s_flood_rail | repeat=500 chance=100 pick=flood pic=road | weather Flood ; !peace | Stržený most na zásobovací trati: {0} | Fronta čeká na munici a oprava vyžaduje ženisty. | A bridge on the supply line has collapsed: {0} | The front is waiting for ammunition and the repair needs engineers.
+O engineers | 100 | damage Railway 150 ; stock Materials -20 | Ženisté na místo. | Send the engineers.
+O detour | 60 | damage Railway 350 ; mod Transport -40 20 | Pojedeme objížďkou. | Use the detour.
+E s_drought | repeat=500 chance=25 pick=farm pic=farm | season summer / season autumn ; weather Heat | Vyschlá pole: {0} | Obilí zasychá a dobytek nemá co pít. | Parched fields: {0} | The grain is withering and the cattle have nothing to drink.
+O wells | 80 | money -10 ; mod Farming -20 120 | Vyhloubíme studny a svezeme krmivo. | Dig wells and bring in fodder.
+O slaughter | 60 | stock Food 4 ; mod Farming -70 240 | Povolíme předčasné porážky. | Allow early slaughter.
+E s_harvest | repeat=500 chance=20 pick=farm pic=farm | season autumn ; food > 900 | Mimořádná úroda | Sýpky nestačí a cena padá. | An exceptional harvest | The granaries are full and prices are falling.
+O store | 100 | money -6 ; stock Food 10 | Stát úrodu vykoupí. | The state buys the harvest.
+O export | 80 | money 8 ; ind Trust -10 | Uvolníme vývoz. | Permit exports.
+E s_epidemic | repeat=500 chance=25 pick=refugees pic=hospital | refugees > 40 | Tyfus v nouzových ubytovnách: {0} | Lékaři žádají mýdlo, dezinfekci a oddělené nemocnice. | Typhus in the emergency shelters: {0} | Doctors ask for soap, disinfectant and separate hospitals.
+O medics | 100 | money -10 ; region health 40 ; dead 200 | Pošleme lékaře a zásoby. | Send doctors and supplies.
+O quarantine | 60 | region unrest 80 ; dead 600 | Uzavřeme oblast. | Close off the area.
+E s_influenza | repeat=600 chance=8 pick=city pic=hospital | season winter | Chřipka ve městech | Chybějí dělníci i průvodčí a školy zavírají. | Influenza in the cities | Workers and conductors are missing and schools are closing.
+O close | 70 | mod Production -30 21 ; region health 20 | Zavřeme shromaždiště. | Close meeting places.
+O work | 60 | region health -50 ; dead 900 | Pracujeme dál. | Carry on working.
+E s_refugees | repeat=200 chance=40 pick=border pic=crowd | refugees > 25 | Uprchlíci u hranic: {0} | Školy a sokolovny jsou plné, místní obce žádají pomoc. | Refugees at the border: {0} | Schools and halls are full and local municipalities ask for help.
+O shelter | 100 | money -12 ; ind Reputation 40 ; region unrest -40 | Zřídíme ubytovny. | Open shelters.
+O work | 60 | people -20000 ; money -4 ; region unrest 20 | Nabídneme práci na stavbách. | Offer work on construction sites.
+O strict | 30 | ind Reputation -60 ; ind Stability 10 | Zpřísníme pravidla. | Tighten the rules.
+E s_strike | repeat=300 chance=25 pick=industry pic=factory | ind Trust < 420 ; !law industry_directed | Stávka v továrnách: {0} | Dělníci žádají vyšší mzdy a kratší směny. | A strike in the factories: {0} | Workers demand higher wages and shorter shifts.
+O raise | 90 | money -12 ; ind Trust 50 | Zprostředkujeme zvýšení mezd. | Broker a wage increase.
+O wait | 50 | mod Production -60 25 ; ind Stability -10 | Vyčkáme. | Wait it out.
+O break | 30 | mod Production -20 10 ; ind Trust -60 ; region unrest 120 ; ind Reputation -20 | Nasadíme policii. | Send in the police. | 300 gov Fascist,Communist,Military
+E s_miners | repeat=500 chance=20 pick=mine pic=factory | stock Coal < 25 | Horníci odmítají fárat: {0} | V šachtě se zavalila chodba a dozor varování přešel. | Miners refuse to go down: {0} | A gallery collapsed and the supervisors had ignored warnings.
+O safety | 100 | money -10 ; mod Extraction -20 40 ; ind Trust 30 | Zpevníme chodby. | Shore up the galleries.
+O order | 40 | dead 80 ; ind Trust -40 | Těžba musí pokračovat. | Extraction must continue.
+E s_mine_fire | repeat=700 chance=10 pick=mine pic=factory | industry > 12 | Požár v dole: {0} | Pod zemí zůstali lidé a oheň postupuje slojí. | Fire in the mine: {0} | People are trapped underground and the fire is spreading along the seam.
+O rescue | 100 | damage Mine 250 ; dead 60 ; ind Trust 20 | Nejdřív záchrana. | Rescue comes first.
+O seal | 30 | damage Mine 80 ; dead 210 ; ind Trust -70 | Zazdíme patro. | Seal the level.
+E s_energy | repeat=300 chance=40 pick=industry pic=factory | energy < 800 | Město potmě: {0} | Elektrárna nestačí zároveň závodům, tramvajím a nemocnicím. | A city in the dark: {0} | The power station cannot supply the works, the trams and the hospitals at once.
+O homes | 60 | mod Production -40 30 ; ind Trust 20 | Omezíme závody. | Cut the works.
+O works | 60 | region unrest 80 ; ind Trust -30 | Omezíme domácnosti. | Cut households.
+O repair | 80 | money -10 ; mod Energy 40 60 | Koupíme náhradní kotle. | Buy replacement boilers.
+E s_coal_winter | repeat=400 chance=40 pic=crowd | season winter ; stock Coal < 20 | Uhelné prázdniny | Školy se netopí a na nádražích lidé sbírají uhlí mezi kolejemi. | Coal holidays | Schools are unheated and people gather coal between the tracks at stations.
+O ration | 100 | ind Trust -20 ; mod Energy 30 60 | Zavedeme příděly otopu. | Ration fuel.
+O buy | 70 | money -14 ; stock Coal 12 | Dovezeme uhlí za každou cenu. | Import coal at any price.
+E s_corruption | repeat=400 chance=20 pic=parliament | ind Corruption > 320 | Předražené zakázky | Ministerstvo platilo za boty dvojnásobek a dodavatel je příbuzný úředníka. | Overpriced contracts | The ministry paid double for boots and the supplier is an official's relative.
+O court | 80 | ind Corruption -60 ; ind Stability -20 ; ind Trust 30 | Věc předáme soudu. | Take the case to court.
+O hush | 50 | ind Corruption 30 ; ind Trust -30 | Úředníka tiše přeložíme. | Quietly transfer the official.
+E s_audit | repeat=700 chance=10 pic=parliament | ind Corruption < 200 ; peace | Kontrola skončila dobře | Nejvyšší účetní úřad nenašel vážné závady. | A clean audit | The supreme audit office found no serious faults.
+O publish | 100 | ind Trust 30 ; ind Reputation 10 | Zprávu zveřejníme. | Publish the report.
+E s_debt | repeat=400 chance=30 pic=trade | debt > 90 | Věřitelé žádají záruky | Banky prodlouží úvěry jen za vyšší úrok nebo úspory. | Creditors demand guarantees | The banks will extend loans only for higher interest or savings.
+O save | 80 | law spending_austere ; ind Trust -40 ; money 10 | Omezíme výdaje. | Cut spending.
+O tax | 50 | law taxes_high ; ind Trust -30 | Zvýšíme daně. | Raise taxes.
+O pay | 50 | money -15 | Zaplatíme vyšší úrok. | Pay the higher interest.
+E s_bank | repeat=900 chance=6 pic=trade | peace ; ind Stability < 450 | Run na banku | Vkladatelé čekají od rána před zavřenými dveřmi. | A run on a bank | Depositors have been waiting outside the closed doors since morning.
+O save | 80 | money -25 ; ind Stability 20 | Stát vklady zaručí. | The state guarantees deposits.
+O fall | 40 | ind Trust -70 ; mod Production -30 90 | Necháme ji padnout. | Let it fail.
+E s_port | repeat=400 chance=15 pick=port pic=ship | port | Přístavní dělníci stojí: {0} | V docích čeká zboží a lodě kotví na rejdě. | Dockers are idle: {0} | Cargo is waiting on the quays and ships lie at anchor.
+O wage | 80 | money -8 ; ind Trust 15 | Přistoupíme na jejich mzdy. | Agree to their wages.
+O soldiers | 50 | mod Convoys -30 20 ; region unrest 60 | Vykládat budou vojáci. | Soldiers will do the unloading.
+E s_port_storm | repeat=500 chance=60 pick=storm pic=ship | port ; weather SeaStorm | Bouře v přístavu: {0} | Vlny poškodily jeřáby i vlnolam. | A storm in the harbour: {0} | Waves have damaged the cranes and the breakwater.
+O repair | 100 | damage Port 120 ; money -6 | Okamžitě opravíme jeřáby. | Repair the cranes at once.
+O later | 40 | damage Port 300 | Počkáme na jaro. | Wait for the spring.
+E s_wreck | repeat=600 chance=10 pick=rail pic=road | industry > 8 | Srážka vlaků: {0} | Přetížená trať a unavený výpravčí. | A train collision: {0} | An overloaded line and a tired dispatcher.
+O signals | 80 | money -10 ; dead 40 ; mod Transport 20 200 | Zaplatíme nová návěstidla. | Pay for new signals.
+O blame | 40 | dead 40 ; damage Railway 150 ; ind Trust -20 | Potrestáme výpravčího. | Punish the dispatcher.
+E s_bridge | repeat=900 chance=8 pick=rail pic=road | industry > 5 | Most, který nikdo nehlídal: {0} | Prohlídka našla trhliny v nosnících. | The bridge nobody watched: {0} | An inspection found cracks in the girders.
+O close | 100 | damage Bridge 150 ; mod Transport -20 20 ; money -5 | Uzavřeme ho a opravíme. | Close it and repair it.
+O risk | 30 | damage Bridge 500 ; dead 25 ; ind Trust -30 | Omezíme jen rychlost. | Only limit the speed.
+E s_smuggling | repeat=500 chance=15 pick=border pic=trade | goods < 700 | Pašeráci v horách: {0} | V noci přecházejí hranici lidé s cukrem, líhem a látkami. | Smugglers in the mountains: {0} | At night people cross the border with sugar, spirits and cloth.
+O patrol | 70 | money -5 ; ind Corruption -15 | Posílíme hlídky. | Reinforce the patrols.
+O tolerate | 50 | stock Consumer 3 ; ind Corruption 25 | Přivřeme oči. | Look the other way.
+E s_minority | repeat=600 chance=12 pick=unrest pic=crowd | unrest > 250 | Spor o školu: {0} | Místní menšina žádá výuku ve své řeči, většina protestuje. | A dispute over a school: {0} | The local minority asks for lessons in its own language and the majority protests.
+O allow | 80 | money -4 ; region loyalty 60 ; ind Cohesion 20 | Školu otevřeme. | Open the school.
+O refuse | 50 | region loyalty -80 ; region unrest 60 | Žádost zamítneme. | Reject the request.
+E s_riot | repeat=300 chance=60 pick=unrest pic=crowd | unrest > 550 | Nepokoje v ulicích: {0} | Dav obsadil radnici a volá po chlebu i po demisi. | Riots in the streets: {0} | A crowd has occupied the town hall, calling for bread and resignation.
+O talk | 80 | region unrest -150 ; ind Influence -30 ; money -6 | Pošleme vyjednavače. | Send negotiators.
+O force | 60 | region unrest -80 ; region loyalty -100 ; dead 120 ; ind Trust -40 | Zasáhne vojsko. | Send in troops. | 250 gov Fascist,Communist,Military
+E s_plot | repeat=700 chance=25 pic=war | gov Military,Authoritarian,Transitional ; ind Stability < 350 | Schůzka důstojníků | Rozvědka hlásí schůzky velitelů pluků mimo služební místnosti. | A meeting of officers | Intelligence reports meetings of regimental commanders outside official premises.
+O arrest | 70 | ind Stability 40 ; mod Planning -60 180 | Zatkneme je. | Arrest them.
+O promote | 60 | money -12 ; ind Corruption 20 ; ind Stability 30 | Povýšíme je a rozdělíme. | Promote and separate them.
+O ignore | 30 | ind Stability -120 | Jsou to drby. | It is only gossip.
+E s_censor | repeat=600 chance=10 pic=radio | ind Trust < 450 ; !war | Kritika v novinách | Deník otiskl vládní čísla o zásobách a doplnil je vlastními. | Criticism in the papers | A daily printed the government's figures on supplies next to its own.
+O answer | 70 | ind Trust 30 ; ind Corruption -10 | Zveřejníme skutečné stavy. | Publish the real figures.
+O ban | 40 | ind Trust -40 ; ind Stability 20 ; ind Reputation -30 | List zastavíme. | Shut the paper down. | 300 gov Fascist,Communist,Military
+E s_scientist | repeat=900 chance=12 pic=school | ind Reputation > 450 ; !gov Fascist | Vědci hledají azyl | Skupina badatelů přišla v cizině o místa kvůli původu nebo názorům. | Scientists seek asylum | A group of researchers has lost its posts abroad because of origin or opinions.
+O welcome | 100 | money -5 ; mod Research 40 700 ; ind Reputation 20 | Nabídneme jim katedry. | Offer them chairs.
+O refuse | 30 | ind Reputation -20 | Místa nejsou. | There are no posts.
+E s_school | repeat=900 chance=10 pic=school | peace ; treasury > 90 | Vesnice bez školy | Polovina dětí v odlehlých okresech chodí do školy jen v zimě. | Villages without a school | Half the children in remote districts attend school only in winter.
+O build | 80 | money -15 ; region development 15 ; ind Trust 30 | Postavíme školy. | Build schools.
+O teachers | 60 | money -6 ; ind Trust 10 | Pošleme učitele. | Send teachers.
+E s_factory_fire | repeat=600 chance=10 pick=industry pic=factory | industry > 10 | Výbuch v továrně: {0} | Hořely sklady rozpouštědel a zničily celou halu. | An explosion in a factory: {0} | Solvent stores caught fire and destroyed a whole hall.
+O rebuild | 90 | damage CivilFactory 250 ; money -8 ; dead 35 | Halu postavíme znovu a bezpečněji. | Rebuild the hall more safely.
+O push | 40 | damage CivilFactory 150 ; dead 35 ; ind Trust -25 | Rozjedeme aspoň zbytek. | Restart what is left.
+E s_sabotage | repeat=250 chance=40 pick=foreign pic=war | resistance > 350 ; occupies > 0 | Vykolejený vlak: {0} | Odboj v obsazeném území uvolnil koleje. | A derailed train: {0} | Resistance in occupied territory loosened the rails.
+O guards | 80 | damage Railway 250 ; money -6 ; mod Occupation 20 90 | Zesílíme stráže. | Strengthen the guards.
+O reprisal | 40 | damage Railway 250 ; dead 400 ; region resistance 120 ; ind Reputation -80 | Nařídíme odvetu. | Order reprisals. | 250 gov Fascist
+O ease | 50 | damage Railway 250 ; region resistance -100 ; money -10 | Zlepšíme příděly. | Improve the rations.
+E s_occupied_food | repeat=300 chance=40 pick=foreign pic=crowd | occupies > 0 ; food < 700 | Hlad v obsazené zemi: {0} | Správa hlásí, že příděly nestačí na přežití. | Hunger in occupied land: {0} | The administration reports that rations are too small to survive on.
+O feed | 60 | stock Food -2 ; region resistance -80 ; ind Reputation 30 | Pošleme potraviny. | Send food.
+O take | 40 | region resistance 200 ; dead 5000 ; ind Reputation -100 | Přednost má vlastní obyvatelstvo. | Our own people come first. | 250 gov Fascist
+E s_partisans | repeat=400 chance=30 pick=foreign pic=war | resistance > 550 ; occupies > 0 | Lesy patří partyzánům: {0} | Kolony jezdí jen ve dne a s doprovodem. | The forests belong to the partisans: {0} | Columns move only by day and under escort.
+O sweep | 70 | region resistance -120 ; money -10 ; ind Weariness 15 | Prohledáme oblast. | Sweep the area.
+O local | 60 | region resistance -80 ; law occupation_lenient | Svěříme správu místním. | Hand administration to local people.
+E s_volunteers | repeat=900 chance=30 pic=war | war ; ind WarSupport > 600 | Fronty před odvodem | Před kasárnami čekají studenti i otcové rodin. | Queues at the recruiting office | Students and fathers of families are waiting outside the barracks.
+O all | 80 | divisions 1 ; mod Production -20 60 | Přijmeme je. | Accept them.
+O skilled | 80 | mod ArmsOutput 25 90 | Řemeslníky pošleme do továren. | Send craftsmen to the factories.
+E s_weary | repeat=300 chance=40 pic=crowd | war ; ind Weariness > 450 | Dopisy z fronty | Cenzura zadržuje čím dál víc dopisů, které se ptají, jak dlouho ještě. | Letters from the front | The censors hold back more and more letters asking how much longer.
+O leave | 80 | mod LandPressure -30 30 ; ind Weariness -60 | Povolíme dovolené. | Grant leave.
+O speech | 60 | ind Influence -30 ; ind Weariness -25 | Vláda promluví v rozhlase. | The government speaks on the radio.
+O silence | 40 | ind Trust -30 | Dopisy zadržíme. | Hold back the letters.
+E s_wounded | repeat=400 chance=30 pic=hospital | war ; ind Weariness > 250 | Vlaky s raněnými | Nemocnice nemají lůžka a vlaky čekají na vedlejších kolejích. | Trains of wounded | Hospitals have no beds and trains wait in sidings.
+O schools | 90 | money -8 ; mod Medical 60 180 | Změníme školy v lazarety. | Turn schools into hospitals.
+O civil | 40 | region health -60 ; mod Medical 40 120 | Uvolníme civilní lůžka. | Free civilian beds.
+E s_shells | repeat=300 chance=60 pic=factory | war ; stock Munitions < 12 / losing | Děla mlčí | Baterie mají příděl několika granátů denně. | The guns are silent | Batteries are rationed to a few shells a day.
+O shift | 100 | law workhours_long ; ind Trust -20 ; mod ArmsOutput 50 120 | Zavedeme noční směny. | Introduce night shifts.
+O buy | 60 | money -20 ; stock Munitions 10 | Nakoupíme v zahraničí. | Buy abroad.
+E s_retreat | repeat=300 chance=60 pic=war | losing | Rozkaz k ústupu | Velitelé žádají svolení opustit výběžky dřív, než budou obklíčeny. | The order to retreat | Commanders ask permission to abandon salients before they are surrounded.
+O allow | 90 | mod Cohesion 60 40 ; ind WarSupport -20 | Povolíme pružnou obranu. | Allow an elastic defence.
+O hold | 50 | mod LandResistance 60 30 ; ind Weariness 20 | Ani krok zpět. | Not one step back.
+E s_evacuate | repeat=700 chance=80 pick=border pic=factory | losing ; industry > 20 | Továrny v dosahu děl: {0} | Stroje lze naložit na vlaky, které ale potřebuje i armáda. | Factories within range of the guns: {0} | The machines can be put on trains that the army needs too.
+O move | 80 | mod Transport -40 25 ; mod Construction 60 200 ; money -10 | Stroje odvezeme. | Move the machines.
+O work | 60 | mod ArmsOutput 40 40 | Vyrábíme do poslední chvíle. | Produce until the last moment.
+E s_war_near | repeat=500 chance=30 pick=border pic=war | peace ; threat > 550 | Manévry za hranicí: {0} | Soused přesunul jednotky a oznámil „cvičení“. | Manoeuvres across the border: {0} | Our neighbour has moved troops and announced an “exercise”.
+O call | 80 | mobilise 300 ; ind WarSupport 40 ; money -8 | Povoláme část záložníků. | Call up some reservists.
+O protest | 60 | ind Influence -20 ; ind Reputation 10 | Pošleme nótu. | Send a note.
+E s_spy | repeat=500 chance=12 pic=radio | threat > 300 | Podezřelý vysílač | Odposlech zachytil signál nedaleko letiště. | A suspicious transmitter | The listening service picked up a signal near an airfield.
+O watch | 80 | mod Intel 50 200 | Budeme ho sledovat. | Keep it under observation.
+O raid | 60 | ind Stability 15 ; ind WarSupport 10 | Zatkneme operátora. | Arrest the operator.
+E s_trade_ship | repeat=600 chance=15 pic=ship | war ; port | Neutrální loď v prohlídce | Hlídka našla v podpalubí neutrální lodi součástky pro nepřítele. | A neutral ship searched | A patrol found parts for the enemy in the hold of a neutral ship.
+O seize | 70 | stock Components 6 ; ind Reputation -30 | Náklad zabavíme. | Seize the cargo.
+O release | 50 | ind Reputation 25 | Loď propustíme. | Release the ship.
+E s_mission | repeat=900 chance=15 pic=treaty | peace ; ind Reputation > 600 | Žádost o zprostředkování | Dva cizí státy žádají, aby jejich spor posoudil náš diplomat. | A request for mediation | Two foreign states ask for our diplomat to assess their dispute.
+O accept | 100 | money -3 ; ind Influence 40 ; ind Reputation 20 | Přijmeme. | Accept.
+O decline | 30 | ind Reputation -10 | Odmítneme. | Decline.
+E s_jubilee | repeat=1500 chance=8 pic=parliament | peace ; ind Stability > 550 | Státní výročí | Města chystají průvody a výstavy. | A national anniversary | The cities are preparing parades and exhibitions.
+O feast | 70 | money -8 ; ind Cohesion 40 ; ind Trust 20 | Oslavíme ho veřejně. | Celebrate publicly.
+O modest | 60 | ind Cohesion 15 | Skromně a důstojně. | Modestly and with dignity.
+E s_women | repeat=3000 chance=40 pic=factory | war ; ind Mobilisation > 450 | Ženy u soustruhů | Továrny nemají dělníky a výcvik trvá šest týdnů. | Women at the lathes | Factories lack workers and training takes six weeks.
+O equal | 80 | mod Production 50 900 ; money -10 ; ind Trust 20 | Stejná práce, stejná mzda. | Equal work, equal pay.
+O cheap | 50 | mod Production 40 900 ; ind Trust -20 | Přijmeme je za nižší mzdu. | Hire them at lower wages.
+E s_blackmarket | repeat=400 chance=30 pic=trade | !law rationing_none ; goods < 800 | Černý trh | Za cigarety se koupí máslo, za máslo boty. | The black market | Cigarettes buy butter and butter buys boots.
+O police | 60 | ind Corruption -20 ; ind Trust -10 | Potrestáme překupníky. | Punish the dealers.
+O raise | 70 | stock Consumer -1 ; ind Trust 20 ; ind Corruption -10 | Zvýšíme příděly. | Raise the rations.
+E s_demob | repeat=1500 chance=80 pic=crowd | peace ; ind Weariness > 200 ; ind Mobilisation > 300 | Vojáci se vracejí domů | Statisíce lidí hledají práci, byt a civilní kabát. | The soldiers come home | Hundreds of thousands of people are looking for work, a home and a civilian coat.
+O plan | 100 | mobilise 0 ; money -20 ; ind Trust 60 ; mod Construction 60 365 | Připravíme program práce. | Prepare a jobs programme.
+O fast | 50 | mobilise 0 ; ind Stability -30 ; money 5 | Propustíme je hned. | Discharge them at once.
+E s_ruins | repeat=900 chance=60 pick=city pic=factory | peace ; ind Weariness > 150 ; ind Trust < 600 | Hlavní třída v sutinách: {0} | Architekti chtějí nové město, obyvatelé staré domy a brzy. | The main street in ruins: {0} | Architects want a new city; residents want the old houses, and soon.
+O new | 60 | money -20 ; region development 20 ; mod Construction 40 365 | Postavíme moderní čtvrti. | Build modern districts.
+O old | 60 | money -14 ; region loyalty 60 ; ind Trust 30 | Obnovíme původní domy. | Restore the old houses.
+E s_medicine | repeat=1500 chance=15 pic=hospital | tech antibiotics | První dávky léku | Nemocnice dostaly nový lék, ale jen pro jednoho pacienta z deseti. | The first doses | Hospitals have received a new drug, but only for one patient in ten.
+O army | 50 | mod Medical 80 365 | Přednost má armáda. | The army first.
+O children | 60 | region health 60 ; ind Trust 40 | Přednost mají děti. | Children first.
+E s_locust | repeat=1500 chance=12 pick=farm pic=farm | tag EGY,SAU,YEM,OMA,ETH,IRN,IRQ,AFG,RAJ,SAF,ARG,PAR,URU ; season summer / season spring | Hejna sarančat: {0} | Mrak hmyzu za hodinu spásl celý okres. | Swarms of locusts: {0} | A cloud of insects stripped a whole district in an hour.
+O fight | 80 | money -10 ; mod Farming -30 90 | Vyženeme lidi s plameny a příkopy. | Send people out with fire and trenches.
+O pray | 30 | mod Farming -90 120 ; ind Trust -20 | Nemáme prostředky. | We lack the means.
+E s_elections | repeat=700 chance=10 pic=parliament | gov Parliamentary,Presidential,ConstitutionalMonarchy ; peace ; ind Trust < 500 | Opozice sílí | Opoziční strany se dohodly na společné kandidátce. | The opposition gains strength | The opposition parties have agreed on a joint list.
+O debate | 80 | ind Trust 30 ; ind Influence -20 | Přijmeme veřejnou debatu. | Accept a public debate.
+O promise | 60 | money -15 ; ind Trust 40 ; ind Corruption 10 | Slíbíme nové stavby. | Promise new construction.
+E s_fuel | repeat=400 chance=30 pic=trade | stock Oil < 10 / stock Fuel < 5 | Auta na dřevoplyn | Benzin dostávají jen lékaři, hasiči a armáda. | Cars running on wood gas | Only doctors, firemen and the army receive petrol.
+O convert | 80 | money -6 ; mod Fuel -60 200 | Přestavíme autobusy na dřevoplyn. | Convert the buses to wood gas.
+O private | 60 | ind Trust -20 ; mod Fuel -40 120 | Zakážeme soukromé jízdy. | Ban private motoring.

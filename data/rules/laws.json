@@ -1,0 +1,870 @@
+[
+ {
+  "id": "conscription_volunteer",
+  "kind": "Conscription",
+  "level": 0,
+  "influence": 60,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Recruit": 10,
+   "Stability": 20
+  },
+  "support": {
+   "Democratic": 20,
+   "Socialist": 15,
+   "Fascist": -20
+  },
+  "money": 0
+ },
+ {
+  "id": "conscription_limited",
+  "kind": "Conscription",
+  "level": 1,
+  "influence": 80,
+  "days": 45,
+  "min_war_support": 100,
+  "war": false,
+  "mods": {
+   "Recruit": 25
+  },
+  "support": {
+   "Democratic": 5,
+   "Conservative": 10,
+   "Fascist": 5
+  },
+  "money": 0
+ },
+ {
+  "id": "conscription_general",
+  "kind": "Conscription",
+  "level": 2,
+  "influence": 100,
+  "days": 60,
+  "min_war_support": 250,
+  "war": false,
+  "mods": {
+   "Recruit": 50,
+   "Production": -20,
+   "Stability": -10
+  },
+  "support": {
+   "Conservative": 15,
+   "Fascist": 20,
+   "Communist": 10,
+   "Socialist": -10
+  },
+  "money": 0
+ },
+ {
+  "id": "conscription_extended",
+  "kind": "Conscription",
+  "level": 3,
+  "influence": 140,
+  "days": 60,
+  "min_war_support": 500,
+  "war": true,
+  "mods": {
+   "Recruit": 90,
+   "Production": -60,
+   "Stability": -30,
+   "Training": -100
+  },
+  "support": {
+   "Fascist": 20,
+   "Communist": 10,
+   "Democratic": -15
+  },
+  "money": 0
+ },
+ {
+  "id": "conscription_total",
+  "kind": "Conscription",
+  "level": 4,
+  "influence": 180,
+  "days": 60,
+  "min_war_support": 650,
+  "war": true,
+  "mods": {
+   "Recruit": 140,
+   "Production": -140,
+   "Stability": -60,
+   "Training": -200
+  },
+  "support": {
+   "Fascist": 15,
+   "Democratic": -30,
+   "Socialist": -20
+  },
+  "money": 0
+ },
+ {
+  "id": "economy_civilian",
+  "kind": "Economy",
+  "level": 0,
+  "influence": 60,
+  "days": 60,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "ConsumerNeed": 150,
+   "ArmsOutput": -250,
+   "Construction": 50,
+   "TaxIncome": 30
+  },
+  "support": {
+   "Democratic": 15,
+   "Agrarian": 10
+  },
+  "money": 0
+ },
+ {
+  "id": "economy_early",
+  "kind": "Economy",
+  "level": 1,
+  "influence": 90,
+  "days": 60,
+  "min_war_support": 200,
+  "war": false,
+  "mods": {
+   "ConsumerNeed": 50,
+   "ArmsOutput": -100
+  },
+  "support": {
+   "Conservative": 10
+  },
+  "money": 0
+ },
+ {
+  "id": "economy_partial",
+  "kind": "Economy",
+  "level": 2,
+  "influence": 120,
+  "days": 75,
+  "min_war_support": 350,
+  "war": false,
+  "mods": {
+   "ArmsOutput": 0,
+   "Fuel": -50
+  },
+  "support": {
+   "Conservative": 10,
+   "Fascist": 15
+  },
+  "money": 0
+ },
+ {
+  "id": "economy_war",
+  "kind": "Economy",
+  "level": 3,
+  "influence": 150,
+  "days": 90,
+  "min_war_support": 500,
+  "war": false,
+  "mods": {
+   "ConsumerNeed": -150,
+   "ArmsOutput": 150,
+   "Stability": -20,
+   "TaxIncome": -30
+  },
+  "support": {
+   "Fascist": 15,
+   "Communist": 10,
+   "Democratic": -10
+  },
+  "money": 0
+ },
+ {
+  "id": "economy_total",
+  "kind": "Economy",
+  "level": 4,
+  "influence": 200,
+  "days": 90,
+  "min_war_support": 700,
+  "war": true,
+  "mods": {
+   "ConsumerNeed": -300,
+   "ArmsOutput": 250,
+   "Stability": -60,
+   "Production": 50,
+   "TaxIncome": -60
+  },
+  "support": {
+   "Fascist": 10,
+   "Communist": 10,
+   "Democratic": -25,
+   "Agrarian": -15
+  },
+  "money": 0
+ },
+ {
+  "id": "trade_closed",
+  "kind": "Trade",
+  "level": 0,
+  "influence": 80,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Production": -40,
+   "Research": -50
+  },
+  "support": {
+   "Fascist": 15,
+   "Communist": 15,
+   "Democratic": -15
+  },
+  "money": 0
+ },
+ {
+  "id": "trade_limited",
+  "kind": "Trade",
+  "level": 1,
+  "influence": 60,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Production": 0
+  },
+  "support": {
+   "Conservative": 5,
+   "Agrarian": 10
+  },
+  "money": 0
+ },
+ {
+  "id": "trade_export",
+  "kind": "Trade",
+  "level": 2,
+  "influence": 60,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Production": 30,
+   "Research": 20,
+   "TaxIncome": 20
+  },
+  "support": {
+   "Democratic": 10
+  },
+  "money": 0
+ },
+ {
+  "id": "trade_free",
+  "kind": "Trade",
+  "level": 3,
+  "influence": 80,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Production": 60,
+   "Research": 50,
+   "TaxIncome": 40,
+   "ConsumerNeed": 30
+  },
+  "support": {
+   "Democratic": 15,
+   "Socialist": -5,
+   "Fascist": -15
+  },
+  "money": 0
+ },
+ {
+  "id": "workhours_forty",
+  "kind": "WorkHours",
+  "level": 0,
+  "influence": 80,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Production": -50,
+   "Stability": 40,
+   "Weariness": -5
+  },
+  "support": {
+   "Socialist": 30,
+   "Communist": 15,
+   "Conservative": -20
+  },
+  "money": 0
+ },
+ {
+  "id": "workhours_standard",
+  "kind": "WorkHours",
+  "level": 1,
+  "influence": 50,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Production": 0
+  },
+  "support": {},
+  "money": 0
+ },
+ {
+  "id": "workhours_long",
+  "kind": "WorkHours",
+  "level": 2,
+  "influence": 90,
+  "days": 30,
+  "min_war_support": 300,
+  "war": false,
+  "mods": {
+   "Production": 60,
+   "Stability": -30
+  },
+  "support": {
+   "Conservative": 10,
+   "Socialist": -25,
+   "Communist": -10
+  },
+  "money": 0
+ },
+ {
+  "id": "workhours_emergency",
+  "kind": "WorkHours",
+  "level": 3,
+  "influence": 120,
+  "days": 30,
+  "min_war_support": 550,
+  "war": true,
+  "mods": {
+   "Production": 110,
+   "Stability": -80,
+   "Weariness": 8
+  },
+  "support": {
+   "Fascist": 10,
+   "Socialist": -35
+  },
+  "money": 0
+ },
+ {
+  "id": "taxes_low",
+  "kind": "Taxes",
+  "level": 0,
+  "influence": 60,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "TaxIncome": -250,
+   "Stability": 30,
+   "Production": 20
+  },
+  "support": {
+   "Agrarian": 20,
+   "Conservative": 15
+  },
+  "money": 0
+ },
+ {
+  "id": "taxes_normal",
+  "kind": "Taxes",
+  "level": 1,
+  "influence": 50,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "TaxIncome": 0
+  },
+  "support": {},
+  "money": 0
+ },
+ {
+  "id": "taxes_high",
+  "kind": "Taxes",
+  "level": 2,
+  "influence": 80,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "TaxIncome": 200,
+   "Stability": -30
+  },
+  "support": {
+   "Socialist": 10,
+   "Agrarian": -20
+  },
+  "money": 0
+ },
+ {
+  "id": "taxes_war",
+  "kind": "Taxes",
+  "level": 3,
+  "influence": 110,
+  "days": 30,
+  "min_war_support": 450,
+  "war": false,
+  "mods": {
+   "TaxIncome": 400,
+   "Stability": -70,
+   "Trust": -20
+  },
+  "support": {
+   "Communist": 5,
+   "Conservative": -20,
+   "Agrarian": -25
+  },
+  "money": 0
+ },
+ {
+  "id": "spending_austere",
+  "kind": "Spending",
+  "level": 0,
+  "influence": 70,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "AdminCost": -200,
+   "Stability": -40,
+   "Construction": -50
+  },
+  "support": {
+   "Conservative": 15,
+   "Socialist": -20
+  },
+  "money": 0
+ },
+ {
+  "id": "spending_balanced",
+  "kind": "Spending",
+  "level": 1,
+  "influence": 50,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "AdminCost": 0
+  },
+  "support": {},
+  "money": 0
+ },
+ {
+  "id": "spending_stimulus",
+  "kind": "Spending",
+  "level": 2,
+  "influence": 80,
+  "days": 30,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "AdminCost": 200,
+   "Construction": 150,
+   "Stability": 20
+  },
+  "support": {
+   "Socialist": 15,
+   "Democratic": 5,
+   "Conservative": -15
+  },
+  "money": 0
+ },
+ {
+  "id": "rationing_none",
+  "kind": "Rationing",
+  "level": 0,
+  "influence": 50,
+  "days": 14,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Stability": 10
+  },
+  "support": {},
+  "money": 0
+ },
+ {
+  "id": "rationing_basic",
+  "kind": "Rationing",
+  "level": 1,
+  "influence": 60,
+  "days": 14,
+  "min_war_support": 200,
+  "war": false,
+  "mods": {
+   "ConsumerNeed": -100,
+   "Stability": -10
+  },
+  "support": {
+   "Socialist": 5
+  },
+  "money": 0
+ },
+ {
+  "id": "rationing_strict",
+  "kind": "Rationing",
+  "level": 2,
+  "influence": 90,
+  "days": 14,
+  "min_war_support": 450,
+  "war": false,
+  "mods": {
+   "ConsumerNeed": -250,
+   "Stability": -50,
+   "Weariness": 4
+  },
+  "support": {
+   "Communist": 5,
+   "Agrarian": -15
+  },
+  "money": 0
+ },
+ {
+  "id": "education_basic",
+  "kind": "Education",
+  "level": 0,
+  "influence": 40,
+  "days": 60,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Research": -50,
+   "AdminCost": -50
+  },
+  "support": {},
+  "money": 0
+ },
+ {
+  "id": "education_public",
+  "kind": "Education",
+  "level": 1,
+  "influence": 70,
+  "days": 90,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Research": 0
+  },
+  "support": {
+   "Socialist": 10,
+   "Democratic": 5
+  },
+  "money": 0
+ },
+ {
+  "id": "education_technical",
+  "kind": "Education",
+  "level": 2,
+  "influence": 110,
+  "days": 120,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Research": 60,
+   "AdminCost": 80,
+   "Production": 15
+  },
+  "support": {
+   "Socialist": 10,
+   "Democratic": 10
+  },
+  "money": 0
+ },
+ {
+  "id": "researchpolicy_civil",
+  "kind": "ResearchPolicy",
+  "level": 0,
+  "influence": 50,
+  "days": 45,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Research": 20,
+   "Construction": 20
+  },
+  "support": {
+   "Democratic": 5
+  },
+  "money": 0
+ },
+ {
+  "id": "researchpolicy_mixed",
+  "kind": "ResearchPolicy",
+  "level": 1,
+  "influence": 50,
+  "days": 45,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Research": 0
+  },
+  "support": {},
+  "money": 0
+ },
+ {
+  "id": "researchpolicy_military",
+  "kind": "ResearchPolicy",
+  "level": 2,
+  "influence": 90,
+  "days": 45,
+  "min_war_support": 250,
+  "war": false,
+  "mods": {
+   "Research": 40,
+   "ConsumerNeed": 30,
+   "Stability": -10
+  },
+  "support": {
+   "Fascist": 10,
+   "Conservative": 5
+  },
+  "money": 0
+ },
+ {
+  "id": "industry_private",
+  "kind": "Industry",
+  "level": 0,
+  "influence": 50,
+  "days": 60,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Production": 20,
+   "ArmsOutput": -50
+  },
+  "support": {
+   "Conservative": 10,
+   "Democratic": 10,
+   "Communist": -25
+  },
+  "money": 0
+ },
+ {
+  "id": "industry_licensed",
+  "kind": "Industry",
+  "level": 1,
+  "influence": 80,
+  "days": 60,
+  "min_war_support": 100,
+  "war": false,
+  "mods": {
+   "ArmsOutput": 30
+  },
+  "support": {
+   "Conservative": 5
+  },
+  "money": 0
+ },
+ {
+  "id": "industry_directed",
+  "kind": "Industry",
+  "level": 2,
+  "influence": 120,
+  "days": 90,
+  "min_war_support": 300,
+  "war": false,
+  "mods": {
+   "ArmsOutput": 80,
+   "AdminCost": 60,
+   "TaxIncome": -20
+  },
+  "support": {
+   "Fascist": 10,
+   "Socialist": 10,
+   "Conservative": -10
+  },
+  "money": 0
+ },
+ {
+  "id": "industry_nationalised",
+  "kind": "Industry",
+  "level": 3,
+  "influence": 180,
+  "days": 120,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "ArmsOutput": 80,
+   "Construction": 80,
+   "AdminCost": 150,
+   "Corruption": 30,
+   "Production": -20
+  },
+  "support": {
+   "Communist": 35,
+   "Socialist": 15,
+   "Conservative": -35,
+   "Agrarian": -20
+  },
+  "money": 0
+ },
+ {
+  "id": "health_minimal",
+  "kind": "Health",
+  "level": 0,
+  "influence": 40,
+  "days": 45,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Medical": -150,
+   "AdminCost": -40
+  },
+  "support": {},
+  "money": 0
+ },
+ {
+  "id": "health_insurance",
+  "kind": "Health",
+  "level": 1,
+  "influence": 70,
+  "days": 60,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Medical": 0
+  },
+  "support": {
+   "Socialist": 10
+  },
+  "money": 0
+ },
+ {
+  "id": "health_public",
+  "kind": "Health",
+  "level": 2,
+  "influence": 120,
+  "days": 90,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Medical": 200,
+   "AdminCost": 120,
+   "Stability": 20
+  },
+  "support": {
+   "Socialist": 25,
+   "Communist": 10,
+   "Conservative": -10
+  },
+  "money": 0
+ },
+ {
+  "id": "localgov_central",
+  "kind": "LocalGov",
+  "level": 0,
+  "influence": 70,
+  "days": 60,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "AdminCost": -50,
+   "Resistance": 40,
+   "Influence": 10
+  },
+  "support": {
+   "Fascist": 15,
+   "Communist": 10
+  },
+  "money": 0
+ },
+ {
+  "id": "localgov_mixed",
+  "kind": "LocalGov",
+  "level": 1,
+  "influence": 50,
+  "days": 60,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "AdminCost": 0
+  },
+  "support": {},
+  "money": 0
+ },
+ {
+  "id": "localgov_autonomy",
+  "kind": "LocalGov",
+  "level": 2,
+  "influence": 120,
+  "days": 90,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "AdminCost": 80,
+   "Stability": 30,
+   "Resistance": -60,
+   "Influence": -10
+  },
+  "support": {
+   "Agrarian": 20,
+   "Democratic": 10,
+   "Fascist": -25
+  },
+  "money": 0
+ },
+ {
+  "id": "occupation_lenient",
+  "kind": "Occupation",
+  "level": 0,
+  "influence": 60,
+  "days": 14,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Occupation": -150,
+   "Resistance": -150
+  },
+  "support": {},
+  "money": 0
+ },
+ {
+  "id": "occupation_civil",
+  "kind": "Occupation",
+  "level": 1,
+  "influence": 50,
+  "days": 14,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Occupation": 0,
+   "Resistance": -50
+  },
+  "support": {},
+  "money": 0
+ },
+ {
+  "id": "occupation_military",
+  "kind": "Occupation",
+  "level": 2,
+  "influence": 60,
+  "days": 14,
+  "min_war_support": 0,
+  "war": false,
+  "mods": {
+   "Occupation": 100,
+   "Resistance": 50
+  },
+  "support": {},
+  "money": 0
+ },
+ {
+  "id": "occupation_extractive",
+  "kind": "Occupation",
+  "level": 3,
+  "influence": 80,
+  "days": 14,
+  "min_war_support": 300,
+  "war": false,
+  "mods": {
+   "Occupation": 250,
+   "Resistance": 250,
+   "Diplomacy": -50
+  },
+  "support": {
+   "Fascist": 10,
+   "Democratic": -20
+  },
+  "money": 0
+ }
+]

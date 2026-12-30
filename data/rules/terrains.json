@@ -1,0 +1,72 @@
+[
+ {
+  "id": "Plains",
+  "width": 4,
+  "cover": 1000,
+  "speed": 1000,
+  "attrition": 0
+ },
+ {
+  "id": "Forest",
+  "width": 3,
+  "cover": 1150,
+  "speed": 700,
+  "attrition": 0
+ },
+ {
+  "id": "Hills",
+  "width": 3,
+  "cover": 1200,
+  "speed": 750,
+  "attrition": 0
+ },
+ {
+  "id": "Mountains",
+  "width": 2,
+  "cover": 1400,
+  "speed": 450,
+  "attrition": 10
+ },
+ {
+  "id": "Pass",
+  "width": 2,
+  "cover": 1400,
+  "speed": 500,
+  "attrition": 10
+ },
+ {
+  "id": "Marsh",
+  "width": 3,
+  "cover": 1200,
+  "speed": 450,
+  "attrition": 8
+ },
+ {
+  "id": "Desert",
+  "width": 4,
+  "cover": 1000,
+  "speed": 800,
+  "attrition": 14
+ },
+ {
+  "id": "Tundra",
+  "width": 3,
+  "cover": 1050,
+  "speed": 600,
+  "attrition": 12
+ },
+ {
+  "id": "Jungle",
+  "width": 2,
+  "cover": 1250,
+  "speed": 400,
+  "attrition": 14
+ },
+ {
+  "id": "Urban",
+  "width": 3,
+  "cover": 1350,
+  "speed": 850,
+  "attrition": 0
+ }
+]

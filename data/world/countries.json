@@ -1,0 +1,1116 @@
+[
+ {
+  "tag": "ALB",
+  "cs": "Albánie",
+  "en": "Albania",
+  "colour": "#8f3b3b",
+  "flag": "h:#d8202f;eagle:#111",
+  "names": "balkan",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "AUT",
+  "cs": "Rakousko",
+  "en": "Austria",
+  "colour": "#c9a08f",
+  "flag": "h:#d8202f,#fff,#d8202f",
+  "names": "german",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "BEL",
+  "cs": "Belgie",
+  "en": "Belgium",
+  "colour": "#c8a13b",
+  "flag": "v:#111,#f2c400,#d8202f",
+  "names": "french",
+  "profile": "colonial",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "BUL",
+  "cs": "Bulharsko",
+  "en": "Bulgaria",
+  "colour": "#6f8f5a",
+  "flag": "h:#fff,#1a8f4c,#d8202f",
+  "names": "slavic_south",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "CZE",
+  "cs": "Československo",
+  "en": "Czechoslovakia",
+  "colour": "#4f86a8",
+  "flag": "cz",
+  "names": "czech",
+  "profile": "industrial",
+  "parties_cs": {
+   "Democratic": "Národní socialisté",
+   "Conservative": "Lidovci a národní sjednocení",
+   "Socialist": "Sociální demokraté",
+   "Communist": "KSČ",
+   "Fascist": "Sudetoněmecká strana",
+   "Agrarian": "Agrární strana"
+  },
+  "parties_en": {
+   "Democratic": "National Socialists (Czech)",
+   "Conservative": "People's Party and National Union",
+   "Socialist": "Social Democrats",
+   "Communist": "Communist Party",
+   "Fascist": "Sudeten German Party",
+   "Agrarian": "Agrarian Party"
+  }
+ },
+ {
+  "tag": "DEN",
+  "cs": "Dánsko",
+  "en": "Denmark",
+  "colour": "#b8696b",
+  "flag": "n:#c8202f,#fff",
+  "names": "nordic",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "DNZ",
+  "cs": "Gdaňsk",
+  "en": "Danzig",
+  "colour": "#a88a8a",
+  "flag": "h:#b5202f;danzig:#fff",
+  "names": "german",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "EST",
+  "cs": "Estonsko",
+  "en": "Estonia",
+  "colour": "#6b9bb3",
+  "flag": "h:#2f7fd0,#111,#fff",
+  "names": "baltic",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "FIN",
+  "cs": "Finsko",
+  "en": "Finland",
+  "colour": "#a9bfcf",
+  "flag": "n:#fff,#143a8c",
+  "names": "finnish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "FRA",
+  "cs": "Francie",
+  "en": "France",
+  "colour": "#3f63a8",
+  "flag": "v:#1f3f94,#fff,#d8202f",
+  "names": "french",
+  "profile": "great",
+  "parties_cs": {
+   "Democratic": "Radikálové",
+   "Conservative": "Demokratická aliance",
+   "Socialist": "SFIO",
+   "Communist": "PCF",
+   "Fascist": "PSF a PPF",
+   "Agrarian": "Agrárníci"
+  },
+  "parties_en": {
+   "Democratic": "Radicals",
+   "Conservative": "Democratic Alliance",
+   "Socialist": "SFIO",
+   "Communist": "French Communist Party",
+   "Fascist": "PSF and PPF",
+   "Agrarian": "Agrarians"
+  }
+ },
+ {
+  "tag": "GER",
+  "cs": "Německo",
+  "en": "Germany",
+  "colour": "#6b6b66",
+  "flag": "h:#111,#fff,#c8202f",
+  "names": "german",
+  "profile": "great",
+  "parties_cs": {
+   "Democratic": "Demokratický odboj",
+   "Conservative": "Konzervativní kruhy",
+   "Socialist": "SPD (zakázaná)",
+   "Communist": "KPD (zakázaná)",
+   "Fascist": "NSDAP",
+   "Agrarian": "Venkovské spolky"
+  },
+  "parties_en": {
+   "Democratic": "Democratic opposition",
+   "Conservative": "Conservative circles",
+   "Socialist": "SPD (banned)",
+   "Communist": "KPD (banned)",
+   "Fascist": "Nazi Party",
+   "Agrarian": "Rural leagues"
+  }
+ },
+ {
+  "tag": "GRE",
+  "cs": "Řecko",
+  "en": "Greece",
+  "colour": "#6fa3cf",
+  "flag": "gr",
+  "names": "greek",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "HUN",
+  "cs": "Maďarsko",
+  "en": "Hungary",
+  "colour": "#8a6f4d",
+  "flag": "h:#c8202f,#fff,#2f7f4c",
+  "names": "hungarian",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "IRL",
+  "cs": "Irsko",
+  "en": "Ireland",
+  "colour": "#5f9f6f",
+  "flag": "v:#1a8f4c,#fff,#ef8a2f",
+  "names": "english",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "ITA",
+  "cs": "Itálie",
+  "en": "Italy",
+  "colour": "#5c8a4f",
+  "flag": "v:#1a8f4c,#fff,#d8202f;shield:#d8202f",
+  "names": "italian",
+  "profile": "great",
+  "parties_cs": {
+   "Democratic": "Liberální opozice",
+   "Conservative": "Monarchisté",
+   "Socialist": "PSI (zakázaná)",
+   "Communist": "PCI (zakázaná)",
+   "Fascist": "PNF",
+   "Agrarian": "Katolický venkov"
+  },
+  "parties_en": {
+   "Democratic": "Liberal opposition",
+   "Conservative": "Monarchists",
+   "Socialist": "PSI (banned)",
+   "Communist": "PCI (banned)",
+   "Fascist": "National Fascist Party",
+   "Agrarian": "Catholic countryside"
+  }
+ },
+ {
+  "tag": "LAT",
+  "cs": "Lotyšsko",
+  "en": "Latvia",
+  "colour": "#8f5a5f",
+  "flag": "h:#8f1f2f,#8f1f2f,#fff,#8f1f2f,#8f1f2f",
+  "names": "baltic",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "LIT",
+  "cs": "Litva",
+  "en": "Lithuania",
+  "colour": "#c4b34d",
+  "flag": "h:#f2b400,#1a7f4c,#c8202f",
+  "names": "baltic",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "LUX",
+  "cs": "Lucembursko",
+  "en": "Luxembourg",
+  "colour": "#7fb8cf",
+  "flag": "h:#d8202f,#fff,#4fa8e0",
+  "names": "french",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "NED",
+  "cs": "Nizozemsko",
+  "en": "Netherlands",
+  "colour": "#d98b3a",
+  "flag": "h:#c8202f,#fff,#1f3f94",
+  "names": "dutch",
+  "profile": "colonial",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "NOR",
+  "cs": "Norsko",
+  "en": "Norway",
+  "colour": "#8f6f78",
+  "flag": "n:#c8202f,#fff,#1f3f7f",
+  "names": "nordic",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "POL",
+  "cs": "Polsko",
+  "en": "Poland",
+  "colour": "#c97f93",
+  "flag": "h:#fff,#d8203f",
+  "names": "polish",
+  "profile": "industrial",
+  "parties_cs": {
+   "Democratic": "Stronnictwo Pracy",
+   "Conservative": "Sanace (OZN)",
+   "Socialist": "PPS",
+   "Communist": "KPP",
+   "Fascist": "ONR",
+   "Agrarian": "Stronnictwo Ludowe"
+  },
+  "parties_en": {
+   "Democratic": "Labour Party",
+   "Conservative": "Sanation Camp (OZN)",
+   "Socialist": "Polish Socialist Party",
+   "Communist": "Communist Party",
+   "Fascist": "National Radical Camp",
+   "Agrarian": "People's Party"
+  }
+ },
+ {
+  "tag": "POR",
+  "cs": "Portugalsko",
+  "en": "Portugal",
+  "colour": "#4f7f5f",
+  "flag": "v:#1a6f3c,#1a6f3c,#d8202f,#d8202f,#d8202f;disc:#f2c400",
+  "names": "iberian",
+  "profile": "colonial",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "ROM",
+  "cs": "Rumunsko",
+  "en": "Romania",
+  "colour": "#c9b25a",
+  "flag": "v:#1f3f94,#f2c400,#c8202f",
+  "names": "romanian",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "SOV",
+  "cs": "Sovětský svaz",
+  "en": "Soviet Union",
+  "colour": "#a8443b",
+  "flag": "h:#c8202f;star:#f2c400",
+  "names": "russian",
+  "profile": "great",
+  "parties_cs": {
+   "Democratic": "Emigrace",
+   "Conservative": "Duchovenstvo",
+   "Socialist": "Vnitřní opozice",
+   "Communist": "VKS(b)",
+   "Fascist": "Krajní pravice",
+   "Agrarian": "Rolnictvo"
+  },
+  "parties_en": {
+   "Democratic": "Émigrés",
+   "Conservative": "Clergy",
+   "Socialist": "Inner opposition",
+   "Communist": "Communist Party (Bolsheviks)",
+   "Fascist": "Far right",
+   "Agrarian": "Peasantry"
+  }
+ },
+ {
+  "tag": "SPA",
+  "cs": "Španělská republika",
+  "en": "Spanish Republic",
+  "colour": "#9f6f9f",
+  "flag": "h:#d8202f,#f2c400,#5f2f7f",
+  "names": "iberian",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "SPN",
+  "cs": "Španělsko (nacionalisté)",
+  "en": "Nationalist Spain",
+  "colour": "#c0a24a",
+  "flag": "h:#c8202f,#f2c400,#f2c400,#c8202f",
+  "names": "iberian",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "SWE",
+  "cs": "Švédsko",
+  "en": "Sweden",
+  "colour": "#5f8fb8",
+  "flag": "n:#1f5fa8,#f2c400",
+  "names": "nordic",
+  "profile": "industrial",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "SUI",
+  "cs": "Švýcarsko",
+  "en": "Switzerland",
+  "colour": "#b05f5f",
+  "flag": "h:#d8202f;plus:#fff",
+  "names": "german",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "TUR",
+  "cs": "Turecko",
+  "en": "Turkey",
+  "colour": "#b87f5a",
+  "flag": "h:#d8202f;crescent:#fff",
+  "names": "turkish",
+  "profile": "regional",
+  "parties_cs": {
+   "Democratic": "Liberální kruhy",
+   "Conservative": "Republikánská lidová strana",
+   "Socialist": "Etatisté",
+   "Communist": "TKP (zakázaná)",
+   "Fascist": "Panturkisté",
+   "Agrarian": "Velkostatkáři"
+  },
+  "parties_en": {
+   "Democratic": "Liberal circles",
+   "Conservative": "Republican People's Party",
+   "Socialist": "Statists",
+   "Communist": "TKP (banned)",
+   "Fascist": "Pan-Turkists",
+   "Agrarian": "Landowners"
+  }
+ },
+ {
+  "tag": "UKG",
+  "cs": "Spojené království",
+  "en": "United Kingdom",
+  "colour": "#b8606a",
+  "flag": "uk",
+  "names": "english",
+  "profile": "great",
+  "parties_cs": {
+   "Democratic": "Liberálové",
+   "Conservative": "Konzervativci",
+   "Socialist": "Labouristé",
+   "Communist": "CPGB",
+   "Fascist": "BUF",
+   "Agrarian": "Nezávislí"
+  },
+  "parties_en": {
+   "Democratic": "Liberals",
+   "Conservative": "Conservatives",
+   "Socialist": "Labour",
+   "Communist": "Communist Party",
+   "Fascist": "British Union of Fascists",
+   "Agrarian": "Independents"
+  }
+ },
+ {
+  "tag": "YUG",
+  "cs": "Jugoslávie",
+  "en": "Yugoslavia",
+  "colour": "#7f6fa8",
+  "flag": "h:#1f3f94,#fff,#c8202f",
+  "names": "slavic_south",
+  "profile": "regional",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "AFG",
+  "cs": "Afghánistán",
+  "en": "Afghanistan",
+  "colour": "#7f8f6a",
+  "flag": "v:#111,#c8202f,#1a7f4c",
+  "names": "persian",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "BHU",
+  "cs": "Bhútán",
+  "en": "Bhutan",
+  "colour": "#c99a4f",
+  "flag": "d:#f2b400,#e0602f",
+  "names": "indian",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "CHI",
+  "cs": "Čína",
+  "en": "China",
+  "colour": "#6fa07a",
+  "flag": "cn",
+  "names": "chinese",
+  "profile": "great",
+  "parties_cs": {
+   "Democratic": "Demokratická liga",
+   "Conservative": "Kuomintang",
+   "Socialist": "Třetí strana",
+   "Communist": "KS Číny",
+   "Fascist": "Modré košile",
+   "Agrarian": "Místní vládci"
+  },
+  "parties_en": {
+   "Democratic": "Democratic League",
+   "Conservative": "Kuomintang",
+   "Socialist": "Third Party",
+   "Communist": "Communist Party",
+   "Fascist": "Blue Shirts",
+   "Agrarian": "Regional leaders"
+  }
+ },
+ {
+  "tag": "PRC",
+  "cs": "Komunistická Čína",
+  "en": "Communist China",
+  "colour": "#a85f4a",
+  "flag": "h:#d8202f;star:#f2c400",
+  "names": "chinese",
+  "profile": "rebel",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "XIN",
+  "cs": "Sin-ťiang",
+  "en": "Sinkiang",
+  "colour": "#8fa86f",
+  "flag": "h:#3f7fc0,#f2c400,#c8202f",
+  "names": "chinese",
+  "profile": "warlord",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "IRN",
+  "cs": "Írán",
+  "en": "Iran",
+  "colour": "#6f9f8f",
+  "flag": "h:#1a8f4c,#fff,#d8202f;disc:#e0b030",
+  "names": "persian",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "IRQ",
+  "cs": "Irák",
+  "en": "Iraq",
+  "colour": "#8f9f5f",
+  "flag": "h:#111,#fff,#1a7f4c;hoist:#c8202f",
+  "names": "arabic",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "JAP",
+  "cs": "Japonsko",
+  "en": "Japan",
+  "colour": "#c4746a",
+  "flag": "h:#fff;disc:#c8102e",
+  "names": "japanese",
+  "profile": "great",
+  "parties_cs": {
+   "Democratic": "Rikken Minseitó",
+   "Conservative": "Rikken Seijúkai",
+   "Socialist": "Šakai Taišútó",
+   "Communist": "KS Japonska (zakázaná)",
+   "Fascist": "Armádní frakce",
+   "Agrarian": "Venkovské svazy"
+  },
+  "parties_en": {
+   "Democratic": "Rikken Minseitō",
+   "Conservative": "Rikken Seiyūkai",
+   "Socialist": "Shakai Taishūtō",
+   "Communist": "Communist Party (banned)",
+   "Fascist": "Army factions",
+   "Agrarian": "Rural associations"
+  }
+ },
+ {
+  "tag": "MAN",
+  "cs": "Mandžukuo",
+  "en": "Manchukuo",
+  "colour": "#b89f5f",
+  "flag": "h:#f2c400;cstripes:#c8202f,#1f3f94,#fff,#111",
+  "names": "chinese",
+  "profile": "puppet",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "MEN",
+  "cs": "Meng-ťiang",
+  "en": "Mengjiang",
+  "colour": "#8f8f4f",
+  "flag": "h:#f2c400,#3f7fc0,#fff,#c8202f,#fff,#3f7fc0,#f2c400",
+  "names": "mongolian",
+  "profile": "puppet",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "MON",
+  "cs": "Mongolsko",
+  "en": "Mongolia",
+  "colour": "#a87f5f",
+  "flag": "v:#c8202f,#c8202f,#c8202f;starh:#f2c400",
+  "names": "mongolian",
+  "profile": "puppet",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "NEP",
+  "cs": "Nepál",
+  "en": "Nepal",
+  "colour": "#9f5f6f",
+  "flag": "np",
+  "names": "indian",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "OMA",
+  "cs": "Omán",
+  "en": "Oman",
+  "colour": "#a86f5f",
+  "flag": "h:#c8202f",
+  "names": "arabic",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "SAU",
+  "cs": "Saúdská Arábie",
+  "en": "Saudi Arabia",
+  "colour": "#5f8f5f",
+  "flag": "h:#1a7f3c;bar:#fff",
+  "names": "arabic",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "SIA",
+  "cs": "Siam",
+  "en": "Siam",
+  "colour": "#8f7fb8",
+  "flag": "h:#c8202f,#fff,#1f2f6f,#1f2f6f,#fff,#c8202f",
+  "names": "siamese",
+  "profile": "regional",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "TIB",
+  "cs": "Tibet",
+  "en": "Tibet",
+  "colour": "#c99f7f",
+  "flag": "rays",
+  "names": "tibetan",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "TAN",
+  "cs": "Tannu-Tuva",
+  "en": "Tannu Tuva",
+  "colour": "#9f6f4f",
+  "flag": "h:#c8202f;disc:#f2c400",
+  "names": "mongolian",
+  "profile": "puppet",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "YEM",
+  "cs": "Jemen",
+  "en": "Yemen",
+  "colour": "#8f6f4f",
+  "flag": "h:#c8202f;bar:#fff",
+  "names": "arabic",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "PHI",
+  "cs": "Filipíny",
+  "en": "Philippines",
+  "colour": "#7f9fc0",
+  "flag": "h:#1f3f94,#c8202f;tri:#fff",
+  "names": "filipino",
+  "profile": "puppet",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "RAJ",
+  "cs": "Britská Indie",
+  "en": "British Raj",
+  "colour": "#c08a7f",
+  "flag": "h:#b8202f;ccan;disc:#f2c400",
+  "names": "indian",
+  "profile": "dominion",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "EGY",
+  "cs": "Egypt",
+  "en": "Egypt",
+  "colour": "#a8a86f",
+  "flag": "h:#1a7f4c;crescent:#fff",
+  "names": "arabic",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "ETH",
+  "cs": "Etiopie",
+  "en": "Ethiopia",
+  "colour": "#7f8f3f",
+  "flag": "h:#1a8f4c,#f2c400,#c8202f",
+  "names": "ethiopian",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "LIB",
+  "cs": "Libérie",
+  "en": "Liberia",
+  "colour": "#7f7fa0",
+  "flag": "us:11",
+  "names": "english",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "SAF",
+  "cs": "Jižní Afrika",
+  "en": "South Africa",
+  "colour": "#7fa060",
+  "flag": "h:#ef8a2f,#fff,#1f3f94;disc:#c8202f",
+  "names": "dutch",
+  "profile": "dominion",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "USA",
+  "cs": "Spojené státy",
+  "en": "United States",
+  "colour": "#4f7fb0",
+  "flag": "us:13",
+  "names": "english",
+  "profile": "great",
+  "parties_cs": {
+   "Democratic": "Demokraté",
+   "Conservative": "Republikáni",
+   "Socialist": "Socialistická strana",
+   "Communist": "CPUSA",
+   "Fascist": "Krajní pravice",
+   "Agrarian": "Farmer-Labor"
+  },
+  "parties_en": {
+   "Democratic": "Democrats",
+   "Conservative": "Republicans",
+   "Socialist": "Socialist Party",
+   "Communist": "Communist Party",
+   "Fascist": "Far right",
+   "Agrarian": "Farmer-Labor"
+  }
+ },
+ {
+  "tag": "CAN",
+  "cs": "Kanada",
+  "en": "Canada",
+  "colour": "#a0605f",
+  "flag": "h:#b8202f;ccan;shieldr:#1a7f3c",
+  "names": "english",
+  "profile": "dominion",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "MEX",
+  "cs": "Mexiko",
+  "en": "Mexico",
+  "colour": "#5f8f6f",
+  "flag": "v:#1a7f4c,#fff,#c8202f;disc:#8f6f3f",
+  "names": "spanish",
+  "profile": "regional",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "GUA",
+  "cs": "Guatemala",
+  "en": "Guatemala",
+  "colour": "#6fa8c8",
+  "flag": "v:#5fb0e0,#fff,#5fb0e0",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "HON",
+  "cs": "Honduras",
+  "en": "Honduras",
+  "colour": "#5f8fc0",
+  "flag": "h:#1f5fb0,#fff,#1f5fb0;dots:#1f5fb0",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "SAL",
+  "cs": "Salvador",
+  "en": "El Salvador",
+  "colour": "#7fa8d0",
+  "flag": "h:#1f4fa0,#fff,#1f4fa0;disc:#c0a030",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "NIC",
+  "cs": "Nikaragua",
+  "en": "Nicaragua",
+  "colour": "#8fb0c8",
+  "flag": "h:#3f8fd0,#fff,#3f8fd0;tris:#c0a030",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "COS",
+  "cs": "Kostarika",
+  "en": "Costa Rica",
+  "colour": "#5f7fa8",
+  "flag": "h:#1f3f94,#fff,#c8202f,#c8202f,#fff,#1f3f94",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "PAN",
+  "cs": "Panama",
+  "en": "Panama",
+  "colour": "#a87f9f",
+  "flag": "pa",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "CUB",
+  "cs": "Kuba",
+  "en": "Cuba",
+  "colour": "#6f7fb0",
+  "flag": "h:#1f3f94,#fff,#1f3f94,#fff,#1f3f94;tri:#c8202f",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "HAI",
+  "cs": "Haiti",
+  "en": "Haiti",
+  "colour": "#5f5f8f",
+  "flag": "h:#1f3f94,#c8202f",
+  "names": "french",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "DOM",
+  "cs": "Dominikánská republika",
+  "en": "Dominican Republic",
+  "colour": "#8f5f6f",
+  "flag": "q:#1f3f94,#c8202f",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "COL",
+  "cs": "Kolumbie",
+  "en": "Colombia",
+  "colour": "#c8a85f",
+  "flag": "h:#f2c400,#f2c400,#1f3f94,#c8202f",
+  "names": "spanish",
+  "profile": "regional",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "VEN",
+  "cs": "Venezuela",
+  "en": "Venezuela",
+  "colour": "#b88f4f",
+  "flag": "h:#f2c400,#1f3f94,#c8202f;dots:#fff",
+  "names": "spanish",
+  "profile": "oil",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "ECU",
+  "cs": "Ekvádor",
+  "en": "Ecuador",
+  "colour": "#b8a86f",
+  "flag": "h:#f2c400,#f2c400,#1f3f94,#c8202f;disc:#8f6f3f",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "PER",
+  "cs": "Peru",
+  "en": "Peru",
+  "colour": "#b86f6f",
+  "flag": "v:#c8202f,#fff,#c8202f",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "BOL",
+  "cs": "Bolívie",
+  "en": "Bolivia",
+  "colour": "#8f9f4f",
+  "flag": "h:#c8202f,#f2c400,#1a7f4c",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "PAR",
+  "cs": "Paraguay",
+  "en": "Paraguay",
+  "colour": "#7f9f9f",
+  "flag": "h:#c8202f,#fff,#1f3f94;disc:#c0a030",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "URU",
+  "cs": "Uruguay",
+  "en": "Uruguay",
+  "colour": "#8fb8c8",
+  "flag": "h:#fff,#3f7fc0,#fff,#3f7fc0,#fff,#3f7fc0,#fff;sunc:#f2c400",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "ARG",
+  "cs": "Argentina",
+  "en": "Argentina",
+  "colour": "#8fbfe0",
+  "flag": "h:#7fbfe8,#fff,#7fbfe8;disc:#f2b400",
+  "names": "spanish",
+  "profile": "regional",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "BRA",
+  "cs": "Brazílie",
+  "en": "Brazil",
+  "colour": "#5fa05f",
+  "flag": "br",
+  "names": "portuguese",
+  "profile": "regional",
+  "parties_cs": {
+   "Democratic": "Ústavní liberálové",
+   "Conservative": "Zastánci Vargase",
+   "Socialist": "Odborové hnutí",
+   "Communist": "PCB (zakázaná)",
+   "Fascist": "Integralisté",
+   "Agrarian": "Státní oligarchie"
+  },
+  "parties_en": {
+   "Democratic": "Constitutional liberals",
+   "Conservative": "Vargas supporters",
+   "Socialist": "Labour movement",
+   "Communist": "PCB (banned)",
+   "Fascist": "Integralists",
+   "Agrarian": "State oligarchies"
+  }
+ },
+ {
+  "tag": "CHL",
+  "cs": "Chile",
+  "en": "Chile",
+  "colour": "#a8605f",
+  "flag": "cl",
+  "names": "spanish",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "AUS",
+  "cs": "Austrálie",
+  "en": "Australia",
+  "colour": "#5f7fa0",
+  "flag": "h:#1f3f7f;ccan;stars:#fff",
+  "names": "english",
+  "profile": "dominion",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "NZL",
+  "cs": "Nový Zéland",
+  "en": "New Zealand",
+  "colour": "#6f8fa8",
+  "flag": "h:#1f3f7f;ccan;stars:#d8202f",
+  "names": "english",
+  "profile": "dominion",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "SLO",
+  "cs": "Slovenský stát",
+  "en": "Slovak State",
+  "colour": "#6f8fb8",
+  "flag": "h:#fff,#1f4fa0,#c8202f",
+  "names": "slovak",
+  "profile": "puppet",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "CRO",
+  "cs": "Chorvatsko",
+  "en": "Croatia",
+  "colour": "#8f5f7f",
+  "flag": "h:#c8202f,#fff,#1f4fa0;shield:#c8202f",
+  "names": "slavic_south",
+  "profile": "puppet",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "VIC",
+  "cs": "Vichistická Francie",
+  "en": "Vichy France",
+  "colour": "#5f6f9f",
+  "flag": "v:#1f3f94,#fff,#d8202f;disc:#c0a030",
+  "names": "french",
+  "profile": "regional",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "RNG",
+  "cs": "Nankingská vláda",
+  "en": "Nanking Government",
+  "colour": "#a8a05f",
+  "flag": "cn;penn:#f2c400",
+  "names": "chinese",
+  "profile": "puppet",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "ICE",
+  "cs": "Island",
+  "en": "Iceland",
+  "colour": "#6f8fb0",
+  "flag": "n:#1f4f9f,#fff,#c8202f",
+  "names": "nordic",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "KOR",
+  "cs": "Korea",
+  "en": "Korea",
+  "colour": "#7fa8c4",
+  "flag": "h:#fff;taeguk",
+  "names": "korean",
+  "profile": "small",
+  "parties_cs": {},
+  "parties_en": {}
+ },
+ {
+  "tag": "GDR",
+  "cs": "Východní Německo",
+  "en": "East Germany",
+  "colour": "#a8705c",
+  "flag": "h:#111,#c8202f,#e8b820",
+  "names": "german",
+  "profile": "regional",
+  "parties_cs": {},
+  "parties_en": {}
+ }
+]

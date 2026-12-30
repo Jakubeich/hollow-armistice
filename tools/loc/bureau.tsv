@@ -1,0 +1,135 @@
+page.tankdesign	Tanky	Tanks
+page.planedesign	Letadla	Aircraft
+veh.LightTanks.0	Lehký tank	Light tank
+veh.LightTanks.1	Lehký stíhač tanků	Light tank destroyer
+veh.LightTanks.2	Lehké samohybné dělo	Light self-propelled gun
+veh.LightTanks.3	Lehký protiletadlový tank	Light anti-air tank
+veh.MediumTanks.0	Střední tank	Medium tank
+veh.MediumTanks.1	Střední stíhač tanků	Medium tank destroyer
+veh.MediumTanks.2	Střední samohybné dělo	Medium self-propelled gun
+veh.MediumTanks.3	Střední protiletadlový tank	Medium anti-air tank
+veh.HeavyTanks.0	Těžký tank	Heavy tank
+veh.HeavyTanks.1	Těžký stíhač tanků	Heavy tank destroyer
+veh.HeavyTanks.2	Těžké samohybné dělo	Heavy self-propelled gun
+veh.HeavyTanks.3	Těžký protiletadlový tank	Heavy anti-air tank
+vd.role0	Útok a průlom. Nesmí mít protiletadlový kanon.	Attack and breakthrough. It cannot carry an anti-air gun.
+vd.role1	Ničí tanky. Potřebuje kanon; pevná nástavba unese větší.	Destroys tanks. It needs a cannon; a fixed superstructure carries a bigger one.
+vd.role2	Ostřeluje pěchotu. Potřebuje houfnici nebo raketomet.	Shells infantry. It needs a howitzer or a rocket launcher.
+vd.role3	Brání vojska před letadly. Potřebuje protiletadlový kanon v otočné věži.	Guards troops against aircraft. It needs an anti-air gun in a turning turret.
+vslot.main_gun	Hlavní zbraň	Main armament
+vslot.turret	Věž	Turret
+vslot.special	Zvláštní výbava	Special module
+vslot.suspension	Pojezd	Suspension
+vslot.armour_kind	Druh pancíře	Armour type
+vslot.engine	Motor	Engine
+vslot.primary	Hlavní zbraň	Primary weapon
+vslot.weapon	Další zbraň	Secondary weapon
+kind.gun	Kanony	Cannons
+kind.howitzer	Houfnice a rakety	Howitzers and rockets
+kind.flak	Protiletadlové	Anti-air
+kind.wgun	Kulomety a kanony	Guns
+kind.wturret	Obranné věže	Defence turrets
+kind.bomb	Pumy a rakety	Bombs and rockets
+kind.bay	Pumovnice	Bomb bays
+kind.bay_l	Velké pumovnice	Large bomb bays
+kind.torpedo_a	Torpéda	Torpedoes
+kind.cargo	Náklad	Cargo
+kind.camera	Kamery	Cameras
+kind.special_a	Výbava	Equipment
+vd.standard	Standardní provedení	Standard version
+vd.have	Máte: {0}	You have: {0}
+vd.pick_tip	Hotové návrhy. V závorce je počet linek, které návrh vyrábějí.	Finished designs. The number of lines building the design is in brackets.
+vd.engines	Letoun nese motory: {0}	Engines on this aircraft: {0}
+vd.turret	Zbraně a věž	Weapons and turret
+vd.chassis	Podvozek, pancíř a motor	Chassis, armour and engine
+vd.weapons	Zbraně	Weapons
+vd.airframe	Motor a výbava	Engine and equipment
+vd.armour	Síla pancíře	Armour thickness
+vd.engine	Výkon motoru	Engine power
+vd.armour_up	Silnější pancíř	Thicker armour
+vd.armour_down	Slabší pancíř	Thinner armour
+vd.engine_up	Silnější motor	Stronger engine
+vd.engine_down	Slabší motor	Weaker engine
+vd.level_tip	Pancíř tank zpomalí a prodraží, motor ho zrychlí. Obojí snižuje spolehlivost. Nejvyšší stupeň zvyšuje výzkum tanků. Se Shiftem po pěti.	Armour makes the tank slower and dearer, the engine makes it faster. Both lower reliability. Tank research raises the highest level. Hold Shift for steps of five.
+vd.values	Vlastnosti	Values
+vd.missions	Úkoly	Missions
+vd.lift_tip	Hmotnost výzbroje a tah motorů. Těžší letoun nevzlétne, volný tah přidává rychlost.	Weight of the equipment and thrust of the engines. A heavier aircraft cannot take off, spare thrust adds speed.
+vd.auto_tip	Osadí nejlepší moduly, které znáte, podle úkolu stroje.	Fits the best modules you know for the task of the machine.
+vd.retire_tip	Návrh zmizí ze seznamu a linky se vrátí k hlavnímu návrhu. Hotové stroje zůstanou.	The design leaves the list and its lines return to the main design. Finished machines stay.
+vd.save_tank	Uloží nový návrh. Každý vyměněný modul stojí 2 armádní zkušenosti, každý stupeň pancíře nebo motoru 0,5.	Saves a new design. Every replaced module costs 2 army experience, every level of armour or engine 0.5.
+vd.save_air	Uloží nový návrh. Každý vyměněný modul stojí 3 letecké zkušenosti.	Saves a new design. Every replaced module costs 3 air experience.
+vd.exp_army	Armádní zkušenosti: {0}	Army experience: {0}
+vd.exp_air	Letecké zkušenosti: {0}	Air experience: {0}
+vd.troops	Stroje, které máte: {0}	Machines you have: {0}
+vd.all_standard	Vojska mají standardní stroje.	The troops have standard machines.
+vd.field_tip	Průměr všech strojů proti standardu. Vybraný návrh: {0}	Average of all machines against the standard. The chosen design: {0}
+vd.how	Nový návrh se k vojákům dostane teprve s novou výrobou. Starší stroje slouží dál a průměr se mění postupně.	A new design reaches the troops only with new production. Older machines keep serving and the average changes gradually.
+vd.lines	Výrobní linky	Production lines
+vd.no_lines	Tento druh se nikde nevyrábí. Výrobu změníte na stránce Výroba.	This kind is not built anywhere. Change it on the Production page.
+vd.line_tip	Kliknutím dáte lince vybraný návrh, dalším kliknutím ji vrátíte k hlavnímu. Linka ztratí část zkušenosti.	Click to give the line the chosen design, click again to return it to the main one. The line loses part of its experience.
+vd.variant	Návrh	Design
+vd.main	Hlavní: {0}	Main: {0}
+vd.open	Otevřít návrh	Open the design
+vd.go_tip	Tanky a letadla se skládají z modulů.	Tanks and aircraft are made of modules.
+design.created	Návrh byl uložen	The design was saved
+bureau.modules	Tento stroj se skládá z modulů	This machine is made of modules
+bureau.twice	Stejný modul už je na stroji	The same module is already fitted
+bureau.heavy	Letoun je příliš těžký pro své motory	The aircraft is too heavy for its engines
+bureau.level	Tak silný pancíř nebo motor ještě neumíte	You cannot build armour or an engine that strong yet
+bureau.gun	Zbraň je příliš velká pro tuto věž	The gun is too big for this turret
+bureau.role_tank	Tank nesmí mít protiletadlovou zbraň	A tank cannot carry an anti-air gun
+bureau.role_hunter	Stíhač tanků potřebuje kanon	A tank destroyer needs a cannon
+bureau.role_howitzer	Samohybné dělo potřebuje houfnici	A self-propelled gun needs a howitzer
+bureau.role_flak	Potřebuje protiletadlový kanon v otočné věži	It needs an anti-air gun in a turning turret
+bureau.exp	Chybějí zkušenosti	Not enough experience
+bureau.side	Tento návrh vyrábějí jen linky, kterým ho určíte	Only lines you choose can build this design
+air.no_work	V oblasti teď není žádný cíl	There is no target in the zone now
+air.coverage	Pokrytí oblasti	Coverage of the zone
+air.over_zone	Nebe nad oblastí {0}	The sky over {0}
+air.zone_size	Kraje: {0} · {1} km²	Regions: {0} · {1} km²
+air.zone_cover	Vybraná křídla pokryjí {0} % oblasti	The chosen wings cover {0}% of the zone
+air.zone_planes	Naše a spojenecká letadla: {0}	Our and allied planes: {0}
+bf.att_sky	Nepřítel ovládá nebe nad útočníkem	The enemy rules the sky over the attacker
+bf.def_sky	Nepřítel ovládá nebe nad obráncem	The enemy rules the sky over the defender
+ai.machine	{0} {1}	{0} {1}
+unit.break	Průlom	Breakthrough
+unit.flak	Protiletadlová palba	Anti-air
+cmdname.vehicle_design	Návrh tanku nebo letadla	Tank or aircraft design
+cmdname.design_retire	Vyřazení návrhu	Retiring a design
+cmdname.line_design	Návrh pro linku	Design for a line
+ability.probe	Průzkumný útok	Probing attack
+ability.probe.d	Divize útočí o 25 % slaběji, ale zůstanou zakopané.	Divisions attack 25 % weaker but stay dug in.
+ability.siege	Obléhací dělostřelectvo	Siege artillery
+ability.siege.d	Útok na opevnění je o 30 % silnější a pevnosti se ničí pětkrát rychleji.	Attacks on forts are 30 % stronger and forts are destroyed five times faster.
+ability.bridges	Provizorní mosty	Makeshift bridges
+ability.bridges.d	Postih za útok přes řeku klesne o 18 procentních bodů.	The penalty for attacks across rivers falls by 18 percentage points.
+ability.supplies	Zásoby navíc	Extra supplies
+ability.supplies.d	Divize spotřebují o 45 % méně zásob a déle vydrží v obklíčení.	Divisions use 45 % fewer supplies and last longer when cut off.
+ability.gliders	Kluzáky	Gliders
+ability.gliders.d	Výsadku stačí polovina letadel, má poloviční ztráty a drží víc soudržnosti.	A drop needs half the planes, takes half the losses and keeps more cohesion.
+ability.landing	Plán vylodění	Naval assault plan
+ability.landing.d	Příprava vylodění trvá polovinu času.	Preparing a landing takes half the time.
+ability.closed	Velitel nemá potřebnou vlastnost	The commander lacks the needed trait
+ability.by	Odemyká vlastnost: {0}	Opened by the trait: {0}
+cause.last_man	Útoky a obrana za každou cenu	Attacks and defence at any cost
+talent.need_marshal	Jen pro polní maršály	Field marshals only
+talent.siege	Dobyvatel pevností	Fortress buster
+talent.siege.d	Útok na opevnění je o 10 % silnější. Odemyká obléhací dělostřelectvo.	Attacks on forts are 10 % stronger. Opens siege artillery.
+talent.ambusher	Mistr zálohy	Ambusher
+talent.ambusher.d	Divize se zakopávají o polovinu rychleji.	Divisions dig in half as fast again.
+talent.commando	Velitel výsadků	Commando
+talent.commando.d	Speciální jednotky bojují o 10 % lépe. Odemyká kluzáky.	Special forces fight 10 % better. Opens gliders.
+talent.invader	Velitel vylodění	Naval invader
+talent.invader.d	Vylodění se připravuje o 30 % rychleji. Odemyká plán vylodění.	Landings are prepared 30 % faster. Opens the naval assault plan.
+talent.organiser	Organizátor	Organiser
+talent.organiser.d	Plány se připravují o 30 % rychleji.	Plans are prepared 30 % faster.
+talent.trickster	Taktik	Trickster
+talent.trickster.d	Průzkum v bitvách je o 10 bodů lepší, takže častěji přijde protitah.	Scouting in battles is 10 points better, so counters come more often.
+talent.m_attack	Útočná doktrína	Offensive doctrine
+talent.m_attack.d	Divize všech podřízených armád útočí o 6 % lépe.	Divisions of all armies below attack 6 % better.
+talent.m_defence	Obranná doktrína	Defensive doctrine
+talent.m_defence.d	Divize všech podřízených armád se brání o 6 % lépe.	Divisions of all armies below defend 6 % better.
+talent.m_supply	Mistr zásobování	Logistics wizard
+talent.m_supply.d	Podřízené armády spotřebují o 8 % méně zásob.	Armies below use 8 % fewer supplies.
+talent.m_reserve	Zálohy především	Reserves first
+talent.m_reserve.d	Podřízené armády obnovují soudržnost o 10 % rychleji.	Armies below recover cohesion 10 % faster.

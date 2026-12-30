@@ -1,0 +1,225 @@
+menu.multiplayer	Hra více hráčů	Multiplayer
+menu.custom	Vlastní scénáře	Custom scenarios
+menu.mods	Modifikace	Modifications
+menu.history	Historický přehled	Historical overview
+ui.back	Zpět	Back
+net.intro	Dva až osm hráčů v místní síti nebo přes přímou adresu. Svět počítá hostitel, ostatní dostávají jen to, co jejich stát smí vědět. Účet není potřeba.	Two to eight players on a local network or over a direct address. The host runs the world, the others receive only what their state may know. No account is needed.
+net.player	Hráč	Player
+net.your_name	Vaše jméno	Your name
+net.found	Založit místnost	Create a room
+net.room	Název místnosti	Room name
+net.room_default	Kampaň – {0}	Campaign – {0}
+net.code	Vstupní kód	Entry code
+net.code_hint	prázdné = kdokoli v síti	empty = anyone on the network
+net.code_ask	Místnost „{0}“ chce vstupní kód.	The room “{0}” asks for an entry code.
+net.port	Port	Port
+net.port_note	Při hře přes internet musí být port na routeru přesměrován na počítač hostitele.	For play over the internet the router must forward this port to the host's computer.
+net.port_busy	Port nelze otevřít: {0}	The port cannot be opened: {0}
+net.continue_saved	Pokračovat v uložené hře	Continue a saved game
+net.no_saves	Žádná uložená hra více hráčů tu není.	There is no saved multiplayer game.
+net.direct	Přímé připojení	Direct connection
+net.address	Adresa hostitele	Host address
+net.need_address	Napište adresu hostitele.	Enter the host's address.
+net.join	Připojit se	Join
+net.return	Vrátit se k {0}	Return to {0}
+net.return_tip	Obnoví vaše místo v poslední síťové hře, pokud hostitel ještě hraje.	Takes your seat in the last network game again if the host is still playing.
+net.local	Místnosti v místní síti	Rooms on the local network
+net.search	Hledat	Search
+net.searching	Hledám místnosti…	Looking for rooms…
+net.none_found	Zatím nic. Stiskněte Hledat, nebo se připojte přes adresu.	Nothing yet. Press Search or connect by address.
+net.pick_room	Vyberte místnost.	Pick a room.
+net.room_info	Hráčů: {0}, {1}, {2}	Players: {0}, {1}, {2}
+net.running_now	hra už běží	already running
+net.share	Ostatní se připojí na {0}, port {1}.	Others connect to {0}, port {1}.
+net.with_code	Vstupní kód: {0}	Entry code: {0}
+net.scenario	Kampaň	Campaign
+net.fog	Skryté informace	Hidden information
+net.fog_tip	Každý vidí jen vlastní stát, spojence a zjištěné jednotky. Bez této volby vidí všichni všechno.	Everyone sees only their own state, allies and discovered units. Without this option everybody sees everything.
+net.anyone_speed	Rychlost mění kdokoli	Anyone sets the speed
+net.anyone_speed_tip	Vypnuto: rychlost času mění jen hostitel. Zastavit čas smí vždy každý.	Off: only the host changes the speed of time. Anyone may always pause.
+net.observers	Povolit pozorovatele	Allow observers
+net.observers_tip	Pozorovatel nevydává rozkazy a vidí celý svět. Povolte ho jen lidem, kterým věříte.	An observer gives no orders and sees the whole world. Allow it only for people you trust.
+net.observer	Pozorovatel	Observer
+net.observer_tip	Sledujete hru z pohledu zvoleného státu a nevydáváte rozkazy.	You watch the game from the chosen state and give no orders.
+net.whole	celá vláda	whole government
+net.your_state	Váš stát	Your state
+net.your_areas	Vaše odpovědnost	Your responsibility
+net.pick_country	– vyberte stát –	– pick a state –
+net.need_area	Nechte si aspoň jednu oblast.	Keep at least one area.
+net.area.politics	politika	politics
+net.area.diplomacy	diplomacie	diplomacy
+net.area.economy	hospodářství	economy
+net.area.army	pozemní vojsko	army
+net.area.air	letectvo	air force
+net.area.navy	námořnictvo	navy
+net.players	Hráči	Players
+net.host	hostitel	host
+net.no_country	stát zatím nevybral	no state chosen yet
+net.away	odpojen	disconnected
+net.is_ready	připraven	ready
+net.choosing	vybírá	choosing
+net.ready	Připraven	Ready
+net.not_yet	Ještě ne	Not yet
+net.ready_all	Všichni jsou připraveni.	Everyone is ready.
+net.start	Začít kampaň	Start the campaign
+net.kick	Odebrat z místnosti	Remove from the room
+net.let_ai	Předat AI	Hand to the AI
+net.let_ai_tip	Stát povede počítač, dokud se hráč nevrátí.	The computer leads the state until the player returns.
+net.led_by_ai	vede AI	led by the AI
+net.chat	Zprávy	Messages
+net.write	Napište zprávu	Write a message
+net.send	Odeslat	Send
+net.ping	Odezva {0} ms	Ping {0} ms
+net.connecting	Připojuji se…	Connecting…
+net.reconnecting	Spojení vypadlo, zkouším ho obnovit.	The connection dropped, trying to restore it.
+net.paused_by	čas zastavil: {0}	time stopped by: {0}
+net.host_saves	Společnou hru ukládá hostitel.	The host saves the shared game.
+net.no_seat	Toto místo už neexistuje.	This seat no longer exists.
+net.running	Hra už běží, stát teď změnit nejde.	The game is already running, the state cannot be changed now.
+net.no_observers	Hostitel pozorovatele nepovolil.	The host does not allow observers.
+net.taken	Tuto oblast u tohoto státu už řídí někdo jiný.	Someone else already leads this area of this state.
+net.host_country	Vyberte si stát.	Pick your state.
+net.not_ready	Čeká se na ostatní hráče.	Waiting for the other players.
+net.not_allowed	Tuto změnu smí provést jen hostitel.	Only the host may change this.
+net.paused_other	Čas zastavil jiný hráč. Spustit ho může on nebo hostitel.	Another player stopped the time. They or the host can start it again.
+net.not_running	Hra ještě neběží.	The game is not running yet.
+net.not_your_area	Tuto oblast řídí jiný hráč: {0}.	Another player leads this area: {0}.
+net.too_late	Rozkaz dorazil pozdě, svět mezitím pokročil o {0} hodin.	The order arrived late, the world has moved on by {0} hours.
+net.too_many	Příliš mnoho rozkazů za sekundu.	Too many orders per second.
+net.bad_code	Vstupní kód nesouhlasí.	The entry code is wrong.
+net.other_version	Hostitel má jinou verzi hry: {0}.	The host has another version of the game: {0}.
+net.other_content	Hostitel má jiná data nebo jiné modifikace. Srovnejte je a připojte se znovu.	The host uses other data or other modifications. Make them the same and join again.
+net.full	Místnost je plná.	The room is full.
+net.kicked	Hostitel vás z místnosti odebral.	The host removed you from the room.
+net.host_left	Hostitel hru ukončil.	The host ended the game.
+net.no_such_state	V této kampani zvolený stát není.	The chosen state is not in this campaign.
+net.lost	Spojení bylo přerušeno.	The connection was lost.
+net.silent	Druhá strana neodpovídá.	The other side does not answer.
+net.slow	Spojení je příliš pomalé.	The connection is too slow.
+net.closed	Spojení bylo ukončeno.	The connection was closed.
+net.bad_data	Přišla poškozená data.	Damaged data arrived.
+net.unreachable	Na této adrese nikdo neodpovídá. Zkontrolujte adresu, port a firewall.	Nobody answers at this address. Check the address, the port and the firewall.
+net.started	Kampaň začíná. Čas spustí hostitel.	The campaign begins. The host starts the time.
+net.paused	{0} zastavuje čas.	{0} stops the time.
+net.resumed	{0} spouští čas.	{0} starts the time.
+net.joined	{0} přichází do místnosti.	{0} enters the room.
+net.left	{0} ztrácí spojení.	{0} loses the connection.
+net.back	{0} je zpět.	{0} is back.
+net.ai_leads	{0}: do návratu hráče vládne AI.	{0}: the AI governs until the player returns.
+cmd.unknown	Neznámý příkaz.	Unknown order.
+mods.none	Žádné modifikace tu nejsou.	There are no modifications.
+mods.intro	Modifikace mění jen data hry, žádný kód nespouštějí. Načítají se shora dolů a pozdější přepisuje dřívější.	Modifications change only game data and never run code. They load from top to bottom and a later one overrides an earlier one.
+mods.toggle	Zapnout nebo vypnout	Turn on or off
+mods.info	Verze {0}, autor {1}, pro hru {2}	Version {0}, author {1}, for game {2}
+mods.needs	vyžaduje: {0}	requires: {0}
+mods.earlier	Načíst dřív	Load earlier
+mods.later	Načíst později	Load later
+mods.current	Tato sestava je právě zapnutá.	This set is active now.
+mods.changed	Změna začne platit po kontrole a použití.	The change takes effect after it is checked and applied.
+mods.checking	Kontroluji všechna data…	Checking all data…
+mods.apply	Zkontrolovat a použít	Check and apply
+mods.applied	Zapnuto modifikací: {0}	Active modifications: {0}
+mods.folder	Otevřít složku	Open the folder
+mods.disabled	Některá modifikace má chybu, hra proto všechny vypnula.	A modification has an error, so the game turned all of them off.
+save.use_mods	Zapnout její modifikace	Use its modifications
+save.use_mods_tip	Zapne stejnou sestavu modifikací, s jakou byla hra uložena, a načte ji.	Activates the same modifications the game was saved with and loads it.
+save.missing_mods	Chybí modifikace: {0}	Missing modifications: {0}
+custom.new_from	Nový scénář podle:	New scenario based on:
+custom.none	Zatím tu nic není. Vyberte základ a upravte jeho hodnoty.	Nothing here yet. Pick a base and change its values.
+custom.from_mod	z modifikace {0}	from modification {0}
+custom.edit	Upravit	Edit
+custom.delete	Smazat scénář	Delete scenario
+custom.delete_ask	Smazat „{0}“? Uložené hry z něj zůstanou.	Delete “{0}”? Games saved from it will stay.
+custom.default	Můj scénář – {0}	My scenario – {0}
+custom.about	krátký popis	short description
+custom.editor	Úprava scénáře	Scenario editor
+custom.name	Název	Name
+custom.note	Popis	Description
+custom.original	Původní hodnota: {0}	Original value: {0}
+custom.changed	Zelená čísla se liší od původního scénáře.	Green numbers differ from the original scenario.
+custom.save_play	Uložit a hrát	Save and play
+custom.need_name	Scénář potřebuje název.	The scenario needs a name.
+custom.saved	Scénář je uložený.	The scenario is saved.
+custom.lhota.stock	Zásoby v Brodu	Stock at Brod
+custom.lhota.flood	Kapacita mostu od třetího dne	Bridge capacity from day three
+custom.lhota.detour_cap	Kapacita objížďky	Detour capacity
+custom.lhota.detour_cost	Práce na objížďce	Work on the detour
+custom.lhota.work	Práce čety za den	Crew work per day
+custom.lhota.town	Denní potřeba Hrádku	Daily need of Hrádek
+custom.lhota.garrison	Denní potřeba Sedla	Daily need of Sedlo
+custom.lhota.goal	Cíl: zásilky do Hrádku	Goal: shipments to Hrádek
+custom.lhota.trust	Počáteční důvěra	Starting trust
+custom.islands.days	Délka ve dnech	Length in days
+custom.islands.goal	Cíl: balíky na ostrově	Goal: packages on the island
+custom.islands.return	Cíl: lodě doma	Goal: ships back home
+custom.islands.load	Náklad jedné lodě	Load of one ship
+custom.islands.quay	Vykládka mola za den	Quay unloading per day
+custom.islands.escorts	Doprovodné lodě	Escort ships
+custom.islands.base_stock	Zásoby základny	Base stock
+custom.islands.storm_at	Bouře začne po hodinách	Storm starts after hours
+custom.islands.storm_len	Bouře trvá hodin	Storm lasts hours
+custom.islands.raider	Šance křižníku najít konvoj (z 1000)	Raider's chance to find a convoy (of 1000)
+custom.congress.days	Délka jednání ve dnech	Length of the talks in days
+custom.congress.points	Jednání za den	Sessions per day
+custom.congress.treasury	Peníze na jednání	Money for the talks
+custom.congress.primori	Požadavky Přímoří	Demands of Přímoří
+custom.congress.kordie	Požadavky Kordie	Demands of Kordie
+custom.congress.unie	Požadavky Unie národů	Demands of the Union of Nations
+custom.congress.port_work	Práce na opravě přístavu	Work on the port repair
+custom.congress.supplies	Cíl: dodávky do vnitrozemí	Goal: inland supplies
+custom.congress.brigades	Brigády v Podlesí	Brigades in Podlesí
+custom.congress.area	Cíl: fungující správa v %	Goal: working administration in %
+lhota.err.finished	Scénář už skončil.	The scenario is over.
+hist.intro	Co se v letech 1937–1949 opravdu stalo. Kampaň se od těchto událostí může odchýlit vašimi rozhodnutími i rozhodnutími ostatních vlád.	What really happened between 1937 and 1949. A campaign may depart from these events through your decisions and those of other governments.
+hist.1937.07.07	Střelba u mostu Lu-kou-čchiao u Pekingu přerůstá v otevřenou válku Japonska s Čínou.	Shooting at the Lugou Bridge near Beijing grows into open war between Japan and China.
+hist.1937.12.13	Japonské vojsko obsazuje Nanking. Následují masové vraždy civilistů a zajatců.	Japanese troops take Nanjing. Mass killings of civilians and prisoners follow.
+hist.1938.03.12	Německé vojsko vstupuje do Rakouska, země je připojena k Německu.	German troops enter Austria and the country is annexed to Germany.
+hist.1938.09.30	V Mnichově se Německo, Itálie, Británie a Francie dohodly na odstoupení československého pohraničí.	In Munich Germany, Italy, Britain and France agree on the cession of the Czechoslovak borderlands.
+hist.1939.03.15	Německo obsazuje zbytek českých zemí. Den předtím vyhlásilo samostatnost Slovensko.	Germany occupies the rest of the Czech lands. Slovakia had declared independence the day before.
+hist.1939.04.01	Končí španělská občanská válka vítězstvím nacionalistů.	The Spanish Civil War ends with a Nationalist victory.
+hist.1939.08.23	Německo a Sovětský svaz podepisují smlouvu o neútočení s tajným dodatkem o rozdělení východní Evropy.	Germany and the Soviet Union sign a non-aggression pact with a secret protocol dividing eastern Europe.
+hist.1939.09.01	Německo útočí na Polsko. O dva dny později mu vyhlašují válku Británie a Francie.	Germany attacks Poland. Two days later Britain and France declare war on it.
+hist.1939.09.17	Do východního Polska vstupuje Rudá armáda.	The Red Army enters eastern Poland.
+hist.1939.11.30	Sovětský svaz útočí na Finsko, začíná zimní válka. Mír je podepsán v březnu 1940.	The Soviet Union attacks Finland and the Winter War begins. Peace is signed in March 1940.
+hist.1940.04.09	Německo přepadá Dánsko a Norsko.	Germany invades Denmark and Norway.
+hist.1940.05.10	Začíná německý útok na Nizozemsko, Belgii, Lucembursko a Francii.	The German attack on the Netherlands, Belgium, Luxembourg and France begins.
+hist.1940.06.22	Francie podepisuje příměří s Německem.	France signs an armistice with Germany.
+hist.1940.09.27	Německo, Itálie a Japonsko uzavírají Pakt tří.	Germany, Italy and Japan conclude the Tripartite Pact.
+hist.1940.10.28	Itálie útočí z Albánie na Řecko.	Italy attacks Greece from Albania.
+hist.1941.04.06	Německo útočí na Jugoslávii a Řecko.	Germany attacks Yugoslavia and Greece.
+hist.1941.06.22	Německo a jeho spojenci útočí na Sovětský svaz.	Germany and its allies attack the Soviet Union.
+hist.1941.12.07	Japonsko útočí na Pearl Harbor. Válka se rozšiřuje na celé Tichomoří.	Japan attacks Pearl Harbor. The war spreads across the whole Pacific.
+hist.1942.06.04	Začíná bitva u Midway, Japonsko v ní ztrácí čtyři letadlové lodě.	The Battle of Midway begins; Japan loses four aircraft carriers in it.
+hist.1942.11.08	Spojenci se vyloďují v Maroku a Alžírsku.	The Allies land in Morocco and Algeria.
+hist.1943.02.02	U Stalingradu kapituluje zbytek obklíčené německé 6. armády.	The rest of the encircled German 6th Army surrenders at Stalingrad.
+hist.1943.07.10	Spojenci se vyloďují na Sicílii. Mussolini je sesazen 25. července.	The Allies land in Sicily. Mussolini is deposed on 25 July.
+hist.1943.09.08	Itálie oznamuje příměří se Spojenci. Německo obsazuje její sever a střed.	Italy announces an armistice with the Allies. Germany occupies its north and centre.
+hist.1944.06.06	Spojenci se vyloďují v Normandii.	The Allies land in Normandy.
+hist.1944.08.01	Začíná Varšavské povstání, 29. srpna Slovenské národní povstání.	The Warsaw Uprising begins, followed by the Slovak National Uprising on 29 August.
+hist.1944.08.25	Osvobození Paříže.	Paris is liberated.
+hist.1945.01.27	Rudá armáda osvobozuje tábor Osvětim-Březinka. Nacistický režim zavraždil během války asi šest milionů Židů a miliony dalších lidí.	The Red Army liberates the camp of Auschwitz-Birkenau. During the war the Nazi regime murdered about six million Jews and millions of other people.
+hist.1945.05.05	Začíná Pražské povstání.	The Prague Uprising begins.
+hist.1945.05.08	Německo se bezpodmínečně vzdává, válka v Evropě končí.	Germany surrenders unconditionally and the war in Europe ends.
+hist.1945.08.06	Atomová bomba ničí Hirošimu, 9. srpna druhá Nagasaki.	An atomic bomb destroys Hiroshima, a second one Nagasaki on 9 August.
+hist.1945.09.02	Japonsko podepisuje kapitulaci.	Japan signs the surrender.
+hist.1945.10.24	Vstupuje v platnost Charta Organizace spojených národů.	The Charter of the United Nations comes into force.
+hist.1946.10.01	Mezinárodní vojenský tribunál v Norimberku vynáší rozsudky.	The International Military Tribunal in Nuremberg delivers its verdicts.
+hist.1947.02.10	V Paříži jsou podepsány mírové smlouvy s Itálií, Rumunskem, Maďarskem, Bulharskem a Finskem.	Peace treaties with Italy, Romania, Hungary, Bulgaria and Finland are signed in Paris.
+hist.1947.06.05	George Marshall navrhuje program hospodářské pomoci Evropě.	George Marshall proposes a programme of economic aid to Europe.
+hist.1947.08.15	Britská Indie získává nezávislost a rozděluje se na Indii a Pákistán.	British India becomes independent and is divided into India and Pakistan.
+hist.1948.02.25	V Československu přebírá moc komunistická strana.	The Communist Party takes power in Czechoslovakia.
+hist.1948.05.14	Je vyhlášen Stát Izrael, následujícího dne začíná válka se sousedními arabskými státy.	The State of Israel is proclaimed; the next day war with the neighbouring Arab states begins.
+hist.1948.06.24	Začíná sovětská blokáda západního Berlína, město zásobuje letecký most.	The Soviet blockade of West Berlin begins and an airlift supplies the city.
+hist.1949.04.04	Dvanáct států podepisuje ve Washingtonu Severoatlantickou smlouvu.	Twelve states sign the North Atlantic Treaty in Washington.
+hist.1949.05.23	Vzniká Spolková republika Německo, 7. října Německá demokratická republika.	The Federal Republic of Germany is founded, followed by the German Democratic Republic on 7 October.
+hist.1949.10.01	V Pekingu je vyhlášena Čínská lidová republika.	The People's Republic of China is proclaimed in Beijing.
+
+custom.save	Uložit	Save
+replay.title	Záznam hry	Replay
+replay.play	Přehrát	Replay
+replay.tip	Ukáže kampaň znovu od začátku se stejnými rozhodnutími. Uložená hra se nezmění.	Shows the campaign again from the start with the same decisions. The saved game stays unchanged.
+replay.begin	Přehrávám kampaň do {0}. Čas spustíte dole.	Replaying the campaign until {0}. Start the time below.
+replay.same	Záznam skončil. Svět je po přehrání do posledního čísla stejný jako v uložené hře.	The replay is over. The world is the same as in the saved game down to the last number.
+replay.differs	Záznam skončil, ale svět se od uložené hry liší. Hra byla nejspíš uložena v jiné verzi.	The replay is over but the world differs from the saved game. It was probably saved in another version.
+replay.no_save	Záznam se neukládá, původní hra zůstává uložená.	A replay is not saved, the original game stays saved.
+replay.other_data	Tuto hru nelze přehrát, vznikla s jinými daty.	This game cannot be replayed because it was made with other data.

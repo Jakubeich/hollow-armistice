@@ -1,0 +1,362 @@
+[
+ {
+  "id": "gun_light_1",
+  "kind": "gun_light",
+  "icon": "target",
+  "attack": 14,
+  "work": 200
+ },
+ {
+  "id": "gun_light_2",
+  "kind": "gun_light",
+  "icon": "target",
+  "tech": "dual_guns",
+  "attack": 15,
+  "anti_air": 8,
+  "work": 330
+ },
+ {
+  "id": "gun_light_3",
+  "kind": "gun_light",
+  "icon": "target",
+  "tech": "fire_control",
+  "attack": 22,
+  "work": 380
+ },
+ {
+  "id": "gun_medium_1",
+  "kind": "gun_medium",
+  "icon": "target",
+  "attack": 40,
+  "work": 900
+ },
+ {
+  "id": "gun_medium_2",
+  "kind": "gun_medium",
+  "icon": "target",
+  "tech": "fire_control",
+  "attack": 52,
+  "speed": -1,
+  "work": 1300
+ },
+ {
+  "id": "gun_medium_3",
+  "kind": "gun_medium",
+  "icon": "target",
+  "tech": "radar_fire",
+  "attack": 58,
+  "anti_air": 8,
+  "work": 1650
+ },
+ {
+  "id": "gun_heavy_1",
+  "kind": "gun_heavy",
+  "icon": "target",
+  "attack": 66,
+  "work": 1600
+ },
+ {
+  "id": "gun_heavy_2",
+  "kind": "gun_heavy",
+  "icon": "target",
+  "tech": "fire_control",
+  "attack": 80,
+  "speed": -1,
+  "work": 2200
+ },
+ {
+  "id": "gun_heavy_3",
+  "kind": "gun_heavy",
+  "icon": "target",
+  "tech": "radar_fire",
+  "attack": 88,
+  "speed": -1,
+  "work": 2600
+ },
+ {
+  "id": "gun_main_1",
+  "kind": "gun_main",
+  "icon": "target",
+  "attack": 85,
+  "work": 4500
+ },
+ {
+  "id": "gun_main_2",
+  "kind": "gun_main",
+  "icon": "target",
+  "tech": "fire_control",
+  "attack": 104,
+  "speed": -1,
+  "work": 5900
+ },
+ {
+  "id": "gun_main_3",
+  "kind": "gun_main",
+  "icon": "target",
+  "tech": "radar_fire",
+  "attack": 116,
+  "speed": -1,
+  "work": 6900
+ },
+ {
+  "id": "second_1",
+  "kind": "second",
+  "icon": "sword",
+  "attack": 10,
+  "anti_air": 4,
+  "work": 500
+ },
+ {
+  "id": "second_2",
+  "kind": "second",
+  "icon": "sword",
+  "tech": "dual_guns",
+  "attack": 11,
+  "anti_air": 15,
+  "work": 850
+ },
+ {
+  "id": "aa_1",
+  "kind": "aa",
+  "icon": "plane",
+  "anti_air": 6,
+  "work": 80
+ },
+ {
+  "id": "aa_2",
+  "kind": "aa",
+  "icon": "plane",
+  "tech": "dual_guns",
+  "anti_air": 12,
+  "work": 170
+ },
+ {
+  "id": "aa_3",
+  "kind": "aa",
+  "icon": "plane",
+  "tech": "radar_fire",
+  "anti_air": 20,
+  "work": 300
+ },
+ {
+  "id": "torpedo_1",
+  "kind": "torpedo",
+  "icon": "drop",
+  "torpedo": 16,
+  "work": 250
+ },
+ {
+  "id": "torpedo_2",
+  "kind": "torpedo",
+  "icon": "drop",
+  "tech": "fire_control",
+  "torpedo": 23,
+  "work": 360
+ },
+ {
+  "id": "torpedo_3",
+  "kind": "torpedo",
+  "icon": "drop",
+  "tech": "torpedo_planes",
+  "year": 1941,
+  "torpedo": 30,
+  "work": 500
+ },
+ {
+  "id": "depth_1",
+  "kind": "depth",
+  "icon": "bomb",
+  "anti_sub": 10,
+  "work": 100
+ },
+ {
+  "id": "depth_2",
+  "kind": "depth",
+  "icon": "bomb",
+  "tech": "sonar",
+  "anti_sub": 16,
+  "work": 180
+ },
+ {
+  "id": "depth_3",
+  "kind": "depth",
+  "icon": "bomb",
+  "tech": "convoy_system",
+  "anti_sub": 24,
+  "work": 300
+ },
+ {
+  "id": "engine_1",
+  "kind": "engine",
+  "icon": "gear"
+ },
+ {
+  "id": "engine_2",
+  "kind": "engine",
+  "icon": "gear",
+  "tech": "efficient_boilers",
+  "speed": 2,
+  "fuel_share": 60,
+  "work_share": 60
+ },
+ {
+  "id": "engine_3",
+  "kind": "engine",
+  "icon": "gear",
+  "tech": "diesel_traction",
+  "speed": 3,
+  "range_share": 100,
+  "fuel_share": -50,
+  "work_share": 120
+ },
+ {
+  "id": "armour_0",
+  "kind": "armour",
+  "icon": "shield",
+  "hull_share": -180,
+  "speed": 2,
+  "work_share": -80
+ },
+ {
+  "id": "armour_1",
+  "kind": "armour",
+  "icon": "shield"
+ },
+ {
+  "id": "armour_2",
+  "kind": "armour",
+  "icon": "shield",
+  "tech": "heavy_guns",
+  "hull_share": 180,
+  "speed": -2,
+  "fuel_share": 50,
+  "work_share": 120
+ },
+ {
+  "id": "armour_3",
+  "kind": "armour",
+  "icon": "shield",
+  "tech": "welded_hulls",
+  "hull_share": 250,
+  "speed": -1,
+  "fuel_share": 50,
+  "work_share": 160
+ },
+ {
+  "id": "watch",
+  "kind": "sensor",
+  "icon": "eye"
+ },
+ {
+  "id": "sonar_1",
+  "kind": "sensor",
+  "icon": "ear",
+  "tech": "sonar",
+  "detection": 5,
+  "anti_sub": 8,
+  "work": 150
+ },
+ {
+  "id": "radar_1",
+  "kind": "sensor",
+  "icon": "eye",
+  "tech": "radio_ranging",
+  "year": 1939,
+  "detection": 12,
+  "work": 300
+ },
+ {
+  "id": "radar_2",
+  "kind": "sensor",
+  "icon": "eye",
+  "tech": "centimetric_radar",
+  "detection": 22,
+  "attack": 4,
+  "anti_sub": 6,
+  "work": 550
+ },
+ {
+  "id": "catapult",
+  "kind": "catapult",
+  "icon": "plane",
+  "detection": 12,
+  "work": 260
+ },
+ {
+  "id": "hangar_1",
+  "kind": "hangar",
+  "icon": "plane",
+  "planes": 30,
+  "work": 3500
+ },
+ {
+  "id": "hangar_2",
+  "kind": "hangar",
+  "icon": "plane",
+  "tech": "carrier_aviation",
+  "year": 1941,
+  "planes": 38,
+  "work": 4600
+ },
+ {
+  "id": "mine_rails",
+  "kind": "mines",
+  "icon": "seamine",
+  "mines": 6,
+  "work": 140
+ },
+ {
+  "id": "sweep_gear",
+  "kind": "mines",
+  "icon": "broom",
+  "sweep": 8,
+  "work": 110
+ },
+ {
+  "id": "tubes_1",
+  "kind": "tubes",
+  "icon": "drop",
+  "torpedo": 26,
+  "work": 400
+ },
+ {
+  "id": "tubes_2",
+  "kind": "tubes",
+  "icon": "drop",
+  "tech": "long_subs",
+  "torpedo": 34,
+  "work": 560
+ },
+ {
+  "id": "tubes_3",
+  "kind": "tubes",
+  "icon": "drop",
+  "tech": "fast_subs",
+  "torpedo": 42,
+  "work": 760
+ },
+ {
+  "id": "deck_gun",
+  "kind": "deck",
+  "icon": "target",
+  "attack": 4,
+  "work": 60
+ },
+ {
+  "id": "snorkel",
+  "kind": "deck",
+  "icon": "cloud",
+  "tech": "fast_subs",
+  "stealth": 8,
+  "speed": 2,
+  "work": 240
+ },
+ {
+  "id": "sub_tanks",
+  "kind": "tanks",
+  "icon": "depot",
+  "tech": "long_subs",
+  "range_share": 300,
+  "work": 160
+ }
+]

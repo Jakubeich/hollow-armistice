@@ -1,0 +1,148 @@
+Hollow Armistice 0.9.0 · dotnet test · začátek 2026-12-30T15:53:40 · konec 2026-12-30T15:55:14
+prošlo 145 z 145
+
+OK    00:00:16.250  11.8 many small promises do not add up to a perfect name and old ones fade
+OK    00:00:27.478  15.1 recorded commands at the same hours give the same world
+OK    00:00:00.037  15.4 a broken package is refused with the name of the file and the field
+OK    00:00:00.000  15.4 a package for another version of the game is not accepted
+OK    00:00:00.016  15.4 both bundled packages are valid and change the scenario
+OK    00:00:01.845  A battle draws tactics every day, keeps them in a save and shows them to the player
+OK    00:00:07.351  A computer government keeps the promised share for civilians until it is counted
+OK    00:00:16.885  A computer government lands by a plan of an army: the limit, the preparation and the port are those of a player
+OK    00:00:43.301  A computer government raises paratroopers for its transport planes and drops them behind the front by a plan
+OK    00:00:02.249  A fleet spreads its forces over zones, strike forces sail for a sighted enemy and mines are laid and swept
+OK    00:00:06.913  A front line spreads an army along the border and builds the planning bonus only with an attack drawn
+OK    00:00:01.495  A game saved before modules and air zones goes on
+OK    00:00:01.886  A game saved before plans, fleets and recruiting lines existed loads and goes on
+OK    00:00:36.404  A government that decided to hold the line attacks only to retake its own regions
+OK    00:00:14.933  A government that lost its homeland and its last fighting ally gives up its remnant after two months and the war can end
+OK    00:00:05.143  A landing is prepared for a week per division and needs mastery of the sea
+OK    00:00:00.063  A tank design keeps the rules of guns, roles, levels, research and experience
+OK    00:00:00.608  A wing with several missions flies the useful one; wings split, join and keep their planes
+OK    00:00:00.097  Air zones cover the world once; a wing serves the whole zone it can reach
+OK    00:00:00.152  An aircraft must lift its modules, its weapons give the missions and spare thrust gives speed
+OK    00:00:00.048  An attack weakens with the distance from bases, a region held for months becomes a base
+OK    00:00:13.746  An executed plan advances to its line; from the same start an aggressive army attacks where a careful one waits
+OK    00:00:05.905  An hour computed in parts gives the same world as a whole hour, orders included
+OK    00:00:03.584  Changes of a division template cost army experience, gained by fighting and exercises
+OK    00:00:00.034  Character changes battles, learning, preparation and prices, and takes no place of a chosen trait
+OK    00:00:00.990  Close support aircraft and heavy bombers form wings of their own and fly only what they are equipped for
+OK    00:00:00.006  Congress: 21 days, three delegations, four issues, 90 days of fulfilment
+OK    00:00:00.000  Congress: a proposal without preparation is refused with reasons and a counter-offer
+OK    00:00:00.003  Congress: fulfilment counts only what was really delivered
+OK    00:00:00.019  Congress: more than one agreement can be reached(plan: "concession")
+OK    00:00:00.004  Congress: more than one agreement can be reached(plan: "joint")
+OK    00:00:00.004  Congress: without a deal the tension decides between truce and war
+OK    00:00:00.013  Custom scenario: saved, listed again and refused with a wrong value
+OK    00:00:05.919  Delegated offices respect their limits
+OK    00:00:00.238  Distant regions order goods for the voyage as well, small ones a useful lot
+OK    00:00:00.125  Divisions have officers: deeds are remembered, medals help the division and an experienced officer becomes a general
+OK    00:00:00.085  Encircled divisions of the AI strike together at the weakest way out
+OK    00:00:00.031  Events name existing cities and a storm at sea reaches the ports
+OK    00:00:00.080  Every standard vehicle can be built, has the values of its battalion and every module does something
+OK    00:00:00.031  Every state that an event may found is prepared in the campaign(scenario: "1937")
+OK    00:00:00.026  Every state that an event may found is prepared in the campaign(scenario: "1941")
+OK    00:00:03.918  Exercise, joining of weak divisions and orders one after another keep people and equipment
+OK    00:00:01.161  Exhausted opponents settle for a draw only when no strong third state fights the same enemy(helped: False)
+OK    00:00:11.261  Exhausted opponents settle for a draw only when no strong third state fights the same enemy(helped: True)
+OK    00:00:05.690  Fallback line, area defence and their rules
+OK    00:00:01.641  Fewer workers lower the staffing of factories
+OK    00:00:01.811  Generals: field marshal over at most five armies, promotion, hiring, special orders and levels
+OK    00:00:00.000  HollowArmistice.Tests.Scenarios.LhotaTests.Detour_started_on_day_one_opens_on_day_three_and_on_day_two_opens_on_day_four
+OK    00:00:00.000  HollowArmistice.Tests.Scenarios.LhotaTests.Duplicate_command_is_not_executed_twice_and_crew_is_exclusive
+OK    00:00:00.000  HollowArmistice.Tests.Scenarios.LhotaTests.Fourth_evening_without_detour_leaves_garrison_at_two_thirds
+OK    00:00:00.008  HollowArmistice.Tests.Scenarios.LhotaTests.Preview_does_not_touch_live_state
+OK    00:00:00.016  HollowArmistice.Tests.Scenarios.LhotaTests.Save_and_resume_equals_uninterrupted_run_in_phase_two
+OK    00:00:00.001  HollowArmistice.Tests.Scenarios.LhotaTests.Six_reference_plans(number: 1, json: "{\"case\":1,\"build_day\":0,\"military_first_days\"···)
+OK    00:00:00.005  HollowArmistice.Tests.Scenarios.LhotaTests.Six_reference_plans(number: 2, json: "{\"case\":2,\"build_day\":0,\"military_first_days\"···)
+OK    00:00:00.000  HollowArmistice.Tests.Scenarios.LhotaTests.Six_reference_plans(number: 3, json: "{\"case\":3,\"build_day\":1,\"military_first_days\"···)
+OK    00:00:00.019  HollowArmistice.Tests.Scenarios.LhotaTests.Six_reference_plans(number: 4, json: "{\"case\":4,\"build_day\":1,\"military_first_days\"···)
+OK    00:00:00.000  HollowArmistice.Tests.Scenarios.LhotaTests.Six_reference_plans(number: 5, json: "{\"case\":5,\"build_day\":1,\"military_first_days\"···)
+OK    00:00:00.000  HollowArmistice.Tests.Scenarios.LhotaTests.Six_reference_plans(number: 6, json: "{\"case\":6,\"build_day\":2,\"military_first_days\"···)
+OK    00:00:00.022  HollowArmistice.Tests.Scenarios.LhotaWarTests.Passive_player_loses_the_pass_and_active_player_holds_it
+OK    00:00:00.013  HollowArmistice.Tests.Scenarios.LhotaWarTests.Starting_cohesion_follows_from_the_first_five_days
+OK    00:00:00.030  HollowArmistice.Tests.Unit.CoreTests.Clock_handles_leap_years_and_daylight
+OK    00:00:00.001  HollowArmistice.Tests.Unit.CoreTests.Equal_groups_on_plain_lose_1_67_cohesion_in_first_hour
+OK    00:00:00.002  HollowArmistice.Tests.Unit.CoreTests.Fix_arithmetic_is_exact_and_large_values_do_not_overflow
+OK    00:00:00.005  HollowArmistice.Tests.Unit.CoreTests.Rng_state_is_resumable
+OK    00:00:12.616  In a war with a distant enemy a computer government gathers troops at the border of a campaign prepared in advance
+OK    00:00:00.027  Invented commanders get a character by lot, real ones only documented traits, and state traits stay with their states
+OK    00:00:00.037  Islands: a saved game continues exactly the same
+OK    00:00:00.073  Islands: careful play wins far more often than sailing without escorts
+OK    00:00:00.000  Islands: storm slows a lane, rerouting and holding change the arrival
+OK    00:00:00.002  Islands: the data keep the numbers of the assignment
+OK    00:00:00.015  Islands: the quay never unloads more than eight packages a day and no package is lost
+OK    00:00:00.000  Islands: the raider hunts only where it saw something itself
+OK    00:00:26.213  M3 stopping imports reaches production, stocks and the readiness of divisions
+OK    00:00:09.493  M3 the world runs 60 days without errors
+OK    00:00:00.215  New tanks reach the troops only as they are made, and change what the divisions can do
+OK    00:00:00.050  No screen asks the system for a language culture, which the exported game does not carry
+OK    00:00:02.754  Plans, lines and fleets survive saving and the loaded game goes on the same
+OK    00:00:01.245  Recruiting line trains the chosen number one after another, sends them to the place and into the army
+OK    00:00:06.213  Ships are designed from modules, built to the design and rebuilt in a yard
+OK    00:00:00.453  Ships move to a chosen port, and forces split and join at sea without losing a ship
+OK    00:00:00.024  Special battalions stop at a twentieth of the others and never below twenty-four
+OK    00:00:00.527  Special orders open with traits and do what they say
+OK    00:01:21.245  States without a player design better tanks and aircraft and build them
+OK    00:00:20.390  States without a player draw plans, prepare them, lead them out and give them up after the war
+OK    00:00:00.282  Support of an attack fights without advancing
+OK    00:00:04.716  T02 a cut railway holds the shipment, which later arrives whole
+OK    00:00:00.027  T02 the last train is never given to two shipments
+OK    00:00:00.005  T03 a new product costs experience, a related one less
+OK    00:00:00.001  T03 line 40 × 0,75 × 0,8 with unit cost 10 makes 12 pieces in five days
+OK    00:00:00.000  T03 no energy means no work, no material means no stored work
+OK    00:00:19.815  T04 Switzerland enclosed by the Axis buys food from a neighbour, not across a closed front
+OK    00:00:08.673  T04 an idle player and the food exporters keep enough food for two months without any order
+OK    00:00:01.410  T04 drafting takes workers from jobs and keeps the balance of people
+OK    00:00:07.488  T04 wounded come back and nobody is counted twice
+OK    00:00:01.075  T05 the order of units in the data does not change the result
+OK    00:00:01.763  T06 a contact that nobody sees any more fades and disappears
+OK    00:00:00.042  T06 a crowded port accepts only what it can unload
+OK    00:00:00.735  T06 a hostile sea closes the route and convoys look for another one
+OK    00:00:00.416  T06 no fuel, a broken runway and a short range stop aircraft with a stated reason
+OK    00:00:00.881  T07 Germany is divided only when the USSR and the western powers each hold a considerable part of it(eastern: 15, divided: False)
+OK    00:00:01.165  T07 Germany is divided only when the USSR and the western powers each hold a considerable part of it(eastern: 2, divided: False)
+OK    00:00:10.330  T07 Germany is divided only when the USSR and the western powers each hold a considerable part of it(eastern: 6, divided: True)
+OK    00:00:00.940  T07 a guarantee brings one state in once and chains end
+OK    00:00:02.250  T07 a player can sign the draft of the conference as it stands, land of an outsider cannot be given away
+OK    00:00:01.390  T07 a refused trade offer comes back as a counter-offer or a reasoned no
+OK    00:00:00.139  T07 a reward for a commitment is paid once, a second breach asks for a deposit
+OK    00:00:00.620  T07 a separate peace of one member does not cancel the final settlement of the war
+OK    00:00:00.359  T07 a side that is clearly winning refuses a ceasefire
+OK    00:00:06.979  T07 a war without a decision ends after nine years
+OK    00:00:00.076  T07 an alliance member can leave and the pact stops binding it
+OK    00:00:02.622  T07 capitulation, exile, return and a peace that really changes the map
+OK    00:00:01.446  T07 impossible peace packages are refused before anybody signs
+OK    00:00:20.804  T07 repeated ceasefires between governments lead to peace
+OK    00:00:11.968  T07 the borders of Poland and the Baltic states depend on who liberated the east(holder: "SOV")
+OK    00:00:08.580  T07 the borders of Poland and the Baltic states depend on who liberated the east(holder: "USA")
+OK    00:00:00.382  T07 the break-up of Czechoslovakia founds the Slovak State and sends the government into exile
+OK    00:00:02.603  T07 the defeat of Japan ends its client states and founds Korea
+OK    00:00:02.621  T07 the defeat of the Axis restores Austria, Czechoslovakia, Yugoslavia, Poland and one France
+OK    00:00:05.949  T07 the last ally of a defeated state signs only for itself
+OK    00:00:10.168  T07 two exhausted sides end the war together by a compromise
+OK    00:00:00.242  T08 hidden enemy units moved without observation do not change decisions
+OK    00:00:02.085  T08 the general staff reinforces a small bridgehead only as long as it can feed the troops there(divisions: 2, more: True)
+OK    00:00:06.859  T08 the general staff reinforces a small bridgehead only as long as it can feed the troops there(divisions: 20, more: False)
+OK    00:00:01.607  T09 an automatic save written beside the running game holds the state of its hour, a failure is reported
+OK    00:00:44.990  T09 save during transport, voting and an operation, 90 more days equal an uninterrupted run
+OK    00:00:00.859  T10/T08: a player receives only what the state may know
+OK    00:00:02.449  T10: a lost player stops time and returns to the same seat
+OK    00:00:01.613  T10: a repeated and a late order are refused, conflicting orders run one after another
+OK    00:00:05.965  T10: damaged data close only the connection that sent them
+OK    00:00:01.315  T10: network pause and speed
+OK    00:00:01.499  T10: players join, choose states and the host alone decides
+OK    00:00:04.422  T10: the host saves the campaign and players take their seats again
+OK    00:00:02.658  T10: the view stays equal to a fresh one after many partial updates
+OK    00:00:00.781  T10: two players share one government by areas, a third cannot take the same area
+OK    00:00:00.034  T10: wrong code, version or data are refused before the game
+OK    00:00:00.163  T11 every playable state has a government, a place, an economy, a goal and orders to give(scenario: "1937")
+OK    00:00:00.287  T11 every playable state has a government, a place, an economy, a goal and orders to give(scenario: "1941")
+OK    00:00:00.033  Tactics follow their conditions, a counter cancels the other side and scouting wins the choice
+OK    00:00:00.226  Talents need a free place and their condition, change the fight and nothing else
+OK    00:00:00.109  Tank destroyers are built by their own line, are counted apart and fill their own battalions
+OK    00:00:00.578  The final review skips states that never existed in the campaign
+OK    00:00:01.873  The seven-day comparison never touches the live game
+OK    00:00:01.829  Three goals count in the evaluation; the choice belongs to the first week
+OK    00:00:00.386  Troops exhausted on the beach go home instead of storming it again every day
+OK    00:00:09.269  Two identical runs give the same state

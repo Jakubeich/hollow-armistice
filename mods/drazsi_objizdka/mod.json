@@ -1,0 +1,5 @@
+{
+  "name": "Dražší objížďka", "name_en": "A Costlier Detour", "version": "1.0.0", "author": "Hollow Armistice", "game_version": "*", "dependencies": [],
+  "description": "Objížďka přes Pilu stojí šest jednotek práce místo čtyř, takže je hotová o den později.",
+  "description_en": "The detour through Pila costs six units of work instead of four, so it is finished a day later."
+}

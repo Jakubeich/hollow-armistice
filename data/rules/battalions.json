@@ -1,0 +1,628 @@
+[
+ {
+  "id": "Infantry",
+  "support": false,
+  "men": 1000,
+  "pressure": 10,
+  "resistance": 12,
+  "armour": 0,
+  "pierce": 2,
+  "speed": 4,
+  "supplies": 20,
+  "fuel": 0,
+  "munitions": 20,
+  "recon": 1,
+  "train_days": 60,
+  "equipment": {
+   "SmallArms": 10
+  },
+  "terrain_mod": {},
+  "tech_id": ""
+ },
+ {
+  "id": "Motorized",
+  "support": false,
+  "men": 900,
+  "pressure": 11,
+  "resistance": 12,
+  "armour": 1,
+  "pierce": 2,
+  "speed": 10,
+  "supplies": 24,
+  "fuel": 25,
+  "munitions": 22,
+  "recon": 2,
+  "train_days": 75,
+  "equipment": {
+   "SmallArms": 10,
+   "Trucks": 16
+  },
+  "terrain_mod": {},
+  "tech_id": "motorisation"
+ },
+ {
+  "id": "Mechanized",
+  "support": false,
+  "men": 850,
+  "pressure": 14,
+  "resistance": 15,
+  "armour": 3,
+  "pierce": 4,
+  "speed": 12,
+  "supplies": 28,
+  "fuel": 40,
+  "munitions": 28,
+  "recon": 2,
+  "train_days": 90,
+  "equipment": {
+   "SmallArms": 10,
+   "Trucks": 8,
+   "LightTanks": 4
+  },
+  "terrain_mod": {},
+  "tech_id": "mechanisation"
+ },
+ {
+  "id": "Cavalry",
+  "support": false,
+  "men": 800,
+  "pressure": 9,
+  "resistance": 9,
+  "armour": 0,
+  "pierce": 2,
+  "speed": 7,
+  "supplies": 24,
+  "fuel": 0,
+  "munitions": 18,
+  "recon": 4,
+  "train_days": 75,
+  "equipment": {
+   "SmallArms": 9
+  },
+  "terrain_mod": {},
+  "tech_id": ""
+ },
+ {
+  "id": "Mountain",
+  "support": false,
+  "men": 950,
+  "pressure": 10,
+  "resistance": 13,
+  "armour": 0,
+  "pierce": 2,
+  "speed": 4,
+  "supplies": 22,
+  "fuel": 0,
+  "munitions": 20,
+  "recon": 2,
+  "train_days": 90,
+  "equipment": {
+   "SmallArms": 11
+  },
+  "terrain_mod": {
+   "Mountains": 300,
+   "Hills": 150
+  },
+  "tech_id": ""
+ },
+ {
+  "id": "Marine",
+  "support": false,
+  "men": 950,
+  "pressure": 12,
+  "resistance": 12,
+  "armour": 0,
+  "pierce": 3,
+  "speed": 4,
+  "supplies": 24,
+  "fuel": 0,
+  "munitions": 24,
+  "recon": 2,
+  "train_days": 100,
+  "equipment": {
+   "SmallArms": 12
+  },
+  "terrain_mod": {
+   "Marsh": 200
+  },
+  "tech_id": "marines"
+ },
+ {
+  "id": "Airborne",
+  "support": false,
+  "men": 700,
+  "pressure": 12,
+  "resistance": 11,
+  "armour": 0,
+  "pierce": 3,
+  "speed": 4,
+  "supplies": 22,
+  "fuel": 0,
+  "munitions": 24,
+  "recon": 2,
+  "train_days": 120,
+  "equipment": {
+   "SmallArms": 12
+  },
+  "terrain_mod": {},
+  "tech_id": "airborne"
+ },
+ {
+  "id": "LightArmour",
+  "support": false,
+  "men": 500,
+  "pressure": 15,
+  "resistance": 7,
+  "armour": 4,
+  "pierce": 4,
+  "speed": 14,
+  "supplies": 26,
+  "fuel": 55,
+  "munitions": 26,
+  "recon": 4,
+  "train_days": 90,
+  "equipment": {
+   "LightTanks": 12
+  },
+  "terrain_mod": {
+   "Mountains": -500,
+   "Urban": -250,
+   "Forest": -250,
+   "Marsh": -400,
+   "Jungle": -400
+  },
+  "tech_id": ""
+ },
+ {
+  "id": "MediumArmour",
+  "support": false,
+  "men": 550,
+  "pressure": 26,
+  "resistance": 12,
+  "armour": 8,
+  "pierce": 9,
+  "speed": 12,
+  "supplies": 32,
+  "fuel": 80,
+  "munitions": 36,
+  "recon": 2,
+  "train_days": 110,
+  "equipment": {
+   "MediumTanks": 12
+  },
+  "terrain_mod": {
+   "Mountains": -500,
+   "Urban": -250,
+   "Forest": -250,
+   "Marsh": -450,
+   "Jungle": -450
+  },
+  "tech_id": "medium_armour"
+ },
+ {
+  "id": "HeavyArmour",
+  "support": false,
+  "men": 600,
+  "pressure": 34,
+  "resistance": 20,
+  "armour": 13,
+  "pierce": 13,
+  "speed": 7,
+  "supplies": 44,
+  "fuel": 120,
+  "munitions": 46,
+  "recon": 1,
+  "train_days": 120,
+  "equipment": {
+   "HeavyTanks": 10
+  },
+  "terrain_mod": {
+   "Mountains": -600,
+   "Urban": -250,
+   "Forest": -300,
+   "Marsh": -550,
+   "Jungle": -550
+  },
+  "tech_id": "heavy_armour"
+ },
+ {
+  "id": "Recon",
+  "support": true,
+  "men": 400,
+  "pressure": 4,
+  "resistance": 3,
+  "armour": 1,
+  "pierce": 1,
+  "speed": 12,
+  "supplies": 10,
+  "fuel": 10,
+  "munitions": 6,
+  "recon": 8,
+  "train_days": 60,
+  "equipment": {
+   "SmallArms": 3,
+   "Trucks": 3
+  },
+  "terrain_mod": {},
+  "tech_id": ""
+ },
+ {
+  "id": "Engineer",
+  "support": true,
+  "men": 500,
+  "pressure": 3,
+  "resistance": 6,
+  "armour": 0,
+  "pierce": 2,
+  "speed": 6,
+  "supplies": 14,
+  "fuel": 4,
+  "munitions": 10,
+  "recon": 1,
+  "train_days": 70,
+  "equipment": {
+   "SmallArms": 4,
+   "Support": 6
+  },
+  "terrain_mod": {
+   "Urban": 200,
+   "Marsh": 150
+  },
+  "tech_id": ""
+ },
+ {
+  "id": "Artillery",
+  "support": true,
+  "men": 600,
+  "pressure": 13,
+  "resistance": 5,
+  "armour": 0,
+  "pierce": 3,
+  "speed": 6,
+  "supplies": 14,
+  "fuel": 4,
+  "munitions": 40,
+  "recon": 0,
+  "train_days": 80,
+  "equipment": {
+   "Artillery": 12,
+   "Trucks": 2
+  },
+  "terrain_mod": {},
+  "tech_id": ""
+ },
+ {
+  "id": "AntiAir",
+  "support": true,
+  "men": 450,
+  "pressure": 3,
+  "resistance": 4,
+  "armour": 0,
+  "pierce": 10,
+  "speed": 6,
+  "supplies": 12,
+  "fuel": 4,
+  "munitions": 18,
+  "recon": 0,
+  "train_days": 80,
+  "equipment": {
+   "AntiAir": 8,
+   "Trucks": 2
+  },
+  "terrain_mod": {},
+  "tech_id": "",
+  "flak": 10
+ },
+ {
+  "id": "Medical",
+  "support": true,
+  "men": 350,
+  "pressure": 0,
+  "resistance": 1,
+  "armour": 0,
+  "pierce": 0,
+  "speed": 8,
+  "supplies": 8,
+  "fuel": 4,
+  "munitions": 0,
+  "recon": 0,
+  "train_days": 60,
+  "equipment": {
+   "Support": 6,
+   "Trucks": 3
+  },
+  "terrain_mod": {},
+  "tech_id": ""
+ },
+ {
+  "id": "Logistics",
+  "support": true,
+  "men": 400,
+  "pressure": 0,
+  "resistance": 1,
+  "armour": 0,
+  "pierce": 0,
+  "speed": 10,
+  "supplies": 6,
+  "fuel": 6,
+  "munitions": 0,
+  "recon": 0,
+  "train_days": 50,
+  "equipment": {
+   "Trucks": 12
+  },
+  "terrain_mod": {},
+  "tech_id": ""
+ },
+ {
+  "id": "Signals",
+  "support": true,
+  "men": 250,
+  "pressure": 1,
+  "resistance": 2,
+  "armour": 0,
+  "pierce": 0,
+  "speed": 10,
+  "supplies": 6,
+  "fuel": 3,
+  "munitions": 0,
+  "recon": 2,
+  "train_days": 70,
+  "equipment": {
+   "Support": 7
+  },
+  "terrain_mod": {},
+  "tech_id": ""
+ },
+ {
+  "id": "Garrison",
+  "support": false,
+  "men": 700,
+  "pressure": 5,
+  "resistance": 8,
+  "armour": 0,
+  "pierce": 1,
+  "speed": 3,
+  "supplies": 14,
+  "fuel": 0,
+  "munitions": 8,
+  "recon": 1,
+  "train_days": 30,
+  "equipment": {
+   "SmallArms": 6
+  },
+  "terrain_mod": {},
+  "tech_id": ""
+ },
+ {
+  "id": "LightHunter",
+  "support": false,
+  "men": 450,
+  "pressure": 8,
+  "resistance": 10,
+  "armour": 4,
+  "pierce": 11,
+  "speed": 13,
+  "supplies": 24,
+  "fuel": 55,
+  "munitions": 22,
+  "recon": 1,
+  "train_days": 90,
+  "equipment": {
+   "LightTanks": 12
+  },
+  "terrain_mod": {
+   "Mountains": -500,
+   "Urban": -250,
+   "Forest": -150,
+   "Marsh": -400,
+   "Jungle": -400
+  },
+  "tech_id": ""
+ },
+ {
+  "id": "MediumHunter",
+  "support": false,
+  "men": 500,
+  "pressure": 13,
+  "resistance": 15,
+  "armour": 8,
+  "pierce": 19,
+  "speed": 11,
+  "supplies": 30,
+  "fuel": 80,
+  "munitions": 30,
+  "recon": 1,
+  "train_days": 110,
+  "equipment": {
+   "MediumTanks": 12
+  },
+  "terrain_mod": {
+   "Mountains": -500,
+   "Urban": -250,
+   "Forest": -150,
+   "Marsh": -450,
+   "Jungle": -450
+  },
+  "tech_id": "medium_armour"
+ },
+ {
+  "id": "HeavyHunter",
+  "support": false,
+  "men": 550,
+  "pressure": 18,
+  "resistance": 23,
+  "armour": 13,
+  "pierce": 28,
+  "speed": 7,
+  "supplies": 40,
+  "fuel": 120,
+  "munitions": 40,
+  "recon": 0,
+  "train_days": 120,
+  "equipment": {
+   "HeavyTanks": 10
+  },
+  "terrain_mod": {
+   "Mountains": -600,
+   "Urban": -250,
+   "Forest": -200,
+   "Marsh": -550,
+   "Jungle": -550
+  },
+  "tech_id": "heavy_armour"
+ },
+ {
+  "id": "LightHowitzer",
+  "support": false,
+  "men": 450,
+  "pressure": 22,
+  "resistance": 5,
+  "armour": 3,
+  "pierce": 2,
+  "speed": 13,
+  "supplies": 24,
+  "fuel": 55,
+  "munitions": 46,
+  "recon": 0,
+  "train_days": 90,
+  "equipment": {
+   "LightTanks": 12
+  },
+  "terrain_mod": {
+   "Mountains": -400,
+   "Forest": -150,
+   "Marsh": -400,
+   "Jungle": -400
+  },
+  "tech_id": ""
+ },
+ {
+  "id": "MediumHowitzer",
+  "support": false,
+  "men": 500,
+  "pressure": 34,
+  "resistance": 8,
+  "armour": 6,
+  "pierce": 4,
+  "speed": 11,
+  "supplies": 30,
+  "fuel": 80,
+  "munitions": 60,
+  "recon": 0,
+  "train_days": 110,
+  "equipment": {
+   "MediumTanks": 12
+  },
+  "terrain_mod": {
+   "Mountains": -400,
+   "Forest": -150,
+   "Marsh": -450,
+   "Jungle": -450
+  },
+  "tech_id": "medium_armour"
+ },
+ {
+  "id": "HeavyHowitzer",
+  "support": false,
+  "men": 550,
+  "pressure": 46,
+  "resistance": 12,
+  "armour": 9,
+  "pierce": 6,
+  "speed": 7,
+  "supplies": 40,
+  "fuel": 120,
+  "munitions": 78,
+  "recon": 0,
+  "train_days": 120,
+  "equipment": {
+   "HeavyTanks": 10
+  },
+  "terrain_mod": {
+   "Mountains": -500,
+   "Forest": -200,
+   "Marsh": -550,
+   "Jungle": -550
+  },
+  "tech_id": "heavy_armour"
+ },
+ {
+  "id": "LightFlak",
+  "support": false,
+  "men": 400,
+  "pressure": 6,
+  "resistance": 5,
+  "armour": 3,
+  "pierce": 5,
+  "speed": 13,
+  "supplies": 22,
+  "fuel": 50,
+  "munitions": 24,
+  "recon": 1,
+  "train_days": 90,
+  "equipment": {
+   "LightTanks": 8
+  },
+  "terrain_mod": {
+   "Mountains": -400,
+   "Forest": -150,
+   "Marsh": -400,
+   "Jungle": -400
+  },
+  "tech_id": "",
+  "flak": 12
+ },
+ {
+  "id": "MediumFlak",
+  "support": false,
+  "men": 420,
+  "pressure": 8,
+  "resistance": 8,
+  "armour": 6,
+  "pierce": 7,
+  "speed": 11,
+  "supplies": 26,
+  "fuel": 72,
+  "munitions": 28,
+  "recon": 1,
+  "train_days": 110,
+  "equipment": {
+   "MediumTanks": 8
+  },
+  "terrain_mod": {
+   "Mountains": -400,
+   "Forest": -150,
+   "Marsh": -450,
+   "Jungle": -450
+  },
+  "tech_id": "medium_armour",
+  "flak": 18
+ },
+ {
+  "id": "HeavyFlak",
+  "support": false,
+  "men": 450,
+  "pressure": 11,
+  "resistance": 12,
+  "armour": 9,
+  "pierce": 10,
+  "speed": 7,
+  "supplies": 34,
+  "fuel": 100,
+  "munitions": 32,
+  "recon": 0,
+  "train_days": 120,
+  "equipment": {
+   "HeavyTanks": 8
+  },
+  "terrain_mod": {
+   "Mountains": -500,
+   "Forest": -200,
+   "Marsh": -550,
+   "Jungle": -550
+  },
+  "tech_id": "heavy_armour",
+  "flak": 24
+ }
+]

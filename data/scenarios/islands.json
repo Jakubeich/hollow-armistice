@@ -1,0 +1,14 @@
+{
+  "title": "Ostrovy v mlze", "start_date": "1941-10-06", "duration_days": 14,
+  "goal_packages": 36, "goal_ships": 4, "ship_capacity": 4, "port_daily": 8, "escorts": 3,
+  "base_use": 1, "base_stock": 4, "base_grace_days": 2, "refit_hours": 24, "reroute_hours": 8,
+  "ships": ["Vytrvalá", "Severka", "Albatros", "Majákovka", "Kormorán"],
+  // hours of one crossing at convoy speed; fog and exposure in thousandths
+  "routes": [
+    { "id": "north", "hours": 38, "fog": 700, "points": [[16, 60], [30, 26], [58, 12], [92, 16], [112, 34]] },
+    { "id": "direct", "hours": 30, "fog": 350, "points": [[16, 60], [46, 52], [80, 44], [112, 34]] },
+    { "id": "south", "hours": 34, "fog": 200, "points": [[16, 60], [40, 78], [78, 78], [104, 58], [112, 34]] }
+  ],
+  "storm": { "from_hour": 126, "hours": 44, "forecast_hour": 48, "slow": { "direct": 650, "south": 400, "north": 150 }, "damage": 60 },
+  "raider": { "route": "south", "position": 500, "replan_hours": 12, "transit_hours": 10, "sight": 230, "chance": 620, "rest_hours": 16 }
+}

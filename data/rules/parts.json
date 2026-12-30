@@ -1,0 +1,1038 @@
+[
+ {
+  "id": "mg_t",
+  "kind": "gun",
+  "icon": "rifle",
+  "size": 1,
+  "add": {
+   "Soft": 60,
+   "Hard": 5,
+   "Cost": 10
+  }
+ },
+ {
+  "id": "cannon_s1",
+  "kind": "gun",
+  "icon": "gun",
+  "size": 1,
+  "add": {
+   "Soft": 80,
+   "Hard": 60,
+   "Cost": 30
+  }
+ },
+ {
+  "id": "cannon_s2",
+  "kind": "gun",
+  "icon": "gun",
+  "size": 1,
+  "tech": "long_guns",
+  "add": {
+   "Soft": 95,
+   "Hard": 95,
+   "Cost": 45
+  }
+ },
+ {
+  "id": "howitzer_s",
+  "kind": "howitzer",
+  "icon": "gun",
+  "size": 1,
+  "add": {
+   "Soft": 130,
+   "Hard": 15,
+   "Cost": 35
+  }
+ },
+ {
+  "id": "cannon_m1",
+  "kind": "gun",
+  "icon": "gun",
+  "size": 2,
+  "add": {
+   "Soft": 160,
+   "Hard": 110,
+   "Cost": 50
+  }
+ },
+ {
+  "id": "cannon_m2",
+  "kind": "gun",
+  "icon": "gun",
+  "size": 2,
+  "tech": "medium_tank_2",
+  "add": {
+   "Soft": 180,
+   "Hard": 160,
+   "Cost": 65
+  }
+ },
+ {
+  "id": "hv_m1",
+  "kind": "gun",
+  "icon": "target",
+  "size": 2,
+  "tech": "medium_tank_2",
+  "add": {
+   "Soft": 130,
+   "Hard": 210,
+   "Cost": 75
+  }
+ },
+ {
+  "id": "hv_m2",
+  "kind": "gun",
+  "icon": "target",
+  "size": 2,
+  "tech": "medium_tank_3",
+  "add": {
+   "Soft": 145,
+   "Hard": 300,
+   "Cost": 95
+  }
+ },
+ {
+  "id": "howitzer_m",
+  "kind": "howitzer",
+  "icon": "gun",
+  "size": 2,
+  "add": {
+   "Soft": 250,
+   "Hard": 30,
+   "Cost": 60
+  }
+ },
+ {
+  "id": "rocket_m",
+  "kind": "howitzer",
+  "icon": "fire",
+  "size": 2,
+  "tech": "rocket_guns",
+  "add": {
+   "Soft": 380,
+   "Hard": 10,
+   "Defence": -20,
+   "Cost": 90
+  }
+ },
+ {
+  "id": "cannon_l1",
+  "kind": "gun",
+  "icon": "gun",
+  "size": 3,
+  "add": {
+   "Soft": 210,
+   "Hard": 260,
+   "Cost": 100
+  }
+ },
+ {
+  "id": "hv_l",
+  "kind": "gun",
+  "icon": "target",
+  "size": 3,
+  "tech": "heavy_tank_2",
+  "add": {
+   "Soft": 190,
+   "Hard": 400,
+   "Cost": 130
+  }
+ },
+ {
+  "id": "howitzer_l",
+  "kind": "howitzer",
+  "icon": "gun",
+  "size": 3,
+  "add": {
+   "Soft": 380,
+   "Hard": 50,
+   "Cost": 110
+  }
+ },
+ {
+  "id": "howitzer_x",
+  "kind": "howitzer",
+  "icon": "gun",
+  "size": 4,
+  "tech": "heavy_tank_2",
+  "add": {
+   "Soft": 600,
+   "Hard": 70,
+   "Reliability": -100,
+   "Cost": 200
+  }
+ },
+ {
+  "id": "flak_s",
+  "kind": "flak",
+  "icon": "flak",
+  "size": 1,
+  "add": {
+   "Soft": 70,
+   "Hard": 40,
+   "Flak": 120,
+   "Cost": 35
+  }
+ },
+ {
+  "id": "flak_m",
+  "kind": "flak",
+  "icon": "flak",
+  "size": 2,
+  "tech": "dual_guns",
+  "add": {
+   "Soft": 90,
+   "Hard": 80,
+   "Flak": 210,
+   "Cost": 70
+  }
+ },
+ {
+  "id": "flak_l",
+  "kind": "flak",
+  "icon": "flak",
+  "size": 3,
+  "tech": "heavy_guns",
+  "add": {
+   "Soft": 150,
+   "Hard": 200,
+   "Flak": 300,
+   "Cost": 120
+  }
+ },
+ {
+  "id": "turret_1",
+  "kind": "turret",
+  "icon": "tank",
+  "size": 1,
+  "add": {
+   "Break": 40,
+   "Cost": 10
+  }
+ },
+ {
+  "id": "turret_2",
+  "kind": "turret",
+  "icon": "tank",
+  "size": 2,
+  "add": {
+   "Break": 80,
+   "Cost": 20
+  }
+ },
+ {
+  "id": "turret_3",
+  "kind": "turret",
+  "icon": "tank",
+  "size": 3,
+  "tech": "medium_armour",
+  "add": {
+   "Break": 140,
+   "Cost": 35
+  }
+ },
+ {
+  "id": "casemate",
+  "kind": "turret",
+  "icon": "fort",
+  "size": 9,
+  "add": {
+   "Break": 20,
+   "Defence": 60,
+   "Reliability": 50,
+   "Cost": 10
+  },
+  "share": {
+   "Armour": 50
+  }
+ },
+ {
+  "id": "bogie",
+  "kind": "suspension",
+  "icon": "gear",
+  "add": {
+   "Reliability": 30
+  }
+ },
+ {
+  "id": "christie",
+  "kind": "suspension",
+  "icon": "fast",
+  "share": {
+   "Speed": 180,
+   "Cost": 40
+  }
+ },
+ {
+  "id": "torsion",
+  "kind": "suspension",
+  "icon": "gear",
+  "year": 1940,
+  "add": {
+   "Reliability": 60
+  },
+  "share": {
+   "Speed": 50,
+   "Cost": 60
+  }
+ },
+ {
+  "id": "interleaved",
+  "kind": "suspension",
+  "icon": "gear",
+  "year": 1942,
+  "add": {
+   "Break": 50,
+   "Reliability": -80
+  },
+  "share": {
+   "Speed": 80,
+   "Cost": 90
+  }
+ },
+ {
+  "id": "half_track",
+  "kind": "suspension",
+  "icon": "truck",
+  "add": {
+   "Reliability": -40
+  },
+  "share": {
+   "Speed": 60,
+   "Cost": -120,
+   "Armour": -100
+  },
+  "frames": [
+   "light_tank"
+  ]
+ },
+ {
+  "id": "wheeled",
+  "kind": "suspension",
+  "icon": "truck",
+  "add": {
+   "Break": -20,
+   "Reliability": -30
+  },
+  "share": {
+   "Speed": 120,
+   "Cost": -180,
+   "Armour": -150
+  },
+  "frames": [
+   "light_tank"
+  ]
+ },
+ {
+  "id": "riveted",
+  "kind": "armour_kind",
+  "icon": "wall"
+ },
+ {
+  "id": "welded",
+  "kind": "armour_kind",
+  "icon": "wall",
+  "year": 1939,
+  "share": {
+   "Armour": 150,
+   "Cost": 50
+  }
+ },
+ {
+  "id": "cast",
+  "kind": "armour_kind",
+  "icon": "wall",
+  "year": 1941,
+  "share": {
+   "Armour": 300,
+   "Cost": 130
+  }
+ },
+ {
+  "id": "gasoline",
+  "kind": "engine_t",
+  "icon": "drop"
+ },
+ {
+  "id": "diesel",
+  "kind": "engine_t",
+  "icon": "drop",
+  "add": {
+   "Reliability": 60
+  },
+  "share": {
+   "Speed": -60,
+   "Fuel": -250
+  }
+ },
+ {
+  "id": "hybrid",
+  "kind": "engine_t",
+  "icon": "bolt",
+  "year": 1942,
+  "add": {
+   "Break": 30,
+   "Defence": 20,
+   "Reliability": -120
+  },
+  "share": {
+   "Cost": 120
+  }
+ },
+ {
+  "id": "turbine",
+  "kind": "engine_t",
+  "icon": "fire",
+  "tech": "jet_fighters",
+  "add": {
+   "Reliability": -60
+  },
+  "share": {
+   "Speed": 200,
+   "Fuel": 700
+  }
+ },
+ {
+  "id": "radio_1",
+  "kind": "special_t",
+  "icon": "radio",
+  "tech": "field_radio",
+  "add": {
+   "Break": 30,
+   "Defence": 20,
+   "Cost": 5
+  }
+ },
+ {
+  "id": "radio_2",
+  "kind": "special_t",
+  "icon": "radio",
+  "tech": "army_networks",
+  "add": {
+   "Break": 60,
+   "Defence": 40,
+   "Cost": 10
+  }
+ },
+ {
+  "id": "second_gun",
+  "kind": "special_t",
+  "icon": "rifle",
+  "add": {
+   "Soft": 35,
+   "Break": 15,
+   "Reliability": -40,
+   "Cost": 15
+  }
+ },
+ {
+  "id": "smoke",
+  "kind": "special_t",
+  "icon": "cloud",
+  "year": 1940,
+  "add": {
+   "Defence": 40,
+   "Cost": 5
+  }
+ },
+ {
+  "id": "more_ammo",
+  "kind": "special_t",
+  "icon": "shell",
+  "add": {
+   "Break": 35,
+   "Reliability": -20,
+   "Cost": 8
+  },
+  "share": {
+   "Soft": 40
+  }
+ },
+ {
+  "id": "wet_ammo",
+  "kind": "special_t",
+  "icon": "drop",
+  "year": 1943,
+  "add": {
+   "Reliability": 60
+  },
+  "share": {
+   "Cost": 40
+  }
+ },
+ {
+  "id": "sloped",
+  "kind": "special_t",
+  "icon": "wall",
+  "year": 1940,
+  "share": {
+   "Armour": 200,
+   "Cost": 60
+  }
+ },
+ {
+  "id": "swim",
+  "kind": "special_t",
+  "icon": "wave",
+  "year": 1942,
+  "add": {
+   "Swim": 1000,
+   "Reliability": -60
+  },
+  "share": {
+   "Cost": 60
+  }
+ },
+ {
+  "id": "easy",
+  "kind": "special_t",
+  "icon": "wrench",
+  "add": {
+   "Reliability": 120
+  },
+  "share": {
+   "Speed": -20,
+   "Cost": 50
+  }
+ },
+ {
+  "id": "mg_l2",
+  "kind": "wgun",
+  "icon": "rifle",
+  "add": {
+   "Weight": 10,
+   "AirAttack": 60,
+   "Cost": 10
+  },
+  "missions": [
+   "Superiority",
+   "Defence",
+   "Escort",
+   "EscortSea"
+  ]
+ },
+ {
+  "id": "mg_l4",
+  "kind": "wgun",
+  "icon": "rifle",
+  "add": {
+   "Weight": 20,
+   "AirAttack": 105,
+   "Cost": 20
+  },
+  "missions": [
+   "Superiority",
+   "Defence",
+   "Escort",
+   "EscortSea"
+  ]
+ },
+ {
+  "id": "mg_h2",
+  "kind": "wgun",
+  "icon": "rifle",
+  "tech": "metal_fighters",
+  "add": {
+   "Weight": 20,
+   "AirAttack": 90,
+   "Cost": 18
+  },
+  "missions": [
+   "Superiority",
+   "Defence",
+   "Escort",
+   "EscortSea"
+  ]
+ },
+ {
+  "id": "mg_h4",
+  "kind": "wgun",
+  "icon": "rifle",
+  "tech": "fighter_2",
+  "add": {
+   "Weight": 40,
+   "AirAttack": 150,
+   "Cost": 36
+  },
+  "missions": [
+   "Superiority",
+   "Defence",
+   "Escort",
+   "EscortSea"
+  ]
+ },
+ {
+  "id": "cannon_a1",
+  "kind": "wgun",
+  "icon": "gun",
+  "tech": "fighter_2",
+  "add": {
+   "Weight": 30,
+   "AirAttack": 125,
+   "Agility": -15,
+   "Cost": 30
+  },
+  "missions": [
+   "Superiority",
+   "Defence",
+   "Escort",
+   "EscortSea"
+  ]
+ },
+ {
+  "id": "cannon_a2",
+  "kind": "wgun",
+  "icon": "gun",
+  "tech": "fighter_3",
+  "add": {
+   "Weight": 50,
+   "AirAttack": 210,
+   "Agility": -25,
+   "Cost": 55
+  },
+  "missions": [
+   "Superiority",
+   "Defence",
+   "Escort",
+   "EscortSea"
+  ]
+ },
+ {
+  "id": "bomb_locks",
+  "kind": "bomb",
+  "icon": "bomb",
+  "add": {
+   "Weight": 20,
+   "Ground": 90,
+   "Naval": 20,
+   "Bombing": 10,
+   "Cost": 8
+  },
+  "missions": [
+   "GroundSupport",
+   "LogisticsStrike",
+   "PortStrike",
+   "NavalPatrol"
+  ]
+ },
+ {
+  "id": "bay_s",
+  "kind": "bomb",
+  "icon": "bomb",
+  "add": {
+   "Weight": 40,
+   "Ground": 160,
+   "Bombing": 40,
+   "Cost": 25
+  },
+  "missions": [
+   "GroundSupport",
+   "Interdiction",
+   "LogisticsStrike"
+  ]
+ },
+ {
+  "id": "buster",
+  "kind": "bomb",
+  "icon": "target",
+  "tech": "long_guns",
+  "add": {
+   "Weight": 50,
+   "Ground": 230,
+   "Agility": -30,
+   "Cost": 45
+  },
+  "missions": [
+   "GroundSupport"
+  ]
+ },
+ {
+  "id": "rails",
+  "kind": "bomb",
+  "icon": "fire",
+  "tech": "rocketry",
+  "add": {
+   "Weight": 20,
+   "Ground": 130,
+   "Naval": 30,
+   "Cost": 15
+  },
+  "missions": [
+   "GroundSupport",
+   "LogisticsStrike",
+   "NavalPatrol"
+  ]
+ },
+ {
+  "id": "bay_m",
+  "kind": "bay",
+  "icon": "bomb",
+  "add": {
+   "Weight": 60,
+   "Ground": 120,
+   "Bombing": 160,
+   "Cost": 50
+  },
+  "missions": [
+   "GroundSupport",
+   "Interdiction",
+   "LogisticsStrike",
+   "StrategicBombing"
+  ]
+ },
+ {
+  "id": "bay_l",
+  "kind": "bay_l",
+  "icon": "bomb",
+  "add": {
+   "Weight": 100,
+   "Ground": 60,
+   "Bombing": 420,
+   "Cost": 110
+  },
+  "missions": [
+   "StrategicBombing",
+   "LogisticsStrike",
+   "PortStrike"
+  ]
+ },
+ {
+  "id": "torpedo_a",
+  "kind": "torpedo_a",
+  "icon": "torpedo",
+  "add": {
+   "Weight": 40,
+   "Naval": 200,
+   "Cost": 30
+  },
+  "missions": [
+   "NavalPatrol",
+   "PortStrike",
+   "EscortSea"
+  ]
+ },
+ {
+  "id": "missile",
+  "kind": "torpedo_a",
+  "icon": "torpedo",
+  "tech": "rocketry",
+  "year": 1943,
+  "add": {
+   "Weight": 50,
+   "Naval": 330,
+   "Cost": 60
+  },
+  "missions": [
+   "NavalPatrol",
+   "PortStrike",
+   "EscortSea"
+  ]
+ },
+ {
+  "id": "cargo_1",
+  "kind": "cargo",
+  "icon": "crate",
+  "add": {
+   "Weight": 60,
+   "Cargo": 100,
+   "Cost": 20
+  },
+  "missions": [
+   "Airlift",
+   "SupplyDrop"
+  ]
+ },
+ {
+  "id": "cargo_2",
+  "kind": "cargo",
+  "icon": "crate",
+  "tech": "air_transport",
+  "add": {
+   "Weight": 80,
+   "Cargo": 150,
+   "Cost": 35
+  },
+  "missions": [
+   "Airlift",
+   "SupplyDrop"
+  ]
+ },
+ {
+  "id": "camera_1",
+  "kind": "camera",
+  "icon": "eye",
+  "add": {
+   "Weight": 10,
+   "Scout": 100,
+   "Cost": 10
+  },
+  "missions": [
+   "Recon"
+  ]
+ },
+ {
+  "id": "camera_2",
+  "kind": "camera",
+  "icon": "eye",
+  "tech": "observation_planes",
+  "add": {
+   "Weight": 15,
+   "Scout": 170,
+   "Cost": 20
+  },
+  "missions": [
+   "Recon"
+  ]
+ },
+ {
+  "id": "turret_a1",
+  "kind": "wturret",
+  "icon": "flak",
+  "add": {
+   "Weight": 20,
+   "AirDefence": 50,
+   "AirAttack": 20,
+   "Agility": -15,
+   "Cost": 12
+  }
+ },
+ {
+  "id": "turret_a2",
+  "kind": "wturret",
+  "icon": "flak",
+  "tech": "heavy_bombers",
+  "add": {
+   "Weight": 40,
+   "AirDefence": 100,
+   "AirAttack": 45,
+   "Agility": -25,
+   "Cost": 25
+  }
+ },
+ {
+  "id": "engine_1",
+  "kind": "engine_a",
+  "icon": "gear",
+  "add": {
+   "Thrust": 100,
+   "Cost": 40
+  }
+ },
+ {
+  "id": "engine_2",
+  "kind": "engine_a",
+  "icon": "gear",
+  "tech": "metal_fighters",
+  "add": {
+   "Thrust": 135,
+   "Speed": 300,
+   "Cost": 55
+  }
+ },
+ {
+  "id": "engine_3",
+  "kind": "engine_a",
+  "icon": "gear",
+  "tech": "fighter_2",
+  "add": {
+   "Thrust": 175,
+   "Speed": 700,
+   "Cost": 75
+  }
+ },
+ {
+  "id": "engine_4",
+  "kind": "engine_a",
+  "icon": "gear",
+  "tech": "fighter_3",
+  "add": {
+   "Thrust": 220,
+   "Speed": 1100,
+   "Cost": 100
+  }
+ },
+ {
+  "id": "jet",
+  "kind": "engine_a",
+  "icon": "fire",
+  "tech": "jet_fighters",
+  "add": {
+   "Thrust": 320,
+   "Speed": 2600,
+   "Cost": 160
+  },
+  "share": {
+   "Fuel": 600,
+   "Range": -250
+  }
+ },
+ {
+  "id": "plate_a",
+  "kind": "special_a",
+  "icon": "shield",
+  "add": {
+   "Weight": 20,
+   "AirDefence": 70,
+   "Cost": 10
+  }
+ },
+ {
+  "id": "self_seal",
+  "kind": "special_a",
+  "icon": "drop",
+  "add": {
+   "Weight": 20,
+   "AirDefence": 50,
+   "Reliability": 30,
+   "Cost": 15
+  }
+ },
+ {
+  "id": "drop_tank",
+  "kind": "special_a",
+  "icon": "drop",
+  "add": {
+   "Weight": 10,
+   "Agility": -10,
+   "Cost": 5
+  },
+  "share": {
+   "Range": 200
+  },
+  "frames": [
+   "light_fighter",
+   "close_support",
+   "naval_bomber",
+   "scout"
+  ]
+ },
+ {
+  "id": "tanks_a",
+  "kind": "special_a",
+  "icon": "drop",
+  "add": {
+   "Weight": 20,
+   "Cost": 8
+  },
+  "share": {
+   "Range": 150
+  }
+ },
+ {
+  "id": "brakes",
+  "kind": "special_a",
+  "icon": "down",
+  "add": {
+   "Weight": 10,
+   "Cost": 6
+  },
+  "share": {
+   "Ground": 150,
+   "Naval": 150
+  },
+  "frames": [
+   "close_support",
+   "tactical",
+   "naval_bomber",
+   "naval_medium",
+   "light_fighter",
+   "heavy_fighter"
+  ]
+ },
+ {
+  "id": "nav_1",
+  "kind": "special_a",
+  "icon": "radio",
+  "tech": "radio_ranging",
+  "add": {
+   "Weight": 10,
+   "Night": 150,
+   "Cost": 8
+  },
+  "share": {
+   "Bombing": 50
+  }
+ },
+ {
+  "id": "nav_2",
+  "kind": "special_a",
+  "icon": "radio",
+  "tech": "warning_chain",
+  "add": {
+   "Weight": 15,
+   "Night": 250,
+   "Cost": 14
+  },
+  "share": {
+   "Bombing": 120
+  }
+ },
+ {
+  "id": "radar_g",
+  "kind": "special_a",
+  "icon": "radar",
+  "tech": "centimetric_radar",
+  "add": {
+   "Weight": 20,
+   "Scout": 60,
+   "Cost": 20
+  },
+  "share": {
+   "Naval": 250
+  }
+ },
+ {
+  "id": "radar_a",
+  "kind": "special_a",
+  "icon": "radar",
+  "tech": "warning_chain",
+  "add": {
+   "Weight": 20,
+   "Night": 300,
+   "Cost": 20
+  },
+  "share": {
+   "AirAttack": 50
+  }
+ },
+ {
+  "id": "sight_1",
+  "kind": "special_a",
+  "icon": "target",
+  "year": 1938,
+  "add": {
+   "Weight": 10,
+   "Cost": 8
+  },
+  "share": {
+   "Bombing": 150,
+   "Ground": 50
+  }
+ },
+ {
+  "id": "sight_2",
+  "kind": "special_a",
+  "icon": "target",
+  "tech": "bomb_sights",
+  "add": {
+   "Weight": 15,
+   "Cost": 15
+  },
+  "share": {
+   "Bombing": 300,
+   "Ground": 100
+  }
+ },
+ {
+  "id": "plain",
+  "kind": "special_a",
+  "icon": "crate",
+  "add": {
+   "Weight": 10,
+   "Reliability": -60
+  },
+  "share": {
+   "Cost": -120
+  }
+ }
+]

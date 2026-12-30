@@ -1,0 +1,155 @@
+[
+ {
+  "id": "industrialist",
+  "post": "any",
+  "mods": {
+   "Production": 30
+  }
+ },
+ {
+  "id": "financier",
+  "post": "any",
+  "mods": {
+   "TaxIncome": 60
+  }
+ },
+ {
+  "id": "diplomat",
+  "post": "any",
+  "mods": {
+   "Diplomacy": 80
+  }
+ },
+ {
+  "id": "reformer",
+  "post": "any",
+  "mods": {
+   "Stability": 20,
+   "AdminCost": -40
+  }
+ },
+ {
+  "id": "populist",
+  "post": "any",
+  "mods": {
+   "Trust": 20,
+   "Corruption": 10
+  }
+ },
+ {
+  "id": "hardliner",
+  "post": "any",
+  "mods": {
+   "WarSupport": 25,
+   "Diplomacy": -40
+  }
+ },
+ {
+  "id": "pacifist",
+  "post": "any",
+  "mods": {
+   "Weariness": -4,
+   "WarSupport": -25,
+   "Stability": 15
+  }
+ },
+ {
+  "id": "organiser",
+  "post": "any",
+  "mods": {
+   "Transport": 40,
+   "SupplyUse": -20
+  }
+ },
+ {
+  "id": "scientist",
+  "post": "any",
+  "mods": {
+   "Research": 50
+  }
+ },
+ {
+  "id": "agrarian",
+  "post": "any",
+  "mods": {
+   "Farming": 50
+  }
+ },
+ {
+  "id": "policeman",
+  "post": "any",
+  "mods": {
+   "Resistance": -60,
+   "Trust": -10
+  }
+ },
+ {
+  "id": "strategist",
+  "post": "any",
+  "mods": {
+   "Planning": 60
+  }
+ },
+ {
+  "id": "drillmaster",
+  "post": "any",
+  "mods": {
+   "Training": 80
+  }
+ },
+ {
+  "id": "fortifier",
+  "post": "any",
+  "mods": {
+   "FortBonus": 80,
+   "LandResistance": 20
+  }
+ },
+ {
+  "id": "tank_advocate",
+  "post": "any",
+  "mods": {
+   "ArmourPower": 60
+  }
+ },
+ {
+  "id": "air_advocate",
+  "post": "any",
+  "mods": {
+   "AirCombat": 50,
+   "AirSupport": 40
+  }
+ },
+ {
+  "id": "sea_lord",
+  "post": "any",
+  "mods": {
+   "NavalCombat": 50,
+   "Convoys": 30
+  }
+ },
+ {
+  "id": "frugal",
+  "post": "any",
+  "mods": {
+   "AdminCost": -80,
+   "SupplyUse": -20
+  }
+ },
+ {
+  "id": "corrupt",
+  "post": "any",
+  "mods": {
+   "Corruption": 40,
+   "Influence": 10
+  }
+ },
+ {
+  "id": "cautious",
+  "post": "any",
+  "mods": {
+   "Stability": 15,
+   "LandPressure": -15
+  }
+ }
+]

@@ -1,0 +1,6 @@
+{
+  // the list items are found by id; capacity_by_day replaces the whole list of days
+  "nodes": { "@id": { "brod": { "stock": 70 } } },
+  "connections": { "@id": { "bridge": { "capacity_by_day": [10, 10, 6, 3, 3] } } },
+  "objectives": { "minimum_town_shipments": 16 }
+}

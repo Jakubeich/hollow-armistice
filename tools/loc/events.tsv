@@ -1,0 +1,1399 @@
+ev.sys_call_attack.t	Spojenec žádá o účast v útoku	An ally asks us to join an attack
+ev.sys_call_attack.d	Náš spojenec zahájil válku a zve nás k ní. Smlouva nás k útočné válce nenutí, odmítnutí ale zhorší vztahy v alianci.	Our ally has opened a war and invites us to it. The treaty does not oblige us to attack, but a refusal will harm relations inside the alliance.
+ev.sys_call_attack.o.yes	Vstoupíme do války po boku spojence.	We enter the war at the side of our ally.
+ev.sys_call_attack.o.no	Útočné války se nezúčastníme.	We will not take part in an attack.
+ev.sys_call_defence.t	Napadený spojenec volá o pomoc	An attacked ally calls for help
+ev.sys_call_defence.d	Stát, kterému jsme slíbili ochranu, byl napaden. Tuto povinnost lze v jednom konfliktu uplatnit jen jednou. Když ji odmítneme, závazek zanikne a svět si to zapamatuje.	A state we promised to protect has been attacked. This duty can be invoked only once in a conflict. If we refuse, the commitment ends and the world will remember it.
+ev.sys_call_defence.o.yes	Závazek dodržíme.	We honour our commitment.
+ev.sys_call_defence.o.no	Pomoc odmítneme a přijmeme následky.	We refuse and accept the consequences.
+ev.sys_conference.t	Mírová konference	Peace conference
+ev.sys_conference.d	Boje skončily a nastal čas uspořádat poměry. Návrh můžeme sestavit v obrazovce míru. Pokud to neuděláme, konferenci uzavřou ostatní účastníci.	The fighting is over and it is time to settle matters. We can draw up a proposal on the peace screen. If we do not, the other participants will close the conference.
+ev.sys_conference.o.auto	Návrh nechám připravit diplomatům.	Let the diplomats prepare the proposal.
+ev.sys_crisis_parliament.t	Vládní krize	Government crisis
+ev.sys_crisis_parliament.d	Vláda ztratila důvěru veřejnosti už před dvěma týdny a parlament žádá odpověď.	The government lost public trust more than two weeks ago and parliament demands an answer.
+ev.sys_crisis_parliament.o.confidence	Požádáme o hlasování o důvěře.	We ask for a vote of confidence.
+ev.sys_crisis_parliament.o.resign	Kabinet odstoupí a novou vládu sestaví opozice.	The cabinet resigns and the opposition forms a new one.
+ev.sys_crisis_parliament.o.election	Vyhlásíme předčasné volby.	We call an early election.
+ev.sys_crisis_parliament.o.reforms	Přijmeme balík ústupků a sociálních výdajů.	We accept a package of concessions and social spending.
+ev.sys_crisis_regime.t	Krize režimu	Crisis of the regime
+ev.sys_crisis_regime.d	Nespokojenost pronikla do armády i úřadů. Pokud vedení nic neudělá, rozhodnou za ně jiní.	Discontent has reached the army and the offices. If the leadership does nothing, others will decide for it.
+ev.sys_crisis_regime.o.purge	Vyměníme nespolehlivé úředníky a důstojníky.	We replace unreliable officials and officers.
+ev.sys_crisis_regime.o.reforms	Slíbíme úlevy a nápravu zásobování.	We promise relief and better supply.
+ev.sys_crisis_regime.o.step_down	Vedení předá moc jiné skupině.	The leadership hands power to another group.
+ev.sys_crisis_party.t	Napětí ve vedení strany	Tension in the party leadership
+ev.sys_crisis_party.d	Ztráta důvěry vyvolala spor uvnitř vládnoucí strany. Část vedení žádá změnu kurzu.	The loss of trust has caused a dispute inside the ruling party. Part of the leadership demands a change of course.
+ev.sys_crisis_party.o.purge	Odstraníme kritiky z vedení.	We remove the critics from the leadership.
+ev.sys_crisis_party.o.reforms	Upravíme hospodářský plán ve prospěch spotřeby.	We change the economic plan in favour of consumption.
+ev.sino_bridge.t	Střelba u mostu Lu-kou-čchiao	Shots at the Lugou Bridge
+ev.sino_bridge.d	Japonské a čínské jednotky se střetly u mostu nedaleko Pekingu. Velitelství v severní Číně žádá posily, vláda v Tokiu váhá.	Japanese and Chinese units clashed at a bridge near Beijing. The command in northern China asks for reinforcements while the cabinet in Tokyo hesitates.
+ev.sino_bridge.o.war	Pošleme posily a zahájíme velké tažení.	Send reinforcements and open a major campaign.
+ev.sino_bridge.o.local	Dohodneme místní příměří.	Agree a local ceasefire.
+ev.sino_front.t	Jednotná fronta	A united front
+ev.sino_front.d	Válka s Japonskem mění domácí spor. Komunistické vedení v Jen-anu nabízí společný postup proti vetřelci.	The war with Japan changes the domestic quarrel. The Communist leadership in Yan'an offers joint action against the invader.
+ev.sino_front.o.accept	Uzavřeme spojenectví po dobu války.	Conclude an alliance for the duration of the war.
+ev.sino_front.o.refuse	Komunistům nevěříme.	We do not trust the Communists.
+ev.sino_front_prc.t	Osmá pochodová armáda	The Eighth Route Army
+ev.sino_front_prc.d	Vedení v Jen-anu převádí své oddíly pod společné velení.	The leadership in Yan'an places its units under joint command.
+ev.sino_front_prc.o.join	Do boje proti vetřelci!	Into the fight against the invader!
+ev.jap_shanghai.t	Boje o Šanghaj	The fighting for Shanghai
+ev.jap_shanghai.d	V Šanghaji se střetla japonská námořní pěchota s čínskými divizemi. Tokio může otevřít druhou frontu v ústí Jang-c'-ťiang, nebo dál tlačit jen na severu.	Japanese naval infantry has clashed with Chinese divisions in Shanghai. Tokyo can open a second front at the mouth of the Yangtze or keep pushing only in the north.
+ev.jap_shanghai.o.land	Vylodíme expediční armádu.	Land an expeditionary army.
+ev.jap_shanghai.o.north	Soustředíme se na sever.	Concentrate on the north.
+ev.sino_soviet_pact.t	Smlouva s Čínou	A treaty with China
+ev.sino_soviet_pact.d	Nankingská vláda žádá smlouvu o neútočení, letadla a úvěr. Pomoc by odlehčila naší dálněvýchodní hranici.	The government in Nanjing asks for a non-aggression treaty, aircraft and credit. The aid would relieve our Far Eastern border.
+ev.sino_soviet_pact.o.aid	Podepíšeme a pošleme zbraně.	Sign and send arms.
+ev.sino_soviet_pact.o.pact	Podepíšeme jen smlouvu o neútočení.	Sign only the non-aggression treaty.
+ev.sino_soviet_pact.o.none	Zůstaneme stranou.	Stay out of it.
+ev.ita_anticomintern.t	Pakt proti Kominterně	The Anti-Comintern Pact
+ev.ita_anticomintern.d	Berlín a Tokio nás zvou k paktu namířenému proti Kominterně. Současně se nabízí odchod ze Společnosti národů.	Berlin and Tokyo invite us to a pact aimed at the Comintern. Leaving the League of Nations is on the table as well.
+ev.ita_anticomintern.o.join	Přistoupíme a opustíme Společnost národů.	Join and leave the League of Nations.
+ev.ita_anticomintern.o.decline	Zachováme volné ruce.	Keep a free hand.
+ev.jap_stalemate.t	Příliš dlouhé fronty	Fronts too long
+ev.jap_stalemate.d	Obsadili jsme pobřeží, železnice a velká města. Venkov mezi nimi nám nepatří a každá další divize chybí jinde.	We hold the coast, the railways and the big cities. The countryside between them is not ours and every further division is missed elsewhere.
+ev.jap_stalemate.o.hold	Upevníme dobyté území.	Consolidate what we have taken.
+ev.jap_stalemate.o.advance	Budeme postupovat do nitra země.	Advance into the interior.
+ev.chi_deep.t	Hlavní město za soutěskami	A capital behind the gorges
+ev.chi_deep.d	Vláda se usazuje v Čchung-čchingu. Nepřítel má pobřeží, ale my máme prostor a čas.	The government is settling in Chongqing. The enemy has the coast, but we have space and time.
+ev.chi_deep.o.space	Budeme vyměňovat prostor za čas.	Trade space for time.
+ev.chi_changsha.t	Továrny na cestě do vnitrozemí	Factories on the way inland
+ev.chi_changsha.d	Z ohrožených přístavů lze odvézt stroje proti proudu Jang-c'-ťiang. Doprava je pomalá a část strojů se ztratí.	Machinery can be moved from threatened ports up the Yangtze. Transport is slow and part of it will be lost.
+ev.chi_changsha.o.move	Přesuneme vše, co unesou lodě a nosiči.	Move everything that boats and porters can carry.
+ev.chi_changsha.o.stay	Vyrábíme na místě, dokud to půjde.	Produce where we are for as long as possible.
+ev.ger_anschluss.t	Ultimátum Vídni	An ultimatum to Vienna
+ev.ger_anschluss.d	Rakouský kancléř chtěl lidovým hlasováním potvrdit samostatnost. Berlín může požadovat jeho odstoupení a vpochodovat.	The Austrian chancellor wanted a plebiscite to confirm independence. Berlin can demand his resignation and march in.
+ev.ger_anschluss.o.demand	Odešleme ultimátum.	Send the ultimatum.
+ev.ger_anschluss.o.wait	Spokojíme se s politickým vlivem.	Settle for political influence.
+ev.aut_ultimatum.t	Německé ultimátum	The German ultimatum
+ev.aut_ultimatum.d	Německé jednotky stojí u hranice a ze zahraničí pomoc nepřichází.	German units stand on the border and no help is coming from abroad.
+ev.aut_ultimatum.o.yield	Ustoupíme bez boje.	Yield without a fight.
+ev.aut_ultimatum.o.fight	Budeme se bránit!	We shall defend ourselves!
+ev.ger_anschluss_done.t	Připojení Rakouska	The annexation of Austria
+ev.ger_anschluss_done.d	Německé jednotky překročily hranici bez odporu. Rakousko přestalo existovat jako samostatný stát a začala vlna zatýkání odpůrců i protižidovského násilí.	German units crossed the border unopposed. Austria ceased to exist as an independent state and a wave of arrests and anti-Jewish violence began.
+ev.ger_anschluss_done.o.annex	Začleníme rakouské země.	Incorporate the Austrian lands.
+ev.ger_anschluss_war.t	Rakousko se brání	Austria resists
+ev.ger_anschluss_war.d	Vídeň ultimátum odmítla a povolala armádu.	Vienna rejected the ultimatum and called up its army.
+ev.ger_anschluss_war.o.war	Rozkaz k postupu platí.	The order to advance stands.
+ev.ger_anschluss_war.o.back	Odvoláme jednotky.	Recall the troops.
+ev.cze_may.t	Zprávy o soustředění u hranic	Reports of troops near the border
+ev.cze_may.d	Zpravodajci hlásí pohyb německých divizí. Vláda může povolat záložníky a obsadit pohraniční pevnosti.	Intelligence reports movements of German divisions. The government can call up reservists and man the border forts.
+ev.cze_may.o.mobilise	Vyhlásíme částečnou mobilizaci.	Order a partial mobilisation.
+ev.cze_may.o.quiet	Zvýšíme jen pohotovost četnictva.	Only raise the alert of the gendarmerie.
+ev.ger_sudeten.t	Nárok na československé pohraničí	The claim to the Czechoslovak borderlands
+ev.ger_sudeten.d	Oblasti s početným německým obyvatelstvem jsou zároveň pásmem československých pevností. Kdo je získá, získá i cestu k Praze.	The districts with a large German population are also the belt of Czechoslovak forts. Whoever gains them gains the road to Prague.
+ev.ger_sudeten.o.demand	Žádáme okamžité odstoupení.	Demand immediate cession.
+ev.ger_sudeten.o.attack	Zaútočíme bez jednání.	Attack without negotiating.
+ev.ger_sudeten.o.drop	Otázku necháme otevřenou.	Leave the question open.
+ev.ukg_munich.t	Jednání v Mnichově	Talks in Munich
+ev.ukg_munich.d	Německo hrozí válkou o československé pohraničí. Naše letectvo ani armáda nejsou podle štábu připraveny.	Germany threatens war over the Czechoslovak borderlands. The staff believes that neither our air force nor our army is ready.
+ev.ukg_munich.o.mediate	Navrhneme konferenci čtyř mocností.	Propose a conference of four powers.
+ev.ukg_munich.o.warn	Postavíme se za Prahu.	Stand by Prague.
+ev.fra_munich.t	Závazek vůči Československu	The commitment to Czechoslovakia
+ev.fra_munich.d	Londýn navrhuje ústupek na účet našeho spojence. Smlouva nás zavazuje k pomoci, veřejnost si válku nepřeje.	London proposes a concession at our ally's expense. A treaty obliges us to help while the public does not want war.
+ev.fra_munich.o.agree	Podepíšeme dohodu bez účasti Prahy.	Sign the agreement without Prague.
+ev.fra_munich.o.honour	Spojence neopustíme.	We will not abandon our ally.
+ev.cze_munich.t	Mnichovský diktát	The Munich dictate
+ev.cze_munich.d	Čtyři mocnosti rozhodly bez nás. Armáda je zmobilizovaná a pevnosti obsazené, spojenci ale oznámili, že nepomohou.	Four powers have decided without us. The army is mobilised and the forts are manned, but the allies say they will not help.
+ev.cze_munich.o.accept	Přijímáme rozhodnutí pod nátlakem.	We accept the decision under duress.
+ev.cze_munich.o.fight	Hranice budeme bránit.	We will defend the border.
+ev.ger_sudeten_war.t	Praha odmítla	Prague has refused
+ev.ger_sudeten_war.d	Československo odmítlo odstoupit pohraničí a obsadilo pevnosti.	Czechoslovakia refused to cede the borderlands and manned its forts.
+ev.ger_sudeten_war.o.war	Zahájíme útok.	Open the attack.
+ev.ger_sudeten_war.o.back	Odložíme rozhodnutí.	Postpone the decision.
+ev.ger_defied.t	Západ neustoupil	The West has not given way
+ev.ger_defied.d	Londýn nebo Paříž se postavily za Prahu. Útok by teď znamenal velkou válku.	London or Paris has backed Prague. An attack would now mean a great war.
+ev.ger_defied.o.back	Od požadavku ustoupíme.	Withdraw the demand.
+ev.ger_defied.o.war	Válku přijmeme.	Accept war.
+ev.pol_tesin.t	Těšínsko	The Teschen district
+ev.pol_tesin.d	Československo je oslabené a Varšava může uplatnit starý nárok na Těšínsko.	Czechoslovakia is weakened and Warsaw can press its old claim to the Teschen district.
+ev.pol_tesin.o.demand	Vyžádáme si jeho předání.	Demand its handover.
+ev.pol_tesin.o.leave	Slabosti souseda nezneužijeme.	We will not exploit our neighbour's weakness.
+ev.hun_award1.t	Vídeňská arbitráž	The Vienna arbitration
+ev.hun_award1.d	Německo a Itálie nabízejí rozhodnout spor o jižní Slovensko v náš prospěch.	Germany and Italy offer to settle the dispute over southern Slovakia in our favour.
+ev.hun_award1.o.take	Arbitráž přijmeme.	Accept the arbitration.
+ev.hun_award1.o.refuse	Budeme jednat přímo s Prahou.	Negotiate directly with Prague.
+ev.cze_march.t	Noční jednání v Berlíně	A night in Berlin
+ev.cze_march.d	Slovenský sněm vyhlásil samostatnost a prezident je v Berlíně vystaven hrozbě bombardování Prahy. Bez pohraničních pevností má armáda malou naději.	The Slovak assembly has declared independence and in Berlin the president is threatened with the bombing of Prague. Without the border forts the army has little hope.
+ev.cze_march.o.yield	Nebudeme klást odpor, odboj povede exil.	Offer no resistance; the struggle will be led from exile.
+ev.cze_march.o.fight	Posádky se budou bránit.	The garrisons will fight.
+ev.slo_state.t	Slovenský stát	The Slovak State
+ev.slo_state.d	Sněm v Bratislavě vyhlásil samostatnost pod německým tlakem. Nová vláda přebírá úřady, kasárny a část skladů bývalé republiky.	The assembly in Bratislava has declared independence under German pressure. The new government takes over the offices, barracks and part of the depots of the former republic.
+ev.slo_state.o.army	Z posádek postavíme vlastní armádu.	Form an army of our own from the garrisons.
+ev.slo_state.o.small	Ponecháme jen malou posádku.	Keep only a small garrison.
+ev.ger_protectorate.t	Vojáci v Praze	Soldiers in Prague
+ev.ger_protectorate.d	Poprvé padla do německých rukou země bez německé většiny. Londýn a Paříž mění politiku a okupační správa přebírá sklady i zbrojovky.	For the first time a country without a German majority has fallen into German hands. London and Paris change policy while the occupation takes over depots and arms works.
+ev.ger_protectorate.o.take	Zřídíme okupační správu.	Set up an occupation administration.
+ev.ger_march_war.t	Odpor v Čechách	Resistance in Bohemia
+ev.ger_march_war.d	České posádky se odmítly vzdát.	Czech garrisons have refused to surrender.
+ev.ger_march_war.o.war	Obsadíme zemi silou.	Take the country by force.
+ev.ger_memel.t	Memelské území	The Memel territory
+ev.ger_memel.d	Litva nemá spojence, který by ji podpořil.	Lithuania has no ally to support it.
+ev.ger_memel.o.demand	Vyžádáme si předání Klaipėdy.	Demand the handover of Klaipėda.
+ev.ger_memel.o.leave	Obchod s Litvou je cennější.	Trade with Lithuania is worth more.
+ev.lit_memel.t	Ultimátum o Klaipėdu	The ultimatum over Klaipėda
+ev.lit_memel.d	Přijdeme o jediný velký přístav, nebo o samostatnost.	We lose either our only large port or our independence.
+ev.lit_memel.o.yield	Území předáme.	Hand over the territory.
+ev.lit_memel.o.refuse	Odmítneme.	Refuse.
+ev.ger_memel_war.t	Litva odmítla	Lithuania has refused
+ev.ger_memel_war.d	Kaunas ultimátum nepřijal.	Kaunas rejected the ultimatum.
+ev.ger_memel_war.o.war	Obsadíme území silou.	Take the territory by force.
+ev.ger_memel_war.o.back	Nestojí to za válku.	It is not worth a war.
+ev.ukg_guarantee.t	Záruka Polsku	A guarantee to Poland
+ev.ukg_guarantee.d	Po obsazení Prahy veřejnost žádá jasnou hranici. Vláda může zaručit nezávislost Polska, Rumunska a Řecka.	After the occupation of Prague the public demands a clear line. The government can guarantee the independence of Poland, Romania and Greece.
+ev.ukg_guarantee.o.all	Zaručíme všechny tři státy.	Guarantee all three states.
+ev.ukg_guarantee.o.none	Další závazky nepřijmeme.	Accept no further commitments.
+ev.ita_albania.t	Přistání v Albánii	Landing in Albania
+ev.ita_albania.d	Řím už zemi hospodářsky ovládá, teď ji může obsadit.	Rome already dominates the country economically and can now occupy it.
+ev.ita_albania.o.annex	Obsadíme přístavy a převezmeme korunu.	Seize the ports and take the crown.
+ev.ita_albania.o.leave	Stačí nám dosavadní vliv.	Our present influence is enough.
+ev.fra_hatay.t	Sandžak Alexandretta	The Sanjak of Alexandretta
+ev.fra_hatay.d	Turecko žádá Hatay. Dohoda by pomohla získat Ankaru pro společnou obranu Středomoří.	Turkey asks for Hatay. An agreement would help to win Ankara for the common defence of the Mediterranean.
+ev.fra_hatay.o.cede	Území předáme.	Hand over the territory.
+ev.fra_hatay.o.keep	Mandát si ponecháme.	Keep the mandate.
+ev.ger_steel.t	Ocelový pakt	The Pact of Steel
+ev.ger_steel.d	Italští vyjednavači přijeli do Berlína podepsat vojenské spojenectví, i když jejich armáda potřebuje roky na přípravu.	Italian negotiators have come to Berlin to sign a military alliance even though their army needs years to prepare.
+ev.ger_steel.o.sign	Podepíšeme spojenectví.	Sign the alliance.
+ev.ger_steel.o.loose	Stačí volnější dohoda.	A looser agreement will do.
+ev.ger_pact.t	Smlouva s Moskvou	A treaty with Moscow
+ev.ger_pact.d	Dohoda o neútočení by odstranila hrozbu dvou front. Tajný dodatek rozdělí východní Evropu na sféry vlivu.	A non-aggression agreement would remove the threat of two fronts. A secret protocol divides eastern Europe into spheres of influence.
+ev.ger_pact.o.sign	Podepíšeme včetně tajného dodatku.	Sign, including the secret protocol.
+ev.ger_pact.o.refuse	S bolševiky se nedohodneme.	No agreement with the Bolsheviks.
+ev.sov_sphere.t	Tajný dodatek	The secret protocol
+ev.sov_sphere.d	Pobaltí, východní Polsko, Finsko a Besarábie připadly do sovětské sféry vlivu.	The Baltic states, eastern Poland, Finland and Bessarabia fall into the Soviet sphere of influence.
+ev.sov_sphere.o.take	Získali jsme čas i předpolí.	We have gained time and a glacis.
+ev.ger_poland.t	Útok na Polsko	The attack on Poland
+ev.ger_poland.d	Varšava odmítla předat Gdaňsk i koridor a má záruky Londýna a Paříže.	Warsaw refused to hand over Danzig and the Corridor and holds guarantees from London and Paris.
+ev.ger_poland.o.war	Zaútočíme za svítání.	Attack at dawn.
+ev.ger_poland.o.danzig	Spokojíme se s Gdaňskem.	Settle for Danzig.
+ev.ger_poland.o.wait	Ještě vyčkáme.	Wait a little longer.
+ev.ukg_war.t	Záruka nabývá platnosti	The guarantee comes into force
+ev.ukg_war.d	Polsko se brání a ultimátum Berlínu vypršelo bez odpovědi.	Poland is fighting and the ultimatum to Berlin has expired without an answer.
+ev.ukg_war.o.war	Jsme ve válce s Německem.	We are at war with Germany.
+ev.ukg_war.o.protest	Omezíme se na protest.	Confine ourselves to a protest.
+ev.fra_war.t	Spojenecká povinnost	An ally's duty
+ev.fra_war.d	Francie musí rozhodnout, zda dodrží spojenectví s Varšavou.	France must decide whether to honour its alliance with Warsaw.
+ev.fra_war.o.war	Vyhlásíme válku.	Declare war.
+ev.fra_war.o.protest	Zůstaneme stranou.	Stay out.
+ev.dominion_war.t	Londýn je ve válce	London is at war
+ev.dominion_war.d	Británie žádá země Společenství o vojáky, obilí a lodě.	Britain asks the countries of the Commonwealth for soldiers, grain and ships.
+ev.dominion_war.o.join	Vstoupíme do války po jejím boku.	Enter the war at its side.
+ev.dominion_war.o.aid	Pošleme jen hospodářskou pomoc.	Send only economic aid.
+ev.sov_poland.t	Východní Polsko	Eastern Poland
+ev.sov_poland.d	Polská armáda bojuje na západě a její východní hranice je téměř prázdná.	The Polish army is fighting in the west and its eastern border is almost empty.
+ev.sov_poland.o.enter	Obsadíme dohodnuté pásmo.	Occupy the agreed belt.
+ev.sov_poland.o.stay	Zůstaneme na hranici.	Stay at the border.
+ev.pol_exile.t	Přechod vlády do exilu	The government goes into exile
+ev.pol_exile.d	Spojení mezi armádami je přerušeno. Vláda může odejít a pokračovat v boji ze zahraničí.	Contact between the armies has been cut. The government can leave and continue the fight from abroad.
+ev.pol_exile.o.go	Prezident předá úřad a vláda odejde.	The president hands over the office and the government leaves.
+ev.pol_exile.o.stay	Bojujeme do posledního náboje.	We fight to the last round.
+ev.sov_finland.t	Požadavky vůči Finsku	Demands on Finland
+ev.sov_finland.d	Hranice leží na dostřel od Leningradu. Moskva navrhuje výměnu území a pronájem přístavu Hanko.	The border lies within gun range of Leningrad. Moscow proposes an exchange of territory and a lease of the port of Hanko.
+ev.sov_finland.o.demand	Předložíme požadavky.	Present the demands.
+ev.sov_finland.o.drop	Spokojíme se se smlouvou.	Settle for the treaty.
+ev.fin_demand.t	Moskevské požadavky	Moscow's demands
+ev.fin_demand.d	Ustoupit znamená přijít o opevněnou šíji. Odmítnout znamená riskovat válku s velmocí.	To give way means losing the fortified isthmus. To refuse means risking war with a great power.
+ev.fin_demand.o.refuse	Odmítneme a povoláme záložníky.	Refuse and call up the reservists.
+ev.fin_demand.o.cede	Území postoupíme.	Cede the territory.
+ev.sov_winter.t	Finsko odmítlo	Finland has refused
+ev.sov_winter.d	Štáb slibuje krátké tažení. Mrzne a cesty lesy jsou úzké.	The staff promises a short campaign. It is freezing and the forest roads are narrow.
+ev.sov_winter.o.war	Zahájíme útok.	Open the attack.
+ev.sov_winter.o.wait	Zimní tažení odmítneme.	Reject a winter campaign.
+ev.sov_winter_end.t	Mír s Finskem	Peace with Finland
+ev.sov_winter_end.d	Tažení stálo mnohem víc, než štáb sliboval. Helsinky jsou ochotny odstoupit Karelii.	The campaign has cost far more than the staff promised. Helsinki is willing to cede Karelia.
+ev.sov_winter_end.o.peace	Uzavřeme mír a připojíme Karelii.	Make peace and annex Karelia.
+ev.sov_winter_end.o.continue	Budeme pokračovat.	Carry on.
+ev.sov_bases.t	Pobaltské státy	The Baltic states
+ev.sov_bases.d	Velmoci jsou zaneprázdněny ve Francii. Posádky už v Pobaltí stojí podle smluv o základnách.	The great powers are busy in France. Garrisons already stand in the Baltic states under treaties on bases.
+ev.sov_bases.o.annex	Vynutíme si připojení všech tří států.	Force the annexation of all three states.
+ev.sov_bases.o.leave	Smlouvy o základnách stačí.	The treaties on bases are enough.
+ev.sov_bessarabia.t	Besarábie	Bessarabia
+ev.sov_bessarabia.d	Rumunsko přišlo o francouzskou oporu.	Romania has lost its French support.
+ev.sov_bessarabia.o.demand	Odešleme ultimátum.	Send an ultimatum.
+ev.sov_bessarabia.o.leave	Počkáme.	Wait.
+ev.rom_bessarabia.t	Sovětské ultimátum	The Soviet ultimatum
+ev.rom_bessarabia.d	Moskva žádá Besarábii a severní Bukovinu během čtyř dnů.	Moscow demands Bessarabia and northern Bukovina within four days.
+ev.rom_bessarabia.o.yield	Území vyklidíme.	Evacuate the territory.
+ev.rom_bessarabia.o.refuse	Odmítneme.	Refuse.
+ev.sov_bessarabia_war.t	Bukurešť odmítla	Bucharest has refused
+ev.sov_bessarabia_war.d	Rumunská armáda zaujala postavení na Dněstru.	The Romanian army has taken up positions on the Dniester.
+ev.sov_bessarabia_war.o.war	Zahájíme útok.	Open the attack.
+ev.sov_bessarabia_war.o.back	Požadavek odložíme.	Shelve the demand.
+ev.ger_waiting.t	Podivná válka	The phoney war
+ev.ger_waiting.d	Na západě se téměř nestřílí. Štáb chce posily z Polska a lepší počasí, vedení by nejraději zaútočilo hned.	There is hardly any firing in the west. The staff wants the reinforcements from Poland and better weather; the leadership would rather attack at once.
+ev.ger_waiting.o.wait	Počkáme na jaro.	Wait for the spring.
+ev.ger_waiting.o.strike	Zaútočíme ještě na podzim.	Attack this autumn.
+ev.ger_north.t	Železná ruda ze severu	Iron ore from the north
+ev.ger_north.d	Švédská ruda jede v zimě přes norský Narvik. Kdo ovládne norské přístavy, ovládne i cestu do Atlantiku.	In winter Swedish ore travels through Norwegian Narvik. Whoever controls the Norwegian ports controls the way to the Atlantic.
+ev.ger_north.o.both	Obsadíme Dánsko a Norsko.	Occupy Denmark and Norway.
+ev.ger_north.o.leave	Neutralitu severu ponecháme.	Leave the north neutral.
+ev.den_ultimatum.t	Německé jednotky na hranici	German units on the border
+ev.den_ultimatum.d	Země je rovinatá a armáda malá. Berlín slibuje, že vládu nechá v úřadu.	The land is flat and the army small. Berlin promises to leave the government in office.
+ev.den_ultimatum.o.yield	Podvolíme se pod protestem.	Submit under protest.
+ev.den_ultimatum.o.fight	Budeme se bránit.	We will resist.
+ev.ger_denmark_war.t	Dánsko odmítlo	Denmark has refused
+ev.ger_denmark_war.d	Kodaň vyhlásila poplach.	Copenhagen has sounded the alarm.
+ev.ger_denmark_war.o.war	Pokračujeme podle plánu.	Proceed as planned.
+ev.ger_west.t	Úder na západě	The blow in the west
+ev.ger_west.d	Přímý útok na opevněnou francouzskou hranici by byl drahý. Cesta vede přes neutrální země.	A direct attack on the fortified French border would be costly. The road leads through neutral countries.
+ev.ger_west.o.strike	Projdeme Nizozemskem, Belgií a Lucemburskem.	Go through the Netherlands, Belgium and Luxembourg.
+ev.ger_west.o.wall	Vyčkáme za valem.	Wait behind the wall.
+ev.ukg_coalition.t	Vláda národní jednoty	A government of national unity
+ev.ukg_coalition.d	Dolní sněmovna ztratila trpělivost s vedením války.	The House of Commons has lost patience with the conduct of the war.
+ev.ukg_coalition.o.coalition	Sestavíme koalici všech stran.	Form a coalition of all parties.
+ev.ukg_coalition.o.keep	Kabinet zůstane.	The cabinet stays.
+ev.ita_enter.t	Poslední okamžik pro vstup	The last moment to enter
+ev.ita_enter.d	Francie se hroutí. Kdo nevstoupí teď, nebude u mírového stolu.	France is collapsing. Whoever does not enter now will not sit at the peace table.
+ev.ita_enter.o.war	Vstoupíme do války.	Enter the war.
+ev.ita_enter.o.neutral	Zůstaneme nebojující stranou.	Remain non-belligerent.
+ev.fra_armistice.t	Příměří, nebo Afrika	Armistice or Africa
+ev.fra_armistice.d	Fronta se rozpadla. Část vlády chce příměří, část chce pokračovat v boji ze zámoří.	The front has broken. Part of the government wants an armistice, part wants to fight on from overseas.
+ev.fra_armistice.o.armistice	Příměří uzavře vláda ve Vichy, odboj vyzve k boji z Londýna.	A government in Vichy signs an armistice; the resistance calls for a fight from London.
+ev.fra_armistice.o.africa	Vláda odjede do Alžíru.	The government leaves for Algiers.
+ev.vic_state.t	Vláda ve Vichy	The government in Vichy
+ev.vic_state.d	Maršál Pétain dostal od parlamentu plnou moc. Vláda v lázeňském městě spravuje jih země a většinu zámořských území a smí mít jen malou armádu.	Parliament has given Marshal Pétain full powers. A government in a spa town administers the south and most overseas territories and may keep only a small army.
+ev.vic_state.o.army	Udržíme povolenou armádu a loďstvo v přístavech.	Maintain the permitted army and keep the fleet in port.
+ev.ger_armistice.t	Podpis v Compiègne	The signing at Compiègne
+ev.ger_armistice.d	Severní Francie a atlantické přístavy zůstávají pod okupací. Vláda ve Vichy spravuje zbytek země.	Northern France and the Atlantic ports remain occupied. A government in Vichy administers the rest of the country.
+ev.ger_armistice.o.sign	Podepíšeme.	Sign.
+ev.hun_award2.t	Druhá vídeňská arbitráž	The second Vienna arbitration
+ev.hun_award2.d	Německo chce klid u ropných polí a nabízí rozdělit Sedmihradsko.	Germany wants calm near the oil fields and offers to divide Transylvania.
+ev.hun_award2.o.take	Přijmeme sever Sedmihradska.	Accept northern Transylvania.
+ev.hun_award2.o.refuse	S Rumunskem se dohodneme sami.	Come to terms with Romania ourselves.
+ev.bul_craiova.t	Smlouva v Craiově	The treaty of Craiova
+ev.bul_craiova.d	Rumunsko je ochotné vrátit jižní Dobrudžu mírovou cestou.	Romania is willing to return southern Dobruja peacefully.
+ev.bul_craiova.o.sign	Podepíšeme i výměnu obyvatel.	Sign, including an exchange of population.
+ev.rom_regime.t	Král odstoupil	The king has abdicated
+ev.rom_regime.d	Ztráta území podlomila korunu. Moc přebírá maršál opřený o armádu a Berlín nabízí ochranu ropných polí.	The loss of territory has undermined the crown. A marshal backed by the army takes over and Berlin offers to protect the oil fields.
+ev.rom_regime.o.axis	Přijmeme německou vojenskou misi.	Accept a German military mission.
+ev.rom_regime.o.neutral	Udržíme neutralitu.	Keep our neutrality.
+ev.ger_tripartite.t	Pakt tří mocností	The Tripartite Pact
+ev.ger_tripartite.d	Dohoda s Japonskem a Itálií má odradit Spojené státy od vstupu do války.	An agreement with Japan and Italy is meant to deter the United States from entering the war.
+ev.ger_tripartite.o.sign	Podepíšeme.	Sign.
+ev.ger_tripartite.o.no	Závazky v Asii nepotřebujeme.	We need no commitments in Asia.
+ev.axis_small.t	Pozvání k paktu	An invitation to the pact
+ev.axis_small.d	Berlín nabízí přístup k zbraním a odbytu výměnou za členství v paktu.	Berlin offers arms and markets in return for membership of the pact.
+ev.axis_small.o.join	Přistoupíme.	Join.
+ev.axis_small.o.no	Odmítneme.	Decline.
+ev.ita_greece.t	Útok z Albánie	An attack from Albania
+ev.ita_greece.d	Řecko odmítlo pustit naše jednotky na své území. Velitelé varují před zimou v horách.	Greece refused to let our troops onto its territory. The commanders warn about winter in the mountains.
+ev.ita_greece.o.attack	Zaútočíme bez ohledu na počasí.	Attack regardless of the weather.
+ev.ita_greece.o.no	Válčíme jinde, tady vyčkáme.	We are fighting elsewhere; wait here.
+ev.yug_coup.t	Převrat v Bělehradě	A coup in Belgrade
+ev.yug_coup.d	Vláda podepsala přistoupení k paktu a důstojníci ji s podporou ulice svrhli.	The government signed the pact and officers overthrew it with the support of the streets.
+ev.yug_coup.o.defy	Pakt vypovíme.	Repudiate the pact.
+ev.yug_coup.o.pact	Pakt dodržíme.	Honour the pact.
+ev.ger_balkans.t	Trest pro Bělehrad	Punishing Belgrade
+ev.ger_balkans.d	Balkánské křídlo je nejisté právě před velkým tažením na východ.	The Balkan flank is insecure just before the great campaign in the east.
+ev.ger_balkans.o.strike	Zaútočíme na Jugoslávii i Řecko.	Attack Yugoslavia and Greece.
+ev.ger_balkans.o.talk	Pokusíme se jednat.	Try to negotiate.
+ev.usa_lendlease.t	Zákon o půjčce a pronájmu	The Lend-Lease Act
+ev.usa_lendlease.d	Británii docházejí dolary. Zákon by umožnil posílat zbraně bez okamžité platby.	Britain is running out of dollars. The act would allow arms to be sent without immediate payment.
+ev.usa_lendlease.o.pass	Zákon podepíšeme.	Sign the act.
+ev.usa_lendlease.o.cash	Prodáváme jen za hotové.	Cash and carry only.
+ev.usa_twoocean.t	Loďstvo pro dva oceány	A two-ocean navy
+ev.usa_twoocean.d	Po pádu Francie žádá Kongres loďstvo pro Atlantik i Pacifik a první mírové odvody.	After the fall of France Congress wants a navy for both the Atlantic and the Pacific and the first peacetime draft.
+ev.usa_twoocean.o.build	Schválíme obě opatření.	Approve both measures.
+ev.usa_twoocean.o.less	Zůstaneme u obrany pobřeží.	Stay with coastal defence.
+ev.sov_service.t	Zákon o všeobecné branné povinnosti	The universal service law
+ev.sov_service.d	Armáda má přejít od územního systému ke stálým divizím. Znamená to víc mužů, kasáren a koní.	The army is to move from the territorial system to standing divisions. That means more men, barracks and horses.
+ev.sov_service.o.pass	Zákon přijmeme.	Pass the law.
+ev.sov_service.o.wait	Ponecháme dosavadní systém.	Keep the present system.
+ev.sov_covering.t	Přesuny na západ	Moves to the west
+ev.sov_covering.d	Štáb žádá povolání dalších ročníků a utajené přesuny k hranicím. Nic se nemá dostat do novin.	The staff asks to call up further classes and move them secretly to the border. Nothing is to reach the newspapers.
+ev.sov_covering.o.move	Povoláme je na velké cvičení.	Call them up for large exercises.
+ev.sov_covering.o.calm	Nebudeme nikoho dráždit.	Provoke nobody.
+ev.usa_service.t	Výběrová vojenská služba	Selective service
+ev.usa_service.d	Kongres poprvé v míru hlasuje o odvodech. Výcvikové tábory se teprve stavějí.	For the first time in peace Congress votes on a draft. The training camps are still being built.
+ev.usa_service.o.pass	Zákon podpoříme.	Support the act.
+ev.usa_service.o.wait	Zákon odložíme.	Put the act off.
+ev.usa_arsenal.t	Výrobní program	The production programme
+ev.usa_arsenal.d	Prezident žádá desítky tisíc letadel a tanků ročně. Automobilky zastavují civilní výrobu.	The president asks for tens of thousands of aircraft and tanks a year. Car makers stop civilian production.
+ev.usa_arsenal.o.all	Všechny závody pro frontu.	Every plant for the front.
+ev.usa_arsenal.o.part	Zachováme část civilní výroby.	Keep part of civilian output.
+ev.ger_directive.t	Směrnice číslo 21	Directive number 21
+ev.ger_directive.d	Štáb má do jara připravit tažení na východ. Vojska se mají přesouvat po částech a nenápadně, silnice i železnice v Polsku jsou slabé.	The staff is to prepare a campaign in the east by spring. The troops are to move in stages and without attention; roads and railways in Poland are weak.
+ev.ger_directive.o.prepare	Vojska přesuneme k východní hranici.	Move the troops to the eastern border.
+ev.ger_directive.o.wait	Východ počká.	The east can wait.
+ev.ger_barbarossa.t	Rozkaz pro východ	The order for the east
+ev.ger_barbarossa.d	Štáb předpokládá, že rozhodne několik týdnů. Zásobovací oddělení upozorňuje na vzdálenosti, málo železnic a brzkou zimu.	The staff expects a decision within weeks. The supply branch warns about distances, few railways and an early winter.
+ev.ger_barbarossa.o.attack	Zaútočíme.	Attack.
+ev.ger_barbarossa.o.trade	Budeme dál obchodovat.	Keep trading.
+ev.sov_patriotic.t	Vlastenecká válka	The patriotic war
+ev.sov_patriotic.d	Letiště na západě hoří a spojení s armádami vypadává. Vláda musí zachránit průmysl.	Airfields in the west are burning and contact with the armies is failing. The government must save its industry.
+ev.sov_patriotic.o.evacuate	Přesuneme závody za Ural a povoláme všechny.	Move the plants behind the Urals and call up everyone.
+ev.sov_patriotic.o.counter	Okamžitý protiútok.	An immediate counter-attack.
+ev.sov_siberian.t	Divize ze Sibiře	Divisions from Siberia
+ev.sov_siberian.d	Zpravodajství hlásí, že Japonsko na severu nezaútočí. Odpočaté divize z Dálného východu mohou po transsibiřské magistrále na západ.	Intelligence reports that Japan will not attack in the north. Rested divisions from the Far East can travel west along the Trans-Siberian railway.
+ev.sov_siberian.o.move	Přesuneme je k Moskvě.	Move them to Moscow.
+ev.sov_siberian.o.keep	Hranici s Mandžuskem neoslabíme.	Do not weaken the border with Manchuria.
+ev.sov_noretreat.t	Ani krok zpět	Not one step back
+ev.sov_noretreat.d	Rozkaz číslo 227 zakazuje ústup bez povolení a hrozí tresty důstojníkům i vojákům. Z Uralu mezitím přicházejí první série nových tanků a děl.	Order number 227 forbids retreat without permission and threatens officers and soldiers with punishment. Meanwhile the first series of new tanks and guns arrive from the Urals.
+ev.sov_noretreat.o.issue	Rozkaz vydáme a nové jednotky pošleme na Volhu.	Issue the order and send the new units to the Volga.
+ev.sov_noretreat.o.depth	Dovolíme ústup, který zachrání armády.	Allow retreats that save the armies.
+ev.sov_shock.t	Armáda uprostřed přestavby	An army in the middle of rebuilding
+ev.sov_shock.d	Mnoho velitelů je ve funkci sotva rok, nové mechanizované sbory nemají vysílačky ani opravny a část letectva shořela na zemi.	Many commanders have held their posts for barely a year, the new mechanised corps lack radios and workshops, and part of the air force burned on the ground.
+ev.sov_shock.o.learn	Budeme se učit za pochodu.	Learn on the march.
+ev.ger_armaments.t	Nové vedení zbrojní výroby	New management of arms production
+ev.ger_armaments.d	Ministerstvo chce méně typů, delší série a společné rozdělování oceli. Rozhodující bude počet pracovních sil.	The ministry wants fewer types, longer runs and a common allocation of steel. The number of workers will decide.
+ev.ger_armaments.o.series	Zavedeme jednotné série.	Introduce standard runs.
+ev.ger_armaments.o.keep	Necháme rozhodovat velitele a závody.	Leave it to the services and the works.
+ev.ger_defence.t	Obrana v hloubce	Defence in depth
+ev.ger_defence.d	Útočné možnosti na východě se vyčerpaly. Štáb navrhuje pružnou obranu a zkrácení fronty.	The offensive possibilities in the east are exhausted. The staff proposes an elastic defence and a shorter front.
+ev.ger_defence.o.elastic	Zkrátíme frontu.	Shorten the front.
+ev.ger_defence.o.attack	Pokusíme se znovu o iniciativu.	Try for the initiative once more.
+ev.spa_defence.t	Obrana republiky	The defence of the Republic
+ev.spa_defence.d	Fronta u Aragonu je slabě obsazená a Madrid drží jen díky zákopům na okraji města.	The front in Aragon is thinly held and Madrid stands only thanks to trenches at the edge of the city.
+ev.spa_defence.o.dig	Zakopeme se a budeme čekat na pomoc.	Dig in and wait for help.
+ev.spa_defence.o.strike	Zaútočíme dřív než soupeř.	Attack before the enemy does.
+ev.spn_slow.t	Postupovat krok za krokem	Step by step
+ev.spn_slow.d	Štáb v Burgosu chce zajistit každé dobyté území, než půjde dál.	The staff in Burgos wants to secure every captured area before going further.
+ev.spn_slow.o.steady	Nebudeme spěchat.	We are in no hurry.
+ev.ukg_soviet.t	Spojenec z nouze	An ally of necessity
+ev.ukg_soviet.d	Moskva bojuje s týmž nepřítelem. Dodávky by musely plout ledovým mořem nebo přes Írán.	Moscow is fighting the same enemy. Supplies would have to cross the Arctic or go through Iran.
+ev.ukg_soviet.o.aid	Nabídneme pomoc a otevřeme cestu přes Írán.	Offer help and open the route through Iran.
+ev.ukg_soviet.o.words	Zůstaneme u slov.	Leave it at words.
+ev.irn_corridor.t	Cesta přes Írán	The route through Iran
+ev.irn_corridor.d	Londýn a Moskva žádají průjezd vlaků a odchod německých poradců.	London and Moscow demand passage for trains and the departure of German advisers.
+ev.irn_corridor.o.accept	Podvolíme se nátlaku.	Give in to the pressure.
+ev.irn_corridor.o.refuse	Hájíme neutralitu.	Defend neutrality.
+ev.fin_continue.t	Pokračování zimní války	The winter war continues
+ev.fin_continue.d	Německo zaútočilo na SSSR a sovětské letectvo bombardovalo naše města.	Germany has attacked the USSR and the Soviet air force has bombed our cities.
+ev.fin_continue.o.war	Vrátíme se na starou hranici.	Return to the old border.
+ev.fin_continue.o.neutral	Zůstaneme neutrální.	Stay neutral.
+ev.irq_coup.t	Převrat v Bagdádu	A coup in Baghdad
+ev.irq_coup.d	Skupina důstojníků svrhla regenta a chce omezit britské základny.	A group of officers has overthrown the regent and wants to restrict the British bases.
+ev.irq_coup.o.defy	Obklíčíme základnu Habbáníja.	Surround the Habbaniya base.
+ev.irq_coup.o.yield	Smlouvu s Londýnem dodržíme.	Honour the treaty with London.
+ev.usa_soviet_aid.t	Pomoc Sovětskému svazu	Aid to the Soviet Union
+ev.usa_soviet_aid.d	Delegace v Moskvě sepsala dlouhý seznam: nákladní auta, hliník, potraviny a benzin.	The mission in Moscow has drawn up a long list: trucks, aluminium, food and petrol.
+ev.usa_soviet_aid.o.send	Rozšíříme na ně zákon o půjčce.	Extend Lend-Lease to them.
+ev.usa_soviet_aid.o.no	Nejdřív vlastní armáda.	Our own army comes first.
+ev.usa_embargo.t	Ropné embargo	The oil embargo
+ev.usa_embargo.d	Japonsko vstoupilo do jižní Indočíny. Většinu ropy kupuje u nás.	Japan has moved into southern Indochina. It buys most of its oil from us.
+ev.usa_embargo.o.embargo	Zastavíme vývoz ropy a zmrazíme majetek.	Stop oil exports and freeze assets.
+ev.usa_embargo.o.talk	Budeme dál jednat.	Continue talking.
+ev.chi_exhausted.t	Armáda, která nemůže útočit	An army that cannot attack
+ev.chi_exhausted.d	Po čtyřech letech chybějí děla, náklaďáky i vycvičení důstojníci a po srážce s Novou čtvrtou armádou nevěří vláda ani komunistickým spojencům.	After four years there is a lack of guns, lorries and trained officers, and since the clash with the New Fourth Army the government does not trust its Communist allies either.
+ev.chi_exhausted.o.hold	Budeme bránit průsmyky a čekat na spojence.	Hold the passes and wait for allies.
+ev.chi_exhausted.o.push	Připravíme novou ofenzivu.	Prepare a new offensive.
+ev.jap_indochina.t	Severní Indočína	Northern Indochina
+ev.jap_indochina.d	Francouzské úřady v Hanoji nemají oporu v Evropě. Přes jejich přístav proudí zboží do Číny.	The French authorities in Hanoi have no support from Europe. Goods for China flow through their port.
+ev.jap_indochina.o.enter	Vynutíme si základny.	Force them to grant bases.
+ev.jap_indochina.o.leave	Od tlaku upustíme.	Drop the pressure.
+ev.jap_pearl.t	Ropa, nebo ústup	Oil or withdrawal
+ev.jap_pearl.d	Zásoby paliva stačí loďstvu na jeden až dva roky. Zdroje jsou v Nizozemské Indii, stráží je britské a americké loďstvo.	Fuel stocks will last the navy one to two years. The sources lie in the Dutch East Indies, guarded by the British and American fleets.
+ev.jap_pearl.o.strike	Zaútočíme současně v celém Tichomoří.	Strike across the whole Pacific at once.
+ev.jap_pearl.o.south	Vezmeme jen Nizozemskou Indii.	Take only the Dutch East Indies.
+ev.jap_pearl.o.withdraw	Stáhneme se z Indočíny a budeme jednat.	Withdraw from Indochina and negotiate.
+ev.chi_allies.t	Válka už není jen naše	The war is no longer ours alone
+ev.chi_allies.d	Po čtyřech letech osamělého boje má vláda v Čchung-čchingu mocné spojence. Do Kchun-mingu míří letadla s náhradními díly a výcvikové mise.	After four years of fighting alone the government in Chongqing has powerful allies. Aircraft with spare parts and training missions are on their way to Kunming.
+ev.chi_allies.o.hold	Vydržíme, dokud spojenci nezvítězí.	Hold out until the allies win.
+ev.chi_allies.o.push	Přejdeme do útoku.	Go over to the attack.
+ev.usa_pearl.t	Útok na Pearl Harbor	The attack on Pearl Harbor
+ev.usa_pearl.d	Japonská letadla napadla tichomořské loďstvo v přístavu.	Japanese aircraft have attacked the Pacific fleet in harbour.
+ev.usa_pearl.o.war	Národ je jednotný.	The nation is united.
+ev.ger_usa.t	Válka s Amerikou	War with America
+ev.ger_usa.d	Závazek vůči Japonsku se na jeho útok nevztahuje. Ponorky ale už měsíce narážejí na americké doprovody.	Our commitment to Japan does not cover its attack. But for months our submarines have been running into American escorts.
+ev.ger_usa.o.war	Vyhlásíme válku Spojeným státům.	Declare war on the United States.
+ev.ger_usa.o.no	Zůstaneme u Evropy.	Keep to Europe.
+ev.usa_atlantic.t	Neohlášená válka v Atlantiku	The undeclared war in the Atlantic
+ev.usa_atlantic.d	Torpédoborce doprovázejí konvoje a ponorky na ně útočí. Obchodní lodě se potápějí na dohled od pobřeží a Británie sama kontinent neosvobodí.	Destroyers escort convoys and submarines attack them. Merchant ships sink within sight of the coast, and Britain alone will not free the continent.
+ev.usa_atlantic.o.war	Požádáme Kongres o vyhlášení války.	Ask Congress for a declaration of war.
+ev.usa_atlantic.o.escort	Zesílíme doprovody, do války nevstoupíme.	Strengthen the escorts and stay out of the war.
+ev.usa_europe.t	Spojené národy	The United Nations
+ev.usa_europe.d	Londýn navrhuje společný štáb a zásadu, že první přijde na řadu Evropa.	London proposes a joint staff and the principle that Europe comes first.
+ev.usa_europe.o.join	Založíme společnou alianci.	Found a joint alliance.
+ev.usa_europe.o.alone	Povedeme vlastní válku.	Fight our own war.
+ev.sia_passage.t	Japonci žádají průchod	The Japanese demand passage
+ev.sia_passage.d	Jednotky už přistávají na našem pobřeží a míří k Malajsku.	Units are already landing on our coast on their way to Malaya.
+ev.sia_passage.o.allow	Průchod povolíme.	Allow the passage.
+ev.sia_passage.o.fight	Odmítneme.	Refuse.
+ev.jap_siam_war.t	Bangkok odmítl	Bangkok has refused
+ev.jap_siam_war.d	Siamská armáda zahájila palbu.	The Siamese army has opened fire.
+ev.jap_siam_war.o.war	Prorazíme silou.	Force our way through.
+ev.mex_oil.t	Potopené tankery	Sunken tankers
+ev.mex_oil.d	Ponorky potopily dva naše tankery.	Submarines have sunk two of our tankers.
+ev.mex_oil.o.war	Vstoupíme do války.	Enter the war.
+ev.mex_oil.o.protest	Pošleme protest.	Send a protest.
+ev.ita_armistice.t	Pád režimu	The fall of the regime
+ev.ita_armistice.d	Spojenci stojí na italské půdě a Velká rada se obrátila proti vůdci.	The Allies stand on Italian soil and the Grand Council has turned against the leader.
+ev.ita_armistice.o.armistice	Požádáme o příměří.	Ask for an armistice.
+ev.ita_armistice.o.fight	Budeme bojovat dál.	Fight on.
+ev.rom_switch.t	Cesta z války	A way out of the war
+ev.rom_switch.d	Fronta se blíží a vítězství spojence už nikdo nevěří.	The front is drawing near and nobody believes in our ally's victory any more.
+ev.rom_switch.o.leave	Požádáme Moskvu o příměří.	Ask Moscow for an armistice.
+ev.rom_switch.o.stay	Zůstaneme po boku spojence.	Stay with our ally.
+ev.sov_japan.t	Závazek z Jalty	The Yalta commitment
+ev.sov_japan.d	Slíbili jsme vstoupit do války s Japonskem tři měsíce po vítězství v Evropě.	We promised to enter the war against Japan three months after victory in Europe.
+ev.sov_japan.o.war	Zaútočíme v Mandžusku.	Attack in Manchuria.
+ev.sov_japan.o.no	Vyčkáme.	Wait.
+ev.usa_un.t	Konference v San Francisku	The San Francisco conference
+ev.usa_un.d	Zástupci desítek států jednají o organizaci, která má nahradit Společnost národů.	Delegates of dozens of states are discussing an organisation to replace the League of Nations.
+ev.usa_un.o.found	Převezmeme odpovědnost zakladatele.	Accept a founder's responsibility.
+ev.usa_un.o.home	Vrátíme se k izolaci.	Return to isolation.
+ev.usa_marshall.t	Plán hospodářské obnovy	The economic recovery plan
+ev.usa_marshall.d	Evropě chybějí dolary, uhlí i obilí. Nabídka pomoci má i politický účel.	Europe lacks dollars, coal and grain. The offer of help also has a political purpose.
+ev.usa_marshall.o.offer	Navrhneme společný program.	Propose a joint programme.
+ev.usa_marshall.o.loans	Omezíme se na půjčky.	Confine ourselves to loans.
+ev.usa_pact.t	Atlantický pakt	The Atlantic pact
+ev.usa_pact.d	Západoevropské státy žádají záruku, že nezůstanou samy.	The states of western Europe ask for a guarantee that they will not be left alone.
+ev.usa_pact.o.found	Založíme obrannou alianci.	Found a defensive alliance.
+ev.usa_pact.o.no	Závazky v míru odmítneme.	Refuse peacetime commitments.
+ev.chi_civil.t	Konec příměří v Číně	The end of the truce in China
+ev.chi_civil.d	Po porážce Japonska se obě armády dělí o Mandžusko a zprostředkování selhává.	After Japan's defeat both armies compete for Manchuria and mediation is failing.
+ev.chi_civil.o.war	Rozhodneme spor silou.	Settle the dispute by force.
+ev.chi_civil.o.coalition	Přijmeme koaliční vládu.	Accept a coalition government.
+ev.ukg_india.t	Odchod z Indie	Leaving India
+ev.ukg_india.d	Vláda v Londýně nemá prostředky ani podporu udržet správu subkontinentu.	The government in London has neither the means nor the support to keep administering the subcontinent.
+ev.ukg_india.o.leave	Předáme moc.	Transfer power.
+ev.ukg_india.o.delay	Odchod odložíme.	Postpone the departure.
+ev.usa_philippines.t	Nezávislost Filipín	Philippine independence
+ev.usa_philippines.d	Slib nezávislosti po desetiletém přechodu nabývá platnosti.	The promise of independence after a ten-year transition comes due.
+ev.usa_philippines.o.free	Vlajka se vymění podle plánu.	The flags will be exchanged as planned.
+ev.usa_philippines.o.delay	Válečné škody jsou důvodem k odkladu.	War damage is a reason for delay.
+ev.cze_february.t	Vládní krize v únoru	The February crisis
+ev.cze_february.d	Část ministrů podala demisi kvůli obsazování policie. V ulicích jsou milice a prezident musí rozhodnout.	Some ministers have resigned over appointments in the police. Militias are in the streets and the president must decide.
+ev.cze_february.o.accept	Prezident demisi přijme.	The president accepts the resignations.
+ev.cze_february.o.refuse	Prezident demisi odmítne a vyhlásí volby.	The president refuses and calls an election.
+ev.exile_join.t	Zahraniční armáda	An army abroad
+ev.exile_join.d	Naši vojáci se hlásí do boje po boku hostitelské země.	Our soldiers volunteer to fight at the side of our host country.
+ev.exile_join.o.join	Vláda v exilu vstupuje do války.	The government in exile enters the war.
+ev.cze_forts.t	Kde stavět dřív	Where to build first
+ev.cze_forts.d	Betonu, oceli i kopáčů je málo. Ředitelství opevňovacích prací chce vědět, zda dokončit severní pásmo, nebo začít na jihu u Dunaje.	Concrete, steel and diggers are scarce. The fortification directorate asks whether to complete the northern belt or to begin in the south along the Danube.
+ev.cze_forts.o.north	Dokončíme sever.	Complete the north.
+ev.cze_forts.o.light	Postavíme levnější lehké opevnění.	Build cheaper light works.
+ev.cze_forts.o.economy	Beton potřebují i továrny a byty.	Factories and homes need the concrete too.
+ev.cze_engineering.t	Zakázky pro strojírny	Orders for the engineering works
+ev.cze_engineering.d	Plzeňské a pražské strojírny mají poptávku z Balkánu i Íránu. Vývoz přinese peníze, armáda ale čeká na vlastní děla.	The works in Plzeň and Prague have orders from the Balkans and Iran. Exports bring money, but our own army is waiting for guns.
+ev.cze_engineering.o.export	Vyvážejme.	Export.
+ev.cze_engineering.o.army	Přednost má armáda.	The army comes first.
+ev.cze_engineering.o.tools	Obnovíme obráběcí stroje.	Renew the machine tools.
+ev.cze_borderland.t	Nezaměstnanost v pohraničí	Unemployment in the borderlands
+ev.cze_borderland.d	Sklárny a textilky v pohraničí se z krize vzpamatovaly nejméně. Na nespokojenosti stavějí radikálové podporovaní z ciziny.	The glass and textile works of the borderlands have recovered least from the depression. Radicals backed from abroad build on the discontent.
+ev.cze_borderland.o.works	Rozdělíme tam veřejné zakázky.	Place public contracts there.
+ev.cze_borderland.o.autonomy	Posílíme místní samosprávu.	Strengthen local self-government.
+ev.cze_borderland.o.police	Posílíme četnictvo.	Reinforce the gendarmerie.
+ev.cze_slovakia.t	Silnice a dráhy na Slovensko	Roads and railways to Slovakia
+ev.cze_slovakia.d	Spojení republiky vede po několika tratích, které leží příliš blízko hranice. Bratislava zároveň žádá více průmyslu.	The republic is held together by a few lines that run too close to the border. Bratislava also asks for more industry.
+ev.cze_slovakia.o.rail	Postavíme trať středem země.	Build a line through the middle of the country.
+ev.cze_slovakia.o.factories	Přesuneme část zbrojovek na Považí.	Move part of the arms works to the Váh valley.
+ev.cze_slovakia.o.later	Na obojí teď není.	We cannot afford either now.
+ev.cze_neighbours.t	Malá dohoda	The Little Entente
+ev.cze_neighbours.d	Rumunsko a Jugoslávie jsou zavázány jen proti Maďarsku. Ministr zahraničí navrhuje smlouvu rozšířit.	Romania and Yugoslavia are bound only against Hungary. The foreign minister proposes to extend the treaty.
+ev.cze_neighbours.o.extend	Nabídneme výzbroj za podporu.	Offer arms in return for support.
+ev.cze_neighbours.o.poland	Raději urovnáme spor s Polskem.	Rather settle the dispute with Poland.
+ev.cze_neighbours.o.none	Spoléháme na Francii.	We rely on France.
+ev.cze_mobilised.t	Květnová mobilizace	The May mobilisation
+ev.cze_mobilised.d	Zpravodajství hlásí přesuny německých vojsk k hranicím. Generální štáb žádá povolat ročník záložníků a obsadit opevnění.	Intelligence reports German troops moving towards the border. The general staff asks to call up a class of reservists and to man the fortifications.
+ev.cze_mobilised.o.all	Vyhlásíme všeobecnou mobilizaci.	Order general mobilisation.
+ev.cze_mobilised.o.part	Povoláme jeden ročník a obsadíme hranici.	Call up one class and man the border.
+ev.cze_mobilised.o.wait	Zprávy nejprve ověříme.	Verify the reports first.
+ev.cze_refugees.t	Lidé z pohraničí	People from the borderlands
+ev.cze_refugees.d	Do vnitrozemí přicházejí rodiny s kufry a na nádražích se tvoří fronty na příděl.	Families with suitcases arrive inland and queues for rations form at the stations.
+ev.cze_refugees.o.help	Otevřeme školy a sokolovny.	Open schools and gymnasiums.
+ev.cze_refugees.o.disperse	Rozdělíme je mezi obce.	Distribute them among the municipalities.
+ev.cze_exile_army.t	Uznání zahraniční vlády	Recognition of the government abroad
+ev.cze_exile_army.d	Hostitelská země je ochotna uznat naši vládu, pokud postavíme vlastní jednotky a předáme zpravodajské spojení s domovem.	The host country is willing to recognise our government if we raise our own units and share intelligence links with home.
+ev.cze_exile_army.o.pilots	Nabídneme letce.	Offer airmen.
+ev.cze_exile_army.o.intelligence	Nabídneme zprávy z domova.	Offer reports from home.
+ev.cze_nationalise.t	Znárodnění klíčového průmyslu	Nationalising key industry
+ev.cze_nationalise.d	Majitelé mnoha závodů uprchli nebo kolaborovali. Koalice se shoduje na dolech a energetice, u ostatních se pře.	The owners of many plants fled or collaborated. The coalition agrees on mines and energy and argues about the rest.
+ev.cze_nationalise.o.key	Jen doly, hutě a elektrárny.	Only mines, steelworks and power stations.
+ev.cze_nationalise.o.all	Všechny velké závody.	All large plants.
+ev.cze_nationalise.o.return	Vrátíme je soukromníkům.	Return them to private owners.
+ev.pol_cop.t	Centrální průmyslový okruh	The Central Industrial Region
+ev.pol_cop.d	Mezi Vislou a Sanem má vyrůst nový průmyslový kraj, dál od obou velkých sousedů.	A new industrial district is to rise between the Vistula and the San, further away from both great neighbours.
+ev.pol_cop.o.big	Soustředíme tam státní prostředky.	Concentrate state funds there.
+ev.pol_cop.o.roads	Nejprve silnice a elektřina.	Roads and power first.
+ev.pol_cop.o.private	Přenecháme to soukromníkům.	Leave it to private investors.
+ev.pol_minorities.t	Napětí na východě země	Tension in the east of the country
+ev.pol_minorities.d	Ukrajinské družstevnictví a školy žádají práva slíbená ústavou, místní úřady odpovídají zákazy.	Ukrainian cooperatives and schools ask for the rights promised by the constitution; local offices reply with bans.
+ev.pol_minorities.o.schools	Povolíme školy i spolky.	Allow schools and associations.
+ev.pol_minorities.o.order	Trváme na jednotné správě.	Insist on uniform administration.
+ev.pol_army.t	Koně, nebo motory	Horses or engines
+ev.pol_army.d	Jezdectvo je pyšné a rychlé, ale motorizovaná brigáda ukázala na manévrech, co dovedou nákladní auta.	The cavalry is proud and fast, but at the manoeuvres the motorised brigade showed what trucks can do.
+ev.pol_army.o.motor	Motorizujeme další brigádu.	Motorise another brigade.
+ev.pol_army.o.guns	Koupíme protitanková a protiletadlová děla.	Buy anti-tank and anti-aircraft guns.
+ev.pol_army.o.horses	Tradice obstojí.	Tradition will do.
+ev.pol_danzig.t	Berlín chce Gdaňsk	Berlin wants Danzig
+ev.pol_danzig.d	Německý ministr navrhuje vrátit Gdaňsk Říši a postavit dálnici přes koridor. Nabízí za to dlouhodobou smlouvu.	The German minister proposes returning Danzig to the Reich and building a motorway through the Corridor. In return he offers a long treaty.
+ev.pol_danzig.o.refuse	Odmítneme.	Refuse.
+ev.pol_danzig.o.road	Nabídneme jen dopravní koridor.	Offer only a transport corridor.
+ev.pol_forts.t	Zákopy podél západní hranice	Trenches along the western border
+ev.pol_forts.d	Hranice je po obsazení českých zemí delší o celý jižní úsek.	Since the occupation of the Czech lands the border is longer by its whole southern stretch.
+ev.pol_forts.o.dig	Opevníme přechody řek.	Fortify the river crossings.
+ev.pol_forts.o.reserve	Soustředíme zálohy za Vislou.	Assemble reserves behind the Vistula.
+ev.pol_ciphers.t	Schůzka v Pyrském lese	The meeting in the Pyry forest
+ev.pol_ciphers.d	Polští matematici dokážou číst část německých šifer. Mohou metodu předat spojencům.	Polish mathematicians can read part of the German ciphers. They can hand their method to the allies.
+ev.pol_ciphers.o.share	Předáme stroje i postupy.	Hand over the machines and the methods.
+ev.pol_ciphers.o.keep	Necháme si je.	Keep them to ourselves.
+ev.pol_underground.t	Státní správa v podzemí	A state underground
+ev.pol_underground.d	Doma vznikají tajné soudy, školy i vojenské velení a čekají na pokyny vlády.	Secret courts, schools and a military command are forming at home and wait for the government's instructions.
+ev.pol_underground.o.build	Budeme budovat podzemní stát.	Build an underground state.
+ev.pol_underground.o.sabotage	Vyzveme k sabotážím.	Call for sabotage.
+ev.ger_balance.t	Zbrojení naráží na devizy	Rearmament runs out of foreign exchange
+ev.ger_balance.d	Dovoz rudy, gumy a tuků spolkl devizy. Ministr hospodářství žádá zpomalit zbrojení, vedení žádá zrychlit.	Imports of ore, rubber and fats have swallowed the foreign exchange. The economics minister wants to slow rearmament, the leadership wants to speed it up.
+ev.ger_balance.o.faster	Zrychlíme a vsadíme na náhražky.	Speed up and rely on substitutes.
+ev.ger_balance.o.balance	Vyrovnáme rozpočet.	Balance the budget.
+ev.ger_pogrom.t	Listopadový pogrom	The November pogrom
+ev.ger_pogrom.d	Vedení strany podnítilo násilí proti Židům po celé zemi. Hoří synagogy, tisíce lidí byly odvlečeny do táborů. Svět reaguje odporem.	The party leadership has incited violence against Jews across the country. Synagogues are burning and thousands have been taken to camps. The world reacts with revulsion.
+ev.ger_pogrom.o.consequence	Režim nese odpovědnost i mezinárodní následky.	The regime bears responsibility and the international consequences.
+ev.ger_rations.t	Zima bez zimních kabátů	A winter without winter coats
+ev.ger_rations.d	Sbírky vlny odhalily, že výstroj na východě nepočítala se zimou.	The wool collections revealed that equipment in the east had not allowed for winter.
+ev.ger_rations.o.collect	Vyhlásíme sbírku.	Organise a collection.
+ev.ger_rations.o.industry	Změníme plány výroby.	Change the production plans.
+ev.fra_forty.t	Čtyřicet hodin týdně	Forty hours a week
+ev.fra_forty.d	Odbory brání zkrácený týden, letecké továrny ale nestíhají zakázky.	The unions defend the shorter week, but the aircraft works cannot keep up with orders.
+ev.fra_forty.o.exception	Povolíme výjimky pro zbrojovky.	Allow exceptions for the arms works.
+ev.fra_forty.o.keep	Zákon platí pro všechny.	The law applies to everyone.
+ev.fra_line.t	Kam končí Maginotova linie	Where the Maginot Line ends
+ev.fra_line.d	Opevnění končí u belgických hranic. Belgie se vrátila k neutralitě a nechce slyšet o společném plánu.	The fortifications end at the Belgian border. Belgium has returned to neutrality and will not hear of a joint plan.
+ev.fra_line.o.extend	Prodloužíme ji k moři.	Extend it to the sea.
+ev.fra_line.o.mobile	Peníze dostanou obrněné divize.	Give the money to the armoured divisions.
+ev.fra_line.o.plan	Vstoupíme do Belgie až po útoku.	Enter Belgium only after an attack.
+ev.fra_spain.t	Hranice v Pyrenejích	The Pyrenees border
+ev.fra_spain.d	Španělská republika žádá průjezd zbraní. Londýn varuje před rozšířením války.	The Spanish Republic asks for the passage of arms. London warns against widening the war.
+ev.fra_spain.o.open	Hranici potichu otevřeme.	Quietly open the border.
+ev.fra_spain.o.closed	Zůstaneme u nevměšování.	Keep to non-intervention.
+ev.fra_refugees.t	Půl milionu lidí v horách	Half a million people in the mountains
+ev.fra_refugees.d	Poražení republikáni i civilisté přecházejí ve sněhu hranici.	Defeated Republicans and civilians are crossing the border in the snow.
+ev.fra_refugees.o.admit	Pustíme je dovnitř.	Let them in.
+ev.fra_refugees.o.camps	Umístíme je do táborů na pláži.	Put them in camps on the beach.
+ev.fra_air.t	Letadla za zlato	Aircraft for gold
+ev.fra_air.d	Vlastní továrny dodají jen zlomek plánu. Americké firmy mohou dodat stovky strojů, žádají však hotové peníze.	Our own works will deliver only a fraction of the plan. American firms can supply hundreds of machines but want cash.
+ev.fra_air.o.buy	Zaplatíme zlatem.	Pay in gold.
+ev.fra_air.o.own	Zmodernizujeme vlastní závody.	Modernise our own works.
+ev.fra_popular.t	Vláda bez většiny	A government without a majority
+ev.fra_popular.d	Radikálové a socialisté se neshodnou na daních ani na zbrojení.	Radicals and socialists cannot agree on taxes or on rearmament.
+ev.fra_popular.o.arms	Většinu najdeme pro zbrojní rozpočet.	Find a majority for the arms budget.
+ev.fra_popular.o.social	Zachráníme sociální reformy.	Save the social reforms.
+ev.ukg_shadow.t	Stínové továrny	Shadow factories
+ev.ukg_shadow.d	Automobilky mohou mít vedle svých hal připravené závody na letadla. V míru budou stát napůl prázdné.	Car makers can keep aircraft plants ready beside their halls. In peacetime these will stand half empty.
+ev.ukg_shadow.o.build	Postavíme je.	Build them.
+ev.ukg_shadow.o.wait	Zatím stačí plány.	Plans will do for now.
+ev.ukg_radar.t	Věže na pobřeží	Towers on the coast
+ev.ukg_radar.d	Řetěz vysílačů zachytí letadla nad mořem dřív, než je uvidí pozorovatelé. Potřebuje ale telefonní síť a vycvičené operátorky.	A chain of transmitters can detect aircraft over the sea before observers see them. But it needs a telephone network and trained operators.
+ev.ukg_radar.o.chain	Dokončíme celý řetěz.	Complete the whole chain.
+ev.ukg_radar.o.bombers	Peníze dostanou bombardéry.	Give the money to the bombers.
+ev.ukg_blitz.t	Noci v podzemí	Nights in the Underground
+ev.ukg_blitz.d	Lidé spí v podzemních stanicích a každé ráno odklízejí sutiny.	People sleep in Underground stations and clear away rubble every morning.
+ev.ukg_blitz.o.shelter	Otevřeme stanice a posílíme hasiče.	Open the stations and reinforce the fire service.
+ev.ukg_blitz.o.strike	Odpovíme náletem na jejich města.	Answer with a raid on their cities.
+ev.ukg_palestine.t	Zpráva o Palestině	The report on Palestine
+ev.ukg_palestine.d	Komise navrhuje mandátní území rozdělit. Odmítají to arabští zástupci a část židovských organizací.	A commission proposes partitioning the mandate. Arab representatives and some Jewish organisations reject it.
+ev.ukg_palestine.o.partition	Rozdělení podpoříme.	Support partition.
+ev.ukg_palestine.o.limit	Návrh odložíme a omezíme přistěhovalectví.	Shelve the plan and limit immigration.
+ev.ukg_palestine.o.troops	Pošleme další prapory.	Send more battalions.
+ev.ukg_health.t	Beveridgeova zpráva	The Beveridge Report
+ev.ukg_health.d	Zpráva Williama Beveridge navrhuje pojištění pro každého od kolébky až po hrob. Lidé na ni stojí fronty jako na chleba.	William Beveridge's report proposes insurance for everyone from the cradle to the grave. People queue for it as they do for bread.
+ev.ukg_health.o.service	Zřídíme národní zdravotní službu.	Set up a national health service.
+ev.ukg_health.o.insurance	Rozšíříme pojištění.	Extend insurance.
+ev.ita_ethiopia.t	Impérium stojí peníze	The empire costs money
+ev.ita_ethiopia.d	Silnice, posádky a mosty v Etiopii polykají víc, než kolonie přináší. Odboj neustává a jeho krvavé potlačování mu přidává stoupence.	Roads, garrisons and bridges in Ethiopia swallow more than the colony brings in. Resistance continues and its bloody suppression wins it followers.
+ev.ita_ethiopia.o.roads	Dostavíme silnice.	Finish the roads.
+ev.ita_ethiopia.o.cut	Omezíme posádky na města.	Confine garrisons to the towns.
+ev.ita_army.t	Osm milionů bajonetů	Eight million bayonets
+ev.ita_army.d	Propaganda mluví o milionech vojáků. Náčelník štábu předkládá skutečné stavy děl a bot.	Propaganda talks of millions of soldiers. The chief of staff presents the real figures for guns and boots.
+ev.ita_army.o.truth	Méně divizí, ale vyzbrojených.	Fewer divisions, but properly armed.
+ev.ita_army.o.parade	Přehlídka musí být.	The parade must go on.
+ev.ita_wheat.t	Bitva o obilí	The battle for grain
+ev.ita_wheat.d	Soběstačnost v pšenici zabrala pastviny a vinice. Chléb je domácí, ale maso i vývoz ubývají.	Self-sufficiency in wheat has taken over pastures and vineyards. The bread is home-grown, but meat and exports decline.
+ev.ita_wheat.o.continue	Budeme pokračovat.	Carry on.
+ev.ita_wheat.o.trade	Vrátíme se k vývozu ovoce a vína.	Go back to exporting fruit and wine.
+ev.ita_libya.t	Přístav Tobruk	The port of Tobruk
+ev.ita_libya.d	Vojska v poušti závisejí na dvou malých přístavech a jediné pobřežní silnici.	Troops in the desert depend on two small ports and a single coastal road.
+ev.ita_libya.o.port	Prohloubíme přístavy.	Deepen the ports.
+ev.ita_libya.o.tanks	Pošleme další tančíky.	Send more light tanks.
+ev.sov_purge.t	Zatýkání velitelů	The arrest of commanders
+ev.sov_purge.d	Tajná policie předkládá další seznamy důstojníků. Tisíce lidí byly popraveny nebo poslány do táborů na základě vynucených přiznání.	The secret police submit further lists of officers. Thousands have been executed or sent to camps on the basis of forced confessions.
+ev.sov_purge.o.continue	Čistky pokračují.	The purges continue.
+ev.sov_purge.o.stop	Zatýkání v armádě zastavíme.	Stop the arrests in the army.
+ev.sov_plan.t	Třetí pětiletka	The third five-year plan
+ev.sov_plan.d	Plánovací úřad žádá rozhodnout, co má vyrůst za Uralem.	The planning office asks what should be built beyond the Urals.
+ev.sov_plan.o.east	Hutě a strojírny na východě.	Steel and engineering works in the east.
+ev.sov_plan.o.consumer	Boty, látky a nádobí.	Shoes, cloth and kitchenware.
+ev.sov_plan.o.arms	Zbrojovky.	Arms works.
+ev.sov_khasan.t	Srážka u hranic Mandžuska	A clash on the Manchurian border
+ev.sov_khasan.d	Pohraničníci obsadili kopec, na který si činí nárok obě strany.	Border guards have occupied a hill claimed by both sides.
+ev.sov_khasan.o.fight	Omezený úder dělostřelectva a tanků.	A limited blow by artillery and tanks.
+ev.sov_khasan.o.talk	Vyřešíme to jednáním.	Settle it by negotiation.
+ev.chi_river.t	Hráze na Žluté řece	The dykes of the Yellow River
+ev.chi_river.d	Generálové navrhují prolomit hráze a zastavit postup vodou. Vesnice po proudu by nedostaly varování včas.	Generals propose breaching the dykes to stop the advance with water. Villages downstream would not be warned in time.
+ev.chi_river.o.breach	Prolomíme hráze.	Breach the dykes.
+ev.chi_river.o.hold	Hráze zůstanou.	The dykes stay.
+ev.chi_road.t	Silnice do Barmy	The road to Burma
+ev.chi_road.d	Dvě stě tisíc dělníků může prorazit silnici přes hory k přístavu Rangún.	Two hundred thousand labourers can cut a road through the mountains to the port of Rangoon.
+ev.chi_road.o.build	Začneme hned.	Start at once.
+ev.chi_road.o.rail	Rozšíříme trať do Indočíny.	Extend the railway to Indochina.
+ev.chi_warlords.t	Provinční armády	Provincial armies
+ev.chi_warlords.d	Velitelé provincií poslouchají vládu, jen když dostávají žold a zbraně.	Provincial commanders obey the government only as long as they receive pay and arms.
+ev.chi_warlords.o.pay	Zaplatíme jim.	Pay them.
+ev.chi_warlords.o.unify	Podřídíme je jednotnému štábu.	Put them under a single staff.
+ev.chi_inflation.t	Ceny rostou každý týden	Prices rise every week
+ev.chi_inflation.d	Stát platí vojáky tištěním peněz. Úředníci si přivydělávají, jak umějí.	The state pays its soldiers by printing money. Officials earn on the side as best they can.
+ev.chi_inflation.o.reform	Zavedeme novou měnu a tresty.	Introduce a new currency and penalties.
+ev.chi_inflation.o.print	Natiskneme další.	Print more.
+ev.chi_guerrilla.t	Válka v týlu	War in the rear
+ev.chi_guerrilla.d	Venkov za frontou je v noci náš.	The countryside behind the front is ours at night.
+ev.chi_guerrilla.o.arm	Pošleme partyzánům pušky.	Send rifles to the partisans.
+ev.chi_guerrilla.o.regular	Soustředíme se na pravidelnou armádu.	Concentrate on the regular army.
+ev.chi_land.t	Komu patří půda	Who owns the land
+ev.chi_land.d	Rolníci platí polovinu úrody za pronájem. Statkáři zároveň vedou místní správu.	Peasants pay half the harvest in rent. The landlords also run local government.
+ev.chi_land.o.reform	Půdu rozdělíme.	Divide the land.
+ev.chi_land.o.rent	Snížíme pachtovné.	Reduce rents.
+ev.jap_plan.t	Armáda, nebo loďstvo	Army or navy
+ev.jap_plan.d	Oba štáby předložily program, který spotřebuje všechnu ocel země.	Both staffs have submitted programmes that would consume all the country's steel.
+ev.jap_plan.o.navy	Přednost má loďstvo.	The navy has priority.
+ev.jap_plan.o.army	Přednost má armáda.	The army has priority.
+ev.jap_plan.o.split	Rozdělíme ocel napůl.	Split the steel in half.
+ev.jap_nanking.t	Zločiny v Nankingu	Crimes in Nanjing
+ev.jap_nanking.d	Vojáci v dobytém městě hromadně vraždí zajatce a civilisty a znásilňují ženy. Zprávy zahraničních svědků obcházejí svět.	Soldiers in the captured city are murdering prisoners and civilians en masse and raping women. Reports by foreign witnesses are going round the world.
+ev.jap_nanking.o.silence	Velení nezasáhlo.	The command did not intervene.
+ev.jap_nanking.o.trial	Velitele odvoláme a postavíme před soud.	Recall the commanders and put them on trial.
+ev.jap_mobilisation.t	Zákon o všeobecné mobilizaci	The general mobilisation law
+ev.jap_mobilisation.d	Vláda chce řídit práci, ceny i tisk bez parlamentu.	The government wants to control labour, prices and the press without parliament.
+ev.jap_mobilisation.o.pass	Prosadíme jej celý.	Pass it in full.
+ev.jap_mobilisation.o.soft	Omezíme jej na průmysl.	Limit it to industry.
+ev.jap_oil.t	Závislost na americké ropě	Dependence on American oil
+ev.jap_oil.d	Čtyři pětiny ropy připlouvají ze Spojených států.	Four fifths of the oil arrives from the United States.
+ev.jap_oil.o.stock	Nakoupíme zásoby, dokud to jde.	Buy stocks while we can.
+ev.jap_oil.o.synth	Postavíme závody na umělý benzin.	Build synthetic fuel plants.
+ev.jap_nomonhan.t	Řeka Chalchyn gol	The Khalkhin Gol river
+ev.jap_nomonhan.d	Armáda v Mandžusku zahájila bez svolení Tokia boje o hranici s Mongolskem.	Without permission from Tokyo the army in Manchuria has begun fighting over the border with Mongolia.
+ev.jap_nomonhan.o.recall	Boje ukončíme a uzavřeme s Moskvou smlouvu.	End the fighting and conclude a treaty with Moscow.
+ev.jap_nomonhan.o.press	Pošleme posily.	Send reinforcements.
+ev.jap_colonies.t	Nucená práce z Koreje	Forced labour from Korea
+ev.jap_colonies.d	Doly a loděnice nemají dost lidí. Generální guvernér v Koreji navrhuje povinné nasazení.	Mines and shipyards lack workers. The Governor-General of Korea proposes compulsory labour.
+ev.jap_colonies.o.force	Nařídíme nucenou práci.	Order forced labour.
+ev.jap_colonies.o.hire	Nabídneme mzdy a ubytování.	Offer wages and housing.
+ev.jap_reforms.t	Nová ústava	A new constitution
+ev.jap_reforms.d	Země leží v troskách. Vojenská vrstva ztratila důvěru a mluví se o ústavě, která válku zakáže.	The country lies in ruins. The military class has lost all trust and there is talk of a constitution that would renounce war.
+ev.jap_reforms.o.adopt	Ústavu přijmeme.	Adopt the constitution.
+ev.jap_reforms.o.old	Stačí opravit starou.	Amending the old one is enough.
+ev.bra_estado.t	Nový stát	The New State
+ev.bra_estado.d	Prezident chce před volbami rozpustit kongres. Jako důvod uvádí plán komunistického povstání, o jehož pravosti jsou pochybnosti.	Before the elections the president wants to dissolve congress. He cites a plan for a Communist uprising, the authenticity of which is in doubt.
+ev.bra_estado.o.coup	Rozpustíme kongres a vydáme ústavu.	Dissolve congress and issue a constitution.
+ev.bra_estado.o.vote	Volby proběhnou.	The elections will go ahead.
+ev.bra_putsch.t	Útok na palác Guanabara	The attack on the Guanabara Palace
+ev.bra_putsch.d	Ozbrojení integralisté se pokusili zajmout prezidenta v jeho sídle.	Armed Integralists tried to capture the president in his residence.
+ev.bra_putsch.o.ban	Hnutí zakážeme.	Ban the movement.
+ev.bra_putsch.o.amnesty	Nabídneme smír.	Offer reconciliation.
+ev.bra_steel.t	Ocelárna Volta Redonda	The Volta Redonda steelworks
+ev.bra_steel.d	Velkou huť nabízí postavit americká banka i německá firma. Každá chce něco jiného.	An American bank and a German firm both offer to build a large steelworks. Each wants something different.
+ev.bra_steel.o.usa	Americký úvěr výměnou za letiště.	An American loan in exchange for airfields.
+ev.bra_steel.o.ger	Německé stroje za bavlnu a kávu.	German machinery for cotton and coffee.
+ev.bra_steel.o.own	Postavíme ji sami.	Build it ourselves.
+ev.bra_coffee.t	Pytle kávy v peci	Sacks of coffee in the furnace
+ev.bra_coffee.d	Úroda opět převýšila odbyt. Stát už léta kávu pálí, aby udržel cenu.	The harvest has again exceeded demand. For years the state has burnt coffee to hold up the price.
+ev.bra_coffee.o.burn	Vykoupíme a zničíme přebytek.	Buy up and destroy the surplus.
+ev.bra_coffee.o.diversify	Podpoříme bavlnu a kaučuk.	Support cotton and rubber.
+ev.bra_rubber.t	Kaučuková armáda	The rubber army
+ev.bra_rubber.d	Spojenci ztratili plantáže v Asii. Do pralesa může odejít padesát tisíc sběračů z vyprahlého severovýchodu.	The Allies have lost the plantations of Asia. Fifty thousand tappers from the parched north-east could go to the rainforest.
+ev.bra_rubber.o.send	Pošleme je hned.	Send them at once.
+ev.bra_rubber.o.doctors	Nejdřív lékaře a zásoby.	Doctors and supplies first.
+ev.bra_war.t	Torpédované lodě	Torpedoed ships
+ev.bra_war.d	Ponorky potopily během několika dnů pět našich lodí. V ulicích se žádá válka.	Submarines have sunk five of our ships within days. The streets demand war.
+ev.bra_war.o.war	Vyhlásíme válku.	Declare war.
+ev.bra_war.o.escort	Omezíme se na doprovody.	Confine ourselves to escorts.
+ev.bra_expedition.t	Kouřící hadi	The smoking snakes
+ev.bra_expedition.d	Posměváčci říkali, že Brazílie půjde do války, až had začne kouřit dýmku. Štáb navrhuje poslat sbor do Evropy.	Mockers said that Brazil would go to war when a snake smoked a pipe. The staff proposes sending a corps to Europe.
+ev.bra_expedition.o.send	Sbor vycvičíme a pošleme.	Train and send the corps.
+ev.bra_expedition.o.coast	Hlídejme vlastní pobřeží.	Guard our own coast.
+ev.bra_labour.t	Minimální mzda	The minimum wage
+ev.bra_labour.d	Dělníci ve městech žádají zákoník práce, statkáři se bojí, že se rozšíří i na venkov.	Workers in the cities demand a labour code; landowners fear that it will spread to the countryside.
+ev.bra_labour.o.code	Vyhlásíme zákoník práce.	Proclaim a labour code.
+ev.bra_labour.o.cities	Jen pro státní podniky.	Only for state enterprises.
+ev.bra_return.t	Generálové žádají volby	The generals demand elections
+ev.bra_return.d	Vojáci bojovali v Evropě proti diktatuře a doma jednu mají.	The soldiers fought a dictatorship in Europe and have one at home.
+ev.bra_return.o.elections	Prezident odstoupí.	The president resigns.
+ev.bra_return.o.stay	Prezident zůstane.	The president stays.
+ev.tur_sadabad.t	Pakt ze Sa'dábádu	The Treaty of Saadabad
+ev.tur_sadabad.d	Írán, Irák a Afghánistán jednají o společném paktu o neútočení.	Iran, Iraq and Afghanistan are negotiating a joint non-aggression pact.
+ev.tur_sadabad.o.sign	Podepíšeme.	Sign.
+ev.tur_sadabad.o.alone	Nechceme být vázáni.	We do not want to be bound.
+ev.tur_ataturk.t	Zemřel zakladatel republiky	The founder of the republic has died
+ev.tur_ataturk.d	Mustafa Kemal Atatürk zemřel v paláci Dolmabahçe. Parlament volí nástupce.	Mustafa Kemal Atatürk has died in the Dolmabahçe Palace. Parliament elects a successor.
+ev.tur_ataturk.o.inonu	Zvolíme İsmeta İnönü.	Elect İsmet İnönü.
+ev.tur_ataturk.o.council	Moc rozdělíme mezi více mužů.	Divide power among several men.
+ev.tur_quake.t	Zemětřesení v Erzincanu	The Erzincan earthquake
+ev.tur_quake.d	V mrazivé noci se zřítilo celé město. Tratě zavál sníh.	A whole city collapsed on a freezing night. The railways are blocked by snow.
+ev.tur_quake.o.army	Na pomoc pošleme armádu.	Send the army to help.
+ev.tur_quake.o.appeal	Požádáme svět o pomoc.	Appeal to the world for help.
+ev.tur_chrome.t	Chromová ruda pro dvě strany	Chromium ore for both sides
+ev.tur_chrome.d	Bez chromu není pancíř. Londýn i Berlín nabízejí ceny, jaké jsme nikdy neviděli.	Without chromium there is no armour. London and Berlin offer prices we have never seen.
+ev.tur_chrome.o.allies	Prodáme Britům.	Sell to the British.
+ev.tur_chrome.o.axis	Prodáme Němcům.	Sell to the Germans.
+ev.tur_chrome.o.both	Prodáme oběma.	Sell to both.
+ev.tur_institutes.t	Vesnické instituty	Village institutes
+ev.tur_institutes.d	Děti z vesnic by se mohly vyučit učiteli, zedníky i zahradníky a vrátit se domů.	Village children could train as teachers, masons and gardeners and return home.
+ev.tur_institutes.o.found	Založíme dvacet institutů.	Found twenty institutes.
+ev.tur_institutes.o.few	Začneme jedním.	Start with one.
+ev.tur_tax.t	Daň z majetku	The wealth tax
+ev.tur_tax.d	Mobilizovaná armáda vyčerpala pokladnu. Úřady chtějí daň vyměřovat bez odvolání a nemuslimským obchodníkům několikanásobně vyšší.	The mobilised army has emptied the treasury. The offices want to assess the tax without appeal and to charge non-Muslim merchants several times more.
+ev.tur_tax.o.levy	Vybereme ji podle návrhu.	Levy it as proposed.
+ev.tur_tax.o.fair	Všem stejnou sazbu.	The same rate for everyone.
+ev.tur_war.t	Válka na dohled	War within sight
+ev.tur_war.d	Fronta dosáhla našich hranic. Obě strany nabízejí zbraně a obě chtějí průchod úžinami.	The front has reached our borders. Both sides offer arms and both want passage through the Straits.
+ev.tur_war.o.neutral	Zůstaneme ozbrojeně neutrální.	Remain an armed neutral.
+ev.tur_war.o.allies	Otevřeme úžiny Britům.	Open the Straits to the British.
+ev.tur_multiparty.t	Čtyři poslanci	Four deputies
+ev.tur_multiparty.d	Čtyři poslanci vládní strany žádají více svobody a chtějí založit vlastní stranu.	Four deputies of the ruling party demand more freedom and want to found a party of their own.
+ev.tur_multiparty.o.allow	Povolíme opozici.	Permit an opposition.
+ev.tur_multiparty.o.expel	Vyloučíme je.	Expel them.
+ev.fin_games.t	Olympijské hry pro Helsinky	The Olympic Games for Helsinki
+ev.fin_games.d	Tokio se pořadatelství vzdalo a hry roku 1940 připadly nám. Stadion už stojí, chybějí silnice, hotely a letiště.	Tokyo has given up the Games and those of 1940 have fallen to us. The stadium stands already; roads, hotels and an airport are missing.
+ev.fin_games.o.build	Dostavíme všechno včas.	Finish everything in time.
+ev.fin_games.o.modest	Uspořádáme skromné hry.	Hold modest Games.
+ev.fin_games.o.guns	Peníze potřebuje armáda.	The army needs the money.
+ev.fin_isthmus.t	Letní práce na šíji	Summer work on the Isthmus
+ev.fin_isthmus.d	Studenti i úředníci se hlásí, že o dovolené budou zdarma kopat zákopy na Karelské šíji.	Students and clerks volunteer to spend their holidays digging trenches on the Karelian Isthmus.
+ev.fin_isthmus.o.dig	Přijmeme každé ruce.	Accept every pair of hands.
+ev.fin_isthmus.o.quiet	Nechceme dráždit souseda.	We do not want to provoke our neighbour.
+ev.fin_settlers.t	Půda pro Karelany	Land for the Karelians
+ev.fin_settlers.d	Více než čtyři sta tisíc lidí přišlo o domov. Zákon by jim přidělil půdu státu, obcí i velkých statků.	More than four hundred thousand people have lost their homes. A law would give them land from the state, the municipalities and large estates.
+ev.fin_settlers.o.land	Rozdělíme půdu.	Divide the land.
+ev.fin_settlers.o.towns	Najdeme jim práci ve městech.	Find them work in the towns.
+ev.swe_ore.t	Ruda z Kiruny	Ore from Kiruna
+ev.swe_ore.d	Německé hutě stojí na naší rudě a Londýn žádá, abychom vývoz omezili. Výměnou z Německa přichází uhlí.	German steelworks depend on our ore and London asks us to limit exports. In return, coal comes from Germany.
+ev.swe_ore.o.sell	Smlouvy dodržíme.	Honour the contracts.
+ev.swe_ore.o.limit	Omezíme vývoz na předválečné množství.	Limit exports to the pre-war level.
+ev.swe_ore.o.stop	Vývoz zastavíme.	Stop the exports.
+ev.swe_loan.t	Obranná půjčka	The defence loan
+ev.swe_loan.d	Válka je za všemi našimi hranicemi. Vláda vypisuje půjčku a obchodníci ji nabízejí i ve výlohách.	War stands behind all our borders. The government floats a loan and shopkeepers advertise it in their windows.
+ev.swe_loan.o.loan	Zbrojíme z půjčky.	Arm on credit.
+ev.swe_loan.o.tax	Raději zvýšíme daně.	Raise taxes instead.
+ev.swe_woodgas.t	Auta na dříví	Cars that run on wood
+ev.swe_woodgas.d	Dovoz benzinu vysychá. Dílny montují na nákladní auta kotle na dřevoplyn.	Petrol imports are drying up. Workshops fit wood-gas generators to lorries.
+ev.swe_woodgas.o.fit	Přestavíme co nejvíc vozů.	Convert as many vehicles as possible.
+ev.swe_woodgas.o.ration	Benzin jen pro nejnutnější jízdy.	Petrol only for essential journeys.
+ev.swe_nordic.t	Severský obranný svaz	A Nordic defence union
+ev.swe_nordic.d	Navrhujeme Norsku a Dánsku společnou obranu mimo velmocenské bloky. Oslo váhá, protože chce zbraně ze Západu.	We propose a joint defence to Norway and Denmark outside the great-power blocs. Oslo hesitates because it wants arms from the West.
+ev.swe_nordic.o.offer	Převezmeme závazek první.	Take on the commitment first.
+ev.swe_nordic.o.alone	Zůstaneme neutrální sami.	Stay neutral on our own.
+ev.nor_guard.t	Hlídky podél pobřeží	Patrols along the coast
+ev.nor_guard.d	Tisíce kilometrů fjordů hlídají staré lodě. Obě válčící strany chtějí využít naše vody.	Thousands of kilometres of fjords are guarded by old ships. Both belligerents want to use our waters.
+ev.nor_guard.o.mobilise	Povoláme zálohy na jih země.	Call up reserves in the south.
+ev.nor_guard.o.navy	Posílíme pobřežní hlídky.	Strengthen the coastal patrols.
+ev.nor_guard.o.trust	Neutralita nás ochrání.	Neutrality will protect us.
+ev.nor_fleet.t	Obchodní loďstvo ve světě	The merchant fleet abroad
+ev.nor_fleet.d	Více než tisíc našich lodí je na mořích mimo dosah okupantů. Vláda je může převzít pod jednu správu.	More than a thousand of our ships are at sea beyond the reach of the occupiers. The government can take them under one administration.
+ev.nor_fleet.o.state	Zrekvírujeme je pro společnou věc.	Requisition them for the common cause.
+ev.nor_fleet.o.owners	Ponecháme je majitelům.	Leave them to their owners.
+ev.nor_north.t	Obnova severu	Rebuilding the north
+ev.nor_north.d	Finnmark ustupující vojska vypálila. Lidé se vracejí do sklepů a stanů.	Retreating troops burned Finnmark. People are returning to cellars and tents.
+ev.nor_north.o.rebuild	Obnovíme každou obec.	Rebuild every village.
+ev.nor_north.o.centres	Soustředíme lidi do měst.	Concentrate people in the towns.
+ev.den_bridge.t	Most přes Storstrøm	The Storstrøm Bridge
+ev.den_bridge.d	Nový most spojil Sjælland s Falsterem. Inženýři už mají plány na další.	The new bridge has linked Zealand with Falster. The engineers already have plans for more.
+ev.den_bridge.o.more	Stavme dál.	Keep building.
+ev.den_bridge.o.harbours	Raději přístavy.	Harbours instead.
+ev.den_pact.t	Berlín nabízí smlouvu	Berlin offers a treaty
+ev.den_pact.d	Německo navrhlo severským státům pakty o neútočení. Švédsko, Norsko a Finsko odmítly.	Germany has proposed non-aggression pacts to the Nordic states. Sweden, Norway and Finland declined.
+ev.den_pact.o.sign	Podepíšeme.	Sign.
+ev.den_pact.o.decline	Odmítneme jako sousedé.	Decline like our neighbours.
+ev.den_farms.t	Máslo a slanina pro Anglii	Butter and bacon for England
+ev.den_farms.d	Británie zase kupuje naše potraviny, ale platí méně, než stojí krmivo.	Britain buys our food again but pays less than the fodder costs.
+ev.den_farms.o.sell	Udržíme trh i za nízkou cenu.	Keep the market even at a low price.
+ev.den_farms.o.machines	Koupíme statkům stroje.	Buy machines for the farms.
+ev.ned_polder.t	Nová země ze dna moře	New land from the sea bed
+ev.ned_polder.d	Hráze budoucího Noordoostpolderu rostou v bývalém Zuiderzee. Práce živí tisíce nezaměstnaných.	The dykes of the future Noordoostpolder are rising in the former Zuiderzee. The work feeds thousands of unemployed.
+ev.ned_polder.o.speed	Urychlíme stavbu.	Speed up the work.
+ev.ned_polder.o.defence	Peníze dáme na vodní obrannou linii.	Spend the money on the water defence line.
+ev.ned_oil_talks.t	Japonská delegace v Batávii	A Japanese delegation in Batavia
+ev.ned_oil_talks.d	Vyjednavači z Tokia žádají pětkrát více ropy než dosud a dlouhodobou smlouvu.	Negotiators from Tokyo ask for five times more oil than before and for a long contract.
+ev.ned_oil_talks.o.less	Nabídneme jen část.	Offer only a part.
+ev.ned_oil_talks.o.refuse	Odmítneme.	Refuse.
+ev.ned_oil_talks.o.sell	Prodáme, oč žádají.	Sell what they ask for.
+ev.ned_indonesia.t	Vyhlášení v Jakartě	A proclamation in Jakarta
+ev.ned_indonesia.d	Sukarno a Hatta vyhlásili nezávislost Indonésie. Na Jávě vznikají vlastní úřady i vojsko.	Sukarno and Hatta have proclaimed the independence of Indonesia. Java is forming offices and troops of its own.
+ev.ned_indonesia.o.talk	Budeme jednat o federaci.	Negotiate a federation.
+ev.ned_indonesia.o.force	Pošleme vojsko.	Send troops.
+ev.bel_line.t	Linie od Antverp k Namuru	A line from Antwerp to Namur
+ev.bel_line.d	Generální štáb chce mezi pevnostmi postavit ocelové zátarasy a bunkry.	The general staff wants steel barriers and bunkers between the fortresses.
+ev.bel_line.o.build	Postavíme ji.	Build it.
+ev.bel_line.o.staff	Tajně sladíme plány s Francií.	Secretly coordinate plans with France.
+ev.bel_coal.t	Bitva o uhlí	The battle for coal
+ev.bel_coal.d	Doly pracují na polovinu a bez uhlí stojí všechno ostatní.	The mines work at half capacity, and without coal everything else stands still.
+ev.bel_coal.o.miners	Horníkům vyšší mzdy, byty a dovolenou.	Higher wages, housing and holidays for miners.
+ev.bel_coal.o.prisoners	Nasadíme zajatce a cizí dělníky.	Use prisoners and foreign workers.
+ev.bel_king.t	Královská otázka	The royal question
+ev.bel_king.d	Král je po válce v cizině. Jedna polovina země ho chce zpátky, druhá hrozí stávkou.	The king is abroad after the war. One half of the country wants him back, the other threatens to strike.
+ev.bel_king.o.regent	Ponecháme regenta.	Keep the regent.
+ev.bel_king.o.vote	Rozhodne lidové hlasování.	Let the people vote.
+ev.bel_king.o.return	Pozveme krále zpět.	Invite the king back.
+ev.sui_landi.t	Zemská výstava v Curychu	The national exhibition in Zurich
+ev.sui_landi.d	Výstava ukazuje řemesla, stroje i obranu země a přicházejí na ni miliony lidí.	The exhibition shows crafts, machines and the defence of the country, and millions of people come to see it.
+ev.sui_landi.o.unity	Ukážeme, že jsme jedna země.	Show that we are one country.
+ev.sui_landi.o.trade	Využijeme ji pro obchod.	Use it for business.
+ev.sui_redoubt.t	Hlášení na Rütli	The report on the Rütli
+ev.sui_redoubt.d	Osa nás obklopila. Generál Guisan svolal velitele na louku Rütli a navrhuje stáhnout armádu do alpské pevnosti.	The Axis surrounds us. General Guisan has called his commanders to the Rütli meadow and proposes to withdraw the army into an Alpine fortress.
+ev.sui_redoubt.o.alps	Bránit budeme Alpy.	We will defend the Alps.
+ev.sui_redoubt.o.border	Budeme bránit i nížinu.	Defend the lowlands too.
+ev.sui_redoubt.o.demob	Vojáky pošleme domů.	Send the soldiers home.
+ev.sui_wahlen.t	Brambory na fotbalových hřištích	Potatoes on football pitches
+ev.sui_wahlen.d	Friedrich Traugott Wahlen navrhuje rozorat louky i parky, abychom nebyli závislí na dovozu.	Friedrich Traugott Wahlen proposes to plough up meadows and parks so that we depend less on imports.
+ev.sui_wahlen.o.plough	Orat budeme všude.	Plough everywhere.
+ev.sui_wahlen.o.import	Nakoupíme zásoby, dokud to jde.	Buy stores while we can.
+ev.spn_ruins.t	Země po občanské válce	A country after the civil war
+ev.spn_ruins.d	Mosty jsou stržené, pole neosetá a věznice plné.	Bridges are down, fields unsown and prisons full.
+ev.spn_ruins.o.autarky	Postavíme se na vlastní nohy.	Rely on ourselves alone.
+ev.spn_ruins.o.trade	Koupíme obilí v zámoří.	Buy grain overseas.
+ev.spn_ruins.o.amnesty	Vyhlásíme amnestii.	Declare an amnesty.
+ev.spn_hendaye.t	Vlak v Hendaye	A train at Hendaye
+ev.spn_hendaye.d	Německý vůdce žádá vstup do války. My potřebujeme obilí, benzin a čas.	The German leader asks us to enter the war. We need grain, petrol and time.
+ev.spn_hendaye.o.demands	Předložíme nesplnitelné požadavky.	Present demands that cannot be met.
+ev.spn_hendaye.o.volunteers	Nabídneme přístavy a dobrovolníky.	Offer harbours and volunteers.
+ev.spn_isolation.t	Velvyslanci odjíždějí	The ambassadors are leaving
+ev.spn_isolation.d	Spojené národy doporučily odvolat z Madridu velvyslance.	The United Nations have recommended recalling ambassadors from Madrid.
+ev.spn_isolation.o.endure	Vydržíme to.	We will endure.
+ev.spn_isolation.o.argentina	Domluvíme obilí z Argentiny.	Arrange grain from Argentina.
+ev.por_expo.t	Výstava portugalského světa	The Portuguese World Exhibition
+ev.por_expo.d	Osm století státu chceme oslavit výstavou v Lisabonu, zatímco městem procházejí uprchlíci z celé Evropy.	We want to celebrate eight centuries of the state with an exhibition in Lisbon while refugees from all Europe pass through the city.
+ev.por_expo.o.show	Otevřeme ji.	Open it.
+ev.por_expo.o.visas	Otevřeme raději hranice uprchlíkům.	Rather open the border to refugees.
+ev.por_wolfram.t	Horečka kolem wolframu	The wolfram rush
+ev.por_wolfram.d	Ruda na tvrdou ocel stojí desetkrát víc než před válkou. Kupují ji agenti obou stran.	Ore for hard steel costs ten times what it did before the war. Agents of both sides are buying it.
+ev.por_wolfram.o.both	Prodáme oběma.	Sell to both.
+ev.por_wolfram.o.allies	Jen Spojencům.	Only to the Allies.
+ev.por_wolfram.o.axis	Jen Němcům.	Only to the Germans.
+ev.por_azores.t	Základny na Azorách	Bases in the Azores
+ev.por_azores.d	Londýn se odvolává na spojeneckou smlouvu z roku 1373 a žádá letiště uprostřed Atlantiku.	London invokes the alliance of 1373 and asks for airfields in the middle of the Atlantic.
+ev.por_azores.o.grant	Vyhovíme za zbraně.	Agree in return for arms.
+ev.por_azores.o.refuse	Zůstaneme stranou.	Keep out of it.
+ev.gre_line.t	Pevnosti na bulharské hranici	Forts on the Bulgarian border
+ev.gre_line.d	Generálové chtějí dokončit podzemní pevnosti v horách nad Strumou.	The generals want to complete the underground forts in the mountains above the Struma.
+ev.gre_line.o.finish	Dokončíme je.	Finish them.
+ev.gre_line.o.army	Koupíme horská děla.	Buy mountain guns.
+ev.gre_line.o.social	Zavedeme sociální pojištění.	Introduce social insurance.
+ev.gre_civil.t	Boje v horách	Fighting in the mountains
+ev.gre_civil.d	Volby bojkotovala levice a v horách se tvoří ozbrojené oddíly.	The left boycotted the elections and armed units are forming in the mountains.
+ev.gre_civil.o.army	Zakročí armáda.	Send in the army.
+ev.gre_civil.o.amnesty	Nabídneme amnestii a nové volby.	Offer an amnesty and new elections.
+ev.gre_aid.t	Pomoc z Washingtonu	Aid from Washington
+ev.gre_aid.d	Británie už naše náklady platit nemůže. Americký prezident požádal Kongres o stovky milionů dolarů.	Britain can no longer pay our costs. The American president has asked Congress for hundreds of millions of dollars.
+ev.gre_aid.o.accept	Přijmeme ji.	Accept.
+ev.gre_aid.o.food	Vezmeme jen potraviny a léky.	Take only food and medicine.
+ev.yug_concordat.t	Spor o konkordát	The concordat dispute
+ev.yug_concordat.d	Smlouva s Vatikánem pobouřila pravoslavnou církev a v Bělehradě se střetla policie s procesím.	The treaty with the Vatican has outraged the Orthodox Church, and police clashed with a procession in Belgrade.
+ev.yug_concordat.o.withdraw	Smlouvu stáhneme.	Withdraw the treaty.
+ev.yug_concordat.o.insist	Prosadíme ji.	Push it through.
+ev.yug_banovina.t	Dohoda o Chorvatsku	An agreement on Croatia
+ev.yug_banovina.d	Předseda vlády Cvetković a vůdce chorvatské rolnické strany Maček vyjednali samosprávu Chorvatska.	Prime Minister Cvetković and the Croatian Peasant Party leader Maček have negotiated self-government for Croatia.
+ev.yug_banovina.o.sign	Podepíšeme.	Sign.
+ev.yug_banovina.o.refuse	Stát zůstane jednotný.	The state remains unitary.
+ev.yug_tito.t	Partyzáni v Bělehradě	The partisans in Belgrade
+ev.yug_tito.d	Partyzáni Josipa Broze Tita ovládají většinu země. Královská vláda se vrací s dohodou, že o zřízení rozhodnou volby.	Josip Broz Tito's partisans hold most of the country. The royal government returns with an agreement that elections will decide the form of the state.
+ev.yug_tito.o.front	Vládu převezme Lidová fronta.	The People's Front takes over the government.
+ev.yug_tito.o.coalition	Trváme na svobodných volbách.	Insist on free elections.
+ev.yug_split.t	Rezoluce Informbyra	The Cominform resolution
+ev.yug_split.d	Moskva nás vyloučila z hnutí a vyzývá stranu, aby svrhla vlastní vedení.	Moscow has expelled us from the movement and calls on the party to overthrow its own leaders.
+ev.yug_split.o.own	Půjdeme vlastní cestou.	Go our own way.
+ev.yug_split.o.yield	Podrobíme se.	Submit.
+ev.bul_arms.t	Soluňská dohoda	The Salonika Agreement
+ev.bul_arms.d	Balkánští sousedé jsou ochotni zrušit omezení naší armády z roku 1919 výměnou za slib nepoužít sílu.	Our Balkan neighbours are willing to lift the limits put on our army in 1919 in return for a promise not to use force.
+ev.bul_arms.o.sign	Podepíšeme.	Sign.
+ev.bul_arms.o.claims	Nevzdáme se nároků.	Do not give up our claims.
+ev.bul_deport.t	Vlaky, které nesmějí odjet	Trains that must not leave
+ev.bul_deport.d	Berlín žádá vydání našich židovských občanů. Poslanci v čele s Dimitarem Peševem, biskupové i prostí lidé protestují.	Berlin demands that we hand over our Jewish citizens. Deputies led by Dimitar Peshev, bishops and ordinary people protest.
+ev.bul_deport.o.refuse	Nevydáme je.	We will not hand them over.
+ev.bul_deport.o.delay	Budeme věc odkládat.	Keep delaying.
+ev.bul_tobacco.t	Tabák za stroje	Tobacco for machines
+ev.bul_tobacco.d	Německo skoupí celou sklizeň tabáku, ale platí jen zbožím.	Germany will buy the whole tobacco crop but pays only in goods.
+ev.bul_tobacco.o.accept	Přijmeme stroje.	Accept the machines.
+ev.bul_tobacco.o.west	Najdeme jiné kupce.	Find other buyers.
+ev.hun_gyor.t	Program z Győru	The Győr programme
+ev.hun_gyor.d	Předseda vlády Darányi vyhlásil v Győru miliardový program zbrojení a silnic.	Prime Minister Darányi has announced a billion-pengő programme of armament and roads in Győr.
+ev.hun_gyor.o.arms	Většinu dostane armáda.	Most of it goes to the army.
+ev.hun_gyor.o.roads	Raději silnice a železnice.	Roads and railways instead.
+ev.hun_oil.t	Ropa v Zale	Oil in Zala
+ev.hun_oil.d	Vrty u Budafapuszty narazily na ropu. Koncesi má americká společnost.	Wells near Budafapuszta have struck oil. An American company holds the concession.
+ev.hun_oil.o.company	Necháme ji těžit.	Let it produce.
+ev.hun_oil.o.state	Postavíme státní rafinerii.	Build a state refinery.
+ev.hun_forint.t	Bankovka se dvaceti nulami	A banknote with twenty zeros
+ev.hun_forint.d	Ceny se zdvojnásobují během několika hodin a mzdy se vyplácejí v jídle.	Prices double within hours and wages are paid in food.
+ev.hun_forint.o.forint	Zavedeme novou měnu, forint.	Introduce a new currency, the forint.
+ev.hun_forint.o.print	Budeme tisknout dál.	Keep printing.
+ev.irl_constitution.t	Nová ústava	A new constitution
+ev.irl_constitution.d	Ústava schválená v červenci lidovým hlasováním vstupuje v platnost a stát se jmenuje Éire.	The constitution approved by the people in July comes into force and the state is called Éire.
+ev.irl_constitution.o.celebrate	Vyvěsíme vlajky.	Hoist the flags.
+ev.irl_constitution.o.calm	Obejdeme se bez oslav.	Do without celebrations.
+ev.irl_ports.t	Návrat přístavů	The return of the ports
+ev.irl_ports.d	Londýn nabízí konec celní války a vrácení tří námořních základen za jednorázovou platbu.	London offers an end to the tariff war and the return of three naval bases for a single payment.
+ev.irl_ports.o.pay	Zaplatíme.	Pay.
+ev.irl_ports.o.hold	Chceme je zadarmo.	We want them for nothing.
+ev.irl_turf.t	Rašelina místo uhlí	Turf instead of coal
+ev.irl_turf.d	Uhlí z Británie skoro nechodí. Armáda i dobrovolníci mohou v létě rýpat rašelinu.	Hardly any coal comes from Britain. The army and volunteers can cut turf in summer.
+ev.irl_turf.o.dig	Všichni na rašeliniště.	Everyone to the bogs.
+ev.irl_turf.o.ration	Omezíme vlaky a plyn.	Cut trains and gas.
+ev.egy_courts.t	Konec kapitulací	The end of the Capitulations
+ev.egy_courts.d	Podle dohody z Montreux ztrácejí cizinci výsady před soudy i úřady.	Under the Montreux agreement foreigners lose their privileges before courts and offices.
+ev.egy_courts.o.tax	Zdaníme i zahraniční firmy.	Tax foreign firms too.
+ev.egy_courts.o.slowly	Budeme postupovat pomalu.	Proceed slowly.
+ev.egy_abdeen.t	Tanky před palácem	Tanks outside the palace
+ev.egy_abdeen.d	Britský velvyslanec obklíčil palác Abdín a žádá krále, aby jmenoval vládu strany Wafd.	The British ambassador has surrounded Abdeen Palace and demands that the king appoint a Wafd government.
+ev.egy_abdeen.o.yield	Král ustoupí.	The king gives way.
+ev.egy_abdeen.o.refuse	Král odmítne.	The king refuses.
+ev.egy_evacuation.t	Studenti žádají odchod Britů	Students demand that the British leave
+ev.egy_evacuation.d	Na káhirském mostě se střetla policie se studenty. Žádají stažení cizích vojsk.	Police clashed with students on a Cairo bridge. They demand the withdrawal of foreign troops.
+ev.egy_evacuation.o.negotiate	Otevřeme jednání o smlouvě.	Open talks on the treaty.
+ev.egy_evacuation.o.order	Obnovíme pořádek.	Restore order.
+ev.irn_railway.t	Od Kaspického moře k zálivu	From the Caspian to the Gulf
+ev.irn_railway.d	Transíránská dráha je hotová. Zaplatily ji daně z čaje a cukru, bez zahraniční půjčky.	The Trans-Iranian Railway is complete. It was paid for by taxes on tea and sugar, without a foreign loan.
+ev.irn_railway.o.branch	Postavíme odbočky.	Build branch lines.
+ev.irn_railway.o.relief	Snížíme daň z čaje a cukru.	Lower the tax on tea and sugar.
+ev.irn_azerbaijan.t	Vláda v Tabrízu	A government in Tabriz
+ev.irn_azerbaijan.d	V Ázerbájdžánu vznikla vláda, kterou podporuje Moskva, a sovětské jednotky zatím neodešly.	A government backed by Moscow has formed in Azerbaijan and Soviet units have not yet left.
+ev.irn_azerbaijan.o.un	Obrátíme se na Spojené národy.	Turn to the United Nations.
+ev.irn_azerbaijan.o.oil	Slíbíme Moskvě ropnou koncesi.	Promise Moscow an oil concession.
+ev.irn_company.t	Podíl z ropy	Our share of the oil
+ev.irn_company.d	Britská společnost odvádí Londýnu na daních víc než nám za těžbu.	The British company pays London more in taxes than it pays us for the oil.
+ev.irn_company.o.renegotiate	Budeme žádat větší podíl.	Demand a larger share.
+ev.irn_company.o.keep	Zůstaneme u staré smlouvy.	Keep the old contract.
+ev.raj_ministries.t	Kongres ve vládách provincií	Congress in provincial government
+ev.raj_ministries.d	Po volbách převzal Kongres vládu ve většině provincií. Žádá snížit pozemkovou daň a otevřít školy.	After the elections Congress has taken office in most provinces. It asks for a lower land tax and for schools.
+ev.raj_ministries.o.support	Podpoříme reformy.	Support the reforms.
+ev.raj_ministries.o.block	Guvernéři je zastaví.	Let the governors block them.
+ev.raj_quit.t	Odejděte z Indie	Quit India
+ev.raj_quit.d	Kongres vyzval Brity k odchodu. Vedení je ve vězení a davy trhají koleje.	Congress has called on the British to leave. Its leaders are in prison and crowds are tearing up the rails.
+ev.raj_quit.o.arrest	Potlačíme nepokoje.	Suppress the unrest.
+ev.raj_quit.o.promise	Slíbíme samosprávu hned.	Promise self-government now.
+ev.raj_bengal.t	Hladomor v Bengálsku	The Bengal famine
+ev.raj_bengal.d	Rýže zdražila několikanásobně, dovoz z Barmy ustal a lodě jsou vyhrazené válce.	The price of rice has risen several times over, imports from Burma have stopped and ships are reserved for the war.
+ev.raj_bengal.o.ships	Vynutíme lodě s obilím.	Insist on ships with grain.
+ev.raj_bengal.o.army	Zásoby rozveze armáda.	Let the army distribute supplies.
+ev.raj_bengal.o.market	Trh se urovná sám.	The market will settle itself.
+ev.sia_name.t	Země s novým jménem	A country with a new name
+ev.sia_name.d	Premiér Phibunsongkhram mění jméno státu na Thajsko a vydává nařízení o oblékání i chování.	Prime Minister Phibunsongkhram is changing the name of the state to Thailand and issues decrees on dress and behaviour.
+ev.sia_name.o.mandates	Přijmeme nařízení.	Adopt the decrees.
+ev.sia_name.o.name	Změníme jen jméno.	Change only the name.
+ev.sia_free.t	Svobodní Thajci	The Free Thai
+ev.sia_free.d	Velvyslanec ve Washingtonu Seni Pramoj odmítl uznat spojenectví s Japonskem a organizuje odboj.	The ambassador in Washington, Seni Pramoj, has refused to recognise the alliance with Japan and is organising resistance.
+ev.sia_free.o.secretly	Tajně mu pomůžeme.	Help him in secret.
+ev.sia_free.o.denounce	Zřekneme se ho.	Disown him.
+ev.sia_rice.t	Rýže jako náhrada	Rice as reparation
+ev.sia_rice.d	Britové žádají rýži pro hladovějící Asii, zadarmo nebo pod cenou.	The British ask for rice for starving Asia, free or below its price.
+ev.sia_rice.o.deliver	Dodáme ji.	Deliver it.
+ev.sia_rice.o.smuggle	Přivřeme oči nad pašováním.	Turn a blind eye to smuggling.
+ev.tib_dalai.t	Nový dalajlama	A new Dalai Lama
+ev.tib_dalai.d	Ve Lhase byl uveden na trůn čtyřletý chlapec z Amda. Správu povede regent.	A four-year-old boy from Amdo has been enthroned in Lhasa. A regent will govern.
+ev.tib_dalai.o.regent	Pokloníme se mu.	Pay him homage.
+ev.tib_dalai.o.envoys	Pozveme cizí vyslance.	Invite foreign envoys.
+ev.arg_coup.t	Vojáci před Růžovým domem	Soldiers before the Pink House
+ev.arg_coup.d	Skupina důstojníků ukončila vládu, kterou držely při moci zfalšované volby.	A group of officers has ended a government kept in power by rigged elections.
+ev.arg_coup.o.junta	Moc převezme armáda.	The army takes power.
+ev.arg_coup.o.elections	Vypíšeme čestné volby.	Call honest elections.
+ev.arg_october.t	Sedmnáctý říjen	The seventeenth of October
+ev.arg_october.d	Dělníci z předměstí zaplnili náměstí Plaza de Mayo a žádají propuštění plukovníka Peróna.	Workers from the suburbs have filled the Plaza de Mayo and demand the release of Colonel Perón.
+ev.arg_october.o.release	Propustíme ho a vypíšeme volby.	Release him and call elections.
+ev.arg_october.o.disperse	Rozeženeme je.	Disperse them.
+ev.arg_railways.t	Britské koleje na prodej	British rails for sale
+ev.arg_railways.d	Británie potřebuje maso a peníze, my máme pohledávky z války. Dráhy lze vykoupit.	Britain needs meat and money; we hold claims from the war. The railways can be bought.
+ev.arg_railways.o.buy	Koupíme je.	Buy them.
+ev.arg_railways.o.industry	Raději postavíme továrny.	Build factories instead.
+ev.mex_expropriation.t	Ropa patří národu	The oil belongs to the nation
+ev.mex_expropriation.d	Zahraniční společnosti odmítly rozsudek nejvyššího soudu o mzdách. Prezident Cárdenas zvažuje vyvlastnění.	Foreign companies have rejected a supreme court ruling on wages. President Cárdenas is considering expropriation.
+ev.mex_expropriation.o.take	Vyvlastníme je.	Expropriate them.
+ev.mex_expropriation.o.settle	Dohodneme se.	Come to terms.
+ev.mex_workers.t	Sezonní dělníci na sever	Seasonal workers for the north
+ev.mex_workers.d	Americkým farmám chybějí ruce. Nabízejí smlouvu se zaručenou mzdou.	American farms lack hands. They offer a contract with a guaranteed wage.
+ev.mex_workers.o.agree	Podepíšeme.	Sign.
+ev.mex_workers.o.home	Lidi potřebujeme doma.	We need the people at home.
+ev.mex_volcano.t	Sopka v kukuřičném poli	A volcano in a cornfield
+ev.mex_volcano.d	Rolníkovi v Michoacánu se na poli otevřela země. Sopka Paricutín roste každým dnem.	The ground opened in a farmer's field in Michoacán. The volcano Paricutín grows every day.
+ev.mex_volcano.o.move	Přestěhujeme vesnice.	Move the villages.
+ev.mex_volcano.o.science	Pozveme vědce z celého světa.	Invite scientists from all over the world.
+ev.can_airtraining.t	Letiště v prériích	Airfields on the prairies
+ev.can_airtraining.d	Londýn chce v Kanadě cvičit letce z celého Společenství. Zaplatíme většinu.	London wants to train airmen from the whole Commonwealth in Canada. We would pay most of it.
+ev.can_airtraining.o.build	Postavíme školy a letiště.	Build schools and airfields.
+ev.can_airtraining.o.own	Vycvičíme jen vlastní.	Train only our own.
+ev.can_plebiscite.t	Hlasování o odvodech	The conscription plebiscite
+ev.can_plebiscite.d	Anglicky mluvící provincie odvody chtějí, Quebec je proti. Premiér říká: odvody nejsou nutné, ale mohou být.	The English-speaking provinces want conscription, Quebec is against. The prime minister says: not necessarily conscription, but conscription if necessary.
+ev.can_plebiscite.o.wait	Zatím je nevyhlásíme.	Do not introduce it yet.
+ev.can_plebiscite.o.draft	Vyhlásíme je.	Introduce it.
+ev.can_oil.t	Leduc číslo jedna	Leduc No. 1
+ev.can_oil.d	U Edmontonu vytryskla ropa po více než sto třiceti suchých vrtech.	Oil has gushed near Edmonton after more than a hundred and thirty dry wells.
+ev.can_oil.o.pipeline	Postavíme ropovod.	Build a pipeline.
+ev.can_oil.o.export	Prodáme práva Američanům.	Sell the rights to the Americans.
+ev.aus_fires.t	Černý pátek	Black Friday
+ev.aus_fires.d	Ve Viktorii shořely miliony akrů buše a celé pilařské osady.	Millions of acres of bush and whole sawmill settlements have burned in Victoria.
+ev.aus_fires.o.service	Zřídíme lesní požární službu.	Set up a forest fire service.
+ev.aus_fires.o.relief	Pomůžeme postiženým.	Help the victims.
+ev.aus_america.t	Austrálie se obrací k Americe	Australia looks to America
+ev.aus_america.d	Premiér Curtin napsal, že země hledá oporu ve Spojených státech, bez výčitek kvůli starým poutům s Británií.	Prime Minister Curtin wrote that the country looks to the United States, free of any pangs about its old links with Britain.
+ev.aus_america.o.america	Otevřeme přístavy Američanům.	Open the ports to the Americans.
+ev.aus_america.o.empire	Spoléháme na Londýn.	We rely on London.
+ev.aus_people.t	Zalidnit, nebo zahynout	Populate or perish
+ev.aus_people.d	Ministr Calwell chce ročně přijmout desetitisíce přistěhovalců, i lidi z evropských táborů.	Minister Calwell wants to admit tens of thousands of immigrants a year, including people from the camps in Europe.
+ev.aus_people.o.ships	Pošleme pro ně lodě.	Send ships for them.
+ev.aus_people.o.few	Přijmeme jen Brity.	Admit only the British.
+ev.saf_trek.t	Vozy míří k Pretorii	The wagons head for Pretoria
+ev.saf_trek.d	Sto let po Velkém treku táhnou zemí volské povozy a afrikánští nacionalisté získávají stoupence.	A hundred years after the Great Trek ox-wagons cross the country, and Afrikaner nationalists win followers.
+ev.saf_trek.o.attend	Vláda se oslav zúčastní.	The government will attend.
+ev.saf_trek.o.reconcile	Zdůrazníme smíření.	Stress reconciliation.
+ev.saf_apartheid.t	Volby a rasové zákony	The election and the race laws
+ev.saf_apartheid.d	Národní strana chce úředně oddělit obyvatele podle rasy a vzít většině poslední práva.	The National Party wants to separate people by race in law and to take away the majority's last rights.
+ev.saf_apartheid.o.laws	Zákony přijmeme.	Pass the laws.
+ev.saf_apartheid.o.reject	Odmítneme je.	Reject them.
+ev.est_shale.t	Olej z břidlice	Oil from shale
+ev.est_shale.d	Hořlavou břidlici z Kohtly kupuje i německé loďstvo.	Even the German navy buys oil made from the shale at Kohtla.
+ev.est_shale.o.expand	Rozšíříme závody.	Expand the works.
+ev.est_shale.o.sell	Prodáme, co jde.	Sell what we can.
+ev.lat_kegums.t	Přehrada na Daugavě	A dam on the Daugava
+ev.lat_kegums.d	Švédská firma staví u Ķegums největší elektrárnu v Pobaltí.	A Swedish company is building the largest power station in the Baltic at Ķegums.
+ev.lat_kegums.o.finish	Dostavíme ji před termínem.	Finish it ahead of schedule.
+ev.lat_kegums.o.farms	Raději úvěry sedlákům.	Loans to farmers instead.
+ev.lit_ultimatum.t	Polské ultimátum	The Polish ultimatum
+ev.lit_ultimatum.d	Varšava žádá do 48 hodin navázání diplomatických styků, které jsme kvůli Vilniusu osmnáct let odmítali.	Warsaw demands within 48 hours the diplomatic relations we have refused for eighteen years because of Vilnius.
+ev.lit_ultimatum.o.accept	Přijmeme.	Accept.
+ev.lit_ultimatum.o.refuse	Odmítneme.	Refuse.
+ev.chl_quake.t	Zemětřesení v Chillánu	The Chillán earthquake
+ev.chl_quake.d	Krátce před půlnocí se zřítilo téměř celé město a s ním desítky vesnic.	Shortly before midnight almost the whole city collapsed, and dozens of villages with it.
+ev.chl_quake.o.corfo	Obnovu spojíme s rozvojem průmyslu.	Combine rebuilding with industrial development.
+ev.chl_quake.o.relief	Požádáme o pomoc sousedy.	Ask our neighbours for help.
+ev.sau_oil.t	Vrt číslo sedm	Well number seven
+ev.sau_oil.d	Po letech suchých vrtů vytryskla v Dammámu ropa v obchodním množství.	After years of dry wells, oil has been struck in commercial quantity at Dammam.
+ev.sau_oil.o.company	Prodloužíme koncesi Američanům.	Extend the American concession.
+ev.sau_oil.o.auction	Nabídneme ji i jiným.	Offer it to others too.
+ev.irq_wathba.t	Smlouva z Portsmouthu	The Portsmouth treaty
+ev.irq_wathba.d	Vláda podepsala novou smlouvu s Británií a Bagdád zaplnily protesty.	The government has signed a new treaty with Britain and protests have filled Baghdad.
+ev.irq_wathba.o.drop	Smlouvu odmítneme.	Reject the treaty.
+ev.irq_wathba.o.keep	Smlouvu udržíme.	Keep the treaty.
+ev.aut_kaprun.t	Přehrada pod Grossglocknerem	The dam below the Grossglockner
+ev.aut_kaprun.d	V Kaprunu stojí nedostavěná elektrárna, na které za války umírali nuceně nasazení. Země nemá proud.	An unfinished power station stands at Kaprun, where forced labourers died during the war. The country has no electricity.
+ev.aut_kaprun.o.finish	Dostavíme ji a připomeneme oběti.	Finish it and remember the victims.
+ev.aut_kaprun.o.houses	Nejdřív byty.	Homes first.
+ev.ger_two.t	Dvě vlády v jedné zemi	Two governments in one country
+ev.ger_two.d	Část země drží jiní vítězové a dosadili tam vlastní vládu. Rodiny, dráhy i továrny teď rozděluje čára, kterou nikdo z místních nenavrhl.	Part of the country is held by other victors, who have installed a government of their own. Families, railways and factories are now divided by a line nobody living here proposed.
+ev.ger_two.o.claim	Mluvíme za celou zemi.	We speak for the whole country.
+ev.ger_two.o.contact	Zachováme obchod a cestování přes čáru.	Keep trade and travel across the line.
+ev.gdr_land.t	Velkostatky na východě	The great estates in the east
+ev.gdr_land.d	Statky nad sto hektarů se mají rozdělit bezzemkům a rodinám, které přišly o domov. Půda bude, tažných zvířat a strojů je málo.	Estates above a hundred hectares are to be divided among the landless and families who lost their homes. There will be land, but draught animals and machines are scarce.
+ev.gdr_land.o.divide	Rozdělíme je bez náhrady.	Divide them without compensation.
+ev.gdr_land.o.slowly	Vykoupíme je postupně.	Buy them out step by step.
+ev.ger_currency.t	Nová měna	The new currency
+ev.ger_currency.d	Staré peníze nikdo nechce a obchoduje se za cigarety. Nové bankovky jsou vytištěné, na východě je ale neuznají.	Nobody wants the old money and people trade in cigarettes. The new notes are printed, but the east will not accept them.
+ev.ger_currency.o.reform	Vyměníme peníze a uvolníme ceny.	Exchange the money and free the prices.
+ev.ger_currency.o.wait	Počkáme na společnou dohodu.	Wait for a common agreement.
+ev.gdr_currency.t	Západní bankovky	The western notes
+ev.gdr_currency.d	V západní části země platí nové peníze. Staré se valí k nám a kupují všechno, co zbylo v obchodech.	The western part of the country has new money. The old notes pour in here and buy up whatever is left in the shops.
+ev.gdr_currency.o.own	Zavedeme vlastní měnu a uzavřeme přechody.	Introduce our own currency and close the crossings.
+ev.gdr_currency.o.accept	Směníme peníze v dohodnutém kurzu.	Exchange the money at an agreed rate.
+ev.ger_basic_law.t	Základní zákon	The Basic Law
+ev.ger_basic_law.d	Zástupci zemí dokončili ústavu. Nazvali ji základním zákonem, protože pravou ústavu má jednou přijmout celá země.	Delegates of the states have finished a constitution. They call it a basic law, because the real constitution is one day to be adopted by the whole country.
+ev.ger_basic_law.o.adopt	Přijmeme ho a vypíšeme volby.	Adopt it and call elections.
+ev.ger_basic_law.o.wait	Odložíme ho, aby dělení nezkamenělo.	Postpone it, so that the division does not set in stone.
+ev.sov_german_offer.t	Neutrální Německo?	A neutral Germany?
+ev.sov_german_offer.d	Jednotné, ale neutrální Německo by nám dalo klid na hranici. Vzdali bychom se ale vlády, kterou jsme na východě sami dosadili.	A united but neutral Germany would give us a quiet border. We would, however, give up the government that we ourselves installed in the east.
+ev.sov_german_offer.o.keep	Východní část nevydáme.	Keep the eastern part.
+ev.sov_german_offer.o.offer	Navrhneme sjednocení a odchod vojsk.	Propose unification and the withdrawal of troops.
+ev.ger_unity.t	Nabídka z Moskvy	The offer from Moscow
+ev.ger_unity.d	Moskva navrhuje spojit obě části, když nevstoupíme do žádné aliance. Ochránci na západě varují, že zůstaneme sami.	Moscow proposes to join both parts if we enter no alliance. The protecting powers in the west warn us that we shall stand alone.
+ev.ger_unity.o.accept	Přijmeme jednotu i neutralitu.	Accept unity and neutrality.
+ev.ger_unity.o.refuse	Odmítneme, svobodné volby předem nikdo nezaručil.	Refuse, nobody has guaranteed free elections beforehand.
+ev.s_shortage.t	Prázdné pulty: {0}	Empty counters: {0}
+ev.s_shortage.d	Lidé stojí fronty od rána a pekaři prodávají na příděl.	People queue from early morning and bakers sell by ration.
+ev.s_shortage.o.reserve	Uvolníme státní rezervy.	Release state reserves.
+ev.s_shortage.o.import	Nakoupíme v zahraničí.	Buy abroad.
+ev.s_shortage.o.wait	Doporučíme trpělivost.	Recommend patience.
+ev.s_hoarding.t	Skladiště plná, obchody prázdné	Full warehouses, empty shops
+ev.s_hoarding.d	Velkoobchodníci čekají na vyšší ceny.	Wholesalers are waiting for higher prices.
+ev.s_hoarding.o.raid	Necháme sklady prohledat.	Have the warehouses searched.
+ev.s_hoarding.o.price	Vykoupíme zboží za tržní cenu.	Buy the goods at market price.
+ev.s_flood.t	Řeka vystoupila z břehů: {0}	The river has burst its banks: {0}
+ev.s_flood.d	Voda zaplavila nábřeží, sklady a část silnic.	Water has covered the embankments, warehouses and some of the roads.
+ev.s_flood.o.army	Pošleme vojáky s čluny.	Send soldiers with boats.
+ev.s_flood.o.money	Vyplatíme náhradu.	Pay compensation.
+ev.s_flood.o.local	Postarají se obce.	Leave it to the municipalities.
+ev.s_flood_rail.t	Stržený most na zásobovací trati: {0}	A bridge on the supply line has collapsed: {0}
+ev.s_flood_rail.d	Fronta čeká na munici a oprava vyžaduje ženisty.	The front is waiting for ammunition and the repair needs engineers.
+ev.s_flood_rail.o.engineers	Ženisté na místo.	Send the engineers.
+ev.s_flood_rail.o.detour	Pojedeme objížďkou.	Use the detour.
+ev.s_drought.t	Vyschlá pole: {0}	Parched fields: {0}
+ev.s_drought.d	Obilí zasychá a dobytek nemá co pít.	The grain is withering and the cattle have nothing to drink.
+ev.s_drought.o.wells	Vyhloubíme studny a svezeme krmivo.	Dig wells and bring in fodder.
+ev.s_drought.o.slaughter	Povolíme předčasné porážky.	Allow early slaughter.
+ev.s_harvest.t	Mimořádná úroda	An exceptional harvest
+ev.s_harvest.d	Sýpky nestačí a cena padá.	The granaries are full and prices are falling.
+ev.s_harvest.o.store	Stát úrodu vykoupí.	The state buys the harvest.
+ev.s_harvest.o.export	Uvolníme vývoz.	Permit exports.
+ev.s_epidemic.t	Tyfus v nouzových ubytovnách: {0}	Typhus in the emergency shelters: {0}
+ev.s_epidemic.d	Lékaři žádají mýdlo, dezinfekci a oddělené nemocnice.	Doctors ask for soap, disinfectant and separate hospitals.
+ev.s_epidemic.o.medics	Pošleme lékaře a zásoby.	Send doctors and supplies.
+ev.s_epidemic.o.quarantine	Uzavřeme oblast.	Close off the area.
+ev.s_influenza.t	Chřipka ve městech	Influenza in the cities
+ev.s_influenza.d	Chybějí dělníci i průvodčí a školy zavírají.	Workers and conductors are missing and schools are closing.
+ev.s_influenza.o.close	Zavřeme shromaždiště.	Close meeting places.
+ev.s_influenza.o.work	Pracujeme dál.	Carry on working.
+ev.s_refugees.t	Uprchlíci u hranic: {0}	Refugees at the border: {0}
+ev.s_refugees.d	Školy a sokolovny jsou plné, místní obce žádají pomoc.	Schools and halls are full and local municipalities ask for help.
+ev.s_refugees.o.shelter	Zřídíme ubytovny.	Open shelters.
+ev.s_refugees.o.work	Nabídneme práci na stavbách.	Offer work on construction sites.
+ev.s_refugees.o.strict	Zpřísníme pravidla.	Tighten the rules.
+ev.s_strike.t	Stávka v továrnách: {0}	A strike in the factories: {0}
+ev.s_strike.d	Dělníci žádají vyšší mzdy a kratší směny.	Workers demand higher wages and shorter shifts.
+ev.s_strike.o.raise	Zprostředkujeme zvýšení mezd.	Broker a wage increase.
+ev.s_strike.o.wait	Vyčkáme.	Wait it out.
+ev.s_strike.o.break	Nasadíme policii.	Send in the police.
+ev.s_miners.t	Horníci odmítají fárat: {0}	Miners refuse to go down: {0}
+ev.s_miners.d	V šachtě se zavalila chodba a dozor varování přešel.	A gallery collapsed and the supervisors had ignored warnings.
+ev.s_miners.o.safety	Zpevníme chodby.	Shore up the galleries.
+ev.s_miners.o.order	Těžba musí pokračovat.	Extraction must continue.
+ev.s_mine_fire.t	Požár v dole: {0}	Fire in the mine: {0}
+ev.s_mine_fire.d	Pod zemí zůstali lidé a oheň postupuje slojí.	People are trapped underground and the fire is spreading along the seam.
+ev.s_mine_fire.o.rescue	Nejdřív záchrana.	Rescue comes first.
+ev.s_mine_fire.o.seal	Zazdíme patro.	Seal the level.
+ev.s_energy.t	Město potmě: {0}	A city in the dark: {0}
+ev.s_energy.d	Elektrárna nestačí zároveň závodům, tramvajím a nemocnicím.	The power station cannot supply the works, the trams and the hospitals at once.
+ev.s_energy.o.homes	Omezíme závody.	Cut the works.
+ev.s_energy.o.works	Omezíme domácnosti.	Cut households.
+ev.s_energy.o.repair	Koupíme náhradní kotle.	Buy replacement boilers.
+ev.s_coal_winter.t	Uhelné prázdniny	Coal holidays
+ev.s_coal_winter.d	Školy se netopí a na nádražích lidé sbírají uhlí mezi kolejemi.	Schools are unheated and people gather coal between the tracks at stations.
+ev.s_coal_winter.o.ration	Zavedeme příděly otopu.	Ration fuel.
+ev.s_coal_winter.o.buy	Dovezeme uhlí za každou cenu.	Import coal at any price.
+ev.s_corruption.t	Předražené zakázky	Overpriced contracts
+ev.s_corruption.d	Ministerstvo platilo za boty dvojnásobek a dodavatel je příbuzný úředníka.	The ministry paid double for boots and the supplier is an official's relative.
+ev.s_corruption.o.court	Věc předáme soudu.	Take the case to court.
+ev.s_corruption.o.hush	Úředníka tiše přeložíme.	Quietly transfer the official.
+ev.s_audit.t	Kontrola skončila dobře	A clean audit
+ev.s_audit.d	Nejvyšší účetní úřad nenašel vážné závady.	The supreme audit office found no serious faults.
+ev.s_audit.o.publish	Zprávu zveřejníme.	Publish the report.
+ev.s_debt.t	Věřitelé žádají záruky	Creditors demand guarantees
+ev.s_debt.d	Banky prodlouží úvěry jen za vyšší úrok nebo úspory.	The banks will extend loans only for higher interest or savings.
+ev.s_debt.o.save	Omezíme výdaje.	Cut spending.
+ev.s_debt.o.tax	Zvýšíme daně.	Raise taxes.
+ev.s_debt.o.pay	Zaplatíme vyšší úrok.	Pay the higher interest.
+ev.s_bank.t	Run na banku	A run on a bank
+ev.s_bank.d	Vkladatelé čekají od rána před zavřenými dveřmi.	Depositors have been waiting outside the closed doors since morning.
+ev.s_bank.o.save	Stát vklady zaručí.	The state guarantees deposits.
+ev.s_bank.o.fall	Necháme ji padnout.	Let it fail.
+ev.s_port.t	Přístavní dělníci stojí: {0}	Dockers are idle: {0}
+ev.s_port.d	V docích čeká zboží a lodě kotví na rejdě.	Cargo is waiting on the quays and ships lie at anchor.
+ev.s_port.o.wage	Přistoupíme na jejich mzdy.	Agree to their wages.
+ev.s_port.o.soldiers	Vykládat budou vojáci.	Soldiers will do the unloading.
+ev.s_port_storm.t	Bouře v přístavu: {0}	A storm in the harbour: {0}
+ev.s_port_storm.d	Vlny poškodily jeřáby i vlnolam.	Waves have damaged the cranes and the breakwater.
+ev.s_port_storm.o.repair	Okamžitě opravíme jeřáby.	Repair the cranes at once.
+ev.s_port_storm.o.later	Počkáme na jaro.	Wait for the spring.
+ev.s_wreck.t	Srážka vlaků: {0}	A train collision: {0}
+ev.s_wreck.d	Přetížená trať a unavený výpravčí.	An overloaded line and a tired dispatcher.
+ev.s_wreck.o.signals	Zaplatíme nová návěstidla.	Pay for new signals.
+ev.s_wreck.o.blame	Potrestáme výpravčího.	Punish the dispatcher.
+ev.s_bridge.t	Most, který nikdo nehlídal: {0}	The bridge nobody watched: {0}
+ev.s_bridge.d	Prohlídka našla trhliny v nosnících.	An inspection found cracks in the girders.
+ev.s_bridge.o.close	Uzavřeme ho a opravíme.	Close it and repair it.
+ev.s_bridge.o.risk	Omezíme jen rychlost.	Only limit the speed.
+ev.s_smuggling.t	Pašeráci v horách: {0}	Smugglers in the mountains: {0}
+ev.s_smuggling.d	V noci přecházejí hranici lidé s cukrem, líhem a látkami.	At night people cross the border with sugar, spirits and cloth.
+ev.s_smuggling.o.patrol	Posílíme hlídky.	Reinforce the patrols.
+ev.s_smuggling.o.tolerate	Přivřeme oči.	Look the other way.
+ev.s_minority.t	Spor o školu: {0}	A dispute over a school: {0}
+ev.s_minority.d	Místní menšina žádá výuku ve své řeči, většina protestuje.	The local minority asks for lessons in its own language and the majority protests.
+ev.s_minority.o.allow	Školu otevřeme.	Open the school.
+ev.s_minority.o.refuse	Žádost zamítneme.	Reject the request.
+ev.s_riot.t	Nepokoje v ulicích: {0}	Riots in the streets: {0}
+ev.s_riot.d	Dav obsadil radnici a volá po chlebu i po demisi.	A crowd has occupied the town hall, calling for bread and resignation.
+ev.s_riot.o.talk	Pošleme vyjednavače.	Send negotiators.
+ev.s_riot.o.force	Zasáhne vojsko.	Send in troops.
+ev.s_plot.t	Schůzka důstojníků	A meeting of officers
+ev.s_plot.d	Rozvědka hlásí schůzky velitelů pluků mimo služební místnosti.	Intelligence reports meetings of regimental commanders outside official premises.
+ev.s_plot.o.arrest	Zatkneme je.	Arrest them.
+ev.s_plot.o.promote	Povýšíme je a rozdělíme.	Promote and separate them.
+ev.s_plot.o.ignore	Jsou to drby.	It is only gossip.
+ev.s_censor.t	Kritika v novinách	Criticism in the papers
+ev.s_censor.d	Deník otiskl vládní čísla o zásobách a doplnil je vlastními.	A daily printed the government's figures on supplies next to its own.
+ev.s_censor.o.answer	Zveřejníme skutečné stavy.	Publish the real figures.
+ev.s_censor.o.ban	List zastavíme.	Shut the paper down.
+ev.s_scientist.t	Vědci hledají azyl	Scientists seek asylum
+ev.s_scientist.d	Skupina badatelů přišla v cizině o místa kvůli původu nebo názorům.	A group of researchers has lost its posts abroad because of origin or opinions.
+ev.s_scientist.o.welcome	Nabídneme jim katedry.	Offer them chairs.
+ev.s_scientist.o.refuse	Místa nejsou.	There are no posts.
+ev.s_school.t	Vesnice bez školy	Villages without a school
+ev.s_school.d	Polovina dětí v odlehlých okresech chodí do školy jen v zimě.	Half the children in remote districts attend school only in winter.
+ev.s_school.o.build	Postavíme školy.	Build schools.
+ev.s_school.o.teachers	Pošleme učitele.	Send teachers.
+ev.s_factory_fire.t	Výbuch v továrně: {0}	An explosion in a factory: {0}
+ev.s_factory_fire.d	Hořely sklady rozpouštědel a zničily celou halu.	Solvent stores caught fire and destroyed a whole hall.
+ev.s_factory_fire.o.rebuild	Halu postavíme znovu a bezpečněji.	Rebuild the hall more safely.
+ev.s_factory_fire.o.push	Rozjedeme aspoň zbytek.	Restart what is left.
+ev.s_sabotage.t	Vykolejený vlak: {0}	A derailed train: {0}
+ev.s_sabotage.d	Odboj v obsazeném území uvolnil koleje.	Resistance in occupied territory loosened the rails.
+ev.s_sabotage.o.guards	Zesílíme stráže.	Strengthen the guards.
+ev.s_sabotage.o.reprisal	Nařídíme odvetu.	Order reprisals.
+ev.s_sabotage.o.ease	Zlepšíme příděly.	Improve the rations.
+ev.s_occupied_food.t	Hlad v obsazené zemi: {0}	Hunger in occupied land: {0}
+ev.s_occupied_food.d	Správa hlásí, že příděly nestačí na přežití.	The administration reports that rations are too small to survive on.
+ev.s_occupied_food.o.feed	Pošleme potraviny.	Send food.
+ev.s_occupied_food.o.take	Přednost má vlastní obyvatelstvo.	Our own people come first.
+ev.s_partisans.t	Lesy patří partyzánům: {0}	The forests belong to the partisans: {0}
+ev.s_partisans.d	Kolony jezdí jen ve dne a s doprovodem.	Columns move only by day and under escort.
+ev.s_partisans.o.sweep	Prohledáme oblast.	Sweep the area.
+ev.s_partisans.o.local	Svěříme správu místním.	Hand administration to local people.
+ev.s_volunteers.t	Fronty před odvodem	Queues at the recruiting office
+ev.s_volunteers.d	Před kasárnami čekají studenti i otcové rodin.	Students and fathers of families are waiting outside the barracks.
+ev.s_volunteers.o.all	Přijmeme je.	Accept them.
+ev.s_volunteers.o.skilled	Řemeslníky pošleme do továren.	Send craftsmen to the factories.
+ev.s_weary.t	Dopisy z fronty	Letters from the front
+ev.s_weary.d	Cenzura zadržuje čím dál víc dopisů, které se ptají, jak dlouho ještě.	The censors hold back more and more letters asking how much longer.
+ev.s_weary.o.leave	Povolíme dovolené.	Grant leave.
+ev.s_weary.o.speech	Vláda promluví v rozhlase.	The government speaks on the radio.
+ev.s_weary.o.silence	Dopisy zadržíme.	Hold back the letters.
+ev.s_wounded.t	Vlaky s raněnými	Trains of wounded
+ev.s_wounded.d	Nemocnice nemají lůžka a vlaky čekají na vedlejších kolejích.	Hospitals have no beds and trains wait in sidings.
+ev.s_wounded.o.schools	Změníme školy v lazarety.	Turn schools into hospitals.
+ev.s_wounded.o.civil	Uvolníme civilní lůžka.	Free civilian beds.
+ev.s_shells.t	Děla mlčí	The guns are silent
+ev.s_shells.d	Baterie mají příděl několika granátů denně.	Batteries are rationed to a few shells a day.
+ev.s_shells.o.shift	Zavedeme noční směny.	Introduce night shifts.
+ev.s_shells.o.buy	Nakoupíme v zahraničí.	Buy abroad.
+ev.s_retreat.t	Rozkaz k ústupu	The order to retreat
+ev.s_retreat.d	Velitelé žádají svolení opustit výběžky dřív, než budou obklíčeny.	Commanders ask permission to abandon salients before they are surrounded.
+ev.s_retreat.o.allow	Povolíme pružnou obranu.	Allow an elastic defence.
+ev.s_retreat.o.hold	Ani krok zpět.	Not one step back.
+ev.s_evacuate.t	Továrny v dosahu děl: {0}	Factories within range of the guns: {0}
+ev.s_evacuate.d	Stroje lze naložit na vlaky, které ale potřebuje i armáda.	The machines can be put on trains that the army needs too.
+ev.s_evacuate.o.move	Stroje odvezeme.	Move the machines.
+ev.s_evacuate.o.work	Vyrábíme do poslední chvíle.	Produce until the last moment.
+ev.s_war_near.t	Manévry za hranicí: {0}	Manoeuvres across the border: {0}
+ev.s_war_near.d	Soused přesunul jednotky a oznámil „cvičení“.	Our neighbour has moved troops and announced an “exercise”.
+ev.s_war_near.o.call	Povoláme část záložníků.	Call up some reservists.
+ev.s_war_near.o.protest	Pošleme nótu.	Send a note.
+ev.s_spy.t	Podezřelý vysílač	A suspicious transmitter
+ev.s_spy.d	Odposlech zachytil signál nedaleko letiště.	The listening service picked up a signal near an airfield.
+ev.s_spy.o.watch	Budeme ho sledovat.	Keep it under observation.
+ev.s_spy.o.raid	Zatkneme operátora.	Arrest the operator.
+ev.s_trade_ship.t	Neutrální loď v prohlídce	A neutral ship searched
+ev.s_trade_ship.d	Hlídka našla v podpalubí neutrální lodi součástky pro nepřítele.	A patrol found parts for the enemy in the hold of a neutral ship.
+ev.s_trade_ship.o.seize	Náklad zabavíme.	Seize the cargo.
+ev.s_trade_ship.o.release	Loď propustíme.	Release the ship.
+ev.s_mission.t	Žádost o zprostředkování	A request for mediation
+ev.s_mission.d	Dva cizí státy žádají, aby jejich spor posoudil náš diplomat.	Two foreign states ask for our diplomat to assess their dispute.
+ev.s_mission.o.accept	Přijmeme.	Accept.
+ev.s_mission.o.decline	Odmítneme.	Decline.
+ev.s_jubilee.t	Státní výročí	A national anniversary
+ev.s_jubilee.d	Města chystají průvody a výstavy.	The cities are preparing parades and exhibitions.
+ev.s_jubilee.o.feast	Oslavíme ho veřejně.	Celebrate publicly.
+ev.s_jubilee.o.modest	Skromně a důstojně.	Modestly and with dignity.
+ev.s_women.t	Ženy u soustruhů	Women at the lathes
+ev.s_women.d	Továrny nemají dělníky a výcvik trvá šest týdnů.	Factories lack workers and training takes six weeks.
+ev.s_women.o.equal	Stejná práce, stejná mzda.	Equal work, equal pay.
+ev.s_women.o.cheap	Přijmeme je za nižší mzdu.	Hire them at lower wages.
+ev.s_blackmarket.t	Černý trh	The black market
+ev.s_blackmarket.d	Za cigarety se koupí máslo, za máslo boty.	Cigarettes buy butter and butter buys boots.
+ev.s_blackmarket.o.police	Potrestáme překupníky.	Punish the dealers.
+ev.s_blackmarket.o.raise	Zvýšíme příděly.	Raise the rations.
+ev.s_demob.t	Vojáci se vracejí domů	The soldiers come home
+ev.s_demob.d	Statisíce lidí hledají práci, byt a civilní kabát.	Hundreds of thousands of people are looking for work, a home and a civilian coat.
+ev.s_demob.o.plan	Připravíme program práce.	Prepare a jobs programme.
+ev.s_demob.o.fast	Propustíme je hned.	Discharge them at once.
+ev.s_ruins.t	Hlavní třída v sutinách: {0}	The main street in ruins: {0}
+ev.s_ruins.d	Architekti chtějí nové město, obyvatelé staré domy a brzy.	Architects want a new city; residents want the old houses, and soon.
+ev.s_ruins.o.new	Postavíme moderní čtvrti.	Build modern districts.
+ev.s_ruins.o.old	Obnovíme původní domy.	Restore the old houses.
+ev.s_medicine.t	První dávky léku	The first doses
+ev.s_medicine.d	Nemocnice dostaly nový lék, ale jen pro jednoho pacienta z deseti.	Hospitals have received a new drug, but only for one patient in ten.
+ev.s_medicine.o.army	Přednost má armáda.	The army first.
+ev.s_medicine.o.children	Přednost mají děti.	Children first.
+ev.s_locust.t	Hejna sarančat: {0}	Swarms of locusts: {0}
+ev.s_locust.d	Mrak hmyzu za hodinu spásl celý okres.	A cloud of insects stripped a whole district in an hour.
+ev.s_locust.o.fight	Vyženeme lidi s plameny a příkopy.	Send people out with fire and trenches.
+ev.s_locust.o.pray	Nemáme prostředky.	We lack the means.
+ev.s_elections.t	Opozice sílí	The opposition gains strength
+ev.s_elections.d	Opoziční strany se dohodly na společné kandidátce.	The opposition parties have agreed on a joint list.
+ev.s_elections.o.debate	Přijmeme veřejnou debatu.	Accept a public debate.
+ev.s_elections.o.promise	Slíbíme nové stavby.	Promise new construction.
+ev.s_fuel.t	Auta na dřevoplyn	Cars running on wood gas
+ev.s_fuel.d	Benzin dostávají jen lékaři, hasiči a armáda.	Only doctors, firemen and the army receive petrol.
+ev.s_fuel.o.convert	Přestavíme autobusy na dřevoplyn.	Convert the buses to wood gas.
+ev.s_fuel.o.private	Zakážeme soukromé jízdy.	Ban private motoring.
+goal.cze_hold	Uchovat území republiky	Preserve the territory of the republic
+goal.cze_forts	Dobudovat pohraniční opevnění	Complete the border fortifications
+goal.cze_industry	Rozšířit strojírny a zbrojovky	Expand engineering and arms works
+goal.cze_allies	Mít spolehlivé spojence	Have dependable allies
+goal.cze_free	Svobodná vláda v Praze	A free government in Prague
+goal.pol_hold	Uchránit hranice mezi dvěma mocnostmi	Protect borders between two great powers
+goal.pol_cop	Vybudovat Centrální průmyslový okruh	Build the Central Industrial Region
+goal.pol_free	Zachovat nezávislost	Preserve independence
+goal.pol_care	Zlepšit zásobování domácností	Improve household supply
+goal.ger_economy	Zajistit devadesát dní zásob ropy	Secure ninety days of oil
+goal.ger_industry	Rozšířit průmysl o třetinu	Expand industry by a third
+goal.ger_hold	Udržet vlastní území	Hold the home territory
+goal.ger_trust	Vyvést zemi z izolace	Lead the country out of isolation
+goal.fra_hold	Uhájit metropolitní Francii	Defend metropolitan France
+goal.fra_word	Dodržet slovo dané spojencům	Keep our word to our allies
+goal.fra_gov	Vláda, která vydrží déle než rok	A government that lasts more than a year
+goal.fra_air	Obnovit letecký průmysl	Renew the aircraft industry
+goal.ukg_home	Ubránit ostrovy	Defend the islands
+goal.ukg_food	Dva měsíce potravin ve skladech	Two months of food in store
+goal.ukg_health	Zdravotní péče pro všechny	Health care for all
+goal.ukg_debt	Snížit břemeno dluhu	Reduce the burden of debt
+goal.ita_debt	Dostat dluh pod kontrolu	Bring the debt under control
+goal.ita_hold	Uchránit poloostrov před válkou	Spare the peninsula from war
+goal.ita_goods	Zboží v obchodech i na jihu	Goods in the shops, in the south too
+goal.ita_steel	Rozšířit ocelárny	Expand the steelworks
+goal.sov_east	Vybudovat průmysl za Uralem	Build industry beyond the Urals
+goal.sov_hold	Ubránit zemi	Defend the country
+goal.sov_goods	Dostatek spotřebního zboží	Enough consumer goods
+goal.sov_trust	Vládnout bez strachu	Govern without fear
+goal.usa_jobs	Dát lidem práci a rozšířit průmysl	Create jobs and expand industry
+goal.usa_trust	Udržet důvěru veřejnosti	Keep the public's trust
+goal.usa_navy	Loďstvo pro dva oceány	A two-ocean navy
+goal.usa_lead	Převzít spoluodpovědnost za svět	Share responsibility for the world
+goal.chi_hold	Vyhnat vetřelce a obnovit správu	Drive out the invader and restore administration
+goal.chi_corruption	Omezit korupci	Curb corruption
+goal.chi_food	Zastavit hladomory	End the famines
+goal.chi_army	Vlastní zbrojní průmysl	An arms industry of our own
+goal.jap_oil	Zajistit ropu na čtyři měsíce	Secure four months of oil
+goal.jap_home	Uchránit domácí ostrovy	Spare the home islands
+goal.jap_peace	Najít cestu z vyčerpávající války	Find a way out of an exhausting war
+goal.jap_industry	Rozšířit těžký průmysl	Expand heavy industry
+goal.bra_steel	Postavit národní ocelárnu	Build a national steelworks
+goal.bra_dev	Rozvinout vnitrozemí	Develop the interior
+goal.bra_neutral	Stát se vůdčím hlasem kontinentu	Become the continent's leading voice
+goal.bra_goods	Zvýšit životní úroveň	Raise living standards
+goal.tur_peace	Projít bouří bez ztráty území	Weather the storm without losing land
+goal.tur_school	Vzdělaná republika	An educated republic
+goal.tur_army	Získat záruku velmoci	Obtain a great power's guarantee
+goal.tur_industry	Industrializovat Anatolii	Industrialise Anatolia
+goal.independent	Zachovat nebo získat nezávislost	Keep or gain independence
+goal.peace	Neskončit ve válce	Do not end up at war
+goal.industry	Zdvojnásobit průmysl	Double the industry
+goal.food	Tři měsíce potravin ve skladech	Three months of food in store
+goal.health	Lékař v každém okrese	A doctor in every district
+goal.goods	Zásobené domácnosti	Well-supplied households
+goal.debt	Zdravé státní finance	Sound public finances
+goal.trust	Vláda, které lidé věří	A government people trust
+goal.clean	Úřady bez úplatků	Offices without bribes
+goal.rails	Postavit nové tratě	Build new railways
+goal.merchant	Zajistit bezpečné námořní cesty smlouvou	Secure the sea routes by treaty
+goal.coal_reserve	Dva měsíce uhlí ve skladech	Two months of coal in store
+goal.spa_republic	Zachránit republiku	Save the republic
+goal.spn_recover	Obnovit zemi po občanské válce	Rebuild the country after the civil war
+goal.fin_karelia	Uchovat Karélii	Keep Karelia
+goal.hun_trianon	Změnit hranice bez války a izolace	Change the borders without war or isolation
+goal.rom_oil	Zpracovat vlastní ropu	Refine our own oil
+goal.rom_hold	Udržet Velké Rumunsko	Hold Greater Romania
+goal.yug_unity	Smířit národy království	Reconcile the nations of the kingdom
+goal.gre_hold	Uchránit pevninu i ostrovy	Protect the mainland and the islands
+goal.ned_indies	Spravovat Indii bez ztráty kontroly	Administer the Indies without losing control
+goal.bel_neutral	Udržet neutralitu a území	Keep neutrality and territory
+goal.raj_free	Dosáhnout samosprávy	Achieve self-government
+goal.raj_development	Rozvíjet venkov	Develop the countryside
+goal.eth_free	Osvobodit zemi	Liberate the country
+goal.prc_reform	Získat venkov reformami	Win the countryside by reform
+goal.xin_balance	Lavírovat mezi sousedy	Balance between the neighbours
+goal.tib_quiet	Zůstat stranou velké politiky	Stay out of great-power politics
+goal.irn_transit	Dokončit transíránskou dráhu	Complete the Trans-Iranian railway
+goal.sau_oil	Postavit první rafinerii	Build the first refinery
+goal.phi_ready	Připravit obranu před nezávislostí	Prepare defences before independence
+goal.arg_steel	Založit vlastní hutnictví	Found our own steel industry
+goal.mex_oil	Využít znárodněnou ropu	Make use of nationalised oil
+goal.chl_copper	Splatit dluh mědí	Pay off the debt with copper
+goal.can_convoy	Loďstvo pro atlantické konvoje	A fleet for the Atlantic convoys
+goal.aus_defence	Ubránit severní přístupy	Defend the northern approaches
+goal.nzl_farm	Zásobovat spojence potravinami	Feed the allies
+goal.saf_unity	Udržet jednotu země	Keep the country united
+goal.man_industry	Rozšířit hutě v Mukdenu	Expand the Mukden steelworks
+goal.vic_free	Obnovit správu celé země	Restore administration of the whole country
+goal.ice_trade	Zásoby na celou zimu	Stores for a whole winter
+goal.gdr_industry	Obnovit továrny, které zbyly po demontážích	Rebuild the factories left after the dismantling
+goal.gdr_homes	Lékař a teplo i v rozbitých městech	Doctors and heat even in the ruined towns

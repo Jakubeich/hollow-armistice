@@ -1,0 +1,357 @@
+[
+ {
+  "id": "consumer",
+  "good": "Consumer",
+  "plant": "CivilFactory",
+  "work": 36,
+  "inputs": {
+   "Timber": 150,
+   "Coal": 100
+  },
+  "tech": "",
+  "family": "civil"
+ },
+ {
+  "id": "materials",
+  "good": "Materials",
+  "plant": "CivilFactory",
+  "work": 20,
+  "inputs": {
+   "Timber": 350,
+   "Coal": 150
+  },
+  "tech": "",
+  "family": "civil"
+ },
+ {
+  "id": "uniforms",
+  "good": "Uniforms",
+  "plant": "CivilFactory",
+  "work": 20,
+  "inputs": {
+   "Rubber": 30,
+   "Timber": 50
+  },
+  "tech": "",
+  "family": "civil"
+ },
+ {
+  "id": "components",
+  "good": "Components",
+  "plant": "Engineering",
+  "work": 24,
+  "inputs": {
+   "Steel": 450,
+   "Copper": 120
+  },
+  "tech": "",
+  "family": "engineering"
+ },
+ {
+  "id": "spares",
+  "good": "SpareParts",
+  "plant": "Engineering",
+  "work": 20,
+  "inputs": {
+   "Steel": 350
+  },
+  "tech": "",
+  "family": "engineering"
+ },
+ {
+  "id": "trains",
+  "good": "Trains",
+  "plant": "Engineering",
+  "work": 520,
+  "inputs": {
+   "Steel": 6000,
+   "Components": 2000,
+   "Copper": 300
+  },
+  "tech": "",
+  "family": "rail"
+ },
+ {
+  "id": "munitions",
+  "good": "Munitions",
+  "plant": "ArmsFactory",
+  "work": 10,
+  "inputs": {
+   "Steel": 250,
+   "Copper": 100,
+   "Coal": 100
+  },
+  "tech": "",
+  "family": "munitions"
+ },
+ {
+  "id": "small_arms",
+  "good": "SmallArms",
+  "plant": "ArmsFactory",
+  "work": 12,
+  "inputs": {
+   "Steel": 120,
+   "Timber": 60
+  },
+  "tech": "",
+  "family": "arms"
+ },
+ {
+  "id": "support",
+  "good": "Support",
+  "plant": "ArmsFactory",
+  "work": 16,
+  "inputs": {
+   "Steel": 100,
+   "Components": 120
+  },
+  "tech": "",
+  "family": "arms"
+ },
+ {
+  "id": "artillery",
+  "good": "Artillery",
+  "plant": "ArmsFactory",
+  "work": 42,
+  "inputs": {
+   "Steel": 600,
+   "Components": 60
+  },
+  "tech": "",
+  "family": "guns"
+ },
+ {
+  "id": "anti_air",
+  "good": "AntiAir",
+  "plant": "ArmsFactory",
+  "work": 46,
+  "inputs": {
+   "Steel": 600,
+   "Components": 120
+  },
+  "tech": "",
+  "family": "guns"
+ },
+ {
+  "id": "trucks",
+  "good": "Trucks",
+  "plant": "VehiclePlant",
+  "work": 15,
+  "inputs": {
+   "Steel": 180,
+   "Rubber": 80,
+   "Components": 50
+  },
+  "tech": "",
+  "family": "vehicles"
+ },
+ {
+  "id": "light_tanks",
+  "good": "LightTanks",
+  "plant": "VehiclePlant",
+  "work": 60,
+  "inputs": {
+   "Steel": 900,
+   "Rubber": 60,
+   "Components": 160
+  },
+  "tech": "",
+  "family": "tanks"
+ },
+ {
+  "id": "medium_tanks",
+  "good": "MediumTanks",
+  "plant": "VehiclePlant",
+  "work": 100,
+  "inputs": {
+   "Steel": 1700,
+   "Rubber": 80,
+   "Components": 300
+  },
+  "tech": "medium_armour",
+  "family": "tanks"
+ },
+ {
+  "id": "heavy_tanks",
+  "good": "HeavyTanks",
+  "plant": "VehiclePlant",
+  "work": 190,
+  "inputs": {
+   "Steel": 3400,
+   "Rubber": 120,
+   "Components": 520
+  },
+  "tech": "heavy_armour",
+  "family": "tanks"
+ },
+ {
+  "id": "fighters",
+  "good": "Fighters",
+  "plant": "AircraftPlant",
+  "work": 110,
+  "inputs": {
+   "Aluminium": 450,
+   "Rubber": 60,
+   "Components": 350
+  },
+  "tech": "",
+  "family": "small_air"
+ },
+ {
+  "id": "bombers",
+  "good": "Bombers",
+  "plant": "AircraftPlant",
+  "work": 220,
+  "inputs": {
+   "Aluminium": 1000,
+   "Rubber": 120,
+   "Components": 700
+  },
+  "tech": "",
+  "family": "large_air"
+ },
+ {
+  "id": "transport_planes",
+  "good": "TransportPlanes",
+  "plant": "AircraftPlant",
+  "work": 160,
+  "inputs": {
+   "Aluminium": 800,
+   "Rubber": 120,
+   "Components": 400
+  },
+  "tech": "",
+  "family": "large_air"
+ },
+ {
+  "id": "naval_planes",
+  "good": "NavalPlanes",
+  "plant": "AircraftPlant",
+  "work": 150,
+  "inputs": {
+   "Aluminium": 650,
+   "Rubber": 80,
+   "Components": 480
+  },
+  "tech": "naval_aviation",
+  "family": "small_air"
+ },
+ {
+  "id": "recon_planes",
+  "good": "ReconPlanes",
+  "plant": "AircraftPlant",
+  "work": 100,
+  "inputs": {
+   "Aluminium": 400,
+   "Rubber": 60,
+   "Components": 350
+  },
+  "tech": "",
+  "family": "small_air"
+ },
+ {
+  "id": "merchant",
+  "good": "Count",
+  "plant": "Shipyard",
+  "work": 900,
+  "inputs": {
+   "Steel": 9000,
+   "Components": 1200
+  },
+  "tech": "",
+  "family": "ships",
+  "ship": "Transport"
+ },
+ {
+  "id": "escort",
+  "good": "Count",
+  "plant": "Shipyard",
+  "work": 1500,
+  "inputs": {
+   "Steel": 9000,
+   "Components": 3000
+  },
+  "tech": "",
+  "family": "ships",
+  "ship": "Escort"
+ },
+ {
+  "id": "destroyer",
+  "good": "Count",
+  "plant": "Shipyard",
+  "work": 2600,
+  "inputs": {
+   "Steel": 16000,
+   "Components": 5000
+  },
+  "tech": "",
+  "family": "ships",
+  "ship": "Destroyer"
+ },
+ {
+  "id": "submarine",
+  "good": "Count",
+  "plant": "Shipyard",
+  "work": 2200,
+  "inputs": {
+   "Steel": 12000,
+   "Components": 5000
+  },
+  "tech": "",
+  "family": "ships",
+  "ship": "Submarine"
+ },
+ {
+  "id": "light_cruiser",
+  "good": "Count",
+  "plant": "Shipyard",
+  "work": 7000,
+  "inputs": {
+   "Steel": 50000,
+   "Components": 12000
+  },
+  "tech": "",
+  "family": "ships",
+  "ship": "LightCruiser"
+ },
+ {
+  "id": "heavy_cruiser",
+  "good": "Count",
+  "plant": "Shipyard",
+  "work": 11000,
+  "inputs": {
+   "Steel": 85000,
+   "Components": 18000
+  },
+  "tech": "",
+  "family": "ships",
+  "ship": "HeavyCruiser"
+ },
+ {
+  "id": "battleship",
+  "good": "Count",
+  "plant": "Shipyard",
+  "work": 26000,
+  "inputs": {
+   "Steel": 220000,
+   "Components": 34000
+  },
+  "tech": "",
+  "family": "ships",
+  "ship": "Battleship"
+ },
+ {
+  "id": "carrier",
+  "good": "Count",
+  "plant": "Shipyard",
+  "work": 22000,
+  "inputs": {
+   "Steel": 160000,
+   "Components": 40000,
+   "Aluminium": 8000
+  },
+  "tech": "carrier_aviation",
+  "family": "ships",
+  "ship": "Carrier"
+ }
+]

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Simulation/HollowArmistice.Simulation.csproj" />
+    <ProjectReference Include="../Content/HollowArmistice.Content.csproj" />
+  </ItemGroup>
+
+</Project>

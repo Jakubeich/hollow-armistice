@@ -1,0 +1,66 @@
+válka BRA–ARG: war.support
+vlád 77, sektorů 5061, krajů 734, divizí 3000, letek 446, svazů 243, zásilek 10000, válek 5, linek 505, smluv 127
+běh 1: 4.8 s, 149 hodin/s, hodina medián 4.5 ms, 95. percentil 18.1 ms, nejdelší 84.0 ms, zásilek nejméně 9074, na konci divizí 3113, otisk 6FEE964AB280E0EA, bilance v pořádku, lidé v pořádku
+  intel 1187 ms, ai 854 ms, logistics 780 ms, land 602 ms, diplomacy 327 ms, shipments 279 ms, supply 168 ms, air 150 ms, economy 125 ms, politics 92 ms
+běh 2: 2.1 s, 345 hodin/s, hodina medián 2.1 ms, 95. percentil 6.8 ms, nejdelší 53.5 ms, zásilek nejméně 9074, na konci divizí 3113, otisk 6FEE964AB280E0EA, bilance v pořádku, lidé v pořádku
+  intel 547 ms, logistics 419 ms, ai 287 ms, diplomacy 197 ms, land 195 ms, shipments 124 ms, economy 57 ms, supply 49 ms, air 47 ms, politics 38 ms
+běh 3: 2.0 s, 357 hodin/s, hodina medián 2.0 ms, 95. percentil 6.7 ms, nejdelší 32.3 ms, zásilek nejméně 9074, na konci divizí 3113, otisk 6FEE964AB280E0EA, bilance v pořádku, lidé v pořádku
+  intel 529 ms, logistics 416 ms, ai 270 ms, land 196 ms, diplomacy 164 ms, shipments 124 ms, air 60 ms, economy 49 ms, supply 47 ms, politics 32 ms
+uložení 0.07 s, načtení 0.07 s, soubor 1.5 MB, shodný stav ano
+paměť: živá data 103 MB, proces 182 MB, výsledky shodné a v bilanci
+
+=== okno sestavené hry, 1920×1018, opakování 1
+  ok   stress world opened
+zátěž: grafika Apple M2, okno 1920×1018, divizí 3000, zásilek 10000, načtení obrazovky 0,86 s
+zátěž: posun mapy, přiblížení 5,3: medián 5,8 ms, 95. percentil 9,6 ms, nejdelší 37,7 ms (620 měření)
+   popisky a značky na snímek: 0,0 / 0,1 / 0,5 / 0,0 ms
+   kreslicích volání 646, skripty 9,2 ms, příprava 0,0 ms, vykreslení CPU 2,1 ms, GPU 0,0 ms
+  ok   map moves at 60 frames per second, zoom 5,3
+zátěž: posun mapy, přiblížení 6,0: medián 5,5 ms, 95. percentil 6,7 ms, nejdelší 21,5 ms (703 měření)
+   popisky a značky na snímek: 0,0 / 0,0 / 0,3 / 0,0 ms
+   kreslicích volání 647, skripty 10,1 ms, příprava 0,0 ms, vykreslení CPU 1,9 ms, GPU 0,0 ms
+  ok   map moves at 60 frames per second, zoom 6,0
+zátěž: posun mapy, přiblížení 20,0: medián 5,3 ms, 95. percentil 7,0 ms, nejdelší 29,0 ms (703 měření)
+   popisky a značky na snímek: 0,0 / 0,2 / 0,4 / 0,0 ms
+   kreslicích volání 841, skripty 8,4 ms, příprava 0,0 ms, vykreslení CPU 2,2 ms, GPU 0,0 ms
+  ok   map moves at 60 frames per second, zoom 20,0
+zátěž: posun mapy, přiblížení 60,0: medián 6,0 ms, 95. percentil 9,9 ms, nejdelší 30,8 ms (618 měření)
+   popisky a značky na snímek: 0,0 / 0,2 / 1,1 / 0,0 ms
+   kreslicích volání 933, skripty 11,1 ms, příprava 0,0 ms, vykreslení CPU 2,7 ms, GPU 0,0 ms
+  ok   map moves at 60 frames per second, zoom 60,0
+zátěž: odezva výběru: medián 26,1 ms, 95. percentil 46,8 ms, nejdelší 55,8 ms (40 měření)
+  ok   selection answers within 100 ms
+zátěž: hra při rychlosti 5: 88 hodin/s, snímek medián 16,3 ms, 95. percentil 21,0 ms, nejdelší 84,5 ms (852 měření)
+  ok   no long stops while the time runs
+zátěž: hra při rychlosti 5, obraz podle displeje: 85 hodin/s, snímek medián 16,5 ms, 95. percentil 21,8 ms, nejdelší 81,5 ms (860 měření)
+  ok   no long stops while the time runs, display rate
+zátěž: paměť dat 148 MB, grafika 109 MB, proces 425 MB
+AUTOTEST stress OK
+
+=== okno sestavené hry, 1920×1018, opakování 2
+  ok   stress world opened
+zátěž: grafika Apple M2, okno 1920×1018, divizí 3000, zásilek 10000, načtení obrazovky 0,98 s
+zátěž: posun mapy, přiblížení 5,3: medián 5,6 ms, 95. percentil 9,7 ms, nejdelší 40,4 ms (643 měření)
+   popisky a značky na snímek: 0,0 / 0,0 / 0,4 / 0,0 ms
+   kreslicích volání 646, skripty 9,8 ms, příprava 0,0 ms, vykreslení CPU 1,7 ms, GPU 0,0 ms
+  ok   map moves at 60 frames per second, zoom 5,3
+zátěž: posun mapy, přiblížení 6,0: medián 5,4 ms, 95. percentil 6,5 ms, nejdelší 21,1 ms (709 měření)
+   popisky a značky na snímek: 0,0 / 0,0 / 0,3 / 0,0 ms
+   kreslicích volání 647, skripty 7,8 ms, příprava 0,0 ms, vykreslení CPU 1,7 ms, GPU 0,0 ms
+  ok   map moves at 60 frames per second, zoom 6,0
+zátěž: posun mapy, přiblížení 20,0: medián 5,3 ms, 95. percentil 7,0 ms, nejdelší 31,5 ms (706 měření)
+   popisky a značky na snímek: 0,0 / 0,2 / 0,4 / 0,0 ms
+   kreslicích volání 841, skripty 7,9 ms, příprava 0,0 ms, vykreslení CPU 2,3 ms, GPU 0,0 ms
+  ok   map moves at 60 frames per second, zoom 20,0
+zátěž: posun mapy, přiblížení 60,0: medián 6,3 ms, 95. percentil 10,5 ms, nejdelší 31,0 ms (578 měření)
+   popisky a značky na snímek: 0,0 / 0,2 / 1,1 / 0,0 ms
+   kreslicích volání 953, skripty 8,9 ms, příprava 0,0 ms, vykreslení CPU 2,5 ms, GPU 0,0 ms
+  ok   map moves at 60 frames per second, zoom 60,0
+zátěž: odezva výběru: medián 25,2 ms, 95. percentil 47,8 ms, nejdelší 49,1 ms (40 měření)
+  ok   selection answers within 100 ms
+zátěž: hra při rychlosti 5: 83 hodin/s, snímek medián 16,3 ms, 95. percentil 20,6 ms, nejdelší 106,3 ms (854 měření)
+  ok   no long stops while the time runs
+zátěž: hra při rychlosti 5, obraz podle displeje: 89 hodin/s, snímek medián 16,5 ms, 95. percentil 20,7 ms, nejdelší 88,9 ms (867 měření)
+  ok   no long stops while the time runs, display rate
+zátěž: paměť dat 150 MB, grafika 108 MB, proces 502 MB
+AUTOTEST stress OK

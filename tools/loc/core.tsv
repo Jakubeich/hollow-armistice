@@ -1,0 +1,57 @@
+ok	Provedeno.	Done.
+cmd.duplicate	Rozkaz už byl přijat.	The order was already received.
+cmd.finished	Scénář už skončil.	The scenario is over.
+cmd.unknown	Neznámý rozkaz: {0}.	Unknown order: {0}.
+cmd.unknown_target	Neznámý cíl: {0}.	Unknown target: {0}.
+cmd.unknown_project	Neznámá stavba: {0}.	Unknown project: {0}.
+cmd.unknown_unit	Tato jednotka neexistuje nebo jí nevelíte.	This unit does not exist or is not yours.
+cmd.already_built	Tato stavba už stojí.	This is already built.
+cmd.no_crew	Jediná stavební četa už pracuje jinde.	The only construction crew is busy.
+cmd.nothing_to_cancel	Žádná stavba neprobíhá.	No construction in progress.
+side.player	Obrana	Defenders
+side.enemy	Protivník	Opponent
+project.detour	objížďka přes Pilu	detour through Pila
+project.infirmary	polní ošetřovna	field infirmary
+lhota.priority_set	Přednost má {0}.	{0} has priority.
+lhota.project_started	Četa začala stavbu: {0}.	The crew started: {0}.
+lhota.project_cancelled	Stavba zrušena: {0}. Hotová práce propadá.	Cancelled: {0}. Finished work is lost.
+lhota.project_ready	Dokončeno a v provozu: {0}.	Finished and in use: {0}.
+lhota.flood	Řeka stoupla. Most u Lhoty dnes propustí jen {0} zásilek.	The river has risen. The Lhota bridge now carries only {0} shipments a day.
+lhota.garrison_short	Sedlo dnes dostalo {0} z {1} zásilek. Dalších {2} vzala posádka z rezervy. Volná kapacita mostu: {3}. Hrádek dnes využil {4}.	Sedlo received {0} of {1} shipments today. The garrison took {2} more from its reserve. Free bridge capacity: {3}. Hrádek used {4}.
+lhota.garrison_reserve	Sedlo dnes dostalo {0} z {1} zásilek a {2} doplnilo z rezervy. Volná kapacita mostu: {3}. Hrádek dnes využil {4}.	Sedlo received {0} of {1} shipments today and covered {2} from its reserve. Free bridge capacity: {3}. Hrádek used {4}.
+lhota.shipment_returned	{0} zásilek se vrátilo: {1} už nedržíme.	{0} shipments returned: we no longer hold {1}.
+lhota.day_report	Den {0}: Hrádek {1}, Sedlo {2}, sklad Brod {3}, rezerva Sedla {4}.	Day {0}: Hrádek {1}, Sedlo {2}, Brod depot {3}, Sedlo reserve {4}.
+lhota.promise_kept	Závazek vůči Hrádku splněn: doručeno {0}, slíbeno {1}.	Promise to Hrádek kept: {0} delivered, {1} promised.
+lhota.promise_broken	Závazek vůči Hrádku porušen: doručeno {0}, slíbeno {1}.	Promise to Hrádek broken: {0} delivered, {1} promised.
+lhota.only_phase_two	Tento rozkaz platí až od šestého dne.	This order is available from day six.
+lhota.phase_two	Most je opět plně sjízdný a do Brodu dorazilo {0} zásilek. Protivník ve Stráni chce obsadit Sedlo do večera desátého dne. Soudržnost posádky: {1}.	The bridge is fully open and {0} shipments reached Brod. The opponent at Stráň wants Sedlo by the evening of day ten. Garrison cohesion: {1}.
+lhota.battle_started	Začal boj: {0}.	Battle started: {0}.
+lhota.battle_ended	Boj skončil: {0}. Pozici drží {1}.	Battle ended: {0}. Position held by: {1}.
+lhota.captured	{0}: obsazeno místo {1}.	{0} took {1}.
+lhota.reserve_lost	S pozicí jsme přišli o {0} zásilek rezervy.	We lost {0} reserve shipments with the position.
+lhota.repulsed	{0}: útok na místo {1} odražen.	{0} was repulsed at {1}.
+lhota.surrendered	{0} neměla kam ustoupit a v místě {1} se vzdala.	{0} had no way out and surrendered at {1}.
+lhota.retreat	{0} ustupuje, cíl: {1}.	{0} is retreating to {1}.
+lhota.unit_short	{0} dostala {1} z {2} denních zásilek.	{0} received {1} of {2} daily shipments.
+lhota.treated	Ošetřovna vrátila do služby {0} mužů: {1}.	The infirmary returned {0} men to {1}.
+lhota.held	Sedlo zůstalo v našich rukou.	Sedlo is still ours.
+lhota.lost	Sedlo padlo.	Sedlo has fallen.
+lhota.enemy.waits	Protivník vyčkává, útok se mu zatím nevyplatí.	The opponent waits, an attack does not pay off yet.
+lhota.enemy.attacks	Protivník útočí: odhad výhody {0}, požadovaná hranice {1}.	The opponent attacks: estimated advantage {0}, required {1}.
+lhota.enemy.withdraws	Protivník přerušil útok, odhad výhody klesl na {0}.	The opponent broke off, estimated advantage fell to {0}.
+lhota.enemy.holds	Protivník drží pozice.	The opponent holds its positions.
+unit.holding	drží pozici	holding
+unit.reserve	v záloze	in reserve
+unit.marching	pochoduje, cíl: {0}	marching to {0}
+unit.attacking	útočí na místo {0}	attacking {0}
+unit.retreating	ustupuje, cíl: {0}	retreating to {0}
+unit.no_path	K cíli {0} nevede volná cesta.	There is no open way to {0}.
+unit.no_retreat	Není kam ustoupit.	There is nowhere to retreat.
+unit.path_cut	zastavena, cesta je přerušena	stopped, the way is cut
+unit.repulsed	útok odražen, sbírá síly	repulsed, regrouping
+unit.surrendered	vzdala se	surrendered
+cause.pressure	Útočný tlak dosáhl {0} % tlaku obránce.	Attacker pressure reached {0}% of the defender's.
+cause.cover	Kryt průsmyku násobil odolnost obrany na {0} %.	The pass raised defensive resistance to {0}%.
+cause.supply	Zásobení útočníka {0} %, obránce {1} %.	Attacker supply {0}%, defender supply {1}%.
+cause.cohesion	Počáteční soudržnost útočníka {0}, obránce {1}.	Starting cohesion: attacker {0}, defender {1}.
+cause.numbers	Zapojené skupiny: útočník {0}, obránce {1}.	Groups engaged: attacker {0}, defender {1}.

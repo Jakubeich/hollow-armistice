@@ -1,0 +1,441 @@
+{
+ "steel": {
+  "USA": 50,
+  "GER": 22,
+  "SOV": 19,
+  "UKG": 13,
+  "FRA": 8,
+  "JAP": 6,
+  "BEL": 4,
+  "LUX": 3,
+  "CZE": 3,
+  "ITA": 3,
+  "POL": 2,
+  "CAN": 2,
+  "AUT": 1,
+  "SWE": 2,
+  "HUN": 1,
+  "ROM": 1,
+  "YUG": 1,
+  "SPA": 1,
+  "SPN": 1,
+  "AUS": 2,
+  "RAJ": 2,
+  "MAN": 1,
+  "BRA": 1,
+  "MEX": 1,
+  "CHI": 1,
+  "TUR": 1,
+  "SAF": 1,
+  "NED": 1,
+  "ARG": 1,
+  "FIN": 1,
+  "NOR": 1
+ },
+ "refinery": {
+  "USA": 62,
+  "SOV": 14,
+  "VEN": 3,
+  "IRN": 6,
+  "ROM": 5,
+  "NED": 9,
+  "MEX": 4,
+  "UKG": 8,
+  "FRA": 6,
+  "GER": 6,
+  "ITA": 3,
+  "JAP": 4,
+  "CAN": 3,
+  "ARG": 2,
+  "BRA": 1,
+  "COL": 1,
+  "PER": 1,
+  "IRQ": 1,
+  "BEL": 1,
+  "CZE": 1,
+  "POL": 1,
+  "SWE": 1,
+  "SPN": 1,
+  "SPA": 1,
+  "YUG": 1,
+  "HUN": 1,
+  "AUS": 1,
+  "RAJ": 1,
+  "CHI": 1,
+  "EGY": 1,
+  "TUR": 1,
+  "DEN": 1,
+  "NOR": 1,
+  "GRE": 1,
+  "POR": 1,
+  "MAN": 1,
+  "VIC": 3,
+  "AUT": 1,
+  "CHL": 1,
+  "SAF": 1
+ },
+ "hydro": {
+  "NOR": 980,
+  "SUI": 960,
+  "SWE": 900,
+  "ITA": 880,
+  "CAN": 940,
+  "AUT": 750,
+  "FIN": 780,
+  "BRA": 800,
+  "FRA": 450,
+  "SPN": 700,
+  "SPA": 700,
+  "JAP": 700,
+  "YUG": 550,
+  "NZL": 850,
+  "MEX": 550,
+  "PER": 600,
+  "CHL": 500,
+  "USA": 330,
+  "ROM": 250,
+  "IRL": 600,
+  "POR": 350,
+  "COS": 900,
+  "COL": 700,
+  "URU": 100,
+  "ICE": 950,
+  "VIC": 600,
+  "MON": 0,
+  "ETH": 300,
+  "ECU": 700,
+  "GUA": 700,
+  "BOL": 700,
+  "NEP": 600,
+  "BHU": 600,
+  "TIB": 600
+ },
+ "food": {
+  "UKG": 820,
+  "GER": 940,
+  "BEL": 850,
+  "NED": 960,
+  "LUX": 930,
+  "SUI": 900,
+  "NOR": 950,
+  "AUT": 960,
+  "FIN": 1080,
+  "GRE": 1000,
+  "SWE": 1050,
+  "ITA": 980,
+  "FRA": 1080,
+  "VIC": 1080,
+  "IRL": 1300,
+  "POR": 1030,
+  "SPA": 960,
+  "SPN": 1150,
+  "CZE": 1050,
+  "SLO": 1080,
+  "DEN": 1350,
+  "DNZ": 850,
+  "POL": 1080,
+  "HUN": 1250,
+  "YUG": 1170,
+  "ROM": 1200,
+  "BUL": 1220,
+  "ALB": 1150,
+  "EST": 1200,
+  "LAT": 1180,
+  "LIT": 1150,
+  "SOV": 1070,
+  "TUR": 1250,
+  "JAP": 930,
+  "MON": 1350,
+  "PRC": 1250,
+  "TAN": 1400,
+  "PAR": 1300,
+  "CHL": 1120
+ },
+ "heirs": {
+  "VIC": "FRA GER",
+  "SLO": "CZE GER",
+  "CRO": "YUG GER",
+  "DNZ": "POL GER",
+  "RNG": "CHI JAP",
+  "MAN": "CHI JAP",
+  "MEN": "CHI JAP"
+ },
+ "awards": {
+  "G_SILESIA": "POL",
+  "G_POMERANIA": "POL",
+  "I_ISTRIA": "YUG",
+  "I_DODEC": "GRE",
+  "TAIWAN": "CHI",
+  "KWANTUNG": "CHI",
+  "PACIFIC_MANDATE": "USA",
+  "KARAFUTO": "SOV",
+  "KOREA": "KOR",
+  "L_MEMEL": "SOV",
+  "Olštýn": "POL",
+  "Královec": "SOV"
+ },
+ "kept": [
+  "R_SDOBRUJA"
+ ],
+ "reclaim": [
+  "P_BIALYSTOK",
+  "P_VILNIUS",
+  "P_WBELARUS",
+  "P_WUKRAINE",
+  "ESTONIA",
+  "LATVIA",
+  "LITHUANIA",
+  "CZ_TESIN"
+ ],
+ "award_if": {
+  "G_SILESIA": "SOV P_BIALYSTOK,P_VILNIUS,P_WBELARUS,P_WUKRAINE",
+  "G_POMERANIA": "SOV P_BIALYSTOK,P_VILNIUS,P_WBELARUS,P_WUKRAINE",
+  "Královec": "SOV P_BIALYSTOK,P_VILNIUS,P_WBELARUS,P_WUKRAINE POL",
+  "L_MEMEL": "SOV LITHUANIA"
+ },
+ "splits": {
+  "GER": "GDR"
+ },
+ "labs": {
+  "USA": 14,
+  "GER": 13,
+  "UKG": 12,
+  "FRA": 9,
+  "SOV": 10,
+  "JAP": 6,
+  "ITA": 5,
+  "SWE": 3,
+  "SUI": 3,
+  "NED": 3,
+  "CZE": 3,
+  "POL": 2,
+  "BEL": 2,
+  "DEN": 2,
+  "AUT": 2,
+  "HUN": 1,
+  "CAN": 2,
+  "AUS": 1,
+  "RAJ": 1,
+  "CHI": 1,
+  "FIN": 1,
+  "NOR": 1,
+  "ROM": 1,
+  "SPN": 1,
+  "SPA": 1,
+  "ARG": 1,
+  "BRA": 1,
+  "TUR": 1,
+  "YUG": 1,
+  "VIC": 3
+ },
+ "mix": {
+  "USA": {
+   "VehiclePlant": 2.4,
+   "Shipyard": 1.0
+  },
+  "UKG": {
+   "Shipyard": 2.2,
+   "AircraftPlant": 1.3,
+   "ArmsFactory": 0.8
+  },
+  "GER": {
+   "AircraftPlant": 1.35,
+   "Engineering": 1.15
+  },
+  "SOV": {
+   "VehiclePlant": 1.7,
+   "AircraftPlant": 1.4,
+   "ArmsFactory": 1.45,
+   "Shipyard": 0.6
+  },
+  "JAP": {
+   "Shipyard": 2.0,
+   "VehiclePlant": 0.5
+  },
+  "CZE": {
+   "ArmsFactory": 1.9,
+   "Engineering": 1.4,
+   "VehiclePlant": 1.4
+  },
+  "FRA": {
+   "VehiclePlant": 1.2
+  },
+  "NED": {
+   "Shipyard": 1.8
+  },
+  "NOR": {
+   "Shipyard": 2.0
+  },
+  "DEN": {
+   "Shipyard": 1.6
+  },
+  "SWE": {
+   "ArmsFactory": 1.3,
+   "Engineering": 1.3
+  },
+  "SUI": {
+   "Engineering": 1.8,
+   "ArmsFactory": 1.2
+  },
+  "BEL": {
+   "ArmsFactory": 1.3
+  },
+  "ITA": {
+   "Shipyard": 1.4
+  },
+  "POL": {
+   "ArmsFactory": 1.3
+  },
+  "CHI": {
+   "ArmsFactory": 1.3,
+   "VehiclePlant": 0,
+   "AircraftPlant": 0.2
+  }
+ },
+ "forts": {
+  "F_ALSACE": 9,
+  "CZ_SUDETEN": 5,
+  "CZ_TESIN": 3,
+  "FI_KARELIA": 4,
+  "GIBRALTAR": 8,
+  "MALTA": 4,
+  "G_THRACE": 3,
+  "SWITZERLAND": 4,
+  "I_ISTRIA": 2,
+  "S_UKRAINE": 1,
+  "S_BELARUS": 2,
+  "HONGKONG": 2,
+  "PANAMA_CANAL": 4,
+  "HAWAII": 3,
+  "TUNISIA": 2,
+  "KARAFUTO": 1,
+  "KWANTUNG": 3,
+  "P_SILESIA": 2,
+  "PHILIPPINES": 1,
+  "TURKEY": 1,
+  "DANZIG": 1,
+  "G_EASTPRUSSIA": 3,
+  "LIBYA": 1
+ },
+ "city_forts": {
+  "Metz": 9,
+  "Nancy": 6,
+  "Lille": 3,
+  "Saarbrücken": 4,
+  "Cologne": 2,
+  "Karlsruhe": 3,
+  "Singapore": 3,
+  "Tobruk": 3,
+  "Sevastopol": 3,
+  "Leningrad": 2,
+  "Liège": 4,
+  "Namur": 3,
+  "Bilbao": 3,
+  "Madrid": 4,
+  "Istanbul": 3
+ },
+ "bases": {
+  "UKG": [
+   "Edinburgh",
+   "Portsmouth",
+   "Plymouth",
+   "Glasgow",
+   "Valletta",
+   "Singapore",
+   "Hong Kong",
+   "Gibraltar",
+   "Aden",
+   "Freetown"
+  ],
+  "USA": [
+   "San Diego",
+   "Honolulu",
+   "Norfolk",
+   "New York",
+   "San Francisco",
+   "Boston",
+   "Panama City"
+  ],
+  "JAP": [
+   "Yokohama",
+   "Hiroshima",
+   "Fukuoka",
+   "Kōbe",
+   "Sapporo"
+  ],
+  "GER": [
+   "Kiel",
+   "Hamburg",
+   "Bremen"
+  ],
+  "ITA": [
+   "Taranto",
+   "Naples",
+   "Genoa",
+   "Palermo"
+  ],
+  "FRA": [
+   "Toulon",
+   "Marseille",
+   "Brest",
+   "Casablanca",
+   "Bordeaux",
+   "Dakar"
+  ],
+  "VIC": [
+   "Marseille",
+   "Toulon",
+   "Casablanca",
+   "Dakar",
+   "Algiers",
+   "Oran",
+   "Saigon"
+  ],
+  "SOV": [
+   "Leningrad",
+   "Sevastopol",
+   "Odessa",
+   "Vladivostok",
+   "Murmansk",
+   "Baku"
+  ],
+  "NED": [
+   "Soerabaja",
+   "Batavia",
+   "Amsterdam"
+  ],
+  "POL": [
+   "Gdynia",
+   "Danzig"
+  ],
+  "ROM": [
+   "Constanța"
+  ],
+  "BUL": [
+   "Varna",
+   "Burgas"
+  ],
+  "TUR": [
+   "Istanbul",
+   "İzmir"
+  ],
+  "BRA": [
+   "Rio de Janeiro",
+   "Santos",
+   "Recife"
+  ],
+  "ARG": [
+   "Buenos Aires",
+   "Bahía Blanca"
+  ],
+  "CAN": [
+   "Halifax",
+   "Vancouver"
+  ],
+  "AUS": [
+   "Sydney",
+   "Melbourne",
+   "Perth"
+  ]
+ }
+}

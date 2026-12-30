@@ -1,0 +1,182 @@
+[
+ {
+  "id": "Food",
+  "weight": 1,
+  "price": 20,
+  "equipment": false
+ },
+ {
+  "id": "Coal",
+  "weight": 1,
+  "price": 10,
+  "equipment": false
+ },
+ {
+  "id": "Iron",
+  "weight": 1,
+  "price": 14,
+  "equipment": false
+ },
+ {
+  "id": "Steel",
+  "weight": 1,
+  "price": 40,
+  "equipment": false
+ },
+ {
+  "id": "Oil",
+  "weight": 1,
+  "price": 24,
+  "equipment": false
+ },
+ {
+  "id": "Fuel",
+  "weight": 1,
+  "price": 40,
+  "equipment": false
+ },
+ {
+  "id": "Aluminium",
+  "weight": 1,
+  "price": 70,
+  "equipment": false
+ },
+ {
+  "id": "Copper",
+  "weight": 1,
+  "price": 50,
+  "equipment": false
+ },
+ {
+  "id": "Rubber",
+  "weight": 1,
+  "price": 60,
+  "equipment": false
+ },
+ {
+  "id": "Timber",
+  "weight": 1,
+  "price": 10,
+  "equipment": false
+ },
+ {
+  "id": "Materials",
+  "weight": 1,
+  "price": 24,
+  "equipment": false
+ },
+ {
+  "id": "Components",
+  "weight": 1,
+  "price": 60,
+  "equipment": false
+ },
+ {
+  "id": "Consumer",
+  "weight": 1,
+  "price": 50,
+  "equipment": false
+ },
+ {
+  "id": "SpareParts",
+  "weight": 1,
+  "price": 50,
+  "equipment": false
+ },
+ {
+  "id": "Uniforms",
+  "weight": 1,
+  "price": 30,
+  "equipment": false
+ },
+ {
+  "id": "Munitions",
+  "weight": 1,
+  "price": 40,
+  "equipment": false
+ },
+ {
+  "id": "SmallArms",
+  "weight": 1,
+  "price": 24,
+  "equipment": true
+ },
+ {
+  "id": "Support",
+  "weight": 1,
+  "price": 40,
+  "equipment": true
+ },
+ {
+  "id": "Trucks",
+  "weight": 1,
+  "price": 50,
+  "equipment": true
+ },
+ {
+  "id": "Artillery",
+  "weight": 2,
+  "price": 100,
+  "equipment": true
+ },
+ {
+  "id": "AntiAir",
+  "weight": 2,
+  "price": 110,
+  "equipment": true
+ },
+ {
+  "id": "LightTanks",
+  "weight": 2,
+  "price": 150,
+  "equipment": true
+ },
+ {
+  "id": "MediumTanks",
+  "weight": 3,
+  "price": 260,
+  "equipment": true
+ },
+ {
+  "id": "HeavyTanks",
+  "weight": 4,
+  "price": 480,
+  "equipment": true
+ },
+ {
+  "id": "Fighters",
+  "weight": 1,
+  "price": 300,
+  "equipment": true
+ },
+ {
+  "id": "Bombers",
+  "weight": 2,
+  "price": 560,
+  "equipment": true
+ },
+ {
+  "id": "TransportPlanes",
+  "weight": 2,
+  "price": 400,
+  "equipment": true
+ },
+ {
+  "id": "NavalPlanes",
+  "weight": 1,
+  "price": 420,
+  "equipment": true
+ },
+ {
+  "id": "ReconPlanes",
+  "weight": 1,
+  "price": 260,
+  "equipment": true
+ },
+ {
+  "id": "Trains",
+  "weight": 4,
+  "price": 600,
+  "equipment": true
+ }
+]

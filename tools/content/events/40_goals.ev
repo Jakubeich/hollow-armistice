@@ -1,0 +1,94 @@
+# objectives: G id | tags | measure | target | arg | conditions | cs | en | icon
+G cze_hold | CZE | own | 100 | CZ_BOHEMIA,CZ_SUDETEN,SK_SOUTH,SK_NORTH | | Uchovat území republiky | Preserve the territory of the republic | map
+G cze_forts | CZE | building | 125% | Fort | controls CZ_SUDETEN | Dobudovat pohraniční opevnění | Complete the border fortifications | fort
+G cze_industry | CZE | industry | 120% | | !exile | Rozšířit strojírny a zbrojovky | Expand engineering and arms works | factory
+G cze_allies | CZE | allies | 2 | | | Mít spolehlivé spojence | Have dependable allies | treaty
+G cze_free | CZE | independent | 1 | | | Svobodná vláda v Praze | A free government in Prague | flag
+G pol_hold | POL | own | 90 | P_WARTHE,P_SILESIA,P_CORRIDOR,P_GENGOV,P_BIALYSTOK,P_VILNIUS,P_WBELARUS,P_WUKRAINE | | Uchránit hranice mezi dvěma mocnostmi | Protect borders between two great powers | map
+G pol_cop | POL | building | 180% | ArmsFactory | !exile | Vybudovat Centrální průmyslový okruh | Build the Central Industrial Region | factory
+G pol_free | POL | independent | 1 | | | Zachovat nezávislost | Preserve independence | flag
+G pol_care | POL | goods | 90 | | | Zlepšit zásobování domácností | Improve household supply | crowd
+G ger_economy | GER | reserve | 90 | Oil | | Zajistit devadesát dní zásob ropy | Secure ninety days of oil | trade
+G ger_industry | GER | industry | 130% | | | Rozšířit průmysl o třetinu | Expand industry by a third | factory
+G ger_hold | GER | own | 95 | GERMANY,G_SILESIA,G_POMERANIA,G_EASTPRUSSIA | | Udržet vlastní území | Hold the home territory | map
+G ger_trust | GER | reputation | 45 | | | Vyvést zemi z izolace | Lead the country out of isolation | treaty
+G fra_hold | FRA | own | 100 | F_OCC,F_ALSACE,F_FREE | | Uhájit metropolitní Francii | Defend metropolitan France | map
+G fra_word | FRA | reliability | 60 | | | Dodržet slovo dané spojencům | Keep our word to our allies | treaty
+G fra_gov | FRA | stability | 55 | | | Vláda, která vydrží déle než rok | A government that lasts more than a year | parliament
+G fra_air | FRA | building | 150% | AircraftPlant | | Obnovit letecký průmysl | Renew the aircraft industry | plane
+G ukg_home | UKG | own | 100 | GREATBRITAIN,N_IRELAND | | Ubránit ostrovy | Defend the islands | map
+G ukg_food | UKG | reserve | 60 | Food | | Dva měsíce potravin ve skladech | Two months of food in store | ship
+G ukg_health | UKG | health | 85 | | | Zdravotní péče pro všechny | Health care for all | hospital
+G ukg_debt | UKG | debt | 60 | | | Snížit břemeno dluhu | Reduce the burden of debt | trade
+G ita_debt | ITA | debt | 90 | | | Dostat dluh pod kontrolu | Bring the debt under control | trade
+G ita_hold | ITA | own | 100 | ITALY,I_ISTRIA | | Uchránit poloostrov před válkou | Spare the peninsula from war | map
+G ita_goods | ITA | goods | 90 | | | Zboží v obchodech i na jihu | Goods in the shops, in the south too | crowd
+G ita_steel | ITA | building | 150% | Steelworks | | Rozšířit ocelárny | Expand the steelworks | factory
+G sov_east | SOV | industry | 140% | | | Vybudovat průmysl za Uralem | Build industry beyond the Urals | factory
+G sov_hold | SOV | own | 100 | S_RUSSIA_NW,S_RUSSIA_C,S_UKRAINE,S_BELARUS,S_CAUCASUS | | Ubránit zemi | Defend the country | map
+G sov_goods | SOV | goods | 95 | | | Dostatek spotřebního zboží | Enough consumer goods | crowd
+G sov_trust | SOV | trust | 55 | | | Vládnout bez strachu | Govern without fear | parliament
+G usa_jobs | USA | industry | 125% | | | Dát lidem práci a rozšířit průmysl | Create jobs and expand industry | factory
+G usa_trust | USA | trust | 60 | | | Udržet důvěru veřejnosti | Keep the public's trust | parliament
+G usa_navy | USA | ships | 130% | | | Loďstvo pro dva oceány | A two-ocean navy | ship
+G usa_lead | USA | influence | 60 | | | Převzít spoluodpovědnost za svět | Share responsibility for the world | treaty
+G chi_hold | CHI | own | 85 | C_HEBEI,C_SHANDONG,C_SHANXI,C_JIANGNAN,C_WUHAN,C_CANTON,C_SICHUAN,C_HUNAN,C_HENAN | | Vyhnat vetřelce a obnovit správu | Drive out the invader and restore administration | map
+G chi_corruption | CHI | corruption | 25 | | | Omezit korupci | Curb corruption | parliament
+G chi_food | CHI | food | 95 | | | Zastavit hladomory | End the famines | farm
+G chi_army | CHI | building | 200% | ArmsFactory | | Vlastní zbrojní průmysl | An arms industry of our own | factory
+G jap_oil | JAP | reserve | 120 | Oil | | Zajistit ropu na čtyři měsíce | Secure four months of oil | trade
+G jap_home | JAP | own | 100 | JAPAN | | Uchránit domácí ostrovy | Spare the home islands | map
+G jap_peace | JAP | weariness | 20 | | | Najít cestu z vyčerpávající války | Find a way out of an exhausting war | treaty
+G jap_industry | JAP | industry | 130% | | | Rozšířit těžký průmysl | Expand heavy industry | factory
+G bra_steel | BRA | building | 2 | Steelworks | | Postavit národní ocelárnu | Build a national steelworks | factory
+G bra_dev | BRA | development | 115% | | | Rozvinout vnitrozemí | Develop the interior | road
+G bra_neutral | BRA | reputation | 60 | | | Stát se vůdčím hlasem kontinentu | Become the continent's leading voice | treaty
+G bra_goods | BRA | goods | 92 | | | Zvýšit životní úroveň | Raise living standards | crowd
+G tur_peace | TUR | own | 100 | TURKEY | | Projít bouří bez ztráty území | Weather the storm without losing land | map
+G tur_school | TUR | building | 200% | University | | Vzdělaná republika | An educated republic | school
+G tur_army | TUR | allies | 1 | | | Získat záruku velmoci | Obtain a great power's guarantee | treaty
+G tur_industry | TUR | industry | 150% | | | Industrializovat Anatolii | Industrialise Anatolia | factory
+# ------------------------------------------------ three and more tasks for every other state, chosen by its situation
+G independent | ALB,AUT,BEL,BUL,DEN,DNZ,EST,FIN,GRE,HUN,IRL,LAT,LIT,LUX,NED,NOR,POR,ROM,SPA,SPN,SWE,SUI,YUG,AFG,BHU,PRC,XIN,IRN,IRQ,MAN,MEN,MON,NEP,OMA,SAU,SIA,TIB,TAN,YEM,PHI,RAJ,EGY,ETH,LIB,MEX,GUA,HON,SAL,NIC,COS,PAN,CUB,HAI,DOM,COL,VEN,ECU,PER,BOL,PAR,URU,ARG,CHL,SLO,CRO,VIC,RNG,ICE,KOR,GDR | independent | 1 |  |  | Zachovat nebo získat nezávislost | Keep or gain independence | flag
+G peace | AUT,BEL,DEN,NED,NOR,SWE,SUI,CAN,MEX,GUA,HON,SAL,NIC,COS,PAN,CUB,HAI,DOM,COL,VEN,ECU,PER,BOL,PAR,URU,ARG,CHL,AUS,NZL,VIC | peace | 1 |  |  | Neskončit ve válce | Do not end up at war | treaty
+G industry | ALB,BUL,DNZ,EST,FIN,GRE,HUN,IRL,LAT,LIT,LUX,POR,ROM,SPA,SPN,YUG,AFG,BHU,PRC,XIN,IRN,IRQ,MAN,MEN,MON,NEP,OMA,SAU,SIA,TIB,TAN,YEM,PHI,RAJ,EGY,ETH,LIB,SAF,MEX,GUA,HON,SAL,NIC,COS,PAN,CUB,HAI,DOM,COL,VEN,ECU,PER,BOL,PAR,URU,ARG,CHL,SLO,CRO,RNG,ICE,KOR | industry | 200% |  |  | Zdvojnásobit průmysl | Double the industry | factory
+G food | AFG,BHU,PRC,XIN,IRN,IRQ,MAN,MEN,MON,NEP,OMA,SAU,SIA,TIB,TAN,YEM,PHI,RAJ,EGY,ETH,LIB,SAF,MEX,GUA,HON,SAL,NIC,COS,PAN,CUB,HAI,DOM,COL,VEN,ECU,PER,BOL,PAR,URU,ARG,CHL,RNG,KOR | reserve | 90 | Food |  | Tři měsíce potravin ve skladech | Three months of food in store | farm
+G health | ALB,BUL,DNZ,EST,FIN,GRE,HUN,IRL,LAT,LIT,LUX,POR,ROM,SPA,SPN,YUG,BHU,IRQ,MAN,MEN,MON,NEP,TAN,PHI,RAJ,EGY,SAF,MEX,GUA,HON,SAL,NIC,COS,PAN,CUB,HAI,DOM,COL,VEN,ECU,PER,BOL,PAR,URU,ARG,CHL,SLO,CRO,RNG,ICE,KOR | health | 75 |  |  | Lékař v každém okrese | A doctor in every district | hospital
+G goods | ALB,AUT,BEL,BUL,DEN,DNZ,EST,FIN,GRE,HUN,IRL,LAT,LIT,LUX,NED,NOR,POR,ROM,SPA,SPN,SWE,SUI,YUG,CAN,AUS,NZL,SLO,CRO,VIC,ICE,KOR,GDR | goods | 97 |  |  | Zásobené domácnosti | Well-supplied households | crowd
+G debt | ALB,AUT,BEL,BUL,DEN,DNZ,EST,FIN,GRE,HUN,IRL,LAT,LIT,LUX,NED,NOR,POR,ROM,SPA,SPN,SWE,SUI,YUG,CAN,MEX,GUA,HON,SAL,NIC,COS,PAN,CUB,HAI,DOM,COL,VEN,ECU,PER,BOL,PAR,URU,ARG,CHL,AUS,NZL,SLO,CRO,VIC,ICE | debt | 60 |  |  | Zdravé státní finance | Sound public finances | trade
+G trust | ALB,AUT,BEL,BUL,DEN,DNZ,EST,FIN,GRE,HUN,IRL,LAT,LIT,LUX,NED,NOR,POR,ROM,SPA,SPN,SWE,SUI,YUG,CAN,AUS,NZL,SLO,CRO,VIC,ICE,KOR,GDR | trust | 60 |  |  | Vláda, které lidé věří | A government people trust | parliament
+G clean | AFG,BHU,PRC,XIN,IRN,IRQ,MAN,MEN,MON,NEP,SIA,TAN,PHI,RAJ,EGY,ETH,LIB,SAF,MEX,GUA,HON,SAL,NIC,COS,PAN,CUB,HAI,DOM,COL,VEN,ECU,PER,BOL,PAR,URU,ARG,CHL,RNG | corruption | 18 |  |  | Úřady bez úplatků | Offices without bribes | parliament
+G rails | ALB,BUL,DNZ,EST,FIN,GRE,HUN,IRL,LAT,LIT,LUX,POR,ROM,SPA,SPN,YUG,AFG,BHU,PRC,XIN,IRN,IRQ,MAN,MEN,MON,NEP,OMA,SAU,SIA,TIB,TAN,YEM,PHI,RAJ,EGY,ETH,LIB,SAF,SLO,CRO,RNG,ICE,KOR,GDR | building | 130% | Railway |  | Postavit nové tratě | Build new railways | road
+G merchant | GRE,NOR,DEN,NED,SWE,PAN,HON,ARG,YUG,EST | allies | 1 |  |  | Zajistit bezpečné námořní cesty smlouvou | Secure the sea routes by treaty | ship
+G coal_reserve | SWE,DEN,SUI,FIN,NOR,IRL,ICE | reserve | 60 | Coal |  | Dva měsíce uhlí ve skladech | Two months of coal in store | trade
+G spa_republic | SPA | own | 60 | SPAIN_REP,SPAIN_NORTH,SPAIN_NAT |  | Zachránit republiku | Save the republic | map
+G spn_recover | SPN | goods | 90 |  |  | Obnovit zemi po občanské válce | Rebuild the country after the civil war | crowd
+G fin_karelia | FIN | own | 100 | FINLAND,FI_KARELIA,FI_PETSAMO |  | Uchovat Karélii | Keep Karelia | map
+G hun_trianon | HUN | reputation | 45 |  |  | Změnit hranice bez války a izolace | Change the borders without war or isolation | treaty
+G rom_oil | ROM | building | 140% | Refinery |  | Zpracovat vlastní ropu | Refine our own oil | factory
+G rom_hold | ROM | own | 100 | ROMANIA,R_NTRANS,R_BESSARABIA,R_BUKOVINA,R_SDOBRUJA | owns R_BESSARABIA | Udržet Velké Rumunsko | Hold Greater Romania | map
+G yug_unity | YUG | stability | 55 |  |  | Smířit národy království | Reconcile the nations of the kingdom | parliament
+G gre_hold | GRE | own | 100 | G_MAINLAND,G_WEST,G_THRACE,G_CRETE |  | Uchránit pevninu i ostrovy | Protect the mainland and the islands | map
+G ned_indies | NED | own | 100 | NEI_SUMATRA,NEI_JAVA,NEI_BORNEO,NEI_EAST |  | Spravovat Indii bez ztráty kontroly | Administer the Indies without losing control | ship
+G bel_neutral | BEL | own | 100 | BELGIUM |  | Udržet neutralitu a území | Keep neutrality and territory | map
+G raj_free | RAJ | independent | 1 |  |  | Dosáhnout samosprávy | Achieve self-government | flag
+G raj_development | RAJ | development | 120% |  |  | Rozvíjet venkov | Develop the countryside | road
+G eth_free | ETH | own | 100 | ETHIOPIA |  | Osvobodit zemi | Liberate the country | map
+G prc_reform | PRC | trust | 65 |  |  | Získat venkov reformami | Win the countryside by reform | farm
+G xin_balance | XIN | peace | 1 |  |  | Lavírovat mezi sousedy | Balance between the neighbours | treaty
+G tib_quiet | TIB | peace | 1 |  |  | Zůstat stranou velké politiky | Stay out of great-power politics | treaty
+G irn_transit | IRN | building | 200% | Railway |  | Dokončit transíránskou dráhu | Complete the Trans-Iranian railway | road
+G sau_oil | SAU | building | 2 | Refinery |  | Postavit první rafinerii | Build the first refinery | factory
+G phi_ready | PHI | divisions | 200% |  |  | Připravit obranu před nezávislostí | Prepare defences before independence | war
+G arg_steel | ARG | building | 2 | Steelworks |  | Založit vlastní hutnictví | Found our own steel industry | factory
+G mex_oil | MEX | building | 150% | Refinery |  | Využít znárodněnou ropu | Make use of nationalised oil | factory
+G chl_copper | CHL | debt | 40 |  |  | Splatit dluh mědí | Pay off the debt with copper | trade
+G can_convoy | CAN | ships | 200% |  |  | Loďstvo pro atlantické konvoje | A fleet for the Atlantic convoys | ship
+G aus_defence | AUS | own | 100 | AUSTRALIA_E,AUSTRALIA_W,NEWGUINEA |  | Ubránit severní přístupy | Defend the northern approaches | map
+G nzl_farm | NZL | reserve | 200 | Food |  | Zásobovat spojence potravinami | Feed the allies | farm
+G saf_unity | SAF | trust | 55 |  |  | Udržet jednotu země | Keep the country united | parliament
+G man_industry | MAN | building | 150% | Steelworks |  | Rozšířit hutě v Mukdenu | Expand the Mukden steelworks | factory
+G vic_free | VIC | own | 90 | F_OCC,F_FREE |  | Obnovit správu celé země | Restore administration of the whole country | map
+G ice_trade | ICE | reserve | 90 | Food |  | Zásoby na celou zimu | Stores for a whole winter | ship
+G gdr_industry | GDR | industry | 120% |  |  | Obnovit továrny, které zbyly po demontážích | Rebuild the factories left after the dismantling | factory
+G gdr_homes | GDR | health | 75 |  |  | Lékař a teplo i v rozbitých městech | Doctors and heat even in the ruined towns | crowd

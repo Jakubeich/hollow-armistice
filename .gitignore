@@ -1,0 +1,8 @@
+.tools/
+.cache/
+bin/
+obj/
+.godot/
+build/
+*.user
+TestResults/

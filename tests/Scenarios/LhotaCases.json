@@ -1,0 +1,8 @@
+[
+  {"case":1,"build_day":0,"military_first_days":[],"town":20,"garrison":18,"reserve":0,"stock":22,"trust":64,"success":false,"coverage":[100,100,100,67,33]},
+  {"case":2,"build_day":0,"military_first_days":[1,2,3,4,5],"town":8,"garrison":30,"reserve":6,"stock":22,"trust":48,"success":false},
+  {"case":3,"build_day":1,"military_first_days":[],"town":20,"garrison":24,"reserve":0,"stock":16,"trust":64,"success":true,"coverage":[100,100,100,100,100],"stocks":[50,40,32,24,16],"reserves":[6,6,4,2,0]},
+  {"case":4,"build_day":1,"military_first_days":[1,2,3,4,5],"town":14,"garrison":30,"reserve":6,"stock":16,"trust":48,"success":false},
+  {"case":5,"build_day":1,"military_first_days":[3],"town":18,"garrison":26,"reserve":2,"stock":16,"trust":64,"success":true},
+  {"case":6,"build_day":2,"military_first_days":[4],"town":18,"garrison":24,"reserve":0,"stock":18,"trust":64,"success":true}
+]
