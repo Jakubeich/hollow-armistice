@@ -25,11 +25,11 @@ public partial class AutoTest(string name, string[] args) : Node
         try
         {
             await Wait(0.5);
-            switch (name) { case "menu": await Menu(); break; case "art": await Pictures(); break; case "lhota": await Lhota(); break; case "lhota10": await Lhota10(); break; case "world": await World_(); break; case "islands": await Islands(); break; case "congress": await Congress(); break; case "library": await Library(); break; case "net": await Network(); break; case "ui": await Sizes(); break; case "stress": await Stress(); break; case "diag": await Diag(); break; case "peace": await Peace(); break; case "forces": await Forces(); break; case "models": await Figures_(); break; case "final": await Finale(); break; case "first": await First(); break; case "second": await Second(); break; default: Check(false, "unknown autotest " + name); break; }
+            switch (name) { case "menu": await Menu(); break; case "art": await Pictures(); break; case "lhota": await Lhota(); break; case "lhota10": await Lhota10(); break; case "world": await World_(); break; case "ops": await Ops(); break; case "memory": await Memory(); break; case "islands": await Islands(); break; case "congress": await Congress(); break; case "library": await Library(); break; case "net": await Network(); break; case "ui": await Sizes(); break; case "stress": await Stress(); break; case "diag": await Diag(); break; case "peace": await Peace(); break; case "forces": await Forces(); break; case "models": await Figures_(); break; case "final": await Finale(); break; case "first": await First(); break; case "second": await Second(); break; default: Check(false, "unknown autotest " + name); break; }
         }
         catch (Exception e) { Check(false, e.ToString()); }
         if (App.I.Loc.Missing.Count > 0) Check(false, "missing texts: " + string.Join(", ", App.I.Loc.Missing.Order()));
-        GD.Print(_fail == 0 ? $"AUTOTEST {name} OK" : $"AUTOTEST {name} FAILED ({_fail})"); GetTree().Quit(_fail == 0 ? 0 : 1);
+        GD.Print(_fail == 0 ? $"AUTOTEST {name} OK" : $"AUTOTEST {name} FAILED ({_fail})"); if (_fail == 0 && name == "memory") GetTree().Root.PropagateNotification((int)NotificationWMCloseRequest); /* the cross of the window */ else App.I.Quit(_fail == 0 ? 0 : 1);
     }
     async Task Islands()
     {
@@ -193,6 +193,33 @@ public partial class AutoTest(string name, string[] args) : Node
         foreach (var m in World.MapMode.All()) { WS.SetMode(m.Id); await Wait(0.2); await Shot("w-mode-" + m.Id); } WS.SetMode("political");
         await Press(Key.Key4); for (int k = 0; k < 600 && WS.W.Hour < 24 * 8; k++) { if (App.I.DialogOpen) { await Shot("w-decision"); await AnswerDialog(); } if (WS.Paused) await Press(Key.Space); await Wait(0.05); } if (!WS.Paused) await Press(Key.Space); Check(WS.W.Hour >= 24 * 8, "time runs, hour " + WS.W.Hour); await Shot("w-week");
         await Interact(); string h = Simulation.Core.Json.Hash(WS.W.S); await Press(Key.F5); await Wait(1); await Press(Key.F9); await Wait(2); Check(Simulation.Core.Json.Hash(WS.W.S) == h, "quick save and load keep the state");
+    }
+    /// <summary>Campaigns opened, saved, loaded and left again and again: after every round the same number of nodes, resources and objects has to remain.</summary>
+    async Task Memory()
+    {
+        var seen = new List<(double nodes, double objects, double res, double orphans, double video)>(); double M(Performance.Monitor m) => Performance.GetMonitor(m);
+        for (int round = 0; round < 5; round++)
+        {
+            await NewCampaign(round % 2 == 0 ? "1937" : "1941", round % 2 == 0 ? "CZE" : "UKG"); App.I.CloseTopDialog(); await Wait(0.2); foreach (var (id, pages) in WS.AllPages) foreach (var page in pages) { WS.OpenBook(id, page); await Wait(0.02); } WS.CloseBook();
+            string h = Simulation.Core.Json.Hash(WS.W.S); await Press(Key.F5); await Wait(0.6); await Press(Key.F9); await Wait(1.2); Check(Simulation.Core.Json.Hash(WS.W.S) == h, "round " + round + ": loaded"); App.I.Show(new MainMenu()); await Wait(0.5);
+            for (int k = 0; k < 3; k++) { GC.Collect(); GC.WaitForPendingFinalizers(); await Wait(0.1); } seen.Add((M(Performance.Monitor.ObjectNodeCount), M(Performance.Monitor.ObjectCount), M(Performance.Monitor.ObjectResourceCount), M(Performance.Monitor.ObjectOrphanNodeCount), M(Performance.Monitor.RenderVideoMemUsed))); var s = seen[^1]; GD.Print($"  round {round}: nodes {s.nodes}, objects {s.objects}, resources {s.res}, orphans {s.orphans}, video {s.video / 1048576:0.0} MB");
+        }
+        // both campaigns have filled the picture caches after two rounds; the same campaign again must not add any. The engine keeps a few small objects of its own for a while, so their number has some room
+        Check(seen.All(s => s.orphans == 0), "no control stays outside the tree"); foreach (var (a, b) in new[] { (2, 4), (1, 3) }) Check(Math.Abs(seen[b].nodes - seen[a].nodes) <= 2 && seen[b].objects - seen[a].objects <= 120 && seen[b].res - seen[a].res <= 10 && seen[b].video - seen[a].video <= 4 * 1048576, $"round {b} leaves as much as round {a}");
+    }
+    /// <summary>An air phase planned with the mouse: a region and a sea as targets, wings, a retreat with a comparison and a duration, approval, flight, saving and loading.</summary>
+    async Task Ops()
+    {
+        await NewCampaign("1937", "CZE"); await Push(App.T("ui.understood")); await Wait(0.3); var w = WS.W; int cap = WS.C.Capital; WS.OpenBook("army", "landops"); await Wait(0.2); await Push(App.T("op.new")); await Wait(0.3);
+        OptionButton Box(string item) => App.I.FindChildren("*", "OptionButton", true, false).Cast<OptionButton>().Last(b => b.IsVisibleInTree() && Enumerable.Range(0, b.ItemCount).Any(i => b.GetItemText(i) == item)); async Task Choose(string item) { var b = Box(item); int i = Enumerable.Range(0, b.ItemCount).First(k => b.GetItemText(k) == item); b.Select(i); b.EmitSignal(OptionButton.SignalName.ItemSelected, i); await Wait(0.3); }
+        async Task Aim(Vector2 at, float zoom) { if (Find(App.T("op.picking_air")) == null) await Push(App.T("op.add_target")); await Wait(0.2); WS.M.Zoom = WS.M.TargetZoom = zoom; WS.M.Center = at - new Vector2(200 / zoom, 0); await Wait(0.5); await Click(WS.M.ToScreen(at) + WS.M.GlobalPosition); await Wait(0.3); }
+        await Choose(App.T("opk.air")); await Shot("op-air"); var plan = WS.M.Draft!; var air = plan.Phases[0]; int sea = Enumerable.Range(0, w.Map.Seas.Length).OrderBy(z => w.Map.DistRegionSea(cap, z)).First(); await Aim(WS.M.SeaPos(sea), 30); Check(air.Place == Simulation.World.PlaceKind.Sea && air.Targets.SequenceEqual([sea]), "a sea can be the target of wings"); await Shot("op-sea");
+        await Aim(WS.M.RegionPos(cap), 40); Check(air.Place == Simulation.World.PlaceKind.Region && air.Targets.SequenceEqual([cap]), "the clicked region is the target, not a sector with its number"); await Push(App.T("op.take_wings", "").Split('(')[0].Trim()); await Wait(0.3); Check(air.Units.Length > 0 && air.Units.All(w.WingById.ContainsKey), "wings assigned"); await Shot("op-wings");
+        await Push(App.T("op.add_phase")); await Wait(0.3); var hold = plan.Phases[1]; Check(hold.Units.Length == 0, "wings are not copied into a ground phase"); await Choose(App.T("opk.hold")); plan.Army = -1; hold.Units = [.. w.S.Divisions.Where(d => d.Country == WS.Me && d.Mode == Simulation.World.DivMode.Hold && d.Sector >= 0).Take(3).Select(d => d.Id)];
+        foreach (var b in App.I.FindChildren("*", "Button", true, false).Cast<Button>().Where(b => b.IsVisibleInTree() && b.TooltipText == App.T("op.add_condition")).TakeLast(1).ToList()) { for (Node? n = b.GetParent(); n != null; n = n.GetParent()) if (n is ScrollContainer sc) sc.EnsureControlVisible(b); await Wait(0.3); await Click(b.GetGlobalRect().GetCenter()); } await Wait(0.3);
+        Check(hold.Retreat.Count == 1 && hold.Retreat[0] is { Op: "cohesion", Cmp: "<", Value: 30 }, "a new retreat waits for low cohesion"); await Choose(App.T("condn.supply")); Check(hold.Retreat[0] is { Op: "supply", Cmp: "<", Value: 50, Hours: 6 }, "supply has a limit and a duration"); await Choose(App.T("opc.le")); Check(hold.Retreat[0].Cmp == "<=", "the comparison can be chosen"); await Choose(App.T("opc.lt")); foreach (var n in App.I.FindChildren("pscroll", "", true, false).OfType<ScrollContainer>()) n.ScrollVertical = 9999; await Shot("op-conditions");
+        await Push(App.T("op.save_approve")); await Wait(0.3); var o = w.S.Operations.Last(x => x.Country == WS.Me); Check(o.State == Simulation.World.OpState.Preparing, "operation approved"); await Shot("op-approved"); await Press(Key.Key4); for (int k = 0; k < 300 && o.Phases[0].Flown < 6; k++) { if (App.I.DialogOpen) await AnswerDialog(); if (WS.Paused) await Press(Key.Space); await Wait(0.05); } if (!WS.Paused) await Press(Key.Space);
+        Check(o.Phases[0].Flown >= 6 && air.Units.Select(i => w.WingById[i]).Any(a => a.Target == w.Map.AirHub(cap) && a.Mission != Simulation.World.AirMission.Rest), "wings fly over the chosen region"); WS.Select(new("op", o.Id)); await Wait(0.3); await Shot("op-running"); string h = Simulation.Core.Json.Hash(w.S); await Press(Key.F5); await Wait(1); await Press(Key.F9); await Wait(2); Check(Simulation.Core.Json.Hash(WS.W.S) == h, "the operation is the same after loading");
     }
     /// <summary>Offer, comparison of plans, construction, research and a planned operation, all through buttons on the screen.</summary>
     async Task Interact()

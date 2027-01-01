@@ -32,6 +32,8 @@ public sealed class AirSystem(WorldSim w)
         if (a.ArriveAt > w.Hour) return "air.in_transfer"; if (m is AirMission.Rest or AirMission.Training) return ""; if (target < 0) return "air.no_target"; if (m != AirMission.Transfer && sea != Marine(m) && !(m is AirMission.Recon or AirMission.Superiority)) return "air.wrong_place"; if (m == AirMission.Transfer) { if (sea || S.Regions[target].Eff(Bld.Airfield) < 300 || !w.Pass(a.Country, S.Regions[target].Admin) && !w.Diplomacy.Has(a.Country, S.Regions[target].Admin, TreatyKind.AirAccess)) return "air.no_field"; if (Distance(a, target, false) > Range(a) * 2) return "air.range"; return ""; }
         if ((Missions(a) >> (int)m & 1) == 0) return "air.wrong_type"; return Coverage(a.Base, Range(a), target, sea) < 50 ? "air.range" : "";
     }
+    /// <summary>What keeps the whole wing on the ground whatever the weather and the time of day; empty when it could take off.</summary>
+    public string Grounded(AirWing a) => a.Ready <= 0 || a.Crews <= 0 ? "air.none_ready" : Runway(a.Base) == 0 ? "air.runway" : w.Stock(a.Base, Good.Fuel) < w.Val("air_sortie_fuel") * 4L ? "air.fuel" : "";
     static bool Marine(AirMission m) => m is AirMission.NavalPatrol or AirMission.EscortSea;
     bool Over(AirWing a, AirWing o) => o.SeaTarget == a.SeaTarget && o.Target >= 0 && (a.SeaTarget ? o.Target == a.Target : w.Map.AirZoneOf[o.Target] == w.Map.AirZoneOf[a.Target]);
     bool Reaches(AirWing a, int region, int range) => Part(w.Map.DistRegions(a.Base, region), range, Math.Max(1, w.Map.Regions[region].Km2)) > 0;

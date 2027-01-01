@@ -16,9 +16,11 @@ Verze sestavení **0.9.0**, 30. 12. 2026. Počítač: Apple M2 (4 výkonná a 4 
 | T10 Hra více hráčů | prošlo na jednom počítači | `NetTests`, `autotest net`, `tools/run.sh net` |
 | T11 Historické scénáře | prošlo | `WorldTests` |
 | T12 Rozhraní | prošlo s výhradou výšky okna | `autotest ui` |
+| Operace s fázemi (1. 1. 2027) | prošlo | `OperationTests`, `autotest ops` |
+| Úklid paměti (1. 1. 2027) | prošlo | `autotest memory`, kontrola v `tools/autotest.sh` |
 | Velení vojskům | prošlo | `PlanTests`, `autotest forces` |
 | 3D modely | viz [MODELS.md](MODELS.md) | `autotest models` |
-| T13 Dlouhodobá simulace | prošlo, 20 z 20 kampaní | `tools/run.sh full` |
+| T13 Dlouhodobá simulace | prošlo 30. 12. 2026, 20 z 20 kampaní; po opravě operací neopakováno | `tools/run.sh full` |
 | T14 Výsledná sestavení | prošlo na macOS; Windows a Linux sestaveno, nespuštěno | `tools/release/t14.sh` |
 | Výkon | viz [Výkon](#výkon) | `tools/run.sh stress`, `autotest stress` |
 | Zkouška s novými hráči | **neprovedeno** | postup v [USER_TESTING.md](USER_TESTING.md) |
@@ -228,6 +230,8 @@ Různých konečných stavů (otisků): 10 z 10.
 - **Vlastní složka zkoušek:** vestavěné zkoušky dřív přepisovaly nastavení hráče. Teď zapisují do podsložky `autotest` a po všech tehdejších 12 zkouškách zůstala složka hráče beze změny.
 - **Neprovedeno:** spuštění na Windows a na Linuxu. Chybí počítače s těmito systémy. Postup pro toho, kdo je má, je v [RELEASE_NOTES.md](RELEASE_NOTES.md).
 
+- **Sestavení z 1. 1. 2027 (oprava operací):** zkoušela se hra rozbalená z hotového archivu pro macOS. T14 prošlo a uložená hra z předchozího sestavení se otevřela. Prošlo všech 19 okenních zkoušek a žádná nehlásila únik paměti. Počítač přitom vytěžoval jiný program, proto `lhota`, `world`, `forces` a `memory` napoprvé selhaly na ztraceném kliknutí a prošly až při opakování (`forces` třikrát ze čtyř dalších běhů). Zkouška `stress` se neopakovala. U balíčků pro Windows a Linux se ověřil jen obsah archivu, spuštěné nebyly.
+
 ## Mírová konference a rozdělené Německo
 
 - **Výchozí podmínky:** kampaň 1941, hráč vede USA; zkouška nastaví, že SSSR drží pět východních krajů Německa a USA zbylých deset, a nechá Osu kapitulovat.
@@ -250,6 +254,27 @@ Různých konečných stavů (otisků): 10 z 10.
 - **Očekávaný výsledek:** hra jde celá ovládat z nových oken, tlačítka se nepřekrývají a snímková rychlost neklesne pod 60 za sekundu.
 - **Skutečný výsledek:** prošlo, se zkouškou velení celkem 314 kontrol. Snímky jsme porovnali s veřejnými obrázky HoI4 očima; samotnou HoI4 jsme nespouštěli.
 - **Co testy odhalily:** na malém okně výstrahy a karty velitelů ležely přes tlačítka širokého okna. Horní lišta při každém snímku znovu skládala celé rozložení. Prázdné tabulky dvou oken zůstávaly v paměti. Všechno je opravené.
+
+## Operace s fázemi
+
+Opravy z 1. 1. 2027. Testy v `OperationTests` a okenní zkouška `tools/autotest.sh ops` hlídají tyto chyby:
+
+| Chyba | Co se ověřuje |
+|---|---|
+| letecká fáze skončila úspěchem bez letadla | křídla dostanou úkol a létají; bez křídel, doletu nebo paliva fáze neuspěje a řekne proč |
+| číslo kraje čtené jako číslo sektoru | kraj, sektor a moře se stejným číslem jsou tři různá místa, podmínky měří totéž místo |
+| ústup při soudržnosti 70 % a víc | porovnání z obou stran hranice, výchozí hodnoty, doba trvání, pauza |
+| ztráty fáze proti mužům celé operace, „držet dní“ jako okamžitý konec | žádná obvyklá podmínka neukončí zdravou fázi hned |
+
+Uložení, načtení, přehrání a pohled hráče po síti zachovají operaci beze změny. Plán ze starší verze se otevře a dostane správné porovnání.
+
+- **Chování počítačových států se nezměnilo:** 150 dní kampaně 1941 má před opravou a po ní stejný deník (4 295 řádků). Otisk stavu je jiný kvůli novým polím. Celá sada T13 se po opravě neopakovala.
+
+## Úklid paměti
+
+- **Příkazy:** `tools/autotest.sh memory` pětkrát otevře kampaň, projde všechny knihy, uloží, načte a odejde do menu. Potom zavře okno.
+- **Skutečný výsledek:** po každém kole zůstává 54 uzlů, 13 prostředků a 117 MB obrazové paměti, žádný prvek nezůstává mimo strom.
+- **Při ukončení:** s `--verbose` nehlásí únik žádná z 19 okenních zkoušek. Dřív zůstávaly v paměti hrající zvuky a nepoužité seznamy v návrhářích a v okně loďstva. `tools/autotest.sh` teď při takovém hlášení selže.
 
 ## Velení vojskům podle HoI4
 

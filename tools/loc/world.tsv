@@ -450,8 +450,8 @@ sea.unsafe	Trasu ohrožuje nepřátelské loďstvo	The route is threatened by an
 ship.rerouted	Zásilka změnila trasu	The shipment was rerouted
 ship.route_cut	Trasa je přerušena	The route is cut
 op.aborted	Operace zastavena	Operation stopped
-op.air_blocked	Letectvo nemůže zasáhnout	The air force cannot intervene
-op.all_tired	Všechny jednotky jsou vyčerpané	All units are exhausted
+op.air_blocked	Křídlo {0} nelétá: {1}	Wing {0} does not fly: {1}
+op.all_tired	Vyčerpané divize: {0} z {1}	Exhausted divisions: {0} of {1}
 op.approved	Operace schválena	Operation approved
 op.cancelled	Operace zrušena	Operation cancelled
 op.condition	Neplatná podmínka	Invalid condition
@@ -471,8 +471,8 @@ op.retreated	Jednotky ustoupily	The units have withdrawn
 op.running	Operace už běží	The operation is already running
 op.saved	Plán uložen	Plan saved
 op.stalled	Postup se zastavil	The advance has stalled
-op.unit_blocked	Jednotka nemá cestu	A unit has no path
-op.unit_supply	Jednotka nemá zásoby	A unit has no supplies
+op.unit_blocked	{0} nemůže splnit rozkaz: {1}	{0} cannot carry out the order: {1}
+op.unit_supply	{0} má zásobení jen {1} %	{0} has only {1}% of supply
 op.unknown	Neznámá operace	Unknown operation
 seaname	{0}	{0}
 div.infantry	{0}. pěší divize	{0}. Infantry Division
@@ -516,3 +516,12 @@ cause.trend_warsupport	Denní vývoj: postoj k válce	Daily trend: attitude to t
 log.divided	Rozdělené území: {0} ztrácí část země, kterou drží jiní vítězové, vzniká tam {1}	A divided land: {0} loses the part held by other victors, {1} is founded there
 log.founded	{0}: vznikl nový stát, vláda sídlí v kraji {1}	{0}: a new state has been founded, its government sits in {1}
 log.hopeless	{0}: vláda uznala, že proti přesile už válku nelze vyhrát	{0}: the government has accepted that the war cannot be won against such odds
+op.no_wings	Letecká fáze nemá přiřazené žádné křídlo	The air phase has no wing assigned
+op.no_wings_left	V letecké fázi nezbylo žádné křídlo	No wing is left in the air phase
+op.air_failed	Křídla svůj úkol neplnila, fáze se nezdařila	The wings did not carry out their mission, the phase failed
+op.wing_busy	Křídlo už plní jinou operaci	A wing already serves another operation
+op.bad_target	Cíl fáze neexistuje nebo nepatří k jejímu druhu	The target of the phase does not exist or does not suit its type
+op.condition_end	Tato podmínka platí vždy, fázi ukončit nemůže	This condition always holds, it cannot end a phase
+op.condition_date	Datum podmínky není platné	The date of a condition is not valid
+op.condition_place	Tuto podmínku nelze měřit nad mořem	This condition cannot be measured over a sea
+op.condition_units	Podmínka měří divize, ale operace žádné nemá	A condition measures divisions, but the operation has none

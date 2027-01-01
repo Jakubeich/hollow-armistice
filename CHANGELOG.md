@@ -14,6 +14,12 @@ Formát: verze, co je nové, co se opravilo. Starší verze uložených her se n
 
 ### Opravy
 
+- **Letecká podpora v operacích skutečně létá.** Plánovač dával do letecké fáze divize místo křídel a fáze skončila úspěchem bez jediného letadla. Teď se vybírají křídla, hra ověří dolet a druh letadel a řekne, proč některé neletí. Cílem může být i moře.
+- **Cíl letecké fáze je tam, kam hráč klikl.** Číslo kraje se místy četlo jako číslo sektoru, takže se Praha změnila v Hannover. Každá fáze má teď uložený druh místa a neplatný cíl nejde schválit.
+- **Ústup nenastane u jednotek v plné síle.** U podmínek se vybírá porovnání a doba, po kterou musí platit. Staré uložené plány dostanou správné porovnání samy.
+- Podmínka ztrát počítá muže celé operace, dřív srovnávala jednu fázi se všemi. Podmínka „držet dní“ už neukončí fázi hned na začátku a podmínka kontroly území hlídá všechny cíle fáze.
+- Fáze stažení bez cíle opravdu vede divize k nejbližšímu skladu. Dřív skončila hned.
+- Hra po sobě při ukončení uklidí zvuky a návrháře tanků, letadel a lodí i okno loďstva už nenechávají v paměti nepoužité prvky.
 - Sestavená hra mohla vzácně zamrznout při otevírání světa: engine četl pole vrcholů, které už uklidila správa paměti. Hlídá to `autotest models`.
 
 ## 0.9.0 – 30. 12. 2026

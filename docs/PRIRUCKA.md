@@ -83,7 +83,7 @@ Postupy jsou stejné jako v Hearts of Iron IV. Úplná tabulka kláves je v [UI.
 
 **Mobilizace má cenu.** Vojáci chybí v továrnách. Odvod větší než počet nezaměstnaných zpomalí výrobu.
 
-**Útok potřebuje převahu, zásoby a soudržnost.** Hlášení o bitvě uvádí tři hlavní důvody. Operace s podmínkami počká, až budou splněné.
+**Útok potřebuje převahu, zásoby a soudržnost.** Hlášení o bitvě uvádí tři hlavní důvody. Operace s podmínkami počká, až budou splněné. U ústupu nastavte, pod kolik smí soudržnost nebo zásobení klesnout a kolik hodin to má trvat. Letecké fázi vyberte cíl na mapě a pak křídla; plánovač u každého ukáže, proč k cíli letět nemůže.
 
 **Nemusíte řídit všechno.** Vláda → Předání správy předá jednotlivé oblasti úřadům a nastaví jim meze.
 

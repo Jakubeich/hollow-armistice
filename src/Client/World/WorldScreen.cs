@@ -38,7 +38,7 @@ public partial class WorldScreen : GameScreen
     }
     void ClickMap(Pick p, bool shift)
     {
-        if (_pickTarget != null && SectorOf(p) is var ps and >= 0) { _pickTarget(ps); return; }
+        if (_pickTarget != null && (SectorOf(p), p.Kind == "sea" ? p.Id : -1) is var (ps, pz) && (ps >= 0 || pz >= 0)) { _pickTarget(ps, pz); return; }
         if (BookOpen && SectorOf(p) is var bs and >= 0 && BookClick(bs)) return;
         if (ToolClick(p)) return;
         if (p.Kind == "unit" && W.DivById.TryGetValue(p.Id, out var d))

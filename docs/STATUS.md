@@ -23,7 +23,7 @@ Verze **0.9.0**, stav k 31. 12. 2026. Etapy M0 až M8 jsou hotové, M9 (vyváže
 | simulace bez grafiky | `tools/run.sh campaign`, `full`, `stress`, `resume`, `replay`, `net` |
 | testy | `dotnet test tests`, `tools/autotest.sh <zkouška>`, `tools/release/t14.sh` |
 
-Balíčky `build/release/HollowArmistice-0.9.0-windows.zip` a `…-linux.zip` jsou sestavené 31. 12. 2026, ale žádný z nich zatím nikdo nespustil. Kontrolní součty všech tří archivů jsou v `build/release/SHA256SUMS.txt`.
+Balíčky `build/release/HollowArmistice-0.9.0-windows.zip` a `…-linux.zip` jsou sestavené 1. 1. 2027 s opravou operací, ale žádný z nich zatím nikdo nespustil. Kontrolní součty všech tří archivů jsou v `build/release/SHA256SUMS.txt`.
 
 ## 3. Vytvořené a upravené soubory
 
@@ -34,9 +34,9 @@ Celý projekt vznikl v této práci: `src/` (simulace, obsah, relace, příkazov
 | Zkouška | Výsledek 30. 12. 2026 |
 |---|---|
 | portréty (1. 1. 2027) | vykreslování na přání uživatele ukončeno, portréty se dál nemění: 423 z 707 má poslední verzi hlavy, 284 (75 jmenovaných s čísly 423–497, 208 bezejmenných a prázdné místo) předchozí; balíčky pro macOS, Windows a Linux z 1. 1. 2027 obsahují tento stav, na sestavené hře pro macOS prošly zkoušky menu, art, world a models; ostatní okenní zkoušky proběhly 31. 12. 2026 s předchozí verzí všech portrétů |
-| automatické testy pravidel (`dotnet test`) | 145 ze 145 prošlo |
+| automatické testy pravidel (`dotnet test`, 1. 1. 2027) | 164 ze 164 prošlo |
 | zkoušky v okně hry (14 běhů) | v posledním kole prošly všechny, 314 kontrol, žádná chyba enginu za běhu |
-| celé automatické kampaně (T13) | 20 z 20 došlo do ledna 1950 bez zjištěného problému, stejně dalších 10 na nových semínkách |
+| celé automatické kampaně (T13) | 20 z 20 došlo do ledna 1950 bez zjištěného problému, stejně dalších 10 na nových semínkách; po opravě operací z 1. 1. 2027 se sada neopakovala |
 | síťová hra osmi samostatných programů, 30 dní | 3 ze 3 v pořádku, jen uvnitř jednoho počítače |
 | sestavená hra bez vývojového prostředí (T14) | prošlo na macOS, včetně všech 14 okenních zkoušek |
 | zátěžový svět bez grafiky | 149–357 herních hodin/s, cíl 24 (Apple M2) |
@@ -56,6 +56,7 @@ Podrobné záznamy s výchozími podmínkami, příkazy a výsledky jsou v [TEST
 
 ## 7. Známé chyby a nedostatky
 
+- Okenní zkoušky klikají v pevných časech. Na hodně vytíženém počítači se kliknutí občas ztratí a zkouška selže, i když je hra v pořádku; pak je potřeba ji zopakovat.
 - Při nejvyšší rychlosti ve velmi zatíženém světě se ojediněle objeví snímek 80–106 ms (krátké cuknutí).
 - Zkoušky v okně dřív ojediněle uvázly, nejspíš když okno něco zakrylo nebo do něj zasáhla skutečná myš. Teď jsou proti tomu ošetřené.
 - Po porážce Osy se mezi kampaněmi liší hranice východní Evropy, západní a jižní Evropa vychází téměř stejně. Německo se rozdělí, jen když ho obsadí SSSR i západní vítězové (v poslední sadě 20 kampaní ani jednou, dřív ve dvou); Korea se nedělí nikdy.

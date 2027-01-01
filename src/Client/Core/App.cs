@@ -39,9 +39,14 @@ public partial class App : Control
     public static string Plain(string s) => Words.Plain(s);
     public static bool En => I.Loc.Language == "en";
 
+    bool _quitting;
+    /// <summary>The only way out of the program. Sounds stop first; the mixer needs a moment to release them.</summary>
+    public async void Quit(int code = 0) { if (_quitting) return; _quitting = true; Audio?.Close(); await ToSignal(GetTree().CreateTimer(0.15), SceneTreeTimer.SignalName.Timeout); GetTree().Quit(code); }
+    public override void _Notification(int what) { if (what == NotificationWMCloseRequest) Quit(); }
+
     public override void _Ready()
     {
-        I = this;
+        I = this; GetTree().AutoAcceptQuit = false;
         Settings = Settings.Load();
         var args = OS.GetCmdlineUserArgs();
         if (args.Contains("--fresh")) Settings = new();
