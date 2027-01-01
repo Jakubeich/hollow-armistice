@@ -27,6 +27,7 @@ public static class SettingsScreen
                 body.AddChild(Row("set.colors", Ui.Choice(new[] { "set.c0", "set.c1", "set.c2", "set.c3", "set.c4" }.Select(k => App.T(k)), s.ColorMode, i => { s.ColorMode = i; Reopen(0); })));
                 body.AddChild(Row("set.marker", Ui.Slider(0.7, 1.8, 0.1, s.MarkerScale, v => { s.MarkerScale = v; s.Save(); })));
                 body.AddChild(Row("set.fullscreen", Ui.Check("", s.Fullscreen, v => { s.Fullscreen = v; s.Save(); App.I.ApplySettings(); })));
+                body.AddChild(Row("set.models", Ui.Check(App.T("set.models_note"), s.MapModels, v => { s.MapModels = v; s.Save(); })));
                 body.AddChild(Row("set.motion", Ui.Check(App.T("set.motion_note"), s.ReducedMotion, v => { s.ReducedMotion = v; s.Save(); })));
                 break;
             case 1:

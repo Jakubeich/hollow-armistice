@@ -17,6 +17,7 @@ Verze sestavení **0.9.0**, 30. 12. 2026. Počítač: Apple M2 (4 výkonná a 4 
 | T11 Historické scénáře | prošlo | `WorldTests` |
 | T12 Rozhraní | prošlo s výhradou výšky okna | `autotest ui` |
 | Velení vojskům | prošlo | `PlanTests`, `autotest forces` |
+| 3D modely | viz [MODELS.md](MODELS.md) | `autotest models` |
 | T13 Dlouhodobá simulace | prošlo, 20 z 20 kampaní | `tools/run.sh full` |
 | T14 Výsledná sestavení | prošlo na macOS; Windows a Linux sestaveno, nespuštěno | `tools/release/t14.sh` |
 | Výkon | viz [Výkon](#výkon) | `tools/run.sh stress`, `autotest stress` |

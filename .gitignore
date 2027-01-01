@@ -6,3 +6,4 @@ obj/
 build/
 *.user
 TestResults/
+__pycache__/

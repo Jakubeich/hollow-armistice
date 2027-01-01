@@ -1,6 +1,6 @@
 # Stav projektu
 
-Verze **0.9.0**, stav k 30. 12. 2026. Etapy M0 až M8 jsou hotové, M9 (vyvážení, testy, sestavení) je hotová na macOS; pro Windows a Linux je hra sestavená, ale nespuštěná, a zkouška s hráči chybí. Proto verze není označená 1.0.
+Verze **0.9.0**, stav k 31. 12. 2026. Etapy M0 až M8 jsou hotové, M9 (vyvážení, testy, sestavení) je hotová na macOS; pro Windows a Linux je hra sestavená, ale nespuštěná, a zkouška s hráči chybí. Proto verze není označená 1.0.
 
 ## 1. Co je dokončeno
 
@@ -10,7 +10,7 @@ Verze **0.9.0**, stav k 30. 12. 2026. Etapy M0 až M8 jsou hotové, M9 (vyváže
 - Krátké scénáře Most u Lhoty (s bojovou částí), Ostrovy v mlze a Zimní kongres.
 - AI všech vlád, předávání úřadů, historický a otevřený režim.
 - Hra 2–8 hráčů, modifikace, editor krátkých scénářů, přehrávání, encyklopedie, výuka, čeština a angličtina.
-- Rozhraní podle Hearts of Iron IV: horní lišta, okna vlevo, armády vpravo, velitelé dole, režimy mapy vpravo dole. Grafika je vlastní, popis v [UI.md](UI.md).
+- Rozhraní podle Hearts of Iron IV: horní lišta, okna vlevo, armády vpravo, velitelé dole, režimy mapy vpravo dole. Grafika je vlastní, popis v [UI.md](UI.md). Obrázky, portréty a figurky na mapě jsou 3D modely, viz [MODELS.md](MODELS.md).
 - Velení vojskům podle Hearts of Iron IV: panely armády, letiště a flotily, bojové plány kreslené na mapě, generálové a maršálové, velitelské body, bojové taktiky, limit speciálních jednotek, fronta náboru, návrhář divizí, návrháři tanků, letadel a lodí po modulech, letecké oblasti, devět zvláštních rozkazů, velitelé divizí s činy a medailemi, povyšování na generály a jména operací. Srovnání po jednotlivých činnostech je v [UI.md](UI.md#7-velení-vojskům).
 - Automatické testy, zkoušky v okně, celé automatické kampaně, sestavení pro macOS, Windows a Linux.
 
@@ -23,7 +23,7 @@ Verze **0.9.0**, stav k 30. 12. 2026. Etapy M0 až M8 jsou hotové, M9 (vyváže
 | simulace bez grafiky | `tools/run.sh campaign`, `full`, `stress`, `resume`, `replay`, `net` |
 | testy | `dotnet test tests`, `tools/autotest.sh <zkouška>`, `tools/release/t14.sh` |
 
-Balíčky `build/release/HollowArmistice-0.9.0-windows.zip` a `…-linux.zip` jsou sestavené 30. 12. 2026, ale žádný z nich zatím nikdo nespustil. Kontrolní součty všech tří archivů jsou v `build/release/SHA256SUMS.txt`.
+Balíčky `build/release/HollowArmistice-0.9.0-windows.zip` a `…-linux.zip` jsou sestavené 31. 12. 2026, ale žádný z nich zatím nikdo nespustil. Kontrolní součty všech tří archivů jsou v `build/release/SHA256SUMS.txt`.
 
 ## 3. Vytvořené a upravené soubory
 
@@ -33,6 +33,7 @@ Celý projekt vznikl v této práci: `src/` (simulace, obsah, relace, příkazov
 
 | Zkouška | Výsledek 30. 12. 2026 |
 |---|---|
+| portréty (1. 1. 2027) | vykreslování na přání uživatele ukončeno, portréty se dál nemění: 423 z 707 má poslední verzi hlavy, 284 (75 jmenovaných s čísly 423–497, 208 bezejmenných a prázdné místo) předchozí; balíčky pro macOS, Windows a Linux z 1. 1. 2027 obsahují tento stav, na sestavené hře pro macOS prošly zkoušky menu, art, world a models; ostatní okenní zkoušky proběhly 31. 12. 2026 s předchozí verzí všech portrétů |
 | automatické testy pravidel (`dotnet test`) | 145 ze 145 prošlo |
 | zkoušky v okně hry (14 běhů) | v posledním kole prošly všechny, 314 kontrol, žádná chyba enginu za běhu |
 | celé automatické kampaně (T13) | 20 z 20 došlo do ledna 1950 bez zjištěného problému, stejně dalších 10 na nových semínkách |

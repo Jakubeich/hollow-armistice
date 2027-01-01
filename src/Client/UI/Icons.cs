@@ -3,7 +3,7 @@ using Godot;
 
 namespace HollowArmistice.Client.UI;
 
-/// <summary>Original icon set: stroke paths on a 24×24 grid, rasterised once per size and colour.</summary>
+/// <summary>Original icon set. The paths on a 24×24 grid are the plan from which tools/models/things.py models every icon as a metal relief; the game shows the rendered sheet.</summary>
 public static class Icons
 {
     static readonly Dictionary<string, string> Paths = new()
@@ -33,26 +33,24 @@ public static class Icons
         ["torpedo"] = "M3 12c1-2 3-3 5-3h9l4-3v12l-4-3H8c-2 0-4-1-5-3zM8 9v6M17 9v6", ["crate"] = "M4 7h16v12H4zM4 7l16 12M20 7L4 19", ["radar"] = "M5 4c0 8 6 14 14 14M5 4l14 14M12 11l5-5M9 20h8M12 15l-1 5M17 3a4 4 0 0 1 4 4",
         ["cavalry"] = "M4 20L20 4", ["inf"] = "M3 5l18 14M21 5L3 19", ["layers"] = "M12 4l9 5-9 5-9-5zM3 13l9 5 9-5", ["clock"] = "M12 4a8 8 0 1 0 .01 0M12 8v4l3 2", ["left"] = "M15 6l-6 6 6 6", ["right"] = "M9 6l6 6-6 6", ["trash"] = "M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13M10 11v5M14 11v5", ["globe"] = "M12 3a9 9 0 1 0 .01 0M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18", ["podium"] = "M3 20v-6h6V8h6v3h6v9z", ["crowd"] = "M8 8a2.500 2.500 0 1 0 .01 0M16 8a2.500 2.500 0 1 0 .01 0M3 19c0-7 10-7 10 0M11 19c0-7 10-7 10 0",
     };
-    static readonly Dictionary<(string, int, uint), Texture2D> Cache = [];
+    static readonly Dictionary<(string, int, uint), Texture2D> Cache = []; static Dictionary<string, int>? _at; static int _cols = 12, _cell = 96;
     public static void Forget() { foreach (var t in Cache.Values) t.Dispose(); Cache.Clear(); }
 
-    public static string Path(string n) => Paths.GetValueOrDefault(n, Paths["info"]);
     public static IEnumerable<string> All => Paths.Keys;
     public static bool Has(string n) => Paths.ContainsKey(n);
-    /// <summary>Without a colour the icon is embossed bronze: dark edge below, light above.</summary>
-    public static Texture2D Get(string name, int size = 24, Color? color = null, float width = 1.9f)
+    sealed class Order { public int cols { get; set; } = 12; public int cell { get; set; } = 96; public string[] names { get; set; } = []; }
+    /// <summary>Relief cut from the rendered sheet: bronze, or light metal multiplied by a colour.</summary>
+    public static Image Relief(string name, int px, Color? color)
     {
-        var key = (name, size, color?.ToRgba32() ?? 1);
-        if (Cache.TryGetValue(key, out var t)) return t;
-        string p = Paths.GetValueOrDefault(name, Paths["info"]), w = width.ToString(System.Globalization.CultureInfo.InvariantCulture), f = Solid.Contains(name) ? "url(#g)" : "none"; string line = $"d=\"{p}\" stroke-linecap=\"round\" stroke-linejoin=\"round\""; string c = color is { } k ? "#" + k.ToHtml(false) : "url(#g)"; if (color != null && f != "none") f = c;
-        string svg = $"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><defs><linearGradient id=\"g\" gradientUnits=\"userSpaceOnUse\" x1=\"0\" y1=\"3\" x2=\"0\" y2=\"21\"><stop offset=\"0\" stop-color=\"#ecd3a2\"/><stop offset=\"0.5\" stop-color=\"#bd9458\"/><stop offset=\"1\" stop-color=\"#7e5c33\"/></linearGradient></defs>"
-            + (size < 12 ? "" : $"<path {line} fill=\"{(f == "none" ? "none" : "#0b0a09")}\" stroke=\"#0b0a09\" stroke-opacity=\"0.85\" stroke-width=\"{(width + 1.7f).ToString(System.Globalization.CultureInfo.InvariantCulture)}\" transform=\"translate(0 0.6)\"/>") + $"<path {line} fill=\"{f}\" stroke=\"{c}\" stroke-width=\"{w}\"/></svg>";
-        var img = new Image();
-        img.LoadSvgFromString(svg, size * 2 / 24f);
-        var tex = ImageTexture.CreateFromImage(img);
-        tex.SetSizeOverride(new Vector2I(size, size));
-        return Cache[key] = tex;
+        if (_at == null) { _at = []; var o = System.Text.Json.JsonSerializer.Deserialize<Order>(Renders.Bytes("icons.json")); if (o != null) { _cols = o.cols; _cell = o.cell; for (int i = 0; i < o.names.Length; i++) _at[o.names[i]] = i; } }
+        var img = Renders.Cut(color == null ? "icons_bronze.png" : "icons_light.png", _cell, _cols, _at.GetValueOrDefault(name, _at.GetValueOrDefault("info")), px); return color is { } c ? Renders.Tint(img, new(c.R * 1.12f, c.G * 1.12f, c.B * 1.12f)) : img;
     }
-    /// <summary>Icons made of closed shapes that look better filled.</summary>
+    /// <summary>Without a colour the icon is bronze.</summary>
+    public static Texture2D Get(string name, int size = 24, Color? color = null)
+    {
+        var key = (name, size, color?.ToRgba32() ?? 1); if (Cache.TryGetValue(key, out var t)) return t;
+        using var img = Relief(name, size * 2, color); var tex = ImageTexture.CreateFromImage(img); tex.SetSizeOverride(new Vector2I(size, size)); return Cache[key] = tex;
+    }
+    /// <summary>Icons made of closed shapes that are modelled as full plates.</summary>
     static readonly HashSet<string> Solid = ["play", "star", "shield", "bolt", "flag", "offensive"];
 }

@@ -17,7 +17,7 @@ public partial class App : Control
     public const string Version = "0.9.0";
     public static App I = null!;
     /// <summary>An automatic save that is still being written is finished before the program ends.</summary>
-    public override void _ExitTree() { Saves?.Finish(); base._ExitTree(); Skin.Forget(); Icons.Forget(); HollowArmistice.Client.World.Flags.Forget(); }
+    public override void _ExitTree() { Saves?.Finish(); base._ExitTree(); Skin.Forget(); Icons.Forget(); Renders.Forget(); HollowArmistice.Client.Map.FigureModel.Forget(); HollowArmistice.Client.World.Flags.Forget(); }
     public Settings Settings = new();
     public DataFiles Data = null!;
     public Localizer Loc = null!;

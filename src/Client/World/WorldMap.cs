@@ -45,8 +45,11 @@ public partial class WorldMap : MapCanvas
             foreach (var t in Mesh.FillTiles) n.AddChild(new MeshInstance2D { Mesh = t, Material = _land });
             foreach (var m in new[] { _glow, _lines }) { var far = new MeshInstance2D { Mesh = Mesh.LinesFar, Material = m }; n.AddChild(far); _far.Add(far); var near = new Node2D(); n.AddChild(near); _near.Add(near); foreach (var t in Mesh.LineTiles) near.AddChild(new MeshInstance2D { Mesh = t, Material = m }); }
         }
+        AddChild(Models);
         Repaint();
     }
+    /// <summary>Soldiers, vehicles, ships and aircraft standing on the map between the land and the counters.</summary>
+    public readonly Figures Models = new();
     static ImageTexture Tex(byte[] d) => ImageTexture.CreateFromImage(Image.CreateFromData(Tw, Th, false, Image.Format.Rgba8, d));
 
     /// <summary>Fills the colour tables from the current map mode. Called when the state or the mode changes.</summary>
@@ -129,10 +132,10 @@ public partial class WorldMap : MapCanvas
     public readonly long[] DrawTicks = new long[4]; public int Draws;
     public override void _Draw()
     {
-        if (Mode == null) return; _taken.Clear(); _hot.Clear();
+        if (Mode == null) return; _taken.Clear(); _hot.Clear(); Models.Clear();
         long t0 = System.Diagnostics.Stopwatch.GetTimestamp(); void Lap(int k) { long t = System.Diagnostics.Stopwatch.GetTimestamp(); DrawTicks[k] += t - t0; t0 = t; }
         Tracking = Tool != null || Cursor != null; Mode.Under(this); DrawOperations(); DrawPlans(); Lap(0);
-        if (ShowUnits) DrawMarkers(); Lap(1);
+        if (ShowUnits) DrawMarkers(); Models.Stage(); Lap(1);
         if (ShowNames) DrawNames(); Lap(2);
         Mode.Over(this); DrawScaleBar(); DrawSelectionBox(); DrawCursor(); Lap(3); Draws++;
     }

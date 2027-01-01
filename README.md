@@ -92,6 +92,8 @@ Vývojářská diagnostika je ve hře pod F3. Data cizích států ukáže jen p
 | [docs/MULTIPLAYER.md](docs/MULTIPLAYER.md) | hostitel síťové hry |
 | [docs/RULES.md](docs/RULES.md) | přesná pravidla a vzorce |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | programátor |
+| [docs/MODELS.md](docs/MODELS.md) | grafik, výroba 3D modelů a obrázků |
+| [docs/REFERENCES.md](docs/REFERENCES.md) | fotografie, podle kterých se modelovalo |
 | [docs/STATUS.md](docs/STATUS.md) | stav projektu, chyby a další úkol |
 | [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md) | poznámky k vydání |
 | [docs/TESTS.md](docs/TESTS.md) | záznamy přejímacích testů |

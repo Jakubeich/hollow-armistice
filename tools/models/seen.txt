@@ -1,0 +1,494 @@
+# What each portrait shows, noted while looking at a photograph of the person (docs/REFERENCES.md). The number is the file p###.
+# age hair colour bald [pL|pR parting as seen] [t=moustache:colour] [b=beard] [g=glasses] [cap=kind, c = the uniform's cap] f=fat br=brows bg=bags e=ear n=nose h=hump sk=skin cut=shorter jaw (cm) fh=higher forehead peak=widow's peak
+0 58 short black 0 t=thick:black b=goatee cap=keffiyeh f=.3 br=1.2 n=1.15 h=.3 sk=tan bg=.7
+1 48 fringe darkbrown 0 pL t=tooth br=.9 n=1.08 bg=.8 f=.15
+2 60 short silver .75 t=thick:silver g=pince f=1.0 br=.7 n=1.0 e=1.1 sk=olive
+3 58 pomp darkgrey 0 t=walrus:darkbrown g=pince f=.1 br=1.0 n=1.0
+4 57 slick darkbrown .1 t=small:darkbrown f=.2 br=1.3 n=1.2 h=.4 bg=.9 sk=ruddy
+5 66 crew silver .15 t=handle:darkbrown f=.3 br=1.1 e=1.1 n=1.0 sk=pale
+6 54 side silver .15 pR f=.3 br=.7 n=1.05 bg=.7
+7 54 crew darkgrey 0 cap=c br=1.0 n=1.25 h=.3 f=0
+8 56 short grey .85 f=.1 br=1.1 n=1.3 h=.3 bg=1 e=1.15 sk=olive
+9 51 slick grey .15 g=round f=.1 br=1.2 n=1.25 h=.3
+10 53 slick darkbrown .2 t=small:darkbrown f=.2 br=.9 n=1.1 e=1.15 bg=.8
+11 53 slick black 0 t=pencil:black f=-.1 br=1.1 n=1.2 h=.2 sk=olive
+12 60 crew grey 0 cap=c f=1.4 br=1.0 n=1.0 bg=1
+13 60 short silver .6 t=thick:grey f=.8 br=1.6 n=1.1 sk=olive bg=.8
+14 43 short darkbrown 0 cap=c f=.4 br=.9 n=1.1
+15 62 crew silver 0 cap=c t=small:grey f=1.0 br=1.0 n=1.05 bg=.8
+16 50 slick grey .2 f=.8 br=.8 n=1.1 bg=.7
+17 52 short darkgrey .85 t=small:darkgrey f=0 br=1.2 n=1.25 h=.3 sk=tan bg=.9
+18 30 side black 0 cap=fur t=normal:black f=0 br=1.2 n=1.15 sk=olive
+19 14 pomp black 0 pL f=0 br=.9 n=.9 sk=east
+20 50 short black .1 f=.6 br=.7 n=1.0 sk=east bg=.9
+21 42 slick darkbrown .45 f=1.2 br=1.3 n=1.15 h=.2 sk=olive bg=.7
+22 60 side grey .2 pR f=.5 br=.8 n=1.0 bg=.6
+23 53 slick darkgrey 0 t=normal:grey f=0 br=1.5 n=1.1 bg=.8
+24 62 slick darkgrey .1 t=normal:darkbrown f=.3 br=1.1 n=1.25 h=.3 sk=ruddy
+25 60 pomp darkbrown 0 b=van t=thick:darkbrown f=0 br=1.1 n=1.1
+26 49 pomp darkbrown 0 f=.4 br=1.5 n=1.05 e=1.15 bg=.7
+27 42 wave brown 0 t=small:brown f=0 br=1.3 n=1.1 e=1.1
+28 43 slick darkbrown .55 f=1.0 br=.9 n=1.05 bg=.8
+29 53 shaved darkgrey 1 t=normal:grey f=.7 br=.8 n=1.05
+30 55 slick darkgrey .45 f=.1 br=.9 n=1.2 h=.2 e=1.15 bg=.7 sk=olive
+31 49 back silver 0 pR f=.1 br=1.1 n=1.2 h=.2 bg=.8 hv=1.2
+32 47 wave brown .15 pR f=-.1 br=1.5 n=1.15 h=.2 bg=.8 e=1.1
+33 56 short grey 0 cap=c t=normal:grey f=.6 br=1.1 n=1.1 bg=1
+34 38 pomp black .1 f=.5 br=1.2 n=1.15 sk=olive
+35 37 pomp darkbrown 0 f=.6 br=1.1 n=1.0 hv=1.3
+36 41 side darkgrey .35 pL f=.8 br=.8 n=1.0 e=1.1
+37 45 slick black .1 f=.7 br=1.0 n=1.15 sk=olive bg=.8
+38 68 side darkbrown 0 pR f=.4 br=1.6 n=1.1 e=1.1 sk=olive bg=.7
+39 60 crew grey .1 f=1.0 br=1.1 n=1.1 e=1.1 bg=.8 sk=olive
+40 58 short darkgrey 0 cap=c t=small:darkgrey f=.6 br=1.2 n=1.1 sk=olive
+41 54 short darkbrown .8 f=.3 br=1.0 n=1.15 e=1.1
+42 55 shaved darkgrey .95 f=.7 br=1.1 n=1.1 bg=.6 sk=olive
+43 51 short brown 0 cap=c t=small:brown f=.8 br=.8 n=1.0 bg=.6
+44 55 short grey .1 cap=beret t=normal:sandy f=-.3 br=1.1 n=1.25 h=.3 bg=.9 sk=ruddy e=1.1
+45 53 slick darkgrey .1 cap=- t=small:grey f=0 br=1.3 n=1.3 h=.3 bg=.7 e=1.1 sk=ruddy
+46 55 crew darkbrown .2 t=thick:darkbrown f=.3 br=1.1 n=1.2 h=.2 bg=.9
+47 43 slick darkbrown .7 t=thick:darkbrown f=0 br=1.1 n=1.3 h=.2
+48 55 slick darkbrown .1 f=.6 br=1.0 n=1.1 bg=.6 lp=1.15
+49 52 wave darkbrown .15 t=thick:darkbrown f=.3 br=1.1 n=1.1
+50 53 crew darkbrown .2 t=small:darkgrey f=.1 br=1.4 n=1.15 bg=.8 e=1.1
+51 70 slick darkbrown 0 t=thick:darkbrown f=.1 br=1.3 n=1.1 bg=.7
+52 58 short darkgrey 0 cap=c t=small:grey f=.4 br=1.0 n=1.1 g=pince
+53 46 slick darkbrown .5 t=small:darkbrown f=.2 br=1.2 n=1.1
+54 54 short grey .2 g=horn f=.8 br=1.1 n=1.15 bg=.6 sk=olive
+55 58 short silver 0 cap=c t=small:silver f=-.1 br=.8 n=1.2 bg=.8 e=1.1
+56 61 short silver 0 cap=c f=.2 br=.9 n=1.1 bg=.6
+57 50 short darkbrown 0 cap=c t=small:darkbrown f=.1 br=1.0 n=1.4 h=.5 bg=1 e=1.2
+58 42 updo darkbrown 0 f=0 br=.8 n=1.15 h=.1 smile=.35
+59 55 short darkgrey .75 g=horn f=.7 br=.8 n=1.1 sk=east bg=.9
+60 45 short black 0 cap=c t=normal:black f=.6 br=.9 n=1.0 sk=east
+61 45 shaved black .3 f=.4 br=1.1 n=1.05 sk=east bg=.9
+62 53 side silver .1 pR g=pince f=-.1 br=1.1 n=1.05 bg=.9
+63 67 side darkbrown .1 pL t=normal:darkbrown f=-.2 br=1.1 n=1.3 h=.2 e=1.1 bg=.8
+64 55 side brown .1 pL t=small:sandy f=.3 br=.9 n=1.15 bg=.7 sk=ruddy
+65 74 wave silver 0 pR t=handle:silver f=.2 br=1.2 n=1.05 bg=.9
+66 47 side brown .15 pR f=.8 br=1.0 n=1.0
+67 40 shaved darkbrown .85 g=round f=.4 br=1.0 n=1.0
+68 66 side white .1 pR f=.1 br=1.2 n=1.1 bg=.8
+69 61 side darkbrown .3 pR t=normal:darkbrown f=0 br=1.1 n=1.15 bg=.7
+70 70 side darkgrey .15 pR f=.3 br=1.0 n=1.15 bg=.8
+71 47 slick darkgrey .35 f=-.2 br=.9 n=1.15 h=.2 bg=.8 e=1.1
+72 38 slick black .25 f=.5 br=1.4 n=1.15 sk=olive e=1.1
+73 36 shaved black .3 cap=- f=.6 br=.9 n=1.0 sk=east
+74 42 shaved brown .9 t=small:brown f=.6 br=.8 n=1.1 e=1.15
+75 60 short grey 0 cap=c t=walrus:grey f=0 br=1.2 n=1.2 bg=.9
+76 78 short silver .55 t=walrus:silver f=0 br=1.5 n=1.1 bg=.9
+77 58 slick darkbrown 0 cap=c f=0 br=1.0 n=1.15 h=.2 bg=.7 sk=ruddy
+78 49 slick brown .1 t=small:brown f=.5 br=.8 n=1.0
+79 58 short grey .55 t=small:grey f=.2 br=1.1 n=1.25 h=.2 bg=.8
+80 52 short silver .75 f=.2 br=.7 n=1.0 sk=ruddy bg=.7 e=1.1 smile=.2
+81 35 crew black 0 cap=- f=.4 br=.8 n=1.0 sk=east
+82 62 short darkgrey 0 cap=- t=handle:black f=.7 br=1.0 n=1.1 sk=tan
+84 52 short grey 0 cap=c f=.4 br=.9 n=1.15 bg=.7
+85 59 short silver 0 cap=c t=small:silver f=.7 br=1.4 n=1.2 bg=1 e=1.15
+86 48 short darkbrown 0 cap=side f=-.5 br=.9 n=1.2 bg=.8 e=1.15
+87 40 slick black .5 f=.4 br=1.4 n=1.1
+88 48 pomp brown 0 g=pince f=.1 br=1.1 n=1.1 bg=.7
+89 54 side darkgrey .55 pL t=small:grey f=.1 br=1.1 n=1.05 bg=.6
+90 53 shaved darkgrey .85 f=.3 br=1.4 n=1.1 h=.2 e=1.1
+91 56 tight darkgrey .1 g=pince f=.2 br=.9 n=1.0 sk=brown
+92 45 slick darkbrown .55 f=-.8 br=1.0 n=1.35 h=.3 bg=.9 e=1.1
+93 60 shaved black .1 t=normal:darkgrey f=.7 br=.8 n=1.05 sk=east bg=.9
+94 56 crew darkgrey 0 cap=c t=small:darkbrown f=-.7 br=1.3 n=1.25 h=.2 sk=olive
+95 73 short white .9 b=full t=handle:white f=-.4 br=1.1 n=1.25 bg=.9
+96 57 slick darkgrey .35 t=small:darkbrown f=.4 br=1.2 n=1.15 bg=.7 sk=olive
+97 32 side black 0 cap=c f=.6 br=1.2 n=1.0 sk=olive
+98 48 crew black .05 t=pencil:black f=.6 br=1.0 n=1.2 sk=tan
+99 53 short grey 0 cap=c f=.8 br=.9 n=1.0 bg=.6
+100 63 short grey 0 cap=c f=.3 br=.7 n=1.15 bg=.8
+101 52 side grey .1 pL f=.3 br=.7 n=1.3 h=.4 bg=.8 e=1.1
+102 50 shaved darkbrown .65 f=.4 br=.8 n=1.05 bg=.7
+103 62 short silver .8 t=small:silver f=.1 br=.8 n=1.0 bg=.6
+104 62 short white .85 g=horn t=small:white f=.3 br=1.0 n=1.1 bg=.9
+105 58 side sandy .2 pR f=0 br=.6 n=1.15 h=.2 bg=.7
+106 49 slick darkbrown .15 f=.1 br=1.0 n=1.1 e=1.1 bg=.6 smile=.1
+107 61 short darkgrey 0 cap=side t=normal:grey f=0 br=1.3 n=1.15 bg=1 sk=olive e=1.1
+108 49 side darkbrown 0 pR t=small:darkbrown f=.2 br=.9 n=1.0
+109 54 crew silver .1 f=1.0 br=1.1 n=1.15 bg=.9 e=1.15 sk=olive
+110 58 short silver 0 cap=c f=.2 br=.7 n=1.2 bg=1
+111 58 short darkgrey 0 cap=c t=small:darkgrey f=1.0 br=1.0 n=1.1 sk=olive
+112 33 short black 0 cap=keffiyeh b=goatee t=normal:black f=-.7 br=1.1 n=1.3 h=.4 sk=tan bg=.8
+113 63 crew grey .1 f=.4 br=1.0 n=1.15 bg=.9 e=1.1 sk=olive
+114 60 pomp silver .15 f=-.4 br=1.2 n=1.2 sk=olive bg=.8 e=1.1
+115 59 short grey 0 cap=c f=-.6 br=.9 n=1.2 h=.2 bg=.8 e=1.1
+116 53 pomp silver .15 t=handle:silver f=.3 br=1.0 n=1.15 bg=.7
+117 62 wave grey .25 t=thick:grey f=.4 br=1.6 n=1.1 bg=1.1 sk=olive
+118 57 short black 0 cap=side t=thick:black f=0 br=1.2 n=1.2 sk=olive
+119 42 crew brown 0 f=.5 br=.9 n=1.0
+120 47 slick black 0 cap=c t=small:black f=.3 br=1.1 n=1.15 h=.2 sk=olive e=1.15
+121 46 slick darkbrown .6 cap=- t=small:darkbrown f=.7 br=1.0 n=1.25 h=.2 e=1.15 sk=olive bg=.7
+122 51 side brown .1 pL f=.4 br=.9 n=1.05 e=1.1
+123 41 short darkgrey .75 t=small:darkgrey f=.2 br=1.3 n=1.15
+124 65 slick grey .3 g=pince f=.8 br=.8 n=1.05 bg=1.1 sk=ruddy
+125 57 slick silver .3 f=.15 br=1.1 n=1.15 bg=1 chin=.5 sk=ruddy
+126 48 wave darkbrown 0 f=.7 br=.8 n=1.0
+127 54 crew silver .1 t=small:silver g=pince f=.2 br=.8 n=1.15 bg=.9
+128 58 short darkgrey 0 cap=c f=.6 br=1.1 n=1.1 bg=.6
+130 54 pomp darkgrey 0 g=round t=tooth:darkgrey f=.3 br=1.1 n=1.15 h=.2
+131 38 slick black 0 f=.6 br=1.2 n=1.0 sk=tan smile=.6
+132 46 slick black 0 t=small:black f=-.3 br=.8 n=1.15 sk=east
+133 18 short black 0 cap=fez t=normal:brown f=.7 br=1.0 n=1.0 sk=olive
+134 64 short grey .8 f=.3 br=1.4 n=1.1 smile=.9 bg=.8
+135 35 slick black .1 f=.7 br=1.1 n=1.05 sk=olive bg=.6
+136 63 side silver .2 cap=- pR t=thick:darkgrey f=.5 br=1.1 n=1.05 bg=1.2
+137 58 side grey .1 pL f=.2 br=.9 n=1.1 bg=.9 sk=ruddy
+138 55 short white .8 cap=- f=.4 br=.7 n=1.05 bg=.8 sk=ruddy e=1.1
+139 49 slick darkgrey .45 t=small:darkgrey f=0 br=1.0 n=1.25 h=.5 bg=.8
+140 62 slick darkgrey .25 cap=- t=normal:darkgrey f=-.5 br=1.3 n=1.2 bg=1 e=1.2
+141 39 crew brown 0 pR f=0 br=1.2 n=1.1
+142 53 slick darkbrown .5 f=.8 br=.9 n=1.2 bg=.8
+143 44 slick brown .15 f=.7 br=1.0 n=1.0 chin=.5 chinw=1.2
+144 63 slick darkgrey .35 t=small:darkgrey f=-.1 br=.8 n=1.15 h=.2 bg=1 e=1.1
+145 56 slick darkgrey .1 pL f=.5 br=.9 n=1.1 sk=olive bg=.7
+146 52 slick darkbrown .1 f=.8 br=1.1 n=1.15 h=.2 bg=.9 sk=olive
+147 25 short black 0 cap=c t=small:black f=-.3 br=1.1 n=1.15 sk=olive e=1.1
+148 55 crew darkgrey 0 cap=side t=small:darkgrey f=.4 br=1.1 n=1.1 sk=olive
+149 43 crew black .1 f=.4 br=1.3 n=1.25 h=.2 e=1.1 sk=olive bg=.7
+150 66 crew grey .1 t=handle:darkgrey f=.3 br=1.0 n=1.05 e=1.1
+151 46 slick darkbrown .25 f=0 br=1.1 n=1.1 e=1.1 sk=olive
+152 51 short black 0 cap=c t=small:black f=.3 br=1.4 n=1.15 sk=olive
+153 62 slick darkbrown .2 cap=- t=handle:darkbrown f=.1 br=1.1 n=1.15 sk=olive
+154 47 slick black .5 f=0 br=1.2 n=1.15
+155 37 crew black 0 cap=- f=.6 br=1.2 n=1.15
+156 36 slick darkbrown .05 f=.1 br=1.3 n=1.2 bg=.8 h=.2 sk=olive
+157 79 side white .1 pR t=thick:white g=pince f=-.4 br=.7 n=1.2 e=1.1 bg=.8
+158 54 side darkbrown .1 pR cap=- t=normal:darkbrown f=.3 br=1.1 n=1.15 bg=.7
+159 56 side grey .3 pL f=.2 br=.8 n=1.15 h=.2 bg=.8 e=1.1
+160 65 short darkgrey .75 t=thick:darkbrown f=-.6 br=1.2 n=1.3 h=.2 bg=.9 e=1.15
+161 57 shaved grey .75 t=small:grey f=1.0 br=.6 n=1.0 sk=east bg=.9
+162 45 curly black 0 b=short t=normal:black f=-.4 br=1.2 n=1.3 h=.4 sk=brown e=1.1
+163 64 brush silver 0 t=thick:silver f=.5 br=1.4 n=1.05 bg=.8 smile=.4
+164 48 slick darkbrown .05 cap=- t=small:darkbrown f=.1 br=1.1 n=1.2 h=.2 bg=.8 sk=ruddy
+165 63 side darkbrown .05 pR g=pince f=.7 br=1.1 n=1.1 bg=.6
+166 50 short brown 0 cap=c t=small:grey f=-.1 br=1.3 n=1.25 h=.3 bg=.9 sk=ruddy
+167 48 slick brown .55 f=.5 br=.8 n=1.05
+168 50 crew grey .2 cap=- t=small:grey f=.4 br=.9 n=1.05 bg=.7
+169 68 crew silver .05 f=.6 br=.8 n=1.1 bg=1 e=1.1
+170 57 short darkbrown 0 cap=c t=thick:darkbrown f=.4 br=1.1 n=1.15 h=.2
+171 59 crew grey .2 cap=- t=thick:darkgrey f=0 br=1.0 n=1.15 h=.2 bg=.8 e=1.1
+172 63 short silver 0 cap=c t=normal:silver f=.1 br=1.1 n=1.15 bg=1 sk=ruddy
+173 53 side darkbrown 0 pL t=thick:darkbrown f=.2 br=1.1 n=1.1 e=1.1 bg=.8
+174 56 shaved grey .1 t=small:grey f=.6 br=.9 n=1.0 bg=.8 cap=-
+175 62 side darkgrey .1 cap=- f=.7 br=1.2 n=1.1 bg=1.2 sk=olive
+176 53 short silver 0 cap=peaked f=.8 br=.8 n=.95 smile=.4 bg=.6
+177 58 short silver .85 cap=- t=small:silver f=1.4 br=.8 n=1.0 bg=.8 sk=ruddy
+178 46 short darkgrey .55 g=pince f=.4 br=1.0 n=1.15 e=1.1 smile=.2
+179 71 side darkgrey .1 pL t=normal:darkgrey f=-.1 br=1.0 n=1.15 e=1.1 bg=.9
+180 50 wave darkgrey 0 pR f=-.2 br=1.1 n=1.1 bg=.8 hv=1.2
+181 50 pomp grey .1 pL g=horn f=.5 br=1.3 n=1.0 bg=.6 smile=.2
+182 45 slick brown 0 f=1.2 br=.8 n=1.05 h=.1 eyes=blue
+183 53 short silver .1 cap=- f=-.8 br=1.0 n=1.2 h=.3 bg=1.1 e=1.2
+184 41 pomp darkbrown .05 f=.1 br=1.2 n=1.1
+185 55 shaved darkgrey .8 t=normal:black g=round f=0 br=.9 n=1.0 sk=east bg=.7
+186 43 short black 0 cap=peaked f=.6 br=1.2 n=1.05 sk=tan
+187 51 side darkbrown .15 pL t=small:darkbrown f=.8 br=1.6 n=1.15 sk=olive
+188 37 side black 0 pR t=small:black g=round f=-.3 br=.8 n=1.05 sk=east
+189 58 shaved darkgrey .8 t=small:darkgrey f=.1 br=1.0 n=1.1 sk=east
+190 60 crew darkbrown .05 g=pince t=normal:darkbrown f=.1 br=1.0 n=1.15 bg=.7
+191 46 short brown 0 cap=c f=.8 br=.7 n=1.05 bg=.7
+192 55 short darkgrey .75 t=normal:grey f=.4 br=.9 n=1.2 h=.2 bg=.7
+193 54 short grey 0 cap=c f=.4 br=.9 n=1.1 e=1.1
+194 46 centre darkbrown .1 cap=- f=.1 br=1.3 n=1.2 bg=.8 smile=.2
+195 45 short darkgrey 0 cap=fez f=1.0 br=1.4 n=1.15 sk=olive bg=.9 smile=.2
+196 70 side silver .15 pR t=thick:silver f=.1 br=1.0 n=1.1 bg=.8
+197 55 shaved darkbrown .4 f=1.8 br=.9 n=1.0 bg=1 sk=olive
+198 67 side darkgrey .2 pR g=round t=small:grey f=.7 br=1.1 n=1.1 bg=.8 sk=olive
+199 56 crew sandy .25 f=-.1 br=.8 n=1.15 h=.2 bg=.7
+200 57 crew black .05 f=.5 br=.9 n=1.0 sk=east bg=1.1
+201 60 short grey 0 cap=side t=walrus:grey f=.9 br=1.0 n=1.05 bg=.9
+202 43 shaved darkbrown 1 t=small:grey f=.6 br=1.4 n=1.35 h=.4 bg=.7
+203 43 shaved brown 1 f=.3 br=.6 n=1.05 e=1.15
+204 49 wave grey .1 cap=- t=normal:grey f=.6 br=1.0 n=1.0
+205 60 crew black .1 t=walrus:black f=.2 br=1.1 n=1.05 sk=east bg=.9 e=1.15
+206 40 pomp darkbrown 0 cap=- f=.1 br=1.1 n=1.1
+207 72 side silver .15 pL t=walrus:silver g=pince f=0 br=1.0 n=1.1
+208 52 slick darkbrown .7 f=.7 br=1.4 n=1.1 e=1.2 bg=1
+209 68 short white .35 cap=- b=van t=normal:white f=-.2 br=.7 n=1.1 e=1.1 bg=.8
+210 68 crew darkbrown .5 g=round f=.6 br=.9 n=1.05
+211 43 side darkbrown .05 cap=- f=.5 br=.9 n=1.1 e=1.1
+212 55 short black .2 cap=c g=round t=small:darkgrey f=.1 br=.9 n=1.0 sk=east bg=.8
+213 56 crew darkgrey .15 t=walrus:grey f=.4 br=1.1 n=1.05 sk=east
+214 56 short darkbrown 0 cap=c f=.1 br=.8 n=1.2 h=.2
+215 65 side white .05 pR f=.5 br=.9 n=1.05 smile=.2
+216 48 slick black .2 f=-.6 br=1.2 n=1.15 e=1.15 bg=.6
+217 43 side brown 0 pL f=-.3 br=.9 n=1.05 e=1.1
+218 46 side sandy .1 pL f=.1 br=.8 n=1.1 bg=.8
+219 49 slick black .7 cap=- t=small:black f=.7 br=1.4 n=1.05 sk=olive bg=.8
+220 54 side brown .1 pL f=.2 br=.8 n=1.0 e=1.1
+221 60 side darkgrey .1 pR g=pince f=.7 br=1.0 n=1.0
+222 46 side darkbrown .1 pR f=.7 br=1.1 n=1.0 bg=.8 e=1.1
+223 56 short silver 0 cap=c t=small:grey f=.1 br=1.3 n=1.25 h=.2 bg=1 e=1.1
+224 58 short darkgrey 0 cap=c f=-.5 br=1.0 n=1.25 h=.2 bg=1 e=1.1
+225 55 short darkbrown 0 cap=c t=small:darkbrown f=.4 br=1.2 n=1.1 e=1.1
+226 65 short white .75 f=-.1 br=1.1 n=1.3 h=.3 bg=.8
+227 53 short grey .8 cap=- t=small:sandy f=.7 br=1.0 n=1.1 sk=ruddy e=1.1 bg=.8
+228 59 crew darkgrey .1 f=.5 br=1.0 n=1.1 sk=olive bg=.7
+229 54 crew black .05 t=small:darkgrey f=.1 br=1.0 n=1.0 sk=east
+230 66 slick grey .5 t=normal:darkgrey f=0 br=.7 n=1.15 e=1.1
+231 53 crew darkbrown .05 t=small:darkbrown f=.2 br=.8 n=1.15 h=.2
+232 55 crew darkbrown 0 f=1.2 br=.8 n=1.1
+233 58 side silver .1 pL g=round t=small:grey f=.5 br=.9 n=1.1 e=1.1
+234 50 curly black 0 t=thick:black f=.4 br=1.3 n=1.1 bg=.7
+235 50 pomp darkgrey .05 f=.5 br=1.0 n=1.1 smile=.5 bg=.7
+236 58 curly white .15 f=.4 br=1.0 n=1.0 hv=1.4 bg=.7
+237 58 crew grey 0 g=round f=-.9 br=.9 n=1.2 h=.2 bg=1 e=1.15
+238 59 brush darkgrey 0 cap=c t=thick:darkgrey cut=1.0 f=.2 br=1.3 n=1.1 h=.1 sk=olive bg=.7
+239 47 slick darkbrown .5 cap=- f=.4 br=1.1 n=1.15 sk=olive bg=.6
+240 58 slick darkbrown .1 g=round f=.4 br=.9 n=1.0 e=1.15
+241 60 shaved silver 1 cap=- g=round f=1.5 br=1.0 n=1.0 e=1.1
+242 57 short darkgrey 0 cap=beret f=0 br=1.0 n=1.2 e=1.1 sk=olive
+243 52 crew darkgrey .15 f=1.2 br=1.0 n=1.1 e=1.1 bg=.7 lp=.8
+244 56 short grey 0 cap=- g=round f=.1 br=1.0 n=1.1 sk=olive bg=.9
+245 58 pomp grey .2 f=.6 br=1.0 n=1.1 e=1.1
+246 31 wave black 0 cap=side f=.4 br=1.2 n=1.05 sk=olive smile=.2
+247 46 slick darkbrown .15 g=round f=1.4 br=1.0 n=1.15 sk=olive e=1.1
+248 47 side white .05 pR f=0 br=1.5 n=1.1 e=1.1 bg=.8 sk=olive
+249 68 short silver .75 t=small:silver f=1.0 br=1.0 n=1.0 bg=1
+250 51 side brown 0 pL f=-.4 br=1.0 n=1.2 h=.2 bg=.8 e=1.1
+251 57 short darkgrey 0 cap=c t=handle:darkgrey f=.2 br=1.0 n=1.35 h=.3
+252 49 back silver 0 f=.5 br=.8 n=1.0
+253 38 slick black .05 pR g=horn f=-.3 br=1.1 n=1.1 e=1.1
+254 57 side darkbrown .1 pR t=small:brown f=.4 br=1.0 n=1.0 e=1.1
+255 48 side darkbrown 0 pR t=normal:darkbrown f=.4 br=1.1 n=1.1
+256 58 side black .05 pL t=thick:black f=.3 br=.9 n=1.0 sk=east bg=.9 e=1.1
+257 44 slick darkbrown .4 f=-.3 br=1.0 n=1.4 h=.5 bg=.8
+258 57 slick silver .1 f=.8 br=.8 n=1.05 bg=.7
+259 61 side darkgrey .1 pL f=.2 br=1.2 n=1.1 bg=1 e=1.1
+260 45 side brown 0 pR t=thick:darkbrown f=0 br=.9 n=1.05 e=1.1
+261 45 slick darkbrown .25 cap=- f=-.2 br=1.3 n=1.1 e=1.1 bg=.8
+262 50 crew grey .15 f=1.0 br=.9 n=1.1 e=1.1
+263 53 short grey 0 cap=c f=.4 br=.9 n=1.1 bg=.8
+264 57 slick black .1 g=horn t=small:black f=.6 br=.8 n=1.0 sk=east
+265 57 slick brown .3 f=.1 br=1.6 n=1.05 bg=.7 e=1.1 eyes=blue
+266 71 side darkgrey .1 pR g=pince t=thick:grey f=.1 br=1.0 n=1.05 sk=east bg=.7
+267 62 short black .1 g=horn f=.4 br=.9 n=1.0 sk=east smile=1 bg=.9
+268 57 side silver .15 pR g=round t=small:grey f=.7 br=1.0 n=1.0
+269 41 side blond .15 pR f=1.0 br=.7 n=1.0 e=1.1
+270 57 back silver .05 t=small:silver f=.4 br=1.0 n=1.0
+271 64 slick darkgrey .45 f=.5 br=.8 n=1.0 e=1.15 bg=.6
+272 42 short brown .05 f=.3 br=.8 n=1.0 e=1.1
+273 65 crew grey .3 t=normal:grey f=.4 br=1.0 n=1.1 bg=.9
+274 46 slick black .05 f=.5 br=1.3 n=1.05 sk=olive
+275 55 crew black .1 t=small:black f=.4 br=.9 n=1.0 sk=east
+276 49 side black 0 pR g=pince f=.2 br=.8 n=1.0 sk=east
+277 40 slick brown .1 pL t=small:sandy g=round f=.2 br=.8 n=1.1 h=.2
+278 64 slick darkgrey .15 t=handle:grey f=.1 br=1.2 n=1.15 bg=.8
+279 52 slick silver .3 t=small:grey f=.6 br=.8 n=1.15 bg=.7
+280 69 side silver .4 pR f=.1 br=1.3 n=1.2 bg=1.1 h=.2
+281 54 side silver .2 t=small:grey f=.1 br=1.1 n=1.2 h=.2 bg=.8 e=1.1
+282 56 side darkbrown .05 pL t=small:darkbrown f=.1 br=1.3 n=1.1 e=1.1 sk=olive
+283 59 crew black .1 pR f=.4 br=.9 n=1.0 sk=east bg=1.1 smile=.1
+284 60 brush darkgrey .05 f=1.4 br=.9 n=1.05 bg=.7
+285 45 slick black .55 f=.3 br=1.4 n=1.1 e=1.1
+286 40 slick darkbrown .7 g=pince f=.8 br=.9 n=1.05 e=1.1
+287 45 slick black .5 t=thick:black f=.5 br=1.3 n=1.05 sk=olive
+288 36 curly sandy 0 f=-.1 br=.9 n=1.15 bg=.5 hv=1.2
+289 55 short sandy .5 f=0 br=.7 n=1.2 h=.1 bg=.8 e=1.15
+290 50 slick darkbrown .5 f=.3 br=1.1 n=1.2 h=.2 bg=.9 e=1.1
+291 44 side brown .35 pL f=.9 br=1.1 n=1.0 smile=.2
+292 49 short darkbrown 0 cap=c t=small:black f=.3 br=1.5 n=1.1 e=1.1
+293 45 side brown 0 pR t=normal:darkbrown f=.1 br=.9 n=1.05 e=1.1
+294 55 wave darkgrey .1 pL f=.1 br=1.2 n=1.05 bg=.8 e=1.1 sk=olive
+295 46 slick black .1 cap=- f=.3 br=.9 n=1.0 sk=east
+296 30 short black 0 cap=c f=-.3 br=1.5 n=1.0 sk=east
+297 69 short darkgrey .6 g=pince b=goatee t=thick:white f=.2 br=.6 n=1.0 sk=east e=1.1
+298 45 short black 0 cap=c g=horn f=.7 br=.9 n=1.0 sk=east
+299 45 side brown .05 pL cap=- f=.1 br=1.1 n=1.1 bg=.8 e=1.1
+300 47 short darkbrown 0 cap=peaked t=small:darkbrown f=.3 br=1.1 n=1.1
+301 46 pomp white .05 f=.4 br=.9 n=1.0 e=1.15 smile=.5
+302 57 crew silver .25 f=-.7 br=.8 n=1.15 bg=1.1 e=1.1
+303 50 side darkbrown .15 pR f=-.3 br=1.0 n=1.15 e=1.15 bg=.7
+304 49 slick blond .35 pR f=-.3 br=.7 n=1.2 h=.1
+305 43 short black .05 t=small:black f=.6 br=1.1 n=1.1 sk=tan e=1.1
+306 57 side silver .15 f=1.2 br=.9 n=1.1 bg=1 e=1.15 sk=olive
+307 62 crew silver .25 g=round f=.1 br=.9 n=1.1 e=1.1
+308 58 short grey .8 g=round f=1.4 br=.9 n=1.15 sk=olive bg=1.1
+309 52 short grey .7 f=.1 br=1.2 n=1.2 h=.2 e=1.15 sk=olive
+310 60 side darkgrey .05 pR f=.2 br=1.2 n=1.0 sk=tan e=1.15
+311 60 slick darkgrey .2 f=.2 br=1.2 n=1.1 sk=olive
+312 43 slick black .05 f=1.2 br=1.3 n=1.1 sk=tan
+313 45 pomp black .3 f=.6 br=.9 n=1.0 sk=east hv=1.1
+314 51 side darkbrown .1 pL t=tooth:darkbrown f=.1 br=.9 n=1.1 e=1.15
+315 42 short brown 0 cap=kepi t=normal:brown f=.1 br=1.1 n=1.15 bg=.7
+316 53 short darkbrown 0 cap=peaked g=dark f=.4 br=1.1 n=1.2 sk=olive
+317 45 slick darkbrown .1 cap=- f=-.7 br=1.1 n=1.4 h=.5 bg=.8 e=1.1
+318 48 crew darkgrey .35 b=full t=thick:grey f=-.1 br=1.1 n=1.15 bg=.8
+319 53 shaved darkgrey .95 f=.9 br=.9 n=1.05 sk=east e=1.1
+321 67 short silver 0 cap=c t=small:silver f=.7 br=.8 n=1.05 bg=.9
+322 62 slick grey .3 g=round f=1.4 br=.8 n=1.1 bg=.8
+323 70 short darkgrey 0 cap=c t=normal:darkbrown f=-.3 br=.9 n=1.0 e=1.15 bg=.8
+324 58 side silver .1 pL g=round f=0 br=.8 n=1.1 e=1.15 bg=.8
+325 55 short black 0 cap=c f=.1 br=.8 n=1.1 sk=tan
+326 66 side darkgrey .05 pL g=round f=.3 br=.9 n=1.05 smile=.4 bg=.7
+327 46 side darkbrown 0 pR f=.1 br=1.3 n=1.0 e=1.1
+328 47 wave black 0 pR b=goatee t=normal:black f=0 br=1.2 n=1.15
+329 18 pomp sandy 0 f=.2 br=.8 n=1.0
+330 60 slick darkgrey .15 f=.6 br=.7 n=1.0 sk=east e=1.1
+331 70 slick darkgrey 0 f=.3 br=1.0 n=1.15 h=.1 bg=.8 chin=.4
+332 59 slick darkbrown .55 g=pince t=thick:darkbrown f=.5 br=1.0 n=1.05 bg=.6
+333 61 slick black .1 f=1.0 br=1.1 n=1.05 bg=1.1
+334 49 slick black .05 t=small:black f=.7 br=1.5 n=1.05 sk=olive
+335 53 crew black .1 cap=- b=goatee t=small:black f=-.1 br=1.3 n=1.3 h=.3 sk=tan bg=.9
+336 23 slick black .85 t=small:black f=-.3 br=1.3 n=1.3 h=.4 sk=olive
+337 58 short darkgrey 0 cap=fez t=thick:black f=.6 br=1.1 n=1.15 sk=tan bg=.9
+338 50 slick grey .7 g=mono f=.5 br=1.2 n=1.15 sk=olive bg=.8
+339 68 wave darkgrey .05 pR t=normal:darkgrey f=-.2 br=1.5 n=1.2 h=.2 bg=.9 e=1.05
+340 55 crew darkgrey .75 t=small:darkbrown f=-.1 br=1.2 n=1.2 h=.2 e=1.2
+341 42 short black 0 cap=c f=.6 br=.8 n=1.0 sk=east
+342 42 pomp darkbrown 0 f=-.1 br=1.0 n=1.0 e=1.15 hv=1.3
+343 37 short brown 0 cap=c f=.3 br=.7 n=1.0
+344 40 short brown 0 cap=soviet f=1.0 br=.8 n=1.0
+345 35 pomp darkbrown 0 f=.1 br=.9 n=1.0 hv=1.3
+346 52 slick black .05 f=.6 br=1.0 n=1.0 sk=east bg=1.1
+347 47 slick darkgrey .45 t=normal:darkgrey f=.1 br=1.2 n=1.2 h=.1 e=1.1
+348 43 side silver .1 pR g=horn f=.3 br=.7 n=1.1
+349 47 short silver .75 f=0 br=.9 n=1.05 bg=1 e=1.25 sk=ruddy
+350 45 slick darkgrey .1 f=-.1 br=1.3 n=1.1 e=1.2 sk=olive bg=.7
+351 45 back grey .05 g=horn f=.4 br=1.3 n=1.0 sk=olive
+352 42 slick darkbrown .35 cap=- f=.2 br=.7 n=1.15 e=1.15 bg=.7
+353 46 short black 0 cap=navycap f=.6 br=1.1 n=1.0 sk=east
+354 79 wave silver .1 b=van t=handle:grey f=-.2 br=1.1 n=1.2 bg=.9
+355 45 side darkgrey .2 pL t=normal:darkgrey f=-.4 br=1.1 n=1.2 h=.3 smile=.3 e=1.1
+356 40 slick darkbrown .55 g=horn f=1.6 br=.9 n=1.0
+357 39 shaved brown 1 cap=- f=1.3 br=.7 n=1.0
+358 42 short black 0 cap=c f=.7 br=1.5 n=1.0 sk=east lp=1.15
+359 33 side black .05 pR g=horn f=-.6 br=.8 n=1.0 sk=east
+360 58 pomp black .05 t=thick:black f=.3 br=1.3 n=1.05 sk=tan bg=.7
+361 50 short black 0 cap=peaked f=.6 br=1.1 n=1.1 sk=olive
+362 53 short silver .8 f=.7 br=1.0 n=1.0 bg=.9
+363 47 slick darkbrown .1 f=.4 br=.8 n=1.0 e=1.1
+364 55 slick grey .55 g=pince f=-.1 br=.8 n=1.1 e=1.1
+365 68 short darkgrey .85 t=small:sandy f=-.1 br=.8 n=1.15 e=1.1
+366 18 pomp black 0 f=-.7 br=1.2 n=1.35 h=.3 sk=olive smile=.4 e=1.1 hv=1.3
+367 58 slick silver .1 cap=- f=.4 br=.9 n=1.3 h=.3 e=1.1 bg=.8
+368 38 short brown 0 cap=kepi t=normal:brown f=-.3 br=1.1 n=1.2 bg=.9 sk=ruddy
+369 84 short white 0 cap=c t=walrus:white f=.1 br=.7 n=1.05 sk=ruddy e=1.1 bg=.8
+370 50 crew darkgrey .1 f=.8 br=.7 n=1.0 sk=tan e=1.15 bg=1
+371 42 curly darkbrown .05 g=round f=-.1 br=1.0 n=1.15 smile=.2
+372 52 slick darkgrey .35 t=thick:darkgrey f=.4 br=1.1 n=1.1 bg=.8 e=1.1
+373 55 shaved silver .9 t=walrus:grey f=.2 br=1.0 n=1.05 e=1.1
+374 67 short silver 0 cap=c t=small:silver f=.1 br=.7 n=1.05 bg=.9 e=1.1
+375 40 slick black .1 f=.3 br=.8 n=1.0 sk=east
+376 41 pomp black .05 f=.3 br=1.1 n=1.05 sk=olive e=1.1
+377 46 side silver .1 pL t=small:darkgrey f=.5 br=1.3 n=1.05 sk=olive
+378 40 slick black .05 f=.3 br=1.1 n=1.1 sk=olive
+379 66 side silver .1 f=.2 br=1.2 n=1.1 sk=olive bg=.9
+380 37 slick darkgrey .1 cap=peaked t=small:sandy f=-.1 br=.9 n=1.1 e=1.1
+381 26 crew black 0 t=small:black f=-.3 br=.7 n=1.05 sk=east
+382 46 side black .05 pR g=horn t=thick:black f=.4 br=1.2 n=1.15 sk=tan bg=.7
+383 57 shaved darkgrey .9 g=pince t=small:darkgrey f=.2 br=.7 n=1.2 bg=1 sk=olive e=1.1
+384 39 slick darkgrey .1 g=round t=small:darkgrey f=.5 br=.9 n=1.1
+386 60 short grey 0 cap=c t=thick:grey f=-.2 br=1.3 n=1.4 h=.5 sk=tan bg=.9 e=1.15
+387 42 slick darkbrown .15 pL f=.5 br=.9 n=1.05 bg=.8 e=1.1
+388 54 slick darkbrown .6 t=normal:darkbrown f=0 br=1.0 n=1.1
+389 51 short darkbrown .8 t=normal:grey f=.4 br=.8 n=1.1
+390 53 slick darkbrown .1 f=.1 br=1.0 n=1.1
+391 45 wave silver .1 pR f=.9 br=1.6 n=1.05 smile=.2
+392 51 slick black .1 f=1.2 br=1.1 n=1.1 sk=fair e=1.1
+393 42 brush darkgrey .1 f=.9 br=1.5 n=1.0 lp=.8
+394 56 pomp darkgrey 0 f=0 br=1.1 n=1.15 h=.1 e=1.1 bg=.8 hv=1.3
+395 59 brush grey .05 g=round t=thick:grey f=.6 br=1.0 n=1.1
+396 57 slick darkbrown .35 g=pince b=van t=handle:darkbrown f=0 br=1.1 n=1.05
+397 57 slick darkbrown .45 g=round t=small:darkgrey f=0 br=.8 n=1.1
+398 60 crew grey .3 f=1.0 br=.8 n=1.0 bg=.8
+399 28 short black 0 cap=turban b=full t=normal:black f=.1 br=1.3 n=1.2 sk=tan
+400 51 slick darkgrey .35 t=small:darkgrey f=.5 br=1.0 n=1.15 h=.2 sk=olive e=1.15
+401 37 pomp black .1 f=.6 br=.8 n=1.0 sk=east hv=1.2
+402 58 slick darkgrey .35 f=-.4 br=.8 n=1.2 bg=.8 e=1.1
+403 61 short grey 0 cap=side t=normal:grey f=.5 br=1.1 n=1.3 h=.2 bg=1 e=1.2 sk=olive
+404 54 shaved black .6 t=small:black f=.3 br=1.1 n=1.0 sk=east e=1.1
+405 56 short black 0 cap=c t=handle2:darkbrown f=.6 br=1.1 n=1.05
+406 44 shaved darkbrown .95 f=.8 br=.7 n=1.0
+407 45 short grey 0 cap=peaked t=small:grey f=0 br=1.0 n=1.15 bg=.7
+408 55 side sandy .1 pL f=-.2 br=1.1 n=1.1 e=1.15
+409 50 curly brown 0 f=.2 br=.9 n=1.0 e=1.1 smile=.1
+410 45 short brown 0 cap=peaked f=.4 br=1.0 n=1.1 e=1.1
+411 48 short silver .1 cap=- f=.4 br=.9 n=1.0 smile=.3 bg=.8
+412 42 slick darkbrown .1 g=horn f=-.1 br=1.0 n=1.15 e=1.1
+413 66 wave silver .1 g=pince t=normal:darkgrey f=.2 br=1.2 n=1.2 h=.2 sk=tan
+414 43 crew black .05 cap=- f=-.2 br=.7 n=1.05 sk=east lp=1.15
+415 52 slick darkbrown .5 f=.1 br=1.1 n=1.1 bg=.6
+416 53 slick darkgrey .15 f=.6 br=.9 n=1.15 bg=.8
+417 68 shaved grey .3 f=0 br=.6 n=1.0 sk=east bg=.9
+418 40 crew black .4 f=-.2 br=.8 n=1.0 sk=east
+419 56 slick darkbrown .4 g=round f=.1 br=1.2 n=1.4 h=.5 sk=olive
+420 56 short silver 0 cap=c t=normal:silver f=1.0 br=1.1 n=1.0 sk=ruddy
+421 64 short silver .75 g=round b=long t=thick:grey f=.3 br=.9 n=1.05
+422 62 side darkgrey .05 pL t=thick:grey f=.7 br=1.3 n=1.15 sk=tan bg=.8
+423 47 side darkgrey .1 pL f=.7 br=.8 n=1.0
+424 53 shaved darkgrey .4 t=small:darkgrey f=1.4 br=.8 n=1.0 sk=east bg=.9
+425 31 curly black 0 t=normal:black g=pince f=-.2 br=1.4 n=1.15 sk=tan hv=1.3
+426 42 pomp brown .15 f=1.1 br=.8 n=1.0 smile=.6
+427 33 shaved black .1 cap=- f=.2 br=1.0 n=1.0 sk=east
+428 57 short darkgrey 0 cap=peaked g=round t=small:darkgrey f=.3 br=1.1 n=1.25 h=.2 sk=olive
+429 44 side darkbrown .1 pR f=.7 br=.9 n=1.0 bg=.7
+430 40 curly darkbrown 0 f=.5 br=1.3 n=1.0 bg=.6
+431 43 short darkbrown 0 cap=side g=round f=.2 br=1.1 n=1.15 sk=olive
+432 66 slick grey .1 f=.8 br=1.0 n=1.15 bg=1 e=1.15 sk=olive
+433 68 crew grey .1 cap=- t=handle:silver f=-.1 br=1.2 n=1.05 bg=1
+434 57 updo grey 0 f=1.1 br=.7 n=.95 smile=.3
+436 55 slick darkbrown .1 t=small:darkbrown f=.2 br=.8 n=1.05 e=1.15
+437 47 side darkbrown .4 pR g=pince t=normal:darkbrown f=.4 br=1.1 n=1.0
+439 57 wave white .25 g=horn f=.1 br=1.0 n=1.15 bg=1 e=1.2 hv=1.3
+440 46 short brown 0 cap=c t=small:brown f=-.4 br=1.0 n=1.25 h=.2
+441 43 pomp darkbrown 0 g=pince t=small:darkbrown f=-.1 br=1.0 n=1.15 e=1.1
+442 57 side darkgrey .05 cap=- f=.1 br=1.0 n=1.15 bg=1 e=1.15
+443 45 slick darkbrown .4 g=round b=goatee t=normal:grey f=.4 br=1.0 n=1.05 e=1.1
+444 48 slick darkgrey .5 f=1.0 br=.9 n=1.1 bg=.8 e=1.1
+445 56 crew grey .35 f=.3 br=.9 n=1.1 e=1.15 bg=.7
+446 53 slick silver .15 f=.3 br=.7 n=1.0 e=1.1 bg=.7
+447 56 side black .25 pR g=horn t=normal:black f=.3 br=.7 n=1.05 sk=east e=1.1 lp=1.15
+448 54 slick black .15 f=.2 br=1.1 n=1.0 sk=east lp=1.1
+449 42 short black 0 cap=peaked t=normal:black f=.5 br=.9 n=1.0 sk=east
+450 59 side silver .1 pR f=-.1 br=.8 n=1.1 h=.1 bg=.8 e=1.1
+451 57 crew grey .3 cap=- g=mono t=small:grey f=0 br=.8 n=1.1 e=1.1
+452 60 shaved grey .35 f=-.5 br=1.0 n=1.2 h=.1 bg=1 e=1.15
+453 56 side darkgrey .05 pL t=normal:grey f=.4 br=1.1 n=1.05 bg=.8
+454 57 short darkgrey .55 f=.3 br=1.0 n=1.05 bg=.9 e=1.1
+455 65 slick brown .55 t=normal:grey f=.4 br=.8 n=1.05
+456 61 pomp white .1 f=.5 br=1.0 n=1.0 bg=1 e=1.1 hv=1.2
+457 61 shaved grey .85 t=normal:darkgrey f=-.1 br=1.0 n=1.1 e=1.15 bg=.8
+458 63 side silver .3 pL f=.9 br=1.0 n=1.0 bg=1
+459 44 pomp white 0 pR f=-.1 br=1.2 n=1.15 bg=.8 hv=1.2
+460 48 short grey .1 cap=peaked t=small:grey f=.7 br=1.1 n=1.05 chin=.5 chinw=1.2
+461 65 slick grey .7 f=1.6 br=.6 n=.95 bg=1 sk=ruddy
+462 57 pomp black .05 g=horn f=.2 br=.9 n=1.0 sk=east
+463 46 shaved darkbrown .2 cap=side t=small:darkbrown f=-.3 br=1.4 n=1.2 bg=.7 e=1.1
+464 47 crew darkbrown .2 cap=- f=.2 br=.9 n=1.1 e=1.1
+465 54 slick darkgrey .15 t=small:darkgrey f=-.1 br=1.2 n=1.25 h=.1 bg=.7
+466 58 crew silver .15 f=.2 br=.7 n=1.05 e=1.15 bg=.7
+467 54 crew darkbrown .2 t=normal:darkbrown f=.5 br=1.0 n=1.05
+468 44 slick darkbrown 0 cap=peaked t=normal:sandy f=-.4 br=1.1 n=1.15
+469 70 short black 0 cap=turban b=full t=thick:black f=-.5 br=1.2 n=1.2 h=.2 sk=tan bg=1
+470 51 side darkbrown .05 pL f=.1 br=1.2 n=1.1 bg=.8
+471 74 crew grey .15 t=handle2:grey f=.3 br=1.0 n=1.0 sk=east bg=.9
+472 46 slick black .4 f=.1 br=1.2 n=1.15 e=1.1
+473 55 slick brown .3 cap=- f=-.1 br=.8 n=1.15 h=.1
+474 57 side darkbrown 0 pL g=pince f=-.5 br=1.0 n=1.3 h=.2 bg=.8 e=1.15
+475 56 slick darkbrown .45 pL f=.6 br=1.1 n=1.05 bg=.9
+476 58 short darkbrown 0 cap=c t=normal:darkbrown f=.1 br=1.3 n=1.25 h=.3 sk=olive e=1.1
+477 70 crew silver .1 t=handle:grey f=0 br=1.1 n=1.1 bg=.8
+478 62 short black .1 cap=- t=handle:black f=.4 br=1.2 n=1.15 h=.2 sk=olive
+479 46 shaved black .1 f=0 br=.7 n=1.0 sk=east
+480 49 shaved black .8 g=round f=.1 br=.7 n=1.0 sk=east e=1.1
+481 53 short darkgrey .7 t=thick:darkgrey f=.2 br=1.0 n=1.15 sk=east bg=.8
+482 50 shaved darkgrey .85 cap=- t=small:darkgrey f=0 br=.9 n=1.0 sk=east smile=.5 e=1.1
+483 39 brush silver 0 cap=- f=-.6 br=.9 n=1.0 sk=east e=1.2
+484 48 crew black .1 cap=- f=.1 br=1.0 n=1.0 sk=east lp=1.1
+485 55 short black 0 cap=peaked t=small:black f=0 br=.9 n=1.0 sk=east
+486 53 crew black .05 t=small:darkgrey f=.8 br=.8 n=1.0 sk=east bg=.8
+487 39 slick black .05 f=.2 br=1.6 n=1.0 sk=east
+488 51 short black 0 cap=c f=.8 br=1.2 n=1.0 sk=east bg=.8
+489 53 crew white .25 t=small:darkgrey f=0 br=1.6 n=1.15 h=.1 sk=olive bg=.8 e=1.1
+490 55 short black 0 cap=fur t=thick:brown f=-.2 br=1.2 n=1.1 sk=olive e=1.1
+491 54 crew darkbrown .15 f=.5 br=1.2 n=1.2 bg=.9 sk=olive e=1.1
+492 50 short brown .65 g=horn f=.5 br=.9 n=1.2 h=.2 sk=olive
+493 42 slick black 0 t=small:black f=.2 br=1.3 n=1.05 sk=east e=1.1
+494 49 shaved darkgrey .55 g=round f=.3 br=.7 n=1.0 sk=east smile=.8 bg=1 e=1.1
+495 60 crew black .2 cap=- t=small:grey f=-.2 br=.9 n=1.0 sk=east bg=1.2 e=1.15
+496 52 short black 0 cap=peaked t=small:black f=-.1 br=.9 n=1.0 sk=east
+497 53 short darkgrey .5 t=thick:black f=.4 br=.9 n=1.05 sk=east
