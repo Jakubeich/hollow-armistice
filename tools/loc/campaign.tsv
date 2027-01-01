@@ -301,23 +301,22 @@ col.until	Do	Until
 col.usage	Využití	Use
 col.used	Spotřeba	Used
 cond.after	nejdřív {0}	not before {0}
-cond.air_cover	vzdušná převaha alespoň {1} %	air superiority at least {1} %
+cond.air_cover	vzdušná převaha: {2} {1} %	air superiority: {2} {1}%
 cond.always	bez podmínky	no condition
-cond.cohesion	soudržnost alespoň {1} %	cohesion at least {1} %
+cond.cohesion	soudržnost: {2} {1} %	cohesion: {2} {1}%
 cond.control	ovládáme místo {0}	we control {0}
 cond.daylight	za denního světla	in daylight
-cond.days	uplynulo dní: {1}	days passed: {1}
-cond.enemy_max	v cíli nejvýš {1} známých nepřátelských divizí	at most {1} known enemy divisions at the target
+cond.days	uplynulé dny: {2} {1}	days passed: {2} {1}
+cond.enemy_max	známé nepřátelské divize v cíli: {2} {1}	known enemy divisions at the target: {2} {1}
 cond.hold_days	držet {1} dní	hold for {1} days
-cond.losses	ztráty alespoň {1} %	losses at least {1} %
+cond.losses	ztráty: {2} {1} %	losses: {2} {1}%
 cond.previous	po dokončení předchozí fáze	after the previous phase is done
-cond.sea_control	ovládáme moře alespoň z {1} %	we control at least {1} % of the sea
-cond.state	celková připravenost alespoň {1} %	overall state at least {1} %
-cond.stock_fuel	palivo alespoň na {1} dní	fuel for at least {1} days
-cond.stock_munitions	munice alespoň na {1} dní	munitions for at least {1} days
-cond.supply	zásobení alespoň {1} %	supply at least {1} %
-cond.weather	počasí a terén: {0}, sjízdnost alespoň {1} %	weather and ground: {0}, passability at least {1} %
-cond.weather_ok	vhodné	suitable
+cond.sea_control	ovládnutí moře: {2} {1} %	control of the sea: {2} {1}%
+cond.state	celková připravenost: {2} {1} %	overall state: {2} {1}%
+cond.stock_fuel	palivo na dny: {2} {1}	days of fuel: {2} {1}
+cond.stock_munitions	munice na dny: {2} {1}	days of munitions: {2} {1}
+cond.supply	zásobení: {2} {1} %	supply: {2} {1}%
+cond.weather	sjízdnost terénu: {2} {1} %	passability of the ground: {2} {1}%
 condn.after	Nejdřív od data	Not before a date
 condn.air_cover	Vzdušná převaha (%)	Air superiority (%)
 condn.always	Bez podmínky	No condition
@@ -325,7 +324,7 @@ condn.cohesion	Soudržnost (%)	Cohesion (%)
 condn.control	Ovládnutí cíle	Control of the target
 condn.daylight	Denní světlo	Daylight
 condn.days	Uplynulé dny	Days passed
-condn.enemy_max	Nejvyšší počet nepřátel	Maximum of enemies
+condn.enemy_max	Známé divize nepřítele v cíli	Known enemy divisions at the target
 condn.hold_days	Držet dní	Hold for days
 condn.losses	Ztráty (%)	Losses (%)
 condn.previous	Předchozí fáze dokončena	Previous phase done
@@ -811,38 +810,60 @@ ofst.Countered	přišel protinávrh	answered by a counter-offer
 ofst.Expired	propadla	expired
 op.abort	Ukončit, když	Abort when
 op.abort_after	Ukončeno: nastal stanovený den	Aborted: the set day came
+op.stop_air_cover	Ukončeno, vzdušná převaha: {0} % (hranice {2} {1} %)	Aborted, air superiority: {0}% (limit {2} {1}%)
 op.abort_air_cover	Ukončeno: vzdušná převaha {0} %	Aborted: air superiority {0} %
 op.abort_always	Ukončeno podle plánu	Aborted as planned
+op.stop_cohesion	Ukončeno, soudržnost: {0} % (hranice {2} {1} %)	Aborted, cohesion: {0}% (limit {2} {1}%)
 op.abort_cohesion	Ukončeno: soudržnost {0} %	Aborted: cohesion {0} %
 op.abort_control	Ukončeno: cíl je ovládnut	Aborted: the target is controlled
 op.abort_daylight	Ukončeno s denním světlem	Aborted at daylight
+op.stop_days	Ukončeno, uplynulé dny: {0} (hranice {2} {1})	Aborted, days passed: {0} (limit {2} {1})
 op.abort_days	Ukončeno po {0} dnech	Aborted after {0} days
+op.stop_enemy_max	Ukončeno, známé nepřátelské divize v cíli: {0} (hranice {2} {1})	Aborted, known enemy divisions at the target: {0} (limit {2} {1})
 op.abort_enemy_max	Ukončeno: počet nepřátel nejvýš {0}	Aborted: at most {0} enemies
 op.abort_hold_days	Ukončeno po {0} dnech držení	Aborted after holding {0} days
+op.stop_losses	Ukončeno, ztráty: {0} % (hranice {2} {1} %)	Aborted, losses: {0}% (limit {2} {1}%)
 op.abort_losses	Ukončeno: ztráty dosáhly {0} %	Aborted: losses reached {0} %
 op.abort_previous	Ukončeno po předchozí fázi	Aborted after the previous phase
+op.stop_sea_control	Ukončeno, ovládnutí moře: {0} % (hranice {2} {1} %)	Aborted, control of the sea: {0}% (limit {2} {1}%)
 op.abort_sea_control	Ukončeno: ovládnutí moře {0} %	Aborted: control of the sea {0} %
+op.stop_state	Ukončeno, celková připravenost: {0} % (hranice {2} {1} %)	Aborted, overall state: {0}% (limit {2} {1}%)
 op.abort_state	Ukončeno: připravenost {0} %	Aborted: overall state {0} %
+op.stop_stock_fuel	Ukončeno, palivo na dny: {0} (hranice {2} {1})	Aborted, days of fuel: {0} (limit {2} {1})
 op.abort_stock_fuel	Ukončeno: palivo na {0} dní	Aborted: fuel for {0} days
+op.stop_stock_munitions	Ukončeno, munice na dny: {0} (hranice {2} {1})	Aborted, days of munitions: {0} (limit {2} {1})
 op.abort_stock_munitions	Ukončeno: munice na {0} dní	Aborted: munitions for {0} days
+op.stop_supply	Ukončeno, zásobení: {0} % (hranice {2} {1} %)	Aborted, supply: {0}% (limit {2} {1}%)
 op.abort_supply	Ukončeno: zásobení {0} %	Aborted: supply {0} %
+op.stop_weather	Ukončeno, sjízdnost terénu: {0} % (hranice {2} {1} %)	Aborted, passability of the ground: {0}% (limit {2} {1}%)
 op.abort_weather	Ukončeno kvůli počasí ({0} %)	Aborted because of weather ({0} %)
 op.retreat_after	Ústup: nastal stanovený den	Retreat: the set day came
+op.back_air_cover	Ústup, vzdušná převaha: {0} % (hranice {2} {1} %)	Retreat, air superiority: {0}% (limit {2} {1}%)
 op.retreat_air_cover	Ústup: vzdušná převaha {0} %	Retreat: air superiority {0} %
 op.retreat_always	Ústup podle plánu	Retreat as planned
+op.back_cohesion	Ústup, soudržnost: {0} % (hranice {2} {1} %)	Retreat, cohesion: {0}% (limit {2} {1}%)
 op.retreat_cohesion	Ústup: soudržnost {0} %	Retreat: cohesion {0} %
-op.retreat_control	Ústup: změna kontroly cíle	Retreat: control of the target changed
+op.retreat_control	Ústup: cíl je ovládnut	Retreat: the target is controlled
 op.retreat_daylight	Ústup s denním světlem	Retreat at daylight
+op.back_days	Ústup, uplynulé dny: {0} (hranice {2} {1})	Retreat, days passed: {0} (limit {2} {1})
 op.retreat_days	Ústup po {0} dnech	Retreat after {0} days
+op.back_enemy_max	Ústup, známé nepřátelské divize v cíli: {0} (hranice {2} {1})	Retreat, known enemy divisions at the target: {0} (limit {2} {1})
 op.retreat_enemy_max	Ústup: počet nepřátel nejvýš {0}	Retreat: at most {0} enemies
 op.retreat_hold_days	Ústup po {0} dnech držení	Retreat after holding {0} days
+op.back_losses	Ústup, ztráty: {0} % (hranice {2} {1} %)	Retreat, losses: {0}% (limit {2} {1}%)
 op.retreat_losses	Ústup: ztráty dosáhly {0} %	Retreat: losses reached {0} %
 op.retreat_previous	Ústup po předchozí fázi	Retreat after the previous phase
+op.back_sea_control	Ústup, ovládnutí moře: {0} % (hranice {2} {1} %)	Retreat, control of the sea: {0}% (limit {2} {1}%)
 op.retreat_sea_control	Ústup: ovládnutí moře {0} %	Retreat: control of the sea {0} %
+op.back_state	Ústup, celková připravenost: {0} % (hranice {2} {1} %)	Retreat, overall state: {0}% (limit {2} {1}%)
 op.retreat_state	Ústup: připravenost {0} %	Retreat: overall state {0} %
+op.back_stock_fuel	Ústup, palivo na dny: {0} (hranice {2} {1})	Retreat, days of fuel: {0} (limit {2} {1})
 op.retreat_stock_fuel	Ústup: palivo na {0} dní	Retreat: fuel for {0} days
+op.back_stock_munitions	Ústup, munice na dny: {0} (hranice {2} {1})	Retreat, days of munitions: {0} (limit {2} {1})
 op.retreat_stock_munitions	Ústup: munice na {0} dní	Retreat: munitions for {0} days
+op.back_supply	Ústup, zásobení: {0} % (hranice {2} {1} %)	Retreat, supply: {0}% (limit {2} {1}%)
 op.retreat_supply	Ústup: zásobení {0} %	Retreat: supply {0} %
+op.back_weather	Ústup, sjízdnost terénu: {0} % (hranice {2} {1} %)	Retreat, passability of the ground: {0}% (limit {2} {1}%)
 op.retreat_weather	Ústup kvůli počasí ({0} %)	Retreat because of weather ({0} %)
 op.add_condition	Přidat podmínku	Add a condition
 op.add_phase	Přidat fázi	Add a phase
@@ -879,21 +900,32 @@ op.units	Divize: {0}	Divisions: {0}
 op.valid	Plán je proveditelný.	The plan can be carried out.
 op.waits	Čeká: {0}	Waiting: {0}
 op.wait_after	Čeká na den {2}	Waiting for {2}
+op.need_air_cover	Vzdušná převaha: teď {0} %, potřeba {3} {1} %	Air superiority: now {0}%, needed {3} {1}%
 op.wait_air_cover	Vzdušná převaha je {0} %, potřeba {1} %	Air superiority is {0} %, needed {1} %
 op.wait_always	Bez podmínky	No condition
+op.need_cohesion	Soudržnost: teď {0} %, potřeba {3} {1} %	Cohesion: now {0}%, needed {3} {1}%
 op.wait_cohesion	Soudržnost je {0} %, potřeba {1} %	Cohesion is {0} %, needed {1} %
 op.wait_control	Cílové místo zatím neovládáme	We do not control the place yet
 op.wait_daylight	Čeká na denní světlo	Waiting for daylight
+op.need_days	Uplynulé dny: teď {0}, potřeba {3} {1}	Days passed: now {0}, needed {3} {1}
 op.wait_days	Uplynulo dní {0} z {1}	Days passed {0} of {1}
+op.need_enemy_max	Známé nepřátelské divize v cíli: teď {0}, potřeba {3} {1}	Known enemy divisions at the target: now {0}, needed {3} {1}
 op.wait_enemy_max	V cíli je známých divizí {0}, dovoleno {1}	Known divisions at the target {0}, allowed {1}
 op.wait_hold_days	Drží se {1} dní	Holding for {1} days
+op.need_losses	Ztráty: teď {0} %, potřeba {3} {1} %	Losses: now {0}%, needed {3} {1}%
 op.wait_losses	Ztráty jsou {0} %, hranice {1} %	Losses are {0} %, threshold {1} %
 op.wait_previous	Předchozí fáze neskončila	The previous phase has not finished
+op.need_sea_control	Ovládnutí moře: teď {0} %, potřeba {3} {1} %	Control of the sea: now {0}%, needed {3} {1}%
 op.wait_sea_control	Moře ovládáme z {0} %, potřeba {1} %	We control {0} % of the sea, needed {1} %
+op.need_state	Celková připravenost: teď {0} %, potřeba {3} {1} %	Overall state: now {0}%, needed {3} {1}%
 op.wait_state	Připravenost je {0} %, potřeba {1} %	Overall state is {0} %, needed {1} %
+op.need_stock_fuel	Palivo na dny: teď {0}, potřeba {3} {1}	Days of fuel: now {0}, needed {3} {1}
 op.wait_stock_fuel	Palivo je na {0} dní, potřeba {1}	Fuel lasts {0} days, needed {1}
+op.need_stock_munitions	Munice na dny: teď {0}, potřeba {3} {1}	Days of munitions: now {0}, needed {3} {1}
 op.wait_stock_munitions	Munice je na {0} dní, potřeba {1}	Munitions last {0} days, needed {1}
+op.need_supply	Zásobení: teď {0} %, potřeba {3} {1} %	Supply: now {0}%, needed {3} {1}%
 op.wait_supply	Zásobení je {0} %, potřeba {1} %	Supply is {0} %, needed {1} %
+op.need_weather	Sjízdnost terénu: teď {0} %, potřeba {3} {1} %	Passability of the ground: now {0}%, needed {3} {1}%
 op.wait_weather	Sjízdnost je {0} %, potřeba {1} %	Passability is {0} %, needed {1} %
 opk.gather	Soustředění	Gathering
 opk.gather.d	Divize se přesunou do výchozích míst.	Divisions move to starting places.
@@ -904,7 +936,7 @@ opk.exploit.d	Rychlé divize postupují do hloubky.	Fast divisions advance in de
 opk.hold	Udržení	Hold
 opk.hold.d	Divize se zakopou a drží dosažená místa.	Divisions dig in and hold the places reached.
 opk.air	Letecká podpora	Air support
-opk.air.d	Křídla v dosahu dostanou úkol nad cílovým krajem.	Wings within range get a mission over the target region.
+opk.air.d	Vybraná křídla dostanou úkol nad cílovým krajem nebo mořem. Nad pevninou létají nad celou leteckou oblastí kraje.	The chosen wings get a mission over the target region or sea. Over land they fly over the whole air zone of the region.
 opk.landing	Vylodění	Landing
 opk.landing.d	Divize se nalodí a vylodí na vybraném pobřeží. Potřebuje dopravní lodě a volné moře.	Divisions embark and land on the chosen coast. Needs transport ships and a free sea.
 opk.withdraw	Stažení	Withdrawal
@@ -1388,3 +1420,32 @@ err.goals_count	Vyberte právě tři cíle	Choose exactly three goals
 cmdname.goals	Výběr strategických cílů	Choice of strategic goals
 fx.bloc	vlády směru {0}	governments: {0}
 in.development	Rozvoj kraje	Development of the region
+cond.lasting	{0}, po dobu {1} h	{0}, for {1} h
+cond.not	neplatí: {0}	not true: {0}
+cond.target	cíl	the target
+opc.ge	alespoň	at least
+opc.gt	víc než	more than
+opc.le	nejvýš	at most
+opc.lt	méně než	less than
+opc.eq	přesně	exactly
+opc.ne	neplatí	is not true
+opc.yes	platí	is true
+op.wait_hours	{0}: platí {1} h z potřebných {2} h	{0}: true for {1} h of the {2} h needed
+op.wait_not	Čeká, až přestane platit: {0}	Waiting until this is no longer true: {0}
+op.abort_not	Ukončeno, přestalo platit: {0}	Aborted, no longer true: {0}
+op.retreat_not	Ústup, přestalo platit: {0}	Retreat, no longer true: {0}
+op.hours_tip	Kolik hodin bez přestávky musí podmínka platit. Nula znamená hned.	How many hours without a break the condition has to hold. Zero means at once.
+op.start_tip	Fáze začne, až platí všechny podmínky.	The phase starts when all conditions hold.
+op.end_tip	Operace skončí, jakmile platí jedna z podmínek. Divize zůstanou na místě.	The operation ends as soon as one of the conditions holds. Divisions stay where they are.
+op.retreat_tip	Operace skončí, jakmile platí jedna z podmínek, a divize ustoupí k nejbližšímu skladu.	The operation ends as soon as one of the conditions holds and divisions withdraw to the nearest depot.
+op.ends_now	Už teď platí, operace by hned skončila: {0}	Already true, the operation would end at once: {0}
+op.picking_air	Klikněte na kraj nebo moře v mapě	Click a region or a sea on the map
+op.land_target	Divize potřebují cíl na pevnině	Divisions need a target on land
+op.place_air	{0} (oblast {1})	{0} (zone {1})
+op.wings	Křídla: {0}	Wings: {0}
+op.take_wings	Vzít všechna v dosahu ({0})	Take all in range ({0})
+op.take_wings_tip	Přiřadí všechna křídla, která k cíli doletí a umějí tam létat.	Assigns all wings that can reach the target and have a mission there.
+op.no_wings_tip	Odebrat všechna křídla	Remove all wings
+op.wings_none	Náš stát nemá žádné křídlo.	Our state has no wing.
+op.wings_aim	Nejdřív vyberte cíl, pak hra ukáže, která křídla k němu doletí.	Choose a target first, then the game shows which wings can reach it.
+op.phase_air	{0}, křídel {1}. {2}	{0}, wings {1}. {2}

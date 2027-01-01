@@ -4,6 +4,7 @@ using System.Linq;
 using Godot;
 using HollowArmistice.Client.Map;
 using HollowArmistice.Client.UI;
+using HollowArmistice.Simulation.Rules;
 using HollowArmistice.Simulation.Training;
 
 namespace HollowArmistice.Client.Training;
@@ -20,7 +21,7 @@ public partial class TrainingMap : MapCanvas
     {
         base._Ready();
         Bounds = new(-14, -14, 130, 88); MinZoom = 6; MaxZoom = 60; Zoom = TargetZoom = 11; Center = new(52, 30);
-        World.AddChild(new Relief());
+        World.AddChild(new Relief()); AddChild(Models); Models.ShowBehindParent = false;
     }
     public override void _Process(double dt) { base._Process(dt); World.Position = Size / 2 - Center * Zoom; World.Scale = new(Zoom, Zoom); }
 
@@ -56,13 +57,14 @@ public partial class TrainingMap : MapCanvas
             }
             DrawMultiline([.. thin], new Color("2E2616", 0.26f), -1); DrawMultiline([.. thick], new Color("2E2616", 0.5f), -1);
             var rng = new Random(4);
-            for (int i = 0; i < 420; i++)
+            var trees = new List<Vector2>(); for (int i = 0; i < 420; i++)
             {
                 float x = rng.NextSingle() * 130 - 14, y = rng.NextSingle() * 88 - 14;
                 bool forest = (x < 26 && y < 10) || (x is > 50 and < 66 && y < 8) || (x > 78 && y > 32) || (x < 22 && y > 44) || (x is > 38 and < 62 && y > 50);
                 if (!forest) continue;
-                DrawLine(new(x, y), new(x, y + 0.7f), new Color("2A3018"), 0.14f); DrawColoredPolygon([new(x - 0.55f, y + 0.2f), new(x + 0.55f, y + 0.2f), new(x, y - 1.1f)], new Color("34431F"));
+                trees.Add(new(x, y));
             }
+            Trees(this, trees, 2.4f);
         }
     }
 
@@ -70,7 +72,7 @@ public partial class TrainingMap : MapCanvas
 
     public override void _Draw()
     {
-        var s = Sim.S; int day = Sim.Day; float z = Zoom / 11f;
+        var s = Sim.S; int day = Sim.Day; float z = Zoom / 11f; Models.Clear();
         // river, wider while the flood lasts
         bool flood = !s.PhaseTwo && day >= 3; bool rising = !s.PhaseTwo && day == 2;
         var curve = Smooth(River).Select(ToScreen).ToArray();
@@ -79,6 +81,8 @@ public partial class TrainingMap : MapCanvas
         DrawString(Ui.Title, ToScreen(new(25.6f, 52)), App.T("lhota.river"), HorizontalAlignment.Left, -1, Ui.Fs(13), new Color("C9DCEA"));
         if (s.PhaseTwo) foreach (var f in Sim.Def.PhaseTwo!.Footpaths) DrawDashedLine(P(f.From), P(f.To), new Color(Ui.Text, 0.55f), 1.5f, 6);
 
+        // bridge symbol where the line crosses the river
+        var br = ToScreen(new(28.4f, 30)); float bw = 78 * z; if (flood) DrawArc(br, bw * 0.42f, 0, MathF.Tau, 40, Ui.Bad, 3, true); DrawTextureRect(Art.Of(Bld.Bridge, 76), new(br - new Vector2(bw, bw) / 2, new(bw, bw)), false);
         foreach (var c in Sim.Connections())
         {
             int cap = Sim.CapacityOn(c.Id, day); bool planned = c.Requires != null && !s.Completed.Contains(c.Requires); bool sel = Selected == "conn:" + c.Id;
@@ -89,26 +93,25 @@ public partial class TrainingMap : MapCanvas
                 int used = s.InTransit.Where(x => x.Path.Contains(c.Id)).Sum(x => x.Quantity); var col = planned ? Ui.Gold : cap == 0 ? Ui.Bad : used >= cap && used > 0 ? Ui.Bad : Ui.Text;
                 if (sel) DrawLine(a, b, new Color(Ui.Gold, 0.6f), 13, true);
                 Track(a, b, col, planned);
-                if (!planned && Zoom > 7) Tag(a.Lerp(b, c.Id == "town_road" ? 0.66f : 0.5f) + new Vector2(0, -16), $"{used}/{cap}", used >= cap && used > 0 ? Ui.Bad : Ui.Text);
+                if (!planned && Zoom > 7) Tag(a.Lerp(b, c.Id == "town_road" ? 0.66f : 0.5f) + new Vector2(0, c.Id == "bridge" ? -46 * z : -16), $"{used}/{cap}", used >= cap && used > 0 ? Ui.Bad : Ui.Text);
                 if (planned && s.Project != null) Tag((a + b) / 2 + new Vector2(0, -16), $"{s.Project.Work}/{s.Project.Cost}", Ui.Gold);
             }
         }
-        // bridge symbol where the line crosses the river
-        var br = ToScreen(new(28.4f, 30)); DrawRect(new(br - new Vector2(17, 7) * z, new Vector2(34, 14) * z), Ui.Win); DrawRect(new(br - new Vector2(17, 7) * z, new Vector2(34, 14) * z), flood ? Ui.Bad : Ui.Text, false, 2);
-        for (int i = -1; i <= 1; i++) DrawLine(br + new Vector2(i * 9, -7) * z, br + new Vector2(i * 9, 7) * z, flood ? Ui.Bad : Ui.Text, 1.5f);
-
         foreach (var sh in s.InTransit)
         {
             if (sh.Path.Length == 0) continue;
             float t = Math.Clamp((s.Clock.Hour - sh.DepartHour + (float)Host.SubHour) / (sh.ArriveHour - sh.DepartHour), 0, 0.999f) * sh.Path.Length; int leg = (int)t;
             var c = Sim.Connections().First(x => x.Id == sh.Path[leg]); var p = P(c.From).Lerp(P(c.To), t - leg);
-            DrawCircle(p, 11, Ui.Plate); DrawArc(p, 11, 0, MathF.Tau, 24, sh.For == "town" ? Ui.Accent : Ui.Red, 3, true); Text(p + new Vector2(0, 5), sh.Quantity.ToString(), 12, Ui.Text, true);
+            Models.Add("train", p + new Vector2(0, 14), 30, P(c.To) - P(c.From), sh.For == "town" ? Ui.Accent : Ui.Red, Pose.March); Tag(p + new Vector2(0, -26), sh.Quantity.ToString(), sh.For == "town" ? Ui.Accent : Ui.Red);
         }
         foreach (var n in Sim.Def.Nodes) Node(n);
         foreach (var u in s.Units) if (!u.Destroyed) Unit(u);
-        DrawSelectionBox();
+        Models.Stage(); DrawSelectionBox();
     }
+    readonly Figures Models = new();
 
+    /// <summary>Modelled firs, the nearer ones in front.</summary>
+    public static void Trees(Node2D on, IEnumerable<Vector2> at, float h) { var t = Renders.Full("events/pine.webp"); on.TextureFilter = CanvasItem.TextureFilterEnum.LinearWithMipmaps; float w = h * t.GetWidth() / t.GetHeight(); foreach (var p in at.OrderBy(p => p.Y)) on.DrawTextureRect(t, new(p.X - w / 2, p.Y - h * 0.93f, w, h), false); }
     static List<Vector2> Smooth(Vector2[] p)
     {
         var r = new List<Vector2>();
@@ -128,9 +131,7 @@ public partial class TrainingMap : MapCanvas
     {
         var s = Sim.S; var p = P(n.Id); bool own = Sim.Owner(n.Id) == "player"; var col = own ? Ui.Accent : Ui.Bad; float r = 19 * (float)App.I.Settings.MarkerScale;
         if (Selected == "node:" + n.Id) DrawCircle(p, r + 6, new Color(Ui.Gold, 0.55f));
-        DrawCircle(p, r, Ui.Plate); DrawArc(p, r, 0, MathF.Tau, 40, col, 3, true);
-        string icon = n.Id switch { "brod" => "depot", "hradek" => "town", "sedlo" => "fort", "stran" => "flag", "pila" => "mine", _ => "rail" };
-        DrawTextureRect(Icons.Get(icon, 24, col), new(p - new Vector2(12, 12), new(24, 24)), false);
+        var place = Art.Of(n.Id switch { "brod" => Bld.Warehouse, "hradek" => Bld.TrainingCentre, "sedlo" => Bld.Fort, "stran" => Bld.ArmyBase, _ => Bld.Railway }, 76); if (n.Id == "pila") place = Art.Of(Good.Timber, 76); if (n.Id == "hradek") place = Renders.Get("buildings/Town.webp", 76); float w = 76 * (float)App.I.Settings.MarkerScale; DrawArc(p, r + 4, 0, MathF.Tau, 40, col, 3, true); DrawTextureRect(place, new(p - new Vector2(w, w) / 2, new(w, w)), false);
         Text(p + new Vector2(0, r + 20), n.Name, 17, Ui.Text, true);
         string sub = n.Id switch
         {
@@ -150,6 +151,7 @@ public partial class TrainingMap : MapCanvas
     {
         if (u.Side == "enemy" && !Host.Sees(u)) return;
         var p = UnitPos(u); var col = u.Side == "player" ? Ui.Accent : Ui.Bad; var r = new Rect2(p - new Vector2(21, 14), new(42, 28));
+        var way = u.Target != null ? P(u.Target) - p : u.Edge != null ? new Vector2(1, 0.2f) : new Vector2(u.Side == "player" ? 0.6f : -0.6f, 0.7f); Models.Add("infantry", p + new Vector2(0, -15), 46, way, col, u.Active ? Pose.Fight : u.Edge != null || u.Target != null ? Pose.March : Pose.Stand, 1, (int)(Simulation.Core.StableHash.Of(u.Id) % 7));
         if (Units.Contains(u.Id)) DrawRect(r.Grow(4), Ui.Gold);
         DrawRect(r, Ui.Plate); DrawRect(r, col, false, 2.5f);
         if (u.Type == "recon") DrawLine(r.Position + new Vector2(0, 28), r.Position + new Vector2(42, 0), col, 1.5f, true); else { DrawLine(r.Position, r.End, col, 1.5f, true); DrawLine(r.Position + new Vector2(0, 28), r.Position + new Vector2(42, 0), col, 1.5f, true); }

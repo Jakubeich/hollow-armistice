@@ -17,7 +17,7 @@ public partial class App : Control
     public const string Version = "0.9.0";
     public static App I = null!;
     /// <summary>An automatic save that is still being written is finished before the program ends.</summary>
-    public override void _ExitTree() { Saves?.Finish(); base._ExitTree(); Skin.Forget(); Icons.Forget(); HollowArmistice.Client.World.Flags.Forget(); }
+    public override void _ExitTree() { Saves?.Finish(); base._ExitTree(); Skin.Forget(); Icons.Forget(); Renders.Forget(); HollowArmistice.Client.Map.FigureModel.Forget(); HollowArmistice.Client.World.Flags.Forget(); }
     public Settings Settings = new();
     public DataFiles Data = null!;
     public Localizer Loc = null!;
@@ -39,9 +39,14 @@ public partial class App : Control
     public static string Plain(string s) => Words.Plain(s);
     public static bool En => I.Loc.Language == "en";
 
+    bool _quitting;
+    /// <summary>The only way out of the program. Sounds stop first; the mixer needs a moment to release them.</summary>
+    public async void Quit(int code = 0) { if (_quitting) return; _quitting = true; Audio?.Close(); await ToSignal(GetTree().CreateTimer(0.15), SceneTreeTimer.SignalName.Timeout); GetTree().Quit(code); }
+    public override void _Notification(int what) { if (what == NotificationWMCloseRequest) Quit(); }
+
     public override void _Ready()
     {
-        I = this;
+        I = this; GetTree().AutoAcceptQuit = false;
         Settings = Settings.Load();
         var args = OS.GetCmdlineUserArgs();
         if (args.Contains("--fresh")) Settings = new();
@@ -67,7 +72,9 @@ public partial class App : Control
         _layer.SetAnchorsPreset(LayoutPreset.FullRect); _layer.ZIndex = 100;
         ApplySettings();
         AddChild(_layer); AddChild(Tips);
-        Audio = new AudioDirector(); AddChild(Audio);
+        // SOUND OFF: all music and sound effects are switched off for now. To bring them back, uncomment this line
+        // and the other places marked SOUND OFF (SettingsScreen.cs, AutoTest.cs).
+        // Audio = new AudioDirector(); AddChild(Audio);
         GetWindow().Title = T("game.title");
         GetWindow().MinSize = new(1100, 650);
         Show(new MainMenu());

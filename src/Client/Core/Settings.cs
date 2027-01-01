@@ -15,6 +15,8 @@ public sealed class Settings
     public bool ReducedMotion { get; set; }
     public double CameraSpeed { get; set; } = 1.0;
     public double MarkerScale { get; set; } = 1.0;
+    /// <summary>3D models of units on the maps; without them only the counters are drawn.</summary>
+    public bool MapModels { get; set; } = true;
     public int MinAlertLevel { get; set; }              // hide alerts below this level
     public List<string> AutoPause { get; set; } = ["decision", "critical", "war", "battle_end"];
     public double Music { get; set; } = 0.5;

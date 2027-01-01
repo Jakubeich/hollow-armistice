@@ -83,6 +83,8 @@ set.c3	Pro tritanopii	Tritanopia
 set.c4	Vysoký kontrast	High contrast
 set.marker	Velikost mapových značek	Map marker size
 set.fullscreen	Celá obrazovka	Full screen
+set.models	Modely na mapě	Models on the map
+set.models_note	trojrozměrní vojáci, tanky, lodě a letadla	three-dimensional soldiers, tanks, ships and aircraft
 set.motion	Omezit animace	Reduce motion
 set.motion_note	bez plynulých přejezdů a pohybu pozadí	no smooth camera or moving background
 set.music	Hudba	Music

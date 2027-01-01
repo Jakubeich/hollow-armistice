@@ -10,9 +10,16 @@ Vydáno 30. 12. 2026. Obsahuje všechny hlavní systémy hry. Označení 1.0 zat
 - **Zimní kongres**: vyjednávání tří stran.
 - Hra 2–8 hráčů, dvě ukázkové modifikace a editor krátkých scénářů.
 
+## Opravy v sestavení z 1. 1. 2027
+
+- Letecká fáze operace používá křídla, která jí přidělíte, a bez letu neskončí úspěchem. Cíl je přesně ten kraj nebo moře, na které kliknete.
+- U podmínek operace volíte porovnání a počet hodin, po které musí platit. Ústup tak nastane při poklesu soudržnosti nebo zásobení, ne u jednotek v plné síle.
+- Hra po sobě při ukončení uklidí paměť.
+- Uložené hry z předchozího sestavení 0.9.0 se otevřou.
+
 ## Rozhraní
 
-Ovládání a rozložení se řídí hrou Hearts of Iron IV: okna vlevo, armády vpravo, velitelé dole, režimy mapy vpravo dole. Všechny ikony, rámy a portréty jsou vlastní. Mapu posouvá WASD, okna otevírají klávesy Q, E, R, T, Y, U, I, O. Stejně se řídí i velení: bojové plány se kreslí na mapě pravým tlačítkem, generálové se přidělují kliknutím na portrét a letadla i lodě dostávají mise z lišty dole. Bitvy mají taktiky a protitahy, tanky, letadla i lodě se navrhují po modulech a vzory divizí stojí zkušenosti armády. Každá divize má velitele a pamatuje si své činy; udělíte jí medaili a zkušeného velitele povýšíte na generála. Vlády řízené počítačem hrají podle stejných pravidel. Postup je v příručce a v encyklopedii (F1).
+Ovládání a rozložení se řídí hrou Hearts of Iron IV: okna vlevo, armády vpravo, velitelé dole, režimy mapy vpravo dole. Všechny ikony, rámy a portréty jsou vlastní; portréty, zbraně, budovy a vojáci na mapě jsou 3D modely. Figurky na mapě se dají v Nastavení vypnout. Mapu posouvá WASD, okna otevírají klávesy Q, E, R, T, Y, U, I, O. Stejně se řídí i velení: bojové plány se kreslí na mapě pravým tlačítkem, generálové se přidělují kliknutím na portrét a letadla i lodě dostávají mise z lišty dole. Bitvy mají taktiky a protitahy, tanky, letadla i lodě se navrhují po modulech a vzory divizí stojí zkušenosti armády. Každá divize má velitele a pamatuje si své činy; udělíte jí medaili a zkušeného velitele povýšíte na generála. Vlády řízené počítačem hrají podle stejných pravidel. Postup je v příručce a v encyklopedii (F1).
 
 Hollow Armistice není spojená se společností Paradox Interactive.
 

@@ -47,6 +47,8 @@ public partial class AudioDirector : Node
         v.Bus = AlertSounds.Contains(name) ? "Alerts" : "Actions"; v.Stream = s; v.Play();
     }
     public bool Playing => _music.Playing; public string Heard => string.Join(",", _ambient.Where(a => a.Value.Playing).Select(a => a.Key)); public void Silence() { foreach (var k in _ambient.Keys) _ambientTarget[k] = 0; }
+    /// <summary>Stops every sound for good, so that the engine can let go of it before the program ends.</summary>
+    public void Close() { SetProcess(false); _music.Finished -= NextTrack; foreach (var p in _voices.Concat(_ambient.Values).Append(_music)) { p.Stop(); p.Stream = null; } _cache.Clear(); }
     public void SetMood(string mood) { if (_mood == mood) return; _mood = mood; _track = 0; NextTrack(); }
     void NextTrack()
     {

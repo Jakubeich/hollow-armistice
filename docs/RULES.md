@@ -46,6 +46,12 @@ Ztráta soudržnosti za hodinu je `min(8, 2 × tlak soupeře / vlastní odpor)`.
 
 **Operace** mají fáze. Fáze začne, když platí její podmínky: zásoby, soudržnost, stav, počasí, denní světlo, kontrola území, krytí ze vzduchu, vláda na moři, nejvyšší ztráty, datum a další. Nesplněný rozkaz vždy uvede podmínku a její současnou hodnotu.
 
+- **Porovnání.** Číselná podmínka se porovnává slovy alespoň (`>=`), víc než (`>`), nejvýš (`<=`), méně než (`<`) nebo přesně (`=`), podmínka ano/ne slovy platí a neplatí. Nová podmínka zahájení čeká na dobrý stav (soudržnost alespoň 70 %), nová podmínka ukončení a ústupu na špatný (soudržnost méně než 30 %). Ztráty a čas ukončují fázi, když narostou.
+- **Doba trvání.** Podmínka může platit až po zadaném počtu hodin bez přestávky (nejvýš 240). Jedna hodina, kdy neplatí, počítání vrátí na začátek. Pauza operace se do doby nepočítá. Příklad: ustoupit, když soudržnost klesne pod 30 %, nebo když je zásobení šest hodin pod 50 %.
+- **Jedna nebo všechny.** Fáze začne, až platí všechny podmínky zahájení. Na ukončení nebo ústup stačí jedna.
+- **Cíle.** Pozemní fáze míří na sektory. Letecká fáze míří na kraje, nebo na moře. Nad pevninou křídla létají nad celou leteckou oblastí kraje. Neplatný cíl se neschválí.
+- **Letecká fáze** potřebuje přiřazená křídla. Úkol dostanou podle druhu letadel: stíhačky vzdušnou převahu, bombardéry podporu vojsk, průzkum průzkum, námořní letadla nad mořem hlídku. Schválí se, jen když aspoň jedno křídlo k cíli doletí a úkol umí. Dokončí se, až křídla úkol plní stanovený počet dní (bez zadání tři). Hodiny bez paliva, dráhy nebo letadel se nepočítají; čekání na počasí ano. Když křídla nelétají ani dva týdny po termínu, fáze se nezdaří. Po úspěchu křídla v úkolu pokračují, po neúspěchu nebo zrušení odpočívají.
+
 **Bojové plány hráče:**
 
 - Divize s rozkazem v plánu drží svá místa. Když má plán útok a neběží, roste jí bonus nejméně o 2,4 % denně do stropu 15 až 30 %; rychlost i strop zvyšuje plánování velitele, strop také doktríny. Po spuštění plánu bonus klesá o 0,8 % denně.

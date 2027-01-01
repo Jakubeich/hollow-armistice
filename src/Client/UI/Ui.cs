@@ -111,6 +111,8 @@ public static class Ui
     public static T Expand<T>(this T c, bool v = false) where T : Control { c.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill; if (v) c.SizeFlagsVertical = Control.SizeFlags.ExpandFill; return c; }
     public static T Min<T>(this T c, float w, float h = 0) where T : Control { c.CustomMinimumSize = new(w, h); return c; }
     public static T Tip<T>(this T c, string t) where T : Control { c.TooltipText = t; c.MouseFilter = Control.MouseFilterEnum.Stop; return c; }
+    /// <summary>Takes this control, or another one instead of it. The one that is not used is freed, because outside the tree nobody else would do it.</summary>
+    public static Control Or(this Control c, bool instead, Func<Control> other) { if (!instead) return c; c.Free(); return other(); }
     public static Control Gap(float h = 6, float w = 0) => new Control { CustomMinimumSize = new(w, h), MouseFilter = Control.MouseFilterEnum.Ignore };
     public static Control Spacer() => new Control { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill, MouseFilter = Control.MouseFilterEnum.Ignore };
     public static ColorRect Line() => new ColorRect { Color = new Color(0, 0, 0, 0.6f), CustomMinimumSize = new(0, 1) };

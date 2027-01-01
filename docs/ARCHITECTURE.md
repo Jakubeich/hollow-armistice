@@ -11,6 +11,8 @@
 | `src/Runner` | konzolové běhy, měření, porovnání, přehrání | všechny kromě Client |
 | `tests` | xUnit | Simulation, Content, Session |
 
+Obrázky a modely klienta vyrábějí skripty v `tools/models`, viz [MODELS.md](MODELS.md).
+
 Klient nikdy nemění stav přímo. Každé rozhodnutí je `Command`, který projde `CommandSystem.Submit`, a výsledek se vrátí jako `CommandResult` s důvodem. Stejnou cestou jdou rozkazy v síťové hře i při přehrání.
 
 ## Opakovatelnost

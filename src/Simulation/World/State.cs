@@ -139,8 +139,12 @@ public sealed class Promise
     public int Id; public short Country; public string Party = ""; public int PartyRef = -1; public string Kind = ""; public Good Good; public Bld Building; public int Region = -1; public long Amount, Done; public long Created, Deadline; public PromiseState State; public int Reward = 30, Penalty = 45; public long Funds; public List<PromiseVersion> Versions = []; public bool Rewarded; public long Deposit; public string Why = ""; public int Baseline; public long LastHour = -1; public string Batch = "";
 }
 
-public sealed class Condition { public string Op = ""; public string Arg = ""; public int Value; }
-public sealed class Phase { public string Name = ""; public string Kind = "advance"; public int[] Units = []; public int[] Targets = []; public List<Condition> Start = [], Abort = [], Retreat = []; public int State; public long StartedAt = -1, EndedAt = -1; }
+/// <summary>Cmp compares the measured value with Value: ">=", ">", "<=", "<", "="; for yes/no conditions "=" and "!=". Empty means the usual one, see OperationSystem.Compare.
+/// Hours is how long it has to hold without a break, Since the hour when it began to hold.</summary>
+public sealed class Condition { public string Op = ""; public string Arg = ""; public int Value; public string Cmp = ""; public int Hours; public long Since = -1; }
+/// <summary>What the numbers in Phase.Targets mean. Auto is a region for an air phase and a sector for every other one. Wings over a region fly over its whole air zone.</summary>
+public enum PlaceKind : byte { Auto, Sector, Region, Sea }
+public sealed class Phase { public string Name = ""; public string Kind = "advance"; public int[] Units = []; public int[] Targets = []; public List<Condition> Start = [], Abort = [], Retreat = []; public int State; public long StartedAt = -1, EndedAt = -1; public PlaceKind Place; /* hours in which at least one wing of an air phase carried out its mission */ public int Flown; }
 public enum OpState : byte { Draft, Approved, Preparing, Waiting, Running, Paused, Done, Failed, Cancelled }
 public sealed class Operation { public int Id; public short Country; public string Name = ""; public OpState State; public int Army = -1; public List<Phase> Phases = []; public int Current; public int Risk = 500; public List<LogEntry> Log = []; public int[] Reserve = []; public long Created; public Msg Blocked = new("op.ok"); public bool Ai; public long StartMen; public int TransportShare; public int[] Joint = []; public int Landing = -1; public long Deadline = -1; }
 

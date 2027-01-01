@@ -84,6 +84,8 @@
 "set.c4": "High contrast",
 "set.marker": "Map marker size",
 "set.fullscreen": "Full screen",
+"set.models": "Models on the map",
+"set.models_note": "three-dimensional soldiers, tanks, ships and aircraft",
 "set.motion": "Reduce motion",
 "set.motion_note": "no smooth camera or moving background",
 "set.music": "Music",

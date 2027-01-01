@@ -109,21 +109,16 @@ public partial class WorldScreen
     }
 }
 
-/// <summary>Strip of country in the head of a panel, drawn from terrain, weather and daylight.</summary>
+/// <summary>Strip of country in the head of a panel: modelled ground in front of a sky painted from weather and daylight.</summary>
 public partial class Landscape : Control
 {
     public Terrain Terrain; public Weather Weather; public bool Town, Night;
-    public Landscape() { ClipContents = true; SizeFlagsHorizontal = SizeFlags.ExpandFill; }
+    public Landscape() { ClipContents = true; SizeFlagsHorizontal = SizeFlags.ExpandFill; TextureFilter = TextureFilterEnum.LinearWithMipmaps; }
     public override void _Draw()
     {
-        float w = Size.X, h = Size.Y; bool grey = Weather is not (Weather.Clear or Weather.Heat), snow = Weather is Weather.Snow or Weather.Frost || Terrain == Terrain.Tundra; Color top = Night ? new("0E1420") : grey ? new("4C5254") : new("5C7E93"), low = Night ? new("27303B") : grey ? new("8B8A80") : new("CDBE94");
-        for (int i = 0; i < 24; i++) DrawRect(new(0, h * i / 24, w, h / 24 + 1), top.Lerp(low, i / 23f)); if (!grey) DrawCircle(new(w * 0.78f, h * 0.24f), h * 0.09f, Night ? new("D9D6C4") : new("F4E3A8"));
-        Color far = low.Lerp(new("3A4A44"), 0.5f), near = Terrain switch { Terrain.Desert => new("A98A55"), Terrain.Marsh => new("4F5B40"), Terrain.Jungle => new("2F4A2C"), Terrain.Forest => new("35482C"), Terrain.Mountains or Terrain.Pass => new("57554C"), _ => new("5C6338") }; if (snow) near = new("B9BDBB"); if (Night) { far = far.Darkened(0.55f); near = near.Darkened(0.5f); }
-        void Ridge(float y, float amp, float f, float p, Color c) { var l = new List<Vector2> { new(0, h) }; for (int i = 0; i <= 48; i++) { float x = i / 48f; l.Add(new(w * x, h * y - amp * (MathF.Abs(MathF.Sin(x * f + p)) + 0.4f * MathF.Sin(x * f * 2.7f + p)))); } l.Add(new(w, h)); DrawColoredPolygon([.. l], c); }
-        bool high = Terrain is Terrain.Mountains or Terrain.Pass; if (high) { for (int i = 0; i < 7; i++) { float x = w * (i + 0.3f) / 6.4f, t = h * (0.2f + 0.13f * (i * 5 % 4)); DrawColoredPolygon([new(x - w * 0.14f, h), new(x, t), new(x + w * 0.14f, h)], far.Darkened(0.12f * (i % 3))); DrawColoredPolygon([new(x - w * 0.022f, t + h * 0.12f), new(x, t), new(x + w * 0.022f, t + h * 0.12f), new(x + 4, t + h * 0.08f)], new("E4E6E2")); } } else Ridge(0.66f, Terrain == Terrain.Hills ? h * 0.24f : h * 0.08f, 6.5f, 1, far); Ridge(0.8f, Terrain == Terrain.Hills ? h * 0.17f : h * 0.05f, 5, 2.4f, near); var ink = near.Darkened(0.45f);
-        if (Terrain is Terrain.Forest or Terrain.Jungle) for (int row = 0; row < 2; row++) for (int i = 0; i < 34; i++) { float x = w * (i + 0.5f * row) / 33, y = h * (0.84f + 0.14f * row), s = h * (0.2f + 0.06f * (i * 7 % 3)); if (Terrain == Terrain.Jungle) DrawCircle(new(x, y - s * 0.6f), s * 0.42f, ink.Lightened(0.06f * (i % 3))); else DrawColoredPolygon([new(x - s * 0.28f, y), new(x, y - s), new(x + s * 0.28f, y)], ink.Lightened(0.05f * (i % 3))); }
-        if (Terrain == Terrain.Marsh) for (int i = 0; i < 12; i++) DrawRect(new(w * i / 12 + i * 13 % 9, h * (0.84f + 0.04f * (i % 4)), w * 0.06f, 2), low.Lightened(0.1f)); if (Terrain == Terrain.Plains) for (int i = 0; i < 9; i++) DrawLine(new(w * 0.5f + (i - 4) * 10, h * 0.8f), new(w * 0.5f + (i - 4) * w * 0.2f, h), new Color(ink, 0.35f), 1.5f, true);
-        if (Town || Terrain == Terrain.Urban) for (int i = 0; i < 26; i++) { float x = w * i / 25, t = h * (0.14f + 0.05f * (i * 11 % 6)); DrawRect(new(x, h * 0.84f - t, w / 27, t + h * 0.1f), ink.Darkened(0.2f)); if (i % 9 == 4) DrawColoredPolygon([new(x, h * 0.84f - t), new(x + w / 54, h * 0.84f - t * 1.9f), new(x + w / 27, h * 0.84f - t)], ink.Darkened(0.2f)); if (Night || i % 3 == 0) DrawRect(new(x + 3, h * 0.84f - t + 4, 2.5f, 3.5f), new("E8B856")); }
+        float w = Size.X, h = Size.Y; bool grey = Weather is not (Weather.Clear or Weather.Heat), snow = Weather is Weather.Snow or Weather.Frost; Color top = Night ? new("0E1420") : grey ? new("4C5254") : new("5C7E93"), low = Night ? new("27303B") : grey ? new("8B8A80") : new("CDBE94");
+        for (int i = 0; i < 24; i++) DrawRect(new(0, h * i / 24, w, h / 24 + 1), top.Lerp(low, i / 23f)); if (!grey) DrawCircle(new(w * 0.78f, h * 0.24f), h * 0.09f, Night ? new("D9D6C4") : new("F4E3A8"), true, -1, true);
+        var n = Town || Terrain == Terrain.Urban ? "Urban" : Terrain.ToString(); EventPicture.DrawCover(this, Renders.Full($"lands/{n}{(snow ? "_snow" : "")}.webp"), new(0, 0, w, h), 0.75f, false, Night ? new Color(0.30f, 0.36f, 0.50f) : grey ? new Color(0.74f, 0.77f, 0.80f) : Colors.White);
         if (Weather is Weather.Rain or Weather.HeavyRain or Weather.Thunder or Weather.SeaStorm) for (int i = 0; i < 70; i++) { float x = i * 97 % 100 / 100f * w, y = i * 57 % 100 / 100f * h; DrawLine(new(x, y), new(x - 4, y + 12), new Color(1, 1, 1, 0.22f), 1); } if (Weather is Weather.Snow) for (int i = 0; i < 80; i++) DrawCircle(new(i * 97 % 100 / 100f * w, i * 57 % 100 / 100f * h), 1.3f, new Color(1, 1, 1, 0.7f)); if (Weather == Weather.Fog) DrawRect(new(0, h * 0.35f, w, h * 0.65f), new Color(0.8f, 0.8f, 0.76f, 0.4f));
         DrawRect(new(0, 0, w, h), new Color(0, 0, 0, 0.85f), false, 2); DrawRect(new(1.5f, 1.5f, w - 3, h - 3), new Color(Ui.Accent, 0.35f), false, 1);
     }

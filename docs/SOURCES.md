@@ -29,10 +29,11 @@ Hra pojmenovává režimy, okupaci a zločiny tak, jak byly, a nedává za ně o
 
 ## Grafika, hudba, písmo
 
-- Ikony, vlajky a mapa se kreslí kódem projektu, obrázky událostí také.
+- Portréty, technika, lodě, letadla, vojáci, budovy, zboží, ikony a obrázky událostí jsou vlastní 3D modely. Vytvářejí je skripty v `tools/models` v programu Blender přes MCP server `mcp-for-blender`, podle fotografií ze seznamu [REFERENCES.md](REFERENCES.md) (jen k prohlížení), bez stažených modelů, textur a fotografií. Popis je v [MODELS.md](MODELS.md).
+- Vlajky, rámy oken a mapu kreslí kód projektu.
 - Všechny zvuky a tři hudební skladby skládá `tools/audio/make_audio.py`, žádná nahrávka se nepoužívá.
 - Písma se nešíří se hrou. Klient hledá vhodná písma nainstalovaná v systému a jinak použije písmo Godotu.
 
 ## Použitý software
 
-Godot Engine 4.7.2 (MIT), .NET 10 (MIT), xUnit (Apache 2.0, jen pro testy), Python s knihovnami numpy a Pillow (jen pro výrobu dat).
+Godot Engine 4.7.2 (MIT), .NET 10 (MIT), xUnit (Apache 2.0, jen pro testy), Python s knihovnami numpy a Pillow (jen pro výrobu dat), Blender 5.2 (GPL, jen pro výrobu modelů a obrázků; výsledky licence Blenderu neomezuje).

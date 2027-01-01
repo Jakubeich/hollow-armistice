@@ -2,6 +2,30 @@
 
 Formát: verze, co je nové, co se opravilo. Starší verze uložených her se neotevírají, když se změní `Format` stavu; hra to při načtení napíše.
 
+## Nevydáno
+
+### Změny
+
+- Hudba a zvukové efekty jsou zatím vypnuté, i se záložkou Zvuk v Nastavení. Soubory a kód zůstávají; místa k odkomentování mají značku `SOUND OFF`.
+
+### Nové
+
+- **3D modely místo kreslených obrázků.** Portréty státníků a velitelů, zbraně, tanky po modulech, letadla, lodě, zboží, budovy, ikony, odznaky, štítky praporů, obrázky událostí, krajiny, menu a ikona programu jsou rendery vlastních modelů vyrobených v Blenderu přes MCP server. Popis je v [docs/MODELS.md](docs/MODELS.md).
+- **Modely na mapě**: pěšáci, jezdci, horští střelci, výsadkáři, tanky, auta, vlaky, lodě a letadla stojí nad žetony v barvě svého státu. Pochodují, střílejí a létají k cíli. V Nastavení se dají vypnout.
+- **Realistické modely.** Všechny modely se předělaly podle dobových a současných fotografií (seznam je v [docs/REFERENCES.md](docs/REFERENCES.md)): lidé mají skutečné proporce, vrásky, vlasy a látky, stroje nýty, sváry a opotřebení, stavby okolí a události prostředí s počasím.
+- **Portréty podle skutečných tváří.** U 487 státníků a velitelů je tvar hlavy, očí, nosu, úst a čelisti naměřený podle dobových fotografií. Celá hlava je postavená znovu podle skutečných rozměrů: nos s nosními dírkami, ústa, oči, tváře, vlasy, kníry a čepice.
+- Krátké scénáře mají modely budov, vlaků, lodí a vojáků.
+
+### Opravy
+
+- **Letecká podpora v operacích skutečně létá.** Plánovač dával do letecké fáze divize místo křídel a fáze skončila úspěchem bez jediného letadla. Teď se vybírají křídla, hra ověří dolet a druh letadel a řekne, proč některé neletí. Cílem může být i moře.
+- **Cíl letecké fáze je tam, kam hráč klikl.** Číslo kraje se místy četlo jako číslo sektoru, takže se Praha změnila v Hannover. Každá fáze má teď uložený druh místa a neplatný cíl nejde schválit.
+- **Ústup nenastane u jednotek v plné síle.** U podmínek se vybírá porovnání a doba, po kterou musí platit. Staré uložené plány dostanou správné porovnání samy.
+- Podmínka ztrát počítá muže celé operace, dřív srovnávala jednu fázi se všemi. Podmínka „držet dní“ už neukončí fázi hned na začátku a podmínka kontroly území hlídá všechny cíle fáze.
+- Fáze stažení bez cíle opravdu vede divize k nejbližšímu skladu. Dřív skončila hned.
+- Hra po sobě při ukončení uklidí zvuky a návrháře tanků, letadel a lodí i okno loďstva už nenechávají v paměti nepoužité prvky.
+- Sestavená hra mohla vzácně zamrznout při otevírání světa: engine četl pole vrcholů, které už uklidila správa paměti. Hlídá to `autotest models`.
+
 ## 0.9.0 – 30. 12. 2026
 
 První verze se všemi hlavními systémy.

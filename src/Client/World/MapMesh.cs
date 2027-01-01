@@ -50,7 +50,7 @@ public sealed class MapMesh
     static ArrayMesh Make(Vector2[] v, Vector2[]? uv, Color[] c, int[] i)
     {
         var a = new Godot.Collections.Array(); a.Resize((int)Mesh.ArrayType.Max); a[(int)Mesh.ArrayType.Vertex] = v; a[(int)Mesh.ArrayType.Color] = c; if (uv != null) a[(int)Mesh.ArrayType.TexUV] = uv; a[(int)Mesh.ArrayType.Index] = i;
-        var m = new ArrayMesh(); m.AddSurfaceFromArrays(Mesh.PrimitiveType.Triangles, a, null, null, Mesh.ArrayFormat.FlagUse2DVertices); return m;
+        var m = new ArrayMesh(); m.AddSurfaceFromArrays(Mesh.PrimitiveType.Triangles, a, null, null, Mesh.ArrayFormat.FlagUse2DVertices); GC.KeepAlive(a); /* the engine reads the array without holding it */ return m;
     }
     void LoadLines(string dir, int sectors)
     {

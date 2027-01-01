@@ -84,6 +84,8 @@
 "set.c4": "Vysoký kontrast",
 "set.marker": "Velikost mapových značek",
 "set.fullscreen": "Celá obrazovka",
+"set.models": "Modely na mapě",
+"set.models_note": "trojrozměrní vojáci, tanky, lodě a letadla",
 "set.motion": "Omezit animace",
 "set.motion_note": "bez plynulých přejezdů a pohybu pozadí",
 "set.music": "Hudba",

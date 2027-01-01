@@ -2,7 +2,7 @@
 
 Rozhraní hry Hollow Armistice se od prosince 2026 řídí rozložením, hierarchií a ovládáním hry **Hearts of Iron IV** (dále HoI4). Tento dokument říká, co jsme v ní našli, co jsme převzali a co je u nás záměrně jiné. Nahrazuje starší požadavek zadání na „vzhled meziválečného atlasu“ s nástroji vlevo a panelem vpravo.
 
-**Co je vlastní.** Žádný soubor ani obrázek z HoI4 ve hře není. Ikony, rámy, portréty, obrázky událostí, erby i textury kreslí kód (`Icons.cs`, `Art.cs`, `Skin.cs`, `Flags.cs`). Převzaté je uspořádání a chování, ne díla.
+**Co je vlastní.** Žádný soubor ani obrázek z HoI4 ve hře není. Portréty, zbraně, budovy, zboží, ikony, odznaky, obrázky událostí i figurky na mapě jsou vlastní 3D modely ze skriptů v `tools/models` ([MODELS.md](MODELS.md)). Rámy a vlajky kreslí kód (`Skin.cs`, `Flags.cs`). Převzaté je uspořádání a chování, ne díla.
 
 **Jak jsme měřili.** Podle veřejných snímků a wiki při 1920 × 1080. Rozměry i barvy jsou odečtené z obrázků, takže mohou být o několik bodů a odstínů vedle. Samotnou HoI4 jsme nespouštěli.
 
@@ -181,7 +181,8 @@ Shift+A vybere celou armádu, Shift+S polovinu výběru, Ctrl+H vyřadí divize 
 - **Panel vybrané věci** má záložky Stav, Příčiny, Možnosti, Historie a Souvislosti. HoI4 příčiny takhle pohromadě neukazuje. Panel nese hlavní myšlenku hry, proto zůstal.
 - **Časová osa** je schovaná pod tlačítkem hodin v horní liště. V krátkých scénářích je vidět stále.
 - **Místo národních cílů** jsou strategické cíle a závazky, protože strom cílů naše pravidla nemají.
-- **Portréty** jsou obecné kreslené busty bez snahy o podobu.
+- **Portréty** jsou busty vymodelované ve 3D. Známé osobnosti mají rysy, účes a uniformu nastavené podle své podoby, ostatní dostanou tvář podle původu jména. Proporce, stavba obličeje a oblečení se řídí dobovými fotografiemi, seznam je v [REFERENCES.md](REFERENCES.md); žádná z nich není součástí hry.
+- **Figurky na mapě** stojí nad žetony od přiblížení 7. Celkový pohled na svět ukazuje jen žetony, aby zůstal čitelný. V Nastavení se dají vypnout.
 - **Hranice textu.** Volby v událostech vypisují důsledky přímo, ne až ve vysvětlivce.
 - **Velikost rozhraní a textu** jde měnit od 100 do 150 procent i na malém okně 1280 × 720.
 
