@@ -142,7 +142,7 @@ public partial class AutoTest(string name, string[] args) : Node
     }
     async Task Menu()
     {
-        await Wait(3); Check(App.I.Audio is { Playing: true }, "music plays"); await Shot("menu"); await Push(App.T("menu.settings")); await Shot("settings"); await Press(Key.Escape); Check(!App.I.DialogOpen, "Escape closes dialog");
+        await Wait(3); /* SOUND OFF: Check(App.I.Audio is { Playing: true }, "music plays"); */ Check(App.I.Audio == null, "the game is silent"); await Shot("menu"); await Push(App.T("menu.settings")); await Shot("settings"); await Press(Key.Escape); Check(!App.I.DialogOpen, "Escape closes dialog");
         await Push(App.T("menu.encyclopedia")); await Shot("encyclopedia"); await Press(Key.Escape);
     }
     TrainingScreen TS => (TrainingScreen)App.I.Screen!;

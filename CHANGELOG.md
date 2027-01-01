@@ -4,6 +4,10 @@ Formát: verze, co je nové, co se opravilo. Starší verze uložených her se n
 
 ## Nevydáno
 
+### Změny
+
+- Hudba a zvukové efekty jsou zatím vypnuté, i se záložkou Zvuk v Nastavení. Soubory a kód zůstávají; místa k odkomentování mají značku `SOUND OFF`.
+
 ### Nové
 
 - **3D modely místo kreslených obrázků.** Portréty státníků a velitelů, zbraně, tanky po modulech, letadla, lodě, zboží, budovy, ikony, odznaky, štítky praporů, obrázky událostí, krajiny, menu a ikona programu jsou rendery vlastních modelů vyrobených v Blenderu přes MCP server. Popis je v [docs/MODELS.md](docs/MODELS.md).

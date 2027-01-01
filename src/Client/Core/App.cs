@@ -72,7 +72,9 @@ public partial class App : Control
         _layer.SetAnchorsPreset(LayoutPreset.FullRect); _layer.ZIndex = 100;
         ApplySettings();
         AddChild(_layer); AddChild(Tips);
-        Audio = new AudioDirector(); AddChild(Audio);
+        // SOUND OFF: all music and sound effects are switched off for now. To bring them back, uncomment this line
+        // and the other places marked SOUND OFF (SettingsScreen.cs, AutoTest.cs).
+        // Audio = new AudioDirector(); AddChild(Audio);
         GetWindow().Title = T("game.title");
         GetWindow().MinSize = new(1100, 650);
         Show(new MainMenu());

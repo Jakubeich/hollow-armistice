@@ -16,7 +16,7 @@ public static class SettingsScreen
         Control Row(string key, Control c) => Ui.H(Ui.L(App.T(key), 14).Min(300), c.Expand());
         void Reopen(int t) { s.Save(); App.I.ApplySettings(); App.I.CloseTopDialog(); Build(t); if (App.I.Screen is MainMenu) App.I.Show(new MainMenu()); }
         string[] tabs = ["set.view", "set.sound", "set.game", "set.keys"];
-        var bar = Ui.H(); for (int i = 0; i < tabs.Length; i++) { int n = i; var tb = Ui.B(App.T(tabs[i]), () => { App.I.CloseTopDialog(); Build(n); }); if (n == tab) tb.Metal("copper", 10, 6); bar.AddChild(tb); }
+        var bar = Ui.H(); for (int i = 0; i < tabs.Length; i++) { if (i == 1) continue; /* SOUND OFF: delete this "if" to show the sound tab again */ int n = i; var tb = Ui.B(App.T(tabs[i]), () => { App.I.CloseTopDialog(); Build(n); }); if (n == tab) tb.Metal("copper", 10, 6); bar.AddChild(tb); }
         body.AddChild(bar); body.AddChild(Ui.Gap());
         switch (tab)
         {
